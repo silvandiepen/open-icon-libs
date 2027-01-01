@@ -1,20 +1,19 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
 import { computed } from "vue";
+import { useRoute } from "vue-router";
 
 import { useColorMode } from "@/composables/useColorMode/useColorMode";
-import { requireIcon } from "@/library/library";
+import BrandLogo from "@/components/BrandLogo";
 
+const route = useRoute();
 const bemm = useBemm("site-header", { includeBaseClass: true });
 const { mode, next } = useColorMode();
 const label = computed(() => ({ auto: "Auto", light: "Light", dark: "Dark" })[mode.value]);
-const mark = requireIcon("star").component;
 
 const links = [
   { to: "/icons", label: "Icons" },
-  { to: "/progress", label: "Progress" },
   { to: "/start", label: "Get started" },
-  { to: "/migrating", label: "Moving from 1.x" },
   { to: "/docs", label: "Docs" },
 ];
 </script>
@@ -22,9 +21,9 @@ const links = [
 <template>
   <header :class="bemm()">
     <div :class="bemm('inner')">
-      <RouterLink :class="bemm('brand')" to="/">
-        <component :is="mark" :size="26" />
-        <span>Open Icon</span>
+      <!-- The home page opens with the large logo. -->
+      <RouterLink v-if="route.path !== '/'" :class="bemm('brand')" to="/" aria-label="Open Icon, home">
+        <BrandLogo :class="bemm('logo')" />
       </RouterLink>
       <button type="button" :class="['button', bemm('mode')]" @click="next">
         <span class="visually-hidden">Colour mode: </span>{{ label }}
@@ -40,15 +39,14 @@ const links = [
 
 <style lang="scss">
 .site-header {
-  border-bottom: 1px solid var(--color-line);
+  background: var(--color-yellow);
+  color: var(--color-ink);
 
   &__inner {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 0.25rem 1.5rem;
-    max-width: var(--page-width);
-    margin: 0 auto;
+    gap: clamp(0.5rem, 3vw, 1.5rem);
+    min-height: 4rem;
     padding: 0.5rem var(--page-padding);
   }
 
@@ -63,18 +61,30 @@ const links = [
     text-decoration: none;
   }
 
+  &__mode.button {
+    padding-inline: 0.75rem;
+  }
+
+  // The logo has its own line width, so it stays the same when the icons change.
+  &__logo {
+    --icon-stroke-width: 5;
+    width: 4.25rem;
+  }
+
+  &__mode,
+  &__mode:hover {
+    background: transparent;
+  }
+
   &__mode {
     order: 2;
     margin-left: auto;
-    min-width: 5rem;
   }
 
   &__nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem;
-    order: 3;
-    width: 100%;
+    gap: 0.125rem;
+    flex-wrap: nowrap;
   }
 
   &__link {
@@ -82,27 +92,20 @@ const links = [
     flex-shrink: 0;
     align-items: center;
     min-height: 2.5rem;
-    padding: 0 0.625rem;
+    padding: 0 clamp(0.375rem, 2vw, 0.75rem);
+    white-space: nowrap;
     border-radius: var(--border-radius);
-    color: var(--color-quiet);
+    color: inherit;
+    font-weight: 500;
     text-decoration: none;
 
     &:hover {
-      color: var(--color-foreground);
+      background: rgb(35 31 32 / 8%);
     }
 
     &--current {
-      background: var(--color-tint);
-      color: var(--color-foreground);
-    }
-  }
-}
-
-@media (min-width: 52rem) {
-  .site-header {
-    &__nav {
-      order: 1;
-      width: auto;
+      background: var(--color-ink);
+      color: #fff;
     }
   }
 }

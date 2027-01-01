@@ -37,6 +37,7 @@ h1,
 h2,
 h3 {
   margin: 0;
+  font-family: var(--font-family-heading);
   font-weight: 600;
   line-height: 1.15;
   text-wrap: balance;
@@ -48,7 +49,7 @@ p {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-primary);
+  outline: 3px solid var(--color-foreground);
   outline-offset: 2px;
 }
 
@@ -133,9 +134,9 @@ p {
   gap: 0.5rem;
   min-height: 2.75rem;
   padding: 0.5rem 1.125rem;
-  border: 1px solid var(--color-line);
+  border: 0;
   border-radius: var(--border-radius);
-  background: transparent;
+  background: var(--color-tint);
   color: inherit;
   font: inherit;
   font-weight: 500;
@@ -143,22 +144,23 @@ p {
   cursor: pointer;
 
   &:hover {
-    background: var(--color-tint);
+    background: var(--color-line);
   }
 
   &--primary {
-    border-color: var(--color-primary);
-    background: var(--color-primary);
-    color: #fff;
+    border-color: transparent;
+    background: var(--color-yellow);
+    color: var(--color-ink);
 
     &:hover {
-      background: color-mix(in srgb, var(--color-primary), black 12%);
+      background: color-mix(in srgb, var(--color-yellow), var(--color-ink) 12%);
     }
   }
 
   &--selected,
   &--selected:hover {
-    background: var(--color-selected);
+    background: var(--color-yellow);
+    color: var(--color-ink);
   }
 }
 
@@ -166,9 +168,9 @@ p {
   width: 100%;
   min-height: 2.75rem;
   padding: 0.5rem 0.875rem;
-  border: 1px solid var(--color-line);
+  border: 0;
   border-radius: var(--border-radius);
-  background: var(--color-background);
+  background: var(--color-tint);
   color: inherit;
   font: inherit;
   font-size: 1rem;

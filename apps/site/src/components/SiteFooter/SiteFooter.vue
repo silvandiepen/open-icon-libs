@@ -11,6 +11,8 @@ const bemm = useBemm("site-footer", { includeBaseClass: true });
     <div :class="bemm('inner')">
       <p :class="bemm('text')">Open Icon is free and open source, under the MIT licence.</p>
       <nav :class="bemm('nav')" aria-label="Footer">
+        <RouterLink :class="bemm('link')" to="/progress">Progress of 2.0</RouterLink>
+        <RouterLink :class="bemm('link')" to="/migrating">Moving from 1.x</RouterLink>
         <RouterLink :class="bemm('link')" to="/support">Support</RouterLink>
         <RouterLink :class="bemm('link')" to="/docs/contributing">Contributing</RouterLink>
         <a :class="bemm('link')" :href="REPOSITORY_URL">GitHub</a>
@@ -23,20 +25,19 @@ const bemm = useBemm("site-footer", { includeBaseClass: true });
 <style lang="scss">
 .site-footer {
   margin-top: auto;
-  border-top: 1px solid var(--color-line);
+  background: var(--color-ink);
+  color: #fff;
 
   &__inner {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.75rem 2rem;
-    max-width: var(--page-width);
-    margin: 0 auto;
-    padding: 1.5rem var(--page-padding) 2rem;
+    padding: 3rem var(--page-padding);
   }
 
   &__text {
-    color: var(--color-quiet);
+    max-width: 32ch;
   }
 
   &__nav {

@@ -1,3 +1,6 @@
+import "@fontsource-variable/outfit/index.css";
+import "open-icon/motion.css";
+
 import { toSvg } from "open-icon/render";
 import { createApp } from "vue";
 

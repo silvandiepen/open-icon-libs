@@ -3,7 +3,7 @@ import { useBemm } from "bemm";
 import { computed, ref, shallowRef } from "vue";
 
 import LegacyDrawing from "@/components/LegacyDrawing";
-import SettingsBar from "@/components/SettingsBar";
+import WidthSlider from "@/components/WidthSlider";
 import { useIconSettings } from "@/composables/useIconSettings/useIconSettings";
 import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
 import { icons, progress } from "@/library/library";
@@ -80,7 +80,7 @@ usePageMeta({
     <section class="page__section">
       <h2 class="page__heading">1.x and 2.0 side by side</h2>
       <p class="page__text">Each pair shows the 1.x drawing on the left and the 2.0 icon on the right.</p>
-      <SettingsBar :class="bemm('settings')" />
+      <WidthSlider />
       <ul :class="bemm('pairs')" :style="{ '--progress-view-size': `${settings.size}px` }">
         <li v-for="icon in icons" :key="icon.name" :class="bemm('pair')">
           <RouterLink :class="bemm('pair-link')" :to="`/icons/${icon.name}`">
@@ -153,12 +153,6 @@ usePageMeta({
     &--number {
       text-align: right;
     }
-  }
-
-  &__settings {
-    position: sticky;
-    top: 0;
-    z-index: 2;
   }
 
   &__pairs,

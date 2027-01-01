@@ -1,93 +1,500 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
-import { computed, ref } from "vue";
+import { playMotion } from "open-icon/motion";
+import { IconEyeEyeOff, IconMenuClose, IconPlayPause } from "open-icon/pairs";
+import { computed, reactive, ref } from "vue";
 import { useRouter } from "vue-router";
+import { createIcon } from "vue-open-icon/create";
 
-import IconGrid from "@/components/IconGrid";
-import SettingsBar from "@/components/SettingsBar";
+import BrandLogo from "@/components/BrandLogo";
+import CodeBlock from "@/components/CodeBlock";
+import WidthSlider from "@/components/WidthSlider";
+import { useIconSettings } from "@/composables/useIconSettings/useIconSettings";
 import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
-import { icons, progress } from "@/library/library";
+import { FRAMEWORKS, snippet } from "@/export/snippets";
+import { categories, icons, requireIcon } from "@/library/library";
 
 const bemm = useBemm("home-view", { includeBaseClass: true });
 const router = useRouter();
+const { settings } = useIconSettings();
 const query = ref("");
-const SHOWN = 60;
-const shown = computed(() => icons.slice(0, SHOWN));
+
+/** The headline gets heavier together with the icons. */
+const weight = computed(() => Math.round(200 + ((settings.width - 2) / 6) * 700));
+
+const WALL = 40;
+const wall = icons.filter((_, index) => index % Math.max(1, Math.floor(icons.length / WALL)) === 0).slice(0, WALL);
 
 const submit = (): void => {
   void router.push({ path: "/icons", query: query.value ? { q: query.value } : {} });
 };
 
+const MOVES = [
+  { icon: "bell", motion: "own", label: "Ring" },
+  { icon: "trash", motion: "own", label: "Open" },
+  { icon: "lock", motion: "own", label: "Lift" },
+  { icon: "clock", motion: "own", label: "Run" },
+  { icon: "heart", motion: "draw", label: "Draw" },
+  { icon: "gear", motion: "spin", label: "Spin" },
+  { icon: "download", motion: "bounce", label: "Bounce" },
+  { icon: "warning", motion: "shake", label: "Shake" },
+].map((move) => ({ ...move, component: requireIcon(move.icon).component })) as {
+  icon: string;
+  motion: "own" | "draw" | "spin" | "bounce" | "shake";
+  label: string;
+  component: ReturnType<typeof createIcon>;
+}[];
+const play = (event: MouseEvent | PointerEvent): void => void playMotion(event.currentTarget as Element);
+
+const switches = reactive([
+  { component: createIcon(IconPlayPause), on: false, off: "Play", label: "Pause" },
+  { component: createIcon(IconMenuClose), on: false, off: "Menu", label: "Close" },
+  { component: createIcon(IconEyeEyeOff), on: false, off: "Show", label: "Hide" },
+]);
+
+const COLORS = [
+  { name: "Drawing", style: { "--icon-stroke-color-secondary": "#ed2024", "--icon-fill": "#ed2024", "--icon-fill-opacity": "0.5" } },
+  { name: "Yellow", style: { "--icon-fill": "#ffd447" } },
+  { name: "Ink", style: { "--icon-stroke-color-secondary": "#ed2024", "--icon-fill": "#fff" } },
+  { name: "White", style: { "--icon-fill": "#231f20", "--icon-fill-opacity": "0.25" } },
+];
+const PAINTED = ["camera", "calendar", "wallet", "home"].map((name) => requireIcon(name).component);
+
+const framework = ref<"vue" | "react" | "angular" | "wc">("vue");
+const code = computed(() => snippet(framework.value, requireIcon("bell"), { ...settings, size: 24 }));
+
+// Measured with the library's own bundle test: a Vue app, minified, without Vue itself.
+const SIZES = [
+  { icons: "1 icon", size: "2.3 kB" },
+  { icons: "10 icons", size: "5.5 kB" },
+  { icons: "50 icons", size: "25 kB" },
+];
+
 usePageMeta({
-  title: "Open Icon: open source icons with a width you can set",
-  description: "Open source icons drawn on a 72-unit grid. Set line width, size and colours, then copy for Vue, React, Angular, web components or SVG.",
+  title: "Open Icon: open source icons with a line width you set",
+  description: "Open source icons with one setting for line width, in your colours and ready to move. For Vue, React, Angular, web components and SVG.",
   path: "/",
 });
 </script>
 
 <template>
-  <div :class="['page', bemm()]">
-    <div class="page__intro">
-      <h1 class="page__display">Icons you can make thin, heavy or anything between</h1>
-      <p class="page__lead">
-        Open Icon is an open source set drawn on a 72-unit grid. Move the width slider: every icon
-        below is the real component, as 2.0 ships it.
-      </p>
-      <form :class="bemm('search')" role="search" @submit.prevent="submit">
-        <label :class="bemm('search-label')">
-          <span class="visually-hidden">Search icons</span>
-          <input v-model="query" type="search" class="field" placeholder="Search by name or meaning" />
-        </label>
-        <button type="submit" class="button button--primary">Search</button>
-      </form>
-    </div>
-
-    <div :class="bemm('sheet')">
-      <SettingsBar :class="bemm('settings')" />
-      <IconGrid :icons="shown" />
-      <p v-if="icons.length > SHOWN">
-        <RouterLink class="page__link" to="/icons">See all {{ icons.length }} icons</RouterLink>
-      </p>
-    </div>
-
-    <section class="page__section">
-      <h2 class="page__heading">2.0 is being built now</h2>
-      <p class="page__text">
-        {{ progress.moved }} of {{ progress.total.toLocaleString("en") }} source drawings are in 2.0 so far. The
-        packages are not on npm yet; 1.x is.
-      </p>
-      <div class="page__actions">
-        <RouterLink class="button" to="/progress">Follow the progress</RouterLink>
-        <RouterLink class="button" to="/start">Get started</RouterLink>
-        <RouterLink class="page__link" to="/migrating">Moving from 1.x</RouterLink>
+  <div :class="bemm()">
+    <section :class="bemm('hero')">
+      <div :class="bemm('hero-top')">
+        <BrandLogo watching :class="bemm('logo')" />
+        <div :class="bemm('pitch')">
+          <h1 :class="bemm('headline')" :style="{ fontWeight: weight }">Open source icons, as thin or heavy as you like</h1>
+          <form :class="bemm('search')" role="search" @submit.prevent="submit">
+            <label :class="bemm('search-label')">
+              <span class="visually-hidden">Search icons</span>
+              <input v-model="query" type="search" :class="bemm('search-input')" :placeholder="`Search ${icons.length.toLocaleString('en')} icons`" />
+            </label>
+            <button type="submit" :class="['button', bemm('search-button')]">Search</button>
+          </form>
+        </div>
       </div>
+      <WidthSlider :class="bemm('width')" />
+      <ul :class="bemm('wall')" aria-label="Some of the icons">
+        <li v-for="icon in wall" :key="icon.name">
+          <RouterLink :class="bemm('wall-link')" :to="`/icons/${icon.name}`" :aria-label="icon.label">
+            <component :is="icon.component" size="100%" />
+          </RouterLink>
+        </li>
+      </ul>
+    </section>
+
+    <section :class="bemm('band', 'ink')">
+      <div :class="bemm('inner')">
+        <div :class="bemm('copy')">
+          <h2 :class="bemm('title')">They move</h2>
+          <p :class="bemm('lead')">One setting makes any icon draw itself, spin, bounce or shake. Some have a movement of their own.</p>
+        </div>
+        <div :class="bemm('moves')">
+          <button v-for="move in MOVES" :key="move.icon" type="button" :class="bemm('move')" @click="play" @pointerenter="play">
+            <component :is="move.component" size="100%" :motion="move.motion" motion-on="click" />
+            <span>{{ move.label }}</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section :class="bemm('band')">
+      <div :class="bemm('inner', 'reverse')">
+        <div :class="bemm('copy')">
+          <h2 :class="bemm('title')">Two icons in one button</h2>
+          <p :class="bemm('lead')">Play becomes pause, without a jump. Make a pair from any two icons.</p>
+        </div>
+        <div :class="bemm('switches')">
+          <button v-for="entry in switches" :key="entry.off" type="button" :class="bemm('switch')" :aria-pressed="entry.on" @click="entry.on = !entry.on">
+            <component :is="entry.component" size="100%" :on="entry.on" />
+            <span>{{ entry.on ? entry.label : entry.off }}</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section :class="bemm('colors')" aria-labelledby="home-colors">
+      <h2 id="home-colors" class="visually-hidden">Colours</h2>
+      <div v-for="color in COLORS" :key="color.name" :class="bemm('color')" :style="color.style">
+        <component :is="icon" v-for="(icon, index) in PAINTED" :key="index" size="100%" />
+      </div>
+    </section>
+
+    <section :class="bemm('band')">
+      <div :class="bemm('inner')">
+        <div :class="bemm('copy')">
+          <h2 :class="bemm('title')">You ship only what you use</h2>
+          <p :class="bemm('lead')">Every icon is its own import, so the rest of the library stays out of your app.</p>
+          <dl :class="bemm('sizes')">
+            <div v-for="entry in SIZES" :key="entry.icons" :class="bemm('size')">
+              <dt>{{ entry.icons }}</dt>
+              <dd>{{ entry.size }}</dd>
+            </div>
+          </dl>
+          <p :class="bemm('note')">Vue, minified. The 2.0 packages are not on npm yet.</p>
+        </div>
+        <div :class="bemm('code')">
+          <div :class="bemm('tabs')" role="group" aria-label="Framework">
+            <template v-for="entry in FRAMEWORKS" :key="entry.id">
+              <button
+                v-if="entry.id !== 'svg'"
+                type="button"
+                :class="['button', framework === entry.id ? 'button--selected' : '']"
+                :aria-pressed="framework === entry.id"
+                @click="framework = entry.id"
+              >
+                {{ entry.label }}
+              </button>
+            </template>
+          </div>
+          <CodeBlock :code="code" label="example code" />
+        </div>
+      </div>
+    </section>
+
+    <section :class="bemm('band', 'categories')">
+      <h2 :class="bemm('title')">Find yours</h2>
+      <ul :class="bemm('categories')">
+        <li v-for="category in categories" :key="category.id">
+          <RouterLink :class="bemm('category')" :to="{ path: '/icons', query: { category: category.id } }">{{ category.label }}</RouterLink>
+        </li>
+      </ul>
     </section>
   </div>
 </template>
 
 <style lang="scss">
 .home-view {
+  &__hero {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+    padding: clamp(1rem, 3vw, 2.5rem) var(--page-padding) 0;
+    background: var(--color-yellow);
+    color: var(--color-ink);
+    // Always yellow, so its form controls stay light in dark mode too.
+    color-scheme: light;
+    --color-foreground: var(--color-ink);
+    --color-background: #fff;
+  }
+
+  &__hero-top {
+    display: grid;
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+  }
+
+  &__logo {
+    max-width: 20rem;
+  }
+
+  &__pitch {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  &__headline {
+    // Reserves the height of the heaviest weight, so nothing below it moves.
+    display: flex;
+    align-items: center;
+    min-height: 4.2em;
+    font-size: var(--font-size-display);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
   &__search {
     display: flex;
     gap: 0.5rem;
-    max-width: 32rem;
-    margin-top: 0.75rem;
+    max-width: 34rem;
   }
 
   &__search-label {
     flex: 1;
+    min-width: 0;
   }
 
-  &__sheet {
+  &__search-input {
+    width: 100%;
+    min-height: 3.5rem;
+    padding: 0 1.25rem;
+    border: 0;
+    border-radius: var(--border-radius);
+    background: #fff;
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 1.125rem;
+
+    &::placeholder {
+      color: rgb(35 31 32 / 70%);
+      opacity: 1;
+    }
+
+    &:focus-visible {
+      outline-color: var(--color-ink);
+    }
+  }
+
+  &__search-button,
+  &__search-button:hover {
+    min-height: 3.5rem;
+    padding-inline: 1.5rem;
+    background: var(--color-ink);
+    color: #fff;
+  }
+
+  // Full bleed: the last row runs off the bottom edge of the yellow.
+  &__wall {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: clamp(1rem, 2.6vw, 2.75rem);
+    margin: 0;
+    padding: clamp(0.5rem, 2vw, 1.5rem) 0 clamp(2rem, 5vw, 4rem);
+    list-style: none;
+  }
+
+  &__wall-link {
+    display: block;
+    color: inherit;
+    line-height: 0;
+
+    &:focus-visible {
+      outline-color: var(--color-ink);
+      outline-offset: 6px;
+    }
+  }
+
+  &__band {
+    padding: var(--section-gap) var(--page-padding);
+
+    &--ink {
+      background: var(--color-ink);
+      color: #fff;
+    }
+
+    &--categories {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+  }
+
+  &__inner {
+    display: grid;
+    gap: clamp(2rem, 6vw, 6rem);
+    align-items: center;
+  }
+
+  &__copy {
     display: flex;
     flex-direction: column;
     gap: 1rem;
   }
 
-  &__settings {
-    position: sticky;
-    top: 0;
-    z-index: 2;
+  &__title {
+    font-size: var(--font-size-title);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  &__lead {
+    max-width: 36ch;
+    font-size: 1.25rem;
+    line-height: 1.45;
+  }
+
+  &__note {
+    color: var(--color-quiet);
+  }
+
+  &__moves {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(1rem, 3vw, 2.5rem);
+  }
+
+  &__move,
+  &__switch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--border-radius);
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-size: 1.0625rem;
+    cursor: pointer;
+  }
+
+  &__move:focus-visible {
+    outline-color: var(--color-yellow);
+  }
+
+  &__switches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+  }
+
+  &__switch {
+    padding: clamp(0.75rem, 2.5vw, 2rem);
+    border-radius: 1.5rem;
+    background: var(--color-yellow);
+    color: var(--color-ink);
+    transition: background-color 200ms ease;
+
+    &[aria-pressed="true"] {
+      background: var(--color-tint);
+      color: var(--color-foreground);
+    }
+  }
+
+  &__colors {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  &__color {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8%;
+    padding: 14%;
+    background: #fff;
+    color: var(--color-ink);
+
+    &:nth-child(3) {
+      background: var(--color-ink);
+      color: #fff;
+    }
+
+    &:nth-child(4) {
+      background: var(--color-yellow);
+    }
+
+    &:nth-child(5) {
+      background: var(--color-red);
+      color: #fff;
+    }
+  }
+
+  &__sizes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 22rem;
+    margin: 1rem 0 0;
+  }
+
+  &__size {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 1.25rem;
+
+    dd {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  &__code {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+  }
+
+  &__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  &__categories {
+    font-family: var(--font-family-heading);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 0.9em;
+    margin: 0;
+    padding: 0;
+    font-size: clamp(1.5rem, 3.4vw, 2.75rem);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    list-style: none;
+  }
+
+  &__category {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 0.1em;
+      text-decoration-color: var(--color-red);
+      text-underline-offset: 0.15em;
+    }
+  }
+}
+
+@media (min-width: 60rem) {
+  .home-view {
+    &__hero-top {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    }
+
+    &__logo {
+      max-width: none;
+    }
+
+    &__inner {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+
+      &--reverse {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+
+        > :first-child {
+          order: 2;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 40rem) {
+  .home-view {
+    &__wall {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    &__colors {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
 }
 </style>

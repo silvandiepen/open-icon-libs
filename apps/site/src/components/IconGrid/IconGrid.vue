@@ -21,18 +21,19 @@ const { settings } = useIconSettings();
 </template>
 
 <style lang="scss">
-// A specimen sheet: hairlines between the cells, nothing around the icons.
 .icon-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(6.5rem, calc(var(--icon-grid-size) + 2rem))), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(6.5rem, calc(var(--icon-grid-size) + 2.5rem))), 1fr));
+  gap: 0.25rem;
   margin: 0;
-  padding: 1px 0 0 1px;
+  padding: 0;
   list-style: none;
 
   &__item {
     display: flex;
-    margin: -1px 0 0 -1px;
-    border: 1px solid var(--color-line);
+    // Long lists only draw what is near the screen.
+    content-visibility: auto;
+    contain-intrinsic-size: auto 8.5rem;
   }
 
   &__link {
@@ -40,31 +41,38 @@ const { settings } = useIconSettings();
     flex: 1;
     flex-direction: column;
     align-items: center;
-    justify-content: space-between;
     gap: 0.75rem;
-    min-height: 7.5rem;
-    padding: 1.25rem 0.5rem 0.625rem;
+    min-width: 0;
+    min-height: 8.5rem;
+    padding: 1.5rem 0.5rem 0.75rem;
+    border-radius: 1rem;
     color: inherit;
     text-decoration: none;
 
     &:hover {
-      background: var(--color-tint);
+      background: var(--color-yellow);
+      color: var(--color-ink);
     }
 
     &:focus-visible {
       outline-offset: -3px;
     }
+
+    &:hover .icon-grid__name {
+      color: inherit;
+    }
   }
 
   &__icon {
-    margin: auto 0;
     flex-shrink: 0;
+    margin: auto 0;
   }
 
   &__name {
     max-width: 100%;
     color: var(--color-quiet);
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
+    line-height: 1.3;
     overflow-wrap: anywhere;
     text-align: center;
   }
