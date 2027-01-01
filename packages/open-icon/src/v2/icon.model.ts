@@ -35,6 +35,10 @@ export interface IconSettings {
 	size?: number | string;
 	/** Line width on the 72-unit grid. Defaults to 5. */
 	width?: number | string;
+	/** Needs `open-icon/motion.css`. `own` is the movement made for this icon, if it has one. */
+	motion?: 'draw' | 'pulse' | 'spin' | 'bounce' | 'shake' | 'own';
+	/** When it moves. Defaults to `load`. `hover` also works on the button or link around the icon. */
+	motionOn?: 'load' | 'hover' | 'loop';
 	/** What the icon means, for people who can't see it. Leave it out when nearby text says it. */
 	label?: string;
 }

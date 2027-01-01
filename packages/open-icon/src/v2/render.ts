@@ -47,14 +47,22 @@ export const nodeStyle = (node: IconNode): Style => {
 	};
 };
 
+/** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length. */
+export const nodeAttributes = ({ geometry, part, stroke, dot }: IconNode, { motion }: IconSettings = {}): Record<string, string> => ({
+	...geometry,
+	...(part ? { 'data-part': part } : {}),
+	...(motion === 'draw' && stroke && !dot ? { pathLength: '1' } : {}),
+});
+
 /** Attributes of the svg element. */
-export const rootAttributes = ({ size = '1em', label }: IconSettings = {}): Record<string, string> => {
+export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load' }: IconSettings = {}): Record<string, string> => {
 	const length = typeof size === 'number' ? String(size) : size;
 	return {
 		xmlns: 'http://www.w3.org/2000/svg',
 		viewBox: '0 0 72 72',
 		width: length,
 		height: length,
+		...(motion ? { 'data-motion': motion, 'data-motion-on': motionOn } : {}),
 		...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': 'true' }),
 	};
 };
@@ -76,7 +84,7 @@ const css = (style: Style): string =>
 export const toSvg = (icon: IconData, settings: IconSettings = {}): string => {
 	const style = css(rootStyle(settings));
 	const shapes = icon.nodes.map((node) =>
-		`<${node.tag}${attributes({ ...node.geometry, ...(node.part ? { 'data-part': node.part } : {}), style: css(nodeStyle(node)) })}/>`
+		`<${node.tag}${attributes({ ...nodeAttributes(node, settings), style: css(nodeStyle(node)) })}/>`
 	);
 	return `<svg${attributes({ ...rootAttributes(settings), ...(style ? { style } : {}) })}>${shapes.join('')}</svg>`;
 };

@@ -47,6 +47,21 @@ const icon = await loadIcon('notification'); // the bell
 await loadIcon('calender'); // Error: There is no icon called "calender". Did you mean "calendar"?
 ```
 
+**Motion** is new and opt-in. Import the stylesheet once, then say what moves and when:
+
+```ts
+import 'open-icon/motion.css';
+// <IconBell motion="own" motionOn="hover" />
+```
+
+- `motion`: `draw`, `pulse`, `spin`, `bounce` and `shake` work on every icon. `own` is made for one icon:
+  the bell rings, the bin opens, the lock lifts and the clock runs. Other icons stay still with `own`.
+- `motionOn`: `load` (default), `hover` or `loop`. `hover` also works when the button or link around the icon
+  is hovered or focused with the keyboard.
+- `--icon-motion-duration` and `--icon-motion-count` adjust it. People who ask for less motion see a still icon.
+- Web component: pass `motionCss` from `open-icon/motion` as `motion` to `defineIconElement`, and use
+  `motion-on`. There, `hover` means the icon itself, not the button around it.
+
 **Web component:** `defineIconElement({ icons: [IconBell], load: loadIcon })` from
 `wc-open-icon/element` registers `<open-icon name="bell" size="24" width="6" label="Notifications">`.
 Leave out `load` to allow only the icons you list.
