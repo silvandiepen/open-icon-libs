@@ -59,7 +59,9 @@
 		& > [data-part^='pan-'] { --_y: 4px; }
 		& > [data-part='pan-right'] { --_y: -4px; }
 		& > [data-part='tilt'] { --_o: 36px 18px; --_a: -12.5deg; }
-		& > [data-part='open'] { --_o: 18px 36px; --_sx: 0.65; }
+		& > [data-part='gauge'] { --_o: 36px 34.5px; --_a: -45deg; --_sx: 0.8; --_sy: 0.8; --_t: 1.4s; }
+		& > [data-part='drift-right'] { --_x: 10px; --_t: 2s; }
+		& > [data-part='drift-left'] { --_x: -10px; --_t: 2s; }
 
 		/* Swings to one side and settles. */
 		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle'], [data-part='arm'], [data-part='doze'], [data-part='sprout'], [data-part='hang'],
@@ -70,7 +72,6 @@
 		& > [data-part='thumb-down'] { --_o: 56px 20px; --_a: -16deg; }
 		& > [data-part='needle'] { --_o: 36px 40.5px; --_a: 32deg; }
 		& > [data-part='dial-needle'] { --_o: 36px 49.5px; --_a: 32deg; }
-		& > [data-part='scale-needle'] { --_o: 36px 34.5px; --_a: 18deg; }
 		& > [data-part='arm'] { --_o: 36px 45px; --_a: -24deg; --_t: 1.4s; }
 		& > [data-part='doze'] { --_o: 36px 13.5px; --_a: 6deg; --_t: 1.8s; }
 		/* Ears, stems and tails turn about their own foot, top or middle. */
@@ -86,8 +87,12 @@
 		& > [data-part='fan'] { --_o: 36px 30px; --_t: 1.2s; }
 		& > [data-part='hand'] { --_o: 36px 39px; }
 		& > [data-part='dial'] { --_o: 39px 36px; --_t: 1.4s; }
-		/* A ring looks the same turned, so a wheel shows a gap going round. */
-		& > [data-part='wheel'][pathLength] { --_m: p-roll; --_e: linear; }
+		& > [data-part='rattle'] { --_m: motion-shake; --_t: 0.8s; }
+		/* One lamp lit at a time, top to bottom. */
+		& > [data-part^='lamp-'] { --_t: 2.4s; --_e: linear; }
+		& > [data-part='lamp-1'] { --_m: p-lamp-1; }
+		& > [data-part='lamp-2'] { --_m: p-lamp-2; }
+		& > [data-part='lamp-3'] { --_m: p-lamp-3; }
 		& > [data-part='rotor'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-rotor; }
 		& > [data-part='wing'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.5; --_b: 1.1; --_c: 0.6; --_t: 0.6s; }
 		& > [data-part='throb'] { transform-box: fill-box; --_o: 50% 50%; --_m: motion-beat; --_t: 1.2s; }
@@ -143,7 +148,9 @@
 @keyframes p-to { 35%, 65% { translate: var(--_x, 0px) var(--_y, 0px); scale: var(--_sx, 1) var(--_sy, 1); rotate: var(--_a, 0deg); } }
 @keyframes p-turn { 20% { rotate: var(--_a); } 45% { rotate: calc(var(--_a) * -0.7); } 68% { rotate: calc(var(--_a) * 0.45); } 85% { rotate: calc(var(--_a) * -0.2); } }
 @keyframes p-by { to { rotate: var(--_a); } }
-@keyframes p-roll { 15% { stroke-dasharray: 0.85 0.15; stroke-dashoffset: -0.15; } 85% { stroke-dasharray: 0.85 0.15; stroke-dashoffset: -0.85; } 0% { stroke-dasharray: 1 0; stroke-dashoffset: 0; } 100% { stroke-dasharray: 1 0; stroke-dashoffset: -1; } }
+@keyframes p-lamp-1 { 0%, 31% { stroke-opacity: 1; } 35%, 100% { stroke-opacity: 0.12; } }
+@keyframes p-lamp-2 { 0%, 31%, 68%, 100% { stroke-opacity: 0.12; } 35%, 64% { stroke-opacity: 1; } }
+@keyframes p-lamp-3 { 0%, 64% { stroke-opacity: 0.12; } 68%, 100% { stroke-opacity: 1; } }
 @keyframes p-rotor { 25%, 75% { scale: 0.25 1; } 50% { scale: 1 1; } }
 @keyframes p-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
 @keyframes p-leave {

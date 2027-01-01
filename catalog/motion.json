@@ -374,6 +374,10 @@
       "motion": "wiggle"
     },
     {
+      "name": "truck|ambulance|scooter|skateboard",
+      "motion": "nudge-right"
+    },
+    {
       "name": "balloon|hot-air-balloon|lifebuoy",
       "motion": "float"
     },
