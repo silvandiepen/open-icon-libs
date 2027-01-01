@@ -52,7 +52,7 @@ adapts, on the shape itself or on a group:
 | `data-from="7"` | Shown from weight 7. With `data-until`, a simpler drawing takes over |
 
 A complete simpler drawing goes in `catalog/heavy/<icon name>.svg`, as a normal source SVG. It takes over
-from weight 7, and shapes that are the same in both are drawn once. Sil chose this for the SIM card and
+from weight 7, or from the `data-from` on its `svg` element, and shapes that are the same in both are drawn once. Sil chose this for the SIM card and
 the shopping cart on 2027-01-01.
 
 The limits follow the chosen weight, in plain CSS, so they also work when it changes on the page. They
