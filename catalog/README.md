@@ -51,6 +51,24 @@ npm run check:catalog
 npm run test:catalog
 ```
 
+### Drawing faults
+
+`check:catalog` also looks at every drawing, heavy ones included, and fails on what draws badly. A
+message names the icon, the kind, the place on the 72 unit grid and what to do, for example
+`warning: sliver at 34.3,16.4: ...`.
+
+| Kind | What it finds |
+| --- | --- |
+| `sliver` | A segment under 0.4 units that turns more than 30° at a miter join. Usually left by an export that closes a path 0.01 units next to its start |
+| `fold` | A miter corner under 20°: a long spike, or past the miter limit a chopped off end. Lines that only return along themselves, and corners under another line, are not counted |
+| `end` | Two flat line ends that meet at an angle and leave a bite out of the corner |
+| `canvas` | Paint more than 0.25 units outside the canvas at width 8, miter tips and caps included |
+
+It does not find everything: a line that stops just short of another, or runs just past it, and shapes
+that touch by accident still need a look. If a reported fault is what the icon means, add it to
+`drawing-exceptions.json` as `{ "icon-name": { "kind": "why" } }`. An exception that no longer
+allows anything fails too.
+
 Use `npm run check:catalog:release` for the stricter editorial release gate. It should
 fail today because all entries are pending visual review. Do not mark them approved
 to make CI green. Approval requires the visual matrix described in the beta plan.
