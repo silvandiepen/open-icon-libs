@@ -76,6 +76,16 @@ the seal of `seal-rounded`, the bell of `bell`.
 Give `data-part` to what could move on its own: `lid` on `trash`, `shackle` on `lock`, `clapper` on
 `bell`.
 
+## What a review has caught
+
+- A flame is a drop with its point up, outlined. A dot on a stick is not a flame.
+- No line inside a shape that does not stand for a part. A highlight on an egg reads as a crack.
+- Inner lines (a waffle, a seam) run up to the outline, never stop short of it.
+- Where two edges meet in a corner, draw one outline through it, not two paths that happen to touch.
+- A symmetrical thing is symmetrical in the path too. Check the implicit control point of an `s` segment.
+- The pale area comes first in the file, so that no fill is painted over a line.
+- Curves have no lumps: one smooth segment per side of a leaf, root or leg.
+
 ## Before you send it
 
 Put the new icon between four of the library's own from the same category and look at 96, 24 and 16 px
