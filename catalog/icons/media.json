@@ -556,6 +556,78 @@
     "animations": []
   },
   {
+    "id": "volume-level-none",
+    "name": "volume-level-none",
+    "label": "Volume level none",
+    "description": "A speaker with three sound waves, none of them on.",
+    "source": "media/icon_volume-off.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "speaker",
+      "silent"
+    ],
+    "aliases": [],
+    "family": "volume-level",
+    "state": "none",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "volume-level-low",
+    "name": "volume-level-low",
+    "label": "Volume level low",
+    "description": "A speaker with three sound waves, the first one on.",
+    "source": "media/icon_volume-I.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "speaker",
+      "quiet"
+    ],
+    "aliases": [],
+    "family": "volume-level",
+    "state": "low",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "volume-level-medium",
+    "name": "volume-level-medium",
+    "label": "Volume level medium",
+    "description": "A speaker with three sound waves, the first two on.",
+    "source": "media/icon_volume-II.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "speaker",
+      "loud"
+    ],
+    "aliases": [],
+    "family": "volume-level",
+    "state": "medium",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
     "id": "volume-off",
     "name": "volume-off",
     "label": "Volume off",
