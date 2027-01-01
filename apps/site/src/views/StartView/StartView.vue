@@ -18,7 +18,10 @@ const examples = FRAMEWORKS.filter((entry) => entry.id !== "svg").map((entry) =>
 const build = `git clone --branch 2.0 ${REPOSITORY_URL}.git
 cd open-icon-libs
 npm install
-npm run build`;
+npm run build:vue
+npm run build:react
+npm run build:wc
+npm run build:ng`;
 
 const lookup = `import { loadIcon } from "open-icon/lookup";
 
