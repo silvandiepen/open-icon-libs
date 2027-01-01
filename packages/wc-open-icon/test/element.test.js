@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { JSDOM } from 'jsdom';
 import { IconBell } from 'open-icon/icons/bell';
 import { loadIcon } from 'open-icon/lookup';
+import { playMotion } from 'open-icon/motion';
 import { IconPlayPause } from 'open-icon/pairs';
 
 const { window } = new JSDOM('<!doctype html><body></body>');
@@ -48,4 +49,20 @@ test('the 2.0 element switches a pair without drawing it again', () => {
 	element.toggleAttribute('on');
 	element.setAttribute('size', '32');
 	assert.match(element.shadowRoot.innerHTML, /width="32".*data-on="true"/);
+});
+
+test('a click on the button around the 2.0 element plays its movement', async () => {
+	defineIconElement({ tag: 'test-motion', icons: [IconBell] });
+	const button = window.document.createElement('button');
+	button.innerHTML = '<span><test-motion name="bell" motion="own" motion-on="click"></test-motion></span>';
+	window.document.body.append(button);
+	const svg = button.querySelector('test-motion').shadowRoot.querySelector('svg');
+	// jsdom has no animations, so this one stands in for the browser's.
+	let finish;
+	svg.getAnimations = () => [{ finished: new Promise((resolve) => { finish = resolve; }) }];
+	const played = playMotion(button);
+	assert.equal(svg.hasAttribute('data-motion-playing'), true);
+	finish();
+	await played;
+	assert.equal(svg.hasAttribute('data-motion-playing'), false);
 });
