@@ -163,3 +163,54 @@ test('default settings object exposes expected query and defaults', () => {
 	assert.equal(openIconSvgLoaderDefaults.default.iconStrokeWidth, '5');
 	assert.equal(Array.isArray(openIconSvgLoaderDefaults.replaceData), true);
 });
+
+test('cap and join settings apply regardless of declaration spacing', () => {
+	for (const space of ['', ' ']) {
+		const input = `<svg><path style="stroke:${space}black; stroke-linecap:${space}square; stroke-linejoin:${space}bevel;"/><path style="stroke-linecap:${space}round;${space}stroke-linejoin:${space}round;"/></svg>`;
+		const output = transformOpenIconSvg(input, '/tmp/icon_spacing.svg');
+
+		assert.match(output, /stroke-linecap: var\(--icon-stroke-linecap, square\);/);
+		assert.match(output, /stroke-linejoin: var\(--icon-stroke-linejoin, bevel\);/);
+		assert.match(output, /stroke-linecap: var\(--icon-stroke-linecap, round\);/);
+		assert.match(output, /stroke-linejoin: var\(--icon-stroke-linejoin, round\);/);
+	}
+});
+
+test('source widths 5 and 8 follow the stroke width and keep their default size', () => {
+	const input = `<svg><path style="stroke: black; stroke-width: 5px;"/><path style="stroke: black; stroke-width: 8px;"/><path style="stroke: red; stroke-width:8;"/></svg>`;
+	const output = transformOpenIconSvg(input, '/tmp/icon_widths.svg');
+
+	assert.equal(output.includes('stroke-width:var(--icon-stroke-width-m, calc(var(--icon-stroke-width, 5) * 1));'), true);
+	assert.equal(output.includes('stroke-width:var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, 5) * 1.6));'), true);
+	assert.equal(
+		output.includes(
+			'stroke-width:var(--icon-stroke-width-secondary-fat, var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, 5) * 1.6)));'
+		),
+		true
+	);
+});
+
+test('every catalog icon follows the cap, join and width settings', async () => {
+	const { readdir, readFile } = await import('node:fs/promises');
+	const sources = new URL('../../../icons-src/', import.meta.url);
+	const files = (await readdir(sources, { recursive: true })).filter((file) => file.endsWith('.svg'));
+	assert.ok(files.length > 1000);
+
+	for (const file of files) {
+		const source = await readFile(new URL(file.split('/').map(encodeURIComponent).join('/'), sources), 'utf8');
+		const output = transformOpenIconSvg(source, file);
+		const withoutDots = output.replace(/<line\b[^>]*x1="([^"]*)" y1="([^"]*)" x2="\1" y2="\2"[^>]*>/g, '');
+		assert.doesNotMatch(withoutDots, /stroke-linecap:\s*(round|square)/, file);
+		assert.doesNotMatch(output, /stroke-linejoin:\s*(round|bevel)/, file);
+		assert.doesNotMatch(output, /stroke-width:\s*(?!0(px)?[;"])\d/, file);
+	}
+});
+
+test('zero-length lines keep their own cap so dots stay dots', () => {
+	const style = 'style="stroke: black; stroke-linecap: round; stroke-width: 8px;"';
+	const input = `<svg><line x1="9" y1="9" x2="9" y2="9" ${style}/><line x1="9" y1="9" x2="18" y2="9" ${style}/></svg>`;
+	const [, dot, line] = transformOpenIconSvg(input, '/tmp/icon_dots.svg').split('<line');
+
+	assert.match(dot, /stroke-linecap: round;/);
+	assert.match(line, /stroke-linecap: var\(--icon-stroke-linecap, round\);/);
+});

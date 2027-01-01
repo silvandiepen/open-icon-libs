@@ -74,9 +74,12 @@ The transform is semantic. It does not preserve the original authoring colors as
 | `stroke-width:2;` | `--icon-stroke-width-s` token |
 | `stroke-width:4;` | `--icon-stroke-width-m` token |
 | `stroke-width:6;` | `--icon-stroke-width-l` token |
+| `stroke-width:8;` | `--icon-stroke-width-fat` token, 1.6 times the stroke width |
 | `stroke-width:12;` | `--icon-stroke-width-xl` token |
 | `stroke-linecap:round;` | `stroke-linecap: var(--icon-stroke-linecap, round);` |
 | `stroke-linejoin:round;` | `stroke-linejoin: var(--icon-stroke-linejoin, round);` |
+
+A dot drawn as a zero-length line keeps its own cap. Its cap is the only part that shows, so the line cap setting would hide it or change its shape.
 
 Secondary strokes get one extra step after replacement: their width tokens are rewritten to secondary width hooks with a primary fallback.
 
@@ -136,11 +139,13 @@ These are the main CSS variables the transformed output expects:
 - `--icon-stroke-width-s`
 - `--icon-stroke-width-m`
 - `--icon-stroke-width-l`
+- `--icon-stroke-width-fat`
 - `--icon-stroke-width-xl`
 - `--icon-stroke-width-secondary-xs`
 - `--icon-stroke-width-secondary-s`
 - `--icon-stroke-width-secondary-m`
 - `--icon-stroke-width-secondary-l`
+- `--icon-stroke-width-secondary-fat`
 - `--icon-stroke-width-secondary-xl`
 - `--icon-stroke-linecap`
 - `--icon-stroke-linejoin`

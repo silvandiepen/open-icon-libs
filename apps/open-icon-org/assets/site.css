@@ -556,6 +556,7 @@ body {
 	--icon-stroke-width-secondary-s: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 0.5);
 	--icon-stroke-width-secondary-m: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1);
 	--icon-stroke-width-secondary-l: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1.5);
+	--icon-stroke-width-secondary-fat: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1.6);
 	--icon-stroke-width-secondary-xl: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 3);
 }
 
@@ -573,6 +574,10 @@ body {
 
 [data-inline-icon-ready="true"] [style*="var(--icon-stroke-color-secondary"][style*="--icon-stroke-width-l"] {
 	stroke-width: var(--icon-stroke-width-secondary-l);
+}
+
+[data-inline-icon-ready="true"] [style*="var(--icon-stroke-color-secondary"][style*="--icon-stroke-width-fat"] {
+	stroke-width: var(--icon-stroke-width-secondary-fat);
 }
 
 [data-inline-icon-ready="true"] [style*="var(--icon-stroke-color-secondary"][style*="--icon-stroke-width-xl"] {
