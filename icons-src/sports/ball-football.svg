@@ -15,7 +15,7 @@
   <line x1="24.98" y1="50.92" x2="30.48" y2="43.35" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <polyline points="58.07 50.92 47.02 50.92 43.61 61.42" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <polyline points="27.92 61.77 28.39 61.42 24.98 50.92 13.93 50.92 13.79 51.35" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M9,36c0,.1,0,.19,0,.28l.22.16,8.94-6.49-3.41-10.51h-.08" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M9.22,36.44l8.94-6.49-3.41-10.51" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <polyline points="27.08 10.52 36 17 44.92 10.52" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M57.32,19.45h-.08l-3.41,10.51,8.94,6.49.22-.16c0-.09,0-.19,0-.28" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M57.24,19.45l-3.41,10.51,8.94,6.49" style="fill: none; stroke: #231f20; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
