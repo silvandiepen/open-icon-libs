@@ -94,10 +94,9 @@ test('a sign has its size in its own numbers, so no stylesheet transform can mov
 test('details that would be left in pieces go, in the light and the heavy drawing', () => {
 	const bars = (icon) => icon.nodes.filter(({ stroke, tag, cut, from }) => cut && tag === 'line' && stroke === 'accent' && from !== undefined).length;
 	assert.equal(bars(combineIcons(all.IconTrash, IconAdd)), bars(combineIcons(all.IconTrash, IconAdd, { at: 'top-left' })) - 1);
-	assert.equal(bars(combineIcons(all.IconTrash, IconOff)), 0);
 	assert.ok(combineIcons(all.IconSimCard, IconAdd).nodes.filter(({ cut }) => cut).every(({ tag }) => tag === 'path'));
-	assert.ok(!combineIcons(all.IconCamera, IconOff).nodes.some(({ tag, from }) => tag === 'circle' && from !== undefined));
-	assert.ok(!combineIcons(IconCalendar, IconOff).nodes.some(({ dot }) => dot));
+	// Beside the slash they stay: what is left of them is joined to it.
+	assert.equal(bars(combineIcons(all.IconTrash, IconOff)), all.IconTrash.nodes.filter(({ tag, stroke, from }) => tag === 'line' && stroke === 'accent' && from !== undefined).length);
 });
 
 test('no sign has an arc, which the scaling of paths does not read', () => {
@@ -139,6 +138,36 @@ test('dots that would be cut in half go', () => {
 	assert.equal(dots(combineIcons(IconCalendar, IconAdd)), 11);
 });
 
+test('a dot is shown at the widths that leave it whole, and only then', () => {
+	const dots = (icon) => icon.nodes.filter(({ dot, cut }) => dot && cut);
+	// The plus never reaches a traffic light's lamps up to weight 7; the lock comes near the lower ones.
+	const plus = dots(combineIcons(all.IconTrafficLight, IconAdd));
+	assert.equal(plus.length, 3);
+	assert.ok(plus.every(({ until }) => until === undefined || until >= 7));
+	const locked = dots(combineIcons(all.IconTrafficLight, signs.find(({ name }) => name === 'lock')));
+	assert.equal(locked[0].until, undefined);
+	assert.ok(locked.at(-1).until > 3 && locked.at(-1).until < 7);
+	assert.match(toSvg({ name: 'dot', nodes: [locked.at(-1)] }), /opacity:clamp/);
+	// The slash runs over the middle lamp.
+	assert.equal(dots(combineIcons(all.IconTrafficLight, IconOff)).length, 2);
+});
+
+test('the slash has its gap on one side, so a piece on the other stays joined to it', () => {
+	const points = (width) => corners(combineIcons(IconBell, IconOff).nodes[0].cut, width);
+	// What the cut leaves out lies between the slash, where x + y is 72, and the far side of the gap.
+	for (const width of [3, 5, 8]) {
+		const sums = points(width).filter(([x, y]) => Math.abs(x) <= 216 && Math.abs(y) <= 216).map(([x, y]) => Math.round((x + y) * 100) / 100);
+		assert.ok(sums.includes(72));
+		assert.ok(sums.every((sum) => sum >= 72 || sum < 0 || sum > 140), `${sums}`);
+	}
+});
+
+test('a drawing that runs along the slash gets the other one', () => {
+	const slash = (icon) => combineIcons(icon, IconOff).nodes.at(-1).geometry.x1;
+	for (const icon of [IconFile, all.IconRuler, all.IconScrewdriver, all.IconStairs]) assert.equal(slash(icon), '12', icon.name);
+	assert.equal(slash(IconFolder), '60');
+});
+
 test('the sign can go to any corner, and some bases have their own', () => {
 	const centre = (icon) => JSON.stringify(icon.nodes.at(-1).geometry);
 	assert.notEqual(centre(combineIcons(IconFolder, IconAdd, { at: 'top-left' })), centre(combineIcons(IconFolder, IconAdd)));
@@ -153,7 +182,7 @@ test('off draws one slash over the icon', () => {
 	// A house is crossed out whole, door and all, unlike with a sign in the corner.
 	assert.ok(combineIcons(all.IconHome, IconOff).nodes.length > combineIcons(all.IconHome, IconAdd).nodes.length - 2);
 	// The folded corner of a file is at the top right, so its slash runs the other way.
-	assert.deepEqual(combineIcons(IconFile, IconOff).nodes.at(-1).geometry, { x1: '13.5', y1: '10.5', x2: '61.5', y2: '58.5' });
+	assert.deepEqual(combineIcons(IconFile, IconOff).nodes.at(-1).geometry, { x1: '12', y1: '12', x2: '60', y2: '60' });
 });
 
 test('an icon that is no good as a sign says which ones are', () => {

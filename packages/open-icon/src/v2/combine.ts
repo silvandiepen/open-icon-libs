@@ -66,9 +66,6 @@ export const IconOff: IconData = {
 type Detail = (node: IconNode) => boolean;
 
 const accent: Detail = ({ stroke }) => stroke === 'accent';
-/** Everything inside the outline of a SIM card is its chip. */
-const chip: Detail = ({ tag }) => tag !== 'path';
-const clasp: Detail = (node) => accent(node) && node.tag !== 'rect';
 
 interface Base {
 	at?: SignCorner;
@@ -79,13 +76,8 @@ interface Base {
 	whole?: IconNode['tag'];
 	/** Details the cut would leave in pieces, in the usual corner. */
 	without?: Detail;
-	/** Details the slash would leave in pieces. */
-	offWithout?: Detail;
-	mirror?: boolean;
 	/** A level line of the base that no sign reaches. The cut stops short of it. */
 	level?: number;
-	/** Moves the slash off the middle, over a corner it would leave a crumb of. */
-	shift?: number;
 }
 
 /** Bases where the standard place, bottom right with the sign's outside at 66, looks bad. */
@@ -96,8 +88,7 @@ const BASES: Record<string, Base> = {
 	'shopping-cart': { at: 'top-right', scale: 0.82, edge: [66, 4], level: 34.5 },
 	// Lower or further out, so the cut crosses these lines squarely instead of running along them.
 	user: { scale: 0.9, edge: [68, 65] },
-	// Under the slash only a speck of the heavy drawing's small lens would be left.
-	camera: { scale: 0.82, edge: [68, 68], whole: 'circle', offWithout: ({ tag, from }) => tag === 'circle' && from !== undefined },
+	camera: { scale: 0.82, edge: [68, 68], whole: 'circle' },
 	// The line across the folder.
 	folder: { level: 31.5 },
 	mail: { scale: 0.9, edge: [68, 68] },
@@ -109,25 +100,32 @@ const BASES: Record<string, Base> = {
 	upload: { scale: 0.9, edge: [68, 68] },
 	users: { scale: 0.9, edge: [63, 66] },
 	heart: { edge: [63, 60] },
-	// The sign takes the place of the right bar; the slash that of all of them.
+	// The sign takes the place of the right bar.
 	trash: {
 		scale: 0.82,
 		edge: [66, 68],
 		without: (node) => accent(node) && node.tag === 'line' && Number(node.geometry.x1) > 38,
-		offWithout: (node) => accent(node) && node.tag === 'line',
 	},
-	wallet: { without: clasp, offWithout: clasp },
-	'sim-card': { without: chip, offWithout: chip },
+	wallet: { without: (node) => accent(node) && node.tag !== 'rect' },
+	// Everything inside the outline of a SIM card is its chip.
+	'sim-card': { without: ({ tag }) => tag !== 'path' },
 	// Lower and smaller, so the stand's right side is not left as a loose dash.
 	microphone: { scale: 0.82, edge: [68, 68] },
-	calendar: { offWithout: ({ dot }) => dot === true },
 	'shield-check': { scale: 0.82, edge: [63, 68] },
+	// The sign takes the place of the last bar.
+	'chart-bar': { without: ({ tag, geometry }) => tag === 'rect' && Number(geometry.x) > 45 },
 	// The door would be left in pieces.
 	home: { without: accent },
-	// A slash from the top left leaves the folded corner whole.
-	file: { mirror: true, shift: -3 },
-	'file-text': { mirror: true, shift: -3 },
 };
+
+/**
+ * Bases whose slash runs from the top left instead. Most are drawn along the usual slash, which would swallow
+ * them; on a file it keeps the folded corner whole.
+ */
+const FALLING =
+	' airplane bone carrot chart-growth chart-growth-curve chart-line chart-scatter drumstick edit-underline eraser eyedropper file file-text ' +
+	'guitar highlighter key-diagonal leaf-curved link magic-wand paperclip pill pin-tilted plaster portafilter rocket ruler screwdriver shovel ' +
+	'spyglass stairs stairs-down stairs-up surfboard sword syringe test-tube unlink wrench ';
 
 const placeOf = ({ name }: IconData) => (Object.hasOwn(BASES, name) ? BASES[name] : undefined);
 
@@ -205,30 +203,34 @@ const clip = (points: Point[], transform?: string): string => {
 	return `polygon(${corners.join(', ')}) view-box`;
 };
 
-/** Cuts the base. Parts stop moving, or the cut would move with them. */
-const cutBase = (
-	base: IconData,
-	points: Point[],
-	covered: (x: number, y: number, radius: number) => boolean,
-	{ without, whole }: { without?: Detail; whole?: IconNode['tag'] }
-): IconNode[] =>
-	base.nodes
-		.filter((node) => !without?.(node))
-		// Half a dot looks like a mistake, so a dot that touches the cut goes.
-		.filter(({ dot, geometry, width = 1 }) => !dot || !covered(Number(geometry.x1), Number(geometry.y1), 3.5 * width))
+/** The line width up to which a dot is clear of the cut and of the sign. It may lose a unit of its edge. */
+type Clear = (x: number, y: number, size: number) => number;
+
+/**
+ * Cuts the base. Parts stop moving, or the cut would move with them. Half a dot looks like a mistake, so a dot
+ * is only shown at the widths that leave it whole.
+ */
+const cutBase = (base: IconData, points: Point[], clear: Clear, { without, whole }: { without?: Detail; whole?: IconNode['tag'] }): IconNode[] =>
+	base.nodes.flatMap(({ part: _, ...node }): IconNode[] => {
+		if (without?.(node)) return [];
+		const { dot, geometry, width = 1, from = 0, until = Infinity } = node;
+		const limit = dot ? Math.floor(clear(Number(geometry.x1), Number(geometry.y1), width / 2) * 2 + 1) / 2 : Infinity;
+		// Gone at every width it would show at, or too thin to be worth keeping.
+		if (limit <= Math.max(from, 3)) return [];
 		// A shape the sign stays clear of is left whole: a cut that only grazes it leaves a sliver.
-		.map(({ part: _, ...node }) => (node.tag === whole ? node : { ...node, cut: clip(points, node.geometry.transform) }));
+		const kept = node.tag === whole ? node : { ...node, cut: clip(points, geometry.transform) };
+		return [limit <= 8 && limit < until ? { ...kept, until: limit } : kept];
+	});
 
 /** Crosses an icon out with a slash, such as `bell-off`. */
 const crossOut = (base: IconData): IconData => {
-	const mirror = placeOf(base)?.mirror ?? false;
+	const mirror = FALLING.includes(` ${base.name} `);
 	const flip = (x: number): number => (mirror ? 72 - x : x);
-	const shift = placeOf(base)?.shift ?? 0;
-	const middle = 72 + shift;
 	// The slash runs from the top right to the bottom left, where x + y is 72. Mirrored bases swap left and right.
+	// The cut is on its lower side only: a piece above it stays joined to the slash, so no crumbs float.
 	const reach: Linear = [GAP * Math.SQRT2, (GAP_PER_WIDTH + 0.5) * Math.SQRT2];
-	const low: Linear = [middle - reach[0], -reach[1]];
-	const high: Linear = [middle + reach[0], reach[1]];
+	const low: Linear = [72, 0];
+	const high: Linear = [72 + reach[0], reach[1]];
 	const at = (x: number, y: number): Point => [[x, 0], [y, 0]];
 	const edge = (sum: Linear, x: number): Point => [[x, 0], [sum[0] - x, sum[1]]];
 	const back = (sum: Linear, y: number): Point => [[sum[0] - y, sum[1]], [y, 0]];
@@ -239,13 +241,16 @@ const crossOut = (base: IconData): IconData => {
 		at(FAR * 2, FAR * 2), at(-FAR * 2, FAR * 3),
 	];
 	const shown = mirror ? points.map(([[x, dx], y]): Point => [[72 - x, dx ? -dx : 0], y]) : points;
-	const covered = (x: number, y: number, radius: number): boolean => Math.abs(flip(x) + y - middle) < reach[0] + reach[1] * 7 + radius;
-	const [near, far] = [12 + shift / 2, 60 + shift / 2];
+	// Above the slash a dot has to stay off the line, below it off the cut.
+	const clear: Clear = (x, y, size) => {
+		const side = (flip(x) + y - 72) / Math.SQRT2;
+		return side < 0 ? (1 - side) / (0.5 + size) : (side - GAP + 1) / (GAP_PER_WIDTH + 0.5 + size);
+	};
 	const slash: IconNode = {
 		...IconOff.nodes[0],
-		geometry: { x1: String(flip(far)), y1: String(near), x2: String(flip(near)), y2: String(far) },
+		geometry: { x1: String(flip(60)), y1: '12', x2: String(flip(12)), y2: '60' },
 	};
-	return { name: `${base.name}-off`, nodes: [...cutBase(base, shown, covered, { without: placeOf(base)?.offWithout }), slash] };
+	return { name: `${base.name}-off`, nodes: [...cutBase(base, shown, clear, {}), slash] };
 };
 
 /**
@@ -293,9 +298,12 @@ export const combineIcons = (base: IconData, sign: IconData, { at }: CombineOpti
 	const endY: Linear = [36 + down * FAR, 0];
 	const points: Point[] = [[farX, farY], [endX, farY], [endX, topEnd[1]], ...edgePoints.reverse(), [leftEnd[0], endY], [farX, endY]];
 
-	// Judged at a heavy width, so a dot never ends up half cut.
-	const covered = (dotX: number, dotY: number, radius: number): boolean =>
-		right * (dotX - leftEnd[0][0] - leftEnd[0][1] * 7) + radius > 0 && down * (dotY - topEnd[1][0] - topEnd[1][1] * 7) + radius > 0;
+	// The distance from a dot to the sign's box, which the gap and the line have to fit in.
+	const clear: Clear = (x, y, size) => {
+		const dx = Math.max(0, right * (leftEnd[0][0] - x) + GAP);
+		const dy = Math.max(0, down * (topEnd[1][0] - y) + GAP);
+		return (Math.hypot(dx, dy) - GAP + 1) / (factor + size);
+	};
 
 	const seen = new Set<string>();
 	const signNodes = sign.nodes
@@ -316,5 +324,5 @@ export const combineIcons = (base: IconData, sign: IconData, { at }: CombineOpti
 			};
 		});
 
-	return { name: `${base.name}-${sign.name}`, nodes: [...cutBase(base, points, covered, (usual && own) || {}), ...signNodes] };
+	return { name: `${base.name}-${sign.name}`, nodes: [...cutBase(base, points, clear, (usual && own) || {}), ...signNodes] };
 };

@@ -143,8 +143,10 @@ The pilot tests the proposed values. Sil approves them there.
 - Where the standard place leaves a spike or a stub on a base, `combine.ts` says what differs: another corner
   or place, a smaller sign, a shape left whole, a level line the cut stops at, or a detail that goes, in the
   light and the heavy drawing (the house's door, a bar of the trash, a SIM card's chip).
-- The slash runs like the one in `eye-off`, from the top right. On `file` it runs the other way, to keep the
-  folded corner whole.
+- The slash runs like the one in `eye-off`, from the top right. Its clear space is on its lower side only: a piece
+  of the drawing on the upper side stays joined to the slash, so no crumbs float. Drawings that run along it,
+  such as `ruler` or `stairs`, and `file` for its folded corner, get the slash from the top left.
+- A dot that a sign or the slash would clip is shown only at the widths that leave it whole.
 
 The cut is a CSS `clip-path: polygon()` with `view-box`, whose corners are calculated from
 `--icon-stroke-width`. Rejected:
