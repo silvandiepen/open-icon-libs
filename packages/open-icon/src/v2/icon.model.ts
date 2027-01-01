@@ -19,6 +19,8 @@ export interface IconNode {
 	from?: number;
 	/** Shown below this chosen width. */
 	until?: number;
+	/** CSS `clip-path` that keeps this shape clear of a sign, set by `open-icon/combine`. */
+	cut?: string;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }

@@ -24,11 +24,13 @@ const visibility = ({ from, until }: IconNode): string => {
 
 /** Style of one shape, with camelCase properties. */
 export const nodeStyle = (node: IconNode): Style => {
-	const { fill, stroke, width = 1, cap, join, dot, max, from, until } = node;
+	const { fill, stroke, width = 1, cap, join, dot, max, from, until, cut } = node;
+	const clipped: Style = cut ? { clipPath: cut } : {};
 	const shown = from === undefined && until === undefined ? undefined : visibility(node);
 	if (!stroke) {
 		const opacity = [...(fill === 'area' ? ['var(--icon-fill-opacity, 1)'] : []), ...(shown ? [shown] : [])];
 		return {
+			...clipped,
 			fill: FILLS[fill ?? 'line'],
 			...(opacity.length ? { opacity: opacity.length > 1 ? `calc(${opacity.join(' * ')})` : opacity[0] } : {}),
 		};
@@ -36,6 +38,7 @@ export const nodeStyle = (node: IconNode): Style => {
 	const chosen = stroke === 'accent' ? ACCENT_WIDTH : WIDTH;
 	const limited = max === undefined ? chosen : `min(${chosen}, ${max})`;
 	return {
+		...clipped,
 		...(shown ? { opacity: shown } : {}),
 		fill: 'none',
 		stroke: stroke === 'accent' ? `var(--icon-stroke-color-secondary, ${LINE_COLOR})` : LINE_COLOR,
