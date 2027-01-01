@@ -47,7 +47,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-right"
+    ]
   },
   {
     "id": "check",
@@ -149,7 +151,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shrink"
+    ]
   },
   {
     "id": "crosshair-open",
@@ -173,7 +177,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shrink"
+    ]
   },
   {
     "id": "crown",
@@ -249,7 +255,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-left"
+    ]
   },
   {
     "id": "cursor-arrow",
@@ -275,7 +283,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-left"
+    ]
   },
   {
     "id": "cursor-arrow-split",
@@ -299,7 +309,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-left"
+    ]
   },
   {
     "id": "cursor-hand",
@@ -325,7 +337,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shrink"
+    ]
   },
   {
     "id": "download",
@@ -373,7 +387,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "edit-scribble",
@@ -399,7 +415,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "edit-underline",
@@ -425,7 +443,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "exclamation",
@@ -503,7 +523,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "fade"
+    ]
   },
   {
     "id": "flag",
@@ -851,7 +873,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "pin-tilted",
@@ -875,7 +899,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "search",
@@ -1123,7 +1149,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "star",
@@ -1172,7 +1200,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "spin"
+    ]
   },
   {
     "id": "sun-dim",
@@ -1298,7 +1328,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "spin"
+    ]
   },
   {
     "id": "theme-toggle",
@@ -1324,7 +1356,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "spin"
+    ]
   },
   {
     "id": "thumbs-down",
@@ -1475,7 +1509,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "warning",

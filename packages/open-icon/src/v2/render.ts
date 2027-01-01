@@ -57,16 +57,16 @@ export const nodeStyle = (node: IconNode, { on }: IconSettings = {}): Style => (
 });
 
 /** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length, and a
-  * dashed line would lose its dashes, so it fades in instead. */
+  * dashed line would lose its dashes, so it fades in instead. With `own`, only the parts that trace are drawn. */
 export const nodeAttributes = (node: IconNode, { motion, on }: IconSettings = {}): Record<string, string> => ({
 	...node.geometry,
 	...(isHidden(node, on) ? { 'data-hidden': '' } : {}),
 	...(node.part ? { 'data-part': node.part } : {}),
-	...(motion === 'draw' && node.stroke && !node.dot && !node.dash ? { pathLength: '1' } : {}),
+	...((motion === 'draw' || (motion === 'own' && node.part === 'trace')) && node.stroke && !node.dot && !node.dash ? { pathLength: '1' } : {}),
 });
 
-/** Attributes of the svg element. */
-export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load', on }: IconSettings = {}): Record<string, string> => {
+/** Attributes of the svg element. `name` is the icon's: `own` needs it to find the movement made for it. */
+export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load', on }: IconSettings = {}, name?: string): Record<string, string> => {
 	const length = typeof size === 'number' ? String(size) : size;
 	return {
 		xmlns: 'http://www.w3.org/2000/svg',
@@ -74,6 +74,7 @@ export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load',
 		width: length,
 		height: length,
 		...(motion ? { 'data-motion': motion, 'data-motion-on': motionOn } : {}),
+		...(motion === 'own' && name ? { 'data-icon': name } : {}),
 		...(on === undefined ? {} : { 'data-on': String(on) }),
 		...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': 'true' }),
 	};
@@ -99,5 +100,5 @@ export const toSvg = (icon: IconData, settings: IconSettings = {}): string => {
 	const shapes = icon.nodes.map((node) =>
 		`<${node.tag}${attributes({ ...nodeAttributes(node, settings), style: styleText(nodeStyle(node, settings)) })}/>`
 	);
-	return `<svg${attributes({ ...rootAttributes(settings), ...(style ? { style } : {}) })}>${shapes.join('')}</svg>`;
+	return `<svg${attributes({ ...rootAttributes(settings, icon.name), ...(style ? { style } : {}) })}>${shapes.join('')}</svg>`;
 };

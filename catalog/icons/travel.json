@@ -128,7 +128,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-right"
+    ]
   },
   {
     "id": "baggage-greeting",
@@ -702,7 +704,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-right"
+    ]
   },
   {
     "id": "flight-transfer",
@@ -1150,7 +1154,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "pulse"
+    ]
   },
   {
     "id": "ship",

@@ -1,0 +1,125 @@
+/*
+ * Movements of one icon, for motion="own". open-icon/motion.css holds the general movements, this file
+ * and, for icons without moving parts, the movement suggested for each icon by the catalogue.
+ * A part is named after what it does; coordinates are on the 72-unit grid.
+ * Parts fade with stroke-opacity and fill-opacity: a heavy or hidden shape uses opacity, which stays as it is.
+ */
+@media (prefers-reduced-motion: no-preference) {
+	/* An icon without parts moves as a whole; the catalogue chooses how. */
+	svg[data-motion='own'] { --_name: var(--motion-name, motion-pulse); }
+	svg[data-motion='own']:has(> [data-part]) { --_name: var(--motion-name, none); overflow: visible; }
+
+	svg[data-motion='own']:is(
+		[data-motion-on='load'],
+		[data-motion-on='loop'],
+		[data-motion-playing],
+		[data-motion-on='hover']:is(:hover, :focus-visible),
+		:host(:hover) [data-motion-on='hover'],
+		:is(a, button, summary, label, [role='button']):is(:hover, :focus-visible) [data-motion-on='hover']
+	) {
+		& > [data-part] {
+			transform-box: view-box;
+			transform-origin: 36px 36px;
+			animation: var(--motion-duration, var(--icon-motion-duration, var(--_part-time, 0.9s))) var(--_part-ease, ease-in-out)
+				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
+		}
+
+		& > [data-part='bell'] { transform-origin: 36px 12px; animation-name: part-ring; }
+		& > [data-part='clapper'] { transform-origin: 36px 12px; animation-name: part-clapper; }
+		& > [data-part='lid'] { transform-origin: 56px 18px; animation-name: part-lid; }
+		& > [data-part='shackle'] { animation-name: part-shackle; }
+		& > :is([data-part='minute'], [data-part='hour']) { animation-name: motion-spin; }
+		& > [data-part='hour'] { animation-name: part-hour; }
+
+		& > [data-part='blink'] { animation-name: part-blink; }
+		& > [data-part='shutter'] { animation-name: part-shutter; }
+		& > [data-part='rays'] { animation-name: part-rays; }
+		& > [data-part='shine'] { transform-origin: 45px 25px; animation-name: part-shine; }
+		& > [data-part='look'] { animation-name: part-look; }
+		& > [data-part='knob-right'] { animation-name: part-knob-right; }
+		& > [data-part='knob-left'] { animation-name: part-knob-left; }
+		& > [data-part^='wave-'] { animation-name: part-wave; }
+		& > [data-part='wave-2'] { animation-delay: 0.15s; }
+		& > [data-part='wave-3'] { animation-delay: 0.3s; }
+		& > [data-part^='drop-'] { animation-name: part-drop; }
+		& > [data-part='drop-2'] { animation-delay: 0.25s; }
+		& > [data-part^='steam-'] { animation-name: part-steam; }
+		& > [data-part='steam-2'] { animation-delay: 0.2s; }
+		& > [data-part='trace'][pathLength] { animation-name: motion-draw; }
+		& > [data-part='trace-end'] { animation-name: part-trace-end; }
+		& > [data-part='thumb-up'] { transform-origin: 16px 52px; animation-name: part-thumb-up; }
+		& > [data-part='thumb-down'] { transform-origin: 56px 20px; animation-name: part-thumb-up; }
+		& > [data-part='flap'] { transform-origin: 36px 19px; animation-name: part-flap; }
+		& > [data-part='go-up'] { animation-name: part-go-up; }
+		& > [data-part='go-down'] { animation-name: part-go-down; }
+		& > [data-part='go-left'] { animation-name: part-go-left; }
+		& > [data-part='go-right'] { animation-name: part-go-right; }
+		& > [data-part='fly'] { animation-name: part-fly; }
+		& > [data-part='liftoff'] { animation-name: part-liftoff; }
+		& > [data-part='flame'] { transform-origin: 20px 52px; animation-name: part-flame; }
+		& > [data-part='canopy'] { transform-origin: 36px 33px; animation-name: motion-sway; }
+		& > [data-part='mercury'] { transform-origin: 36px 47.25px; animation-name: part-mercury; }
+		& > [data-part='flash'] { animation-name: part-flash; }
+		& > [data-part='drum'] { animation-name: motion-spin; }
+		& > [data-part='cloth'] { transform-origin: 18px 29px; animation-name: part-cloth; }
+		& > [data-part='golf-cloth'] { transform-origin: 36.66px 24px; animation-name: part-cloth; }
+		& > [data-part='needle'] { transform-origin: 36px 40.5px; animation-name: part-needle; }
+		& > [data-part='dial-needle'] { transform-origin: 36px 49.5px; animation-name: part-needle; }
+		& > [data-part='compass-needle'] { animation-name: part-compass; }
+		& > [data-part='pocket-needle'] { transform-origin: 36px 40.5px; animation-name: part-compass; }
+		& > [data-part^='twinkle-'] { transform-box: fill-box; transform-origin: 50% 50%; animation-name: part-twinkle; }
+		& > [data-part='twinkle-2'] { animation-delay: 0.2s; }
+		& > [data-part='twinkle-3'] { animation-delay: 0.4s; }
+		& > [data-part='paper'] { animation-name: part-paper; }
+		& > [data-part^='bar-'] { transform-box: fill-box; transform-origin: 50% 50%; animation-name: part-bar-1; }
+		& > [data-part='bar-2'] { animation-name: part-bar-2; }
+		& > [data-part='lift'] { animation-name: part-lift; }
+		& > [data-part='hop'] { animation-name: motion-bounce; }
+	}
+
+	/* Switching between the two icons of a pair. */
+	svg[data-on] > * {
+		transform-origin: 36px 36px;
+		transition: opacity var(--icon-switch-duration, 0.25s) ease, transform var(--icon-switch-duration, 0.25s) ease;
+	}
+	svg[data-on] > [data-hidden] { transform: scale(0.6); }
+}
+
+@keyframes part-hour { to { rotate: 30deg; } }
+@keyframes part-ring { 15% { rotate: 14deg; } 35% { rotate: -12deg; } 55% { rotate: 8deg; } 75% { rotate: -4deg; } }
+@keyframes part-clapper { 20% { rotate: 22deg; } 42% { rotate: -18deg; } 62% { rotate: 11deg; } 82% { rotate: -6deg; } }
+@keyframes part-lid { 30%, 65% { rotate: 11deg; } }
+@keyframes part-shackle { 25%, 60% { translate: 0 -6px; } 78% { translate: 0 1px; } }
+@keyframes part-blink { 35%, 65% { scale: 1; } 50% { scale: 1 0.15; } }
+@keyframes part-shutter { 35%, 55% { scale: 0.75; } }
+@keyframes part-rays { to { rotate: 45deg; } }
+@keyframes part-shine { 50% { scale: 1.12; } }
+@keyframes part-look { 25% { translate: -4px -3px; } 50% { translate: 3px -4px; } 75% { translate: 3px 2px; } }
+@keyframes part-knob-right { 35%, 65% { translate: 4px 0; } }
+@keyframes part-knob-left { 35%, 65% { translate: -4px 0; } }
+@keyframes part-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
+@keyframes part-drop { 0% { translate: 0 0; } 45% { translate: -3px 6px; stroke-opacity: 0; } 46% { translate: 2px -4px; stroke-opacity: 0; } }
+@keyframes part-steam { 45% { translate: 0 -5px; stroke-opacity: 0; } 46% { translate: 0 3px; stroke-opacity: 0; } }
+@keyframes part-trace-end { 0%, 70% { stroke-opacity: 0; } }
+@keyframes part-thumb-up { 30% { rotate: -16deg; } 55% { rotate: 4deg; } 75% { rotate: -6deg; } }
+@keyframes part-flap { 35%, 60% { scale: 1 0.4; } }
+@keyframes part-go-up { 40% { translate: 0 -7px; } 70% { translate: 0 0; } }
+@keyframes part-go-down { 40% { translate: 0 6px; } 70% { translate: 0 0; } }
+@keyframes part-go-left { 40% { translate: -6px 0; } 70% { translate: 0 0; } }
+@keyframes part-go-right { 40% { translate: 6px 0; } 70% { translate: 0 0; } }
+@keyframes part-fly {
+	40% { translate: 16px -16px; fill-opacity: 0; stroke-opacity: 0; }
+	41% { translate: -16px 16px; fill-opacity: 0; stroke-opacity: 0; }
+}
+@keyframes part-liftoff { 15% { translate: -2px 2px; } 55% { translate: 7px -7px; } }
+@keyframes part-flame { 15% { translate: -2px 2px; } 35% { scale: 1.3; } 45% { scale: 0.9; } 55% { translate: 7px -7px; scale: 1.35; } 75% { scale: 0.95; } }
+@keyframes part-mercury { 40% { scale: 1 0.35; } }
+@keyframes part-flash { 20%, 50% { stroke-opacity: 0.1; } 35%, 65% { stroke-opacity: 1; } }
+@keyframes part-cloth { 25% { transform: skewY(5deg); } 60% { transform: skewY(-4deg); } 80% { transform: skewY(2deg); } }
+@keyframes part-compass { 30% { rotate: 18deg; } 60% { rotate: -11deg; } 80% { rotate: 4deg; } }
+@keyframes part-needle { 30% { rotate: 32deg; } 60% { rotate: -20deg; } 80% { rotate: 7deg; } }
+@keyframes part-twinkle { 40% { scale: 0.45; } 70% { scale: 1.15; } }
+@keyframes part-paper { 40%, 60% { translate: 0 5px; } }
+@keyframes part-bar-1 { 25% { scale: 1 0.45; } 50% { scale: 1 1.15; } 75% { scale: 1 0.7; } }
+@keyframes part-bar-2 { 25% { scale: 1 1.15; } 50% { scale: 1 0.5; } 75% { scale: 1 1.1; } }
+@keyframes part-lift { 30%, 65% { translate: 0 -6px; } }
