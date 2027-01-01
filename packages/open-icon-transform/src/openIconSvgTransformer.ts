@@ -76,7 +76,14 @@ const removeData = (content: string, patterns: string | string[]): string => {
 	return trimLines(output);
 };
 
-/** Applies configured literal replacement rules in sequence. */
+/** Builds a literal matcher that accepts any spacing after the `:` and `;` of a style declaration. */
+const toDeclarationRegex = (value: string): RegExp =>
+	new RegExp(
+		value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/([:;])\s*(?=\S)/g, '$1\\s*'),
+		'g'
+	);
+
+/** Applies configured literal replacement rules in sequence, regardless of declaration spacing. */
 const replaceData = (
 	content: string,
 	replacements: OpenIconSvgLoaderSettings['replaceData']
@@ -88,11 +95,9 @@ const replaceData = (
 			return;
 		}
 
-		toArray(search)
-			.map((value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-			.forEach((value) => {
-				output = output.replace(new RegExp(value, 'g'), replacement);
-			});
+		toArray(search).forEach((value) => {
+			output = output.replace(toDeclarationRegex(value), replacement);
+		});
 	});
 
 	return trimLines(output);
@@ -102,12 +107,24 @@ const replaceData = (
 const applySecondaryStrokeWidthVariables = (content: string): string =>
 	content.replace(/style="([^"]*var\(--icon-stroke-color-secondary[^"]*)"/g, (_, styleValue: string) => {
 		const nextStyleValue = styleValue.replace(
-			/stroke-width:var\(--icon-stroke-width-(xs|s|m|l|xl),\s*([^;]+)\);/g,
+			/stroke-width:var\(--icon-stroke-width-(xs|s|m|l|xl|fat),\s*([^;]+)\);/g,
 			(_: string, size: string, fallback: string) =>
 				`stroke-width:var(--icon-stroke-width-secondary-${size}, var(--icon-stroke-width-${size}, ${fallback}));`
 		);
 
 		return `style="${nextStyleValue}"`;
+	});
+
+/** Keeps the authored cap on zero-length lines: they are dots, and only their cap is visible. */
+const keepDotLinecaps = (content: string): string =>
+	content.replace(/<line\b[^>]*>/g, (line) => {
+		const coordinate = (name: string) => line.match(new RegExp(`\\s${name}\\s*=\\s*(["'])(.*?)\\1`))?.[2] ?? '0';
+		const isDot =
+			coordinate('x1') === coordinate('x2') && coordinate('y1') === coordinate('y2');
+
+		return isDot
+			? line.replace(/stroke-linecap:\s*var\(--icon-stroke-linecap,\s*([^)]+)\)/g, 'stroke-linecap: $1')
+			: line;
 	});
 
 /** Removes matching tags from SVG source. */
@@ -353,6 +370,7 @@ export const transformOpenIconSvg = (
 	}
 
 	output = applySecondaryStrokeWidthVariables(output);
+	output = keepDotLinecaps(output);
 
 	if (toArray(normalizedSettings.removeTags).length) {
 		output = removeTags(output, normalizedSettings.removeTags);

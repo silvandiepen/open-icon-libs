@@ -25,6 +25,9 @@ The reference sheet is [`baselines/v1.html`](baselines/v1.html), captured at
 | Cap | Unset (butt) on 72%, round on 23%, square on 5% | Keep what the source has; don't normalise |
 | Join | Unset (miter) on 68%, round on 31%, bevel on 8 shapes | Keep what the source has; don't normalise |
 
+Dots are zero-length lines. They keep their own cap whatever the line cap setting is, because the cap
+is all that shows.
+
 A source width of 4 renders at **5** by default, through `--icon-stroke-width`. The other tokens
 scale with it. The heavier setting used for 2.0 reviews is **6**, chosen by Sil; the site's own
 control goes up to 8.
@@ -104,14 +107,6 @@ Another 16 mix strokes with black filled parts. Check each before using it as a 
 barbecue, accessibility-person-circled, airport-transfer, airport-transfer-2, car, car-parking,
 car-parking-indoor, car-parking-outside, fire-flame, no-smoking, no-smoking-circled, rental-car,
 smoking, taxi and taxi-stop.
-
-## Known gaps in the v1 transformer
-
-Recorded here because composition builds on this output; the baselines show v1 as it is.
-
-- `--icon-stroke-linecap` and `--icon-stroke-linejoin` are documented but have no effect on any catalog
-  icon. The rules look for `stroke-linecap:round;`, the sources say `stroke-linecap: round;`.
-- Strokes of 8 (25 icons) and 5 (1 icon) have no width token, so they ignore `--icon-stroke-width`.
 
 ## Updating the baseline
 
