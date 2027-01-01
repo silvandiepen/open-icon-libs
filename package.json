@@ -27,7 +27,9 @@
     "build:vite-plugin": "npm --workspace vite-plugin-open-icon run build",
     "build:api": "npm --workspace open-icon-api run build",
     "build:site": "npm --workspace open-icon-org run build",
-    "typecheck": "npm run typecheck:transform && npm run typecheck:svg && npm run typecheck:open-icon && npm run typecheck:vue && npm run typecheck:react && npm run typecheck:wc && npm run typecheck:ng && npm run typecheck:vite-plugin && npm run typecheck:api && npm run typecheck:site",
+    "dev:site": "npm run build:vue && npm run build:transform && npm --workspace open-icon-site run dev",
+    "build:new-site": "npm run build:vue && npm run build:transform && npm --workspace open-icon-site run build",
+    "typecheck": "npm run typecheck:transform && npm run typecheck:svg && npm run typecheck:open-icon && npm run typecheck:vue && npm run typecheck:react && npm run typecheck:wc && npm run typecheck:ng && npm run typecheck:vite-plugin && npm run typecheck:api && npm run typecheck:site && npm run typecheck:new-site",
     "typecheck:open-icon": "npm --workspace open-icon run typecheck",
     "typecheck:vue": "npm --workspace vue-open-icon run typecheck",
     "typecheck:react": "npm --workspace react-open-icon run typecheck",
@@ -38,6 +40,7 @@
     "typecheck:vite-plugin": "npm --workspace vite-plugin-open-icon run typecheck",
     "typecheck:api": "npm --workspace open-icon-api run typecheck",
     "typecheck:site": "npm --workspace open-icon-org run typecheck",
+    "typecheck:new-site": "npm run build:vue && npm run build:transform && npm --workspace open-icon-site run typecheck",
     "test": "npm run check:catalog && npm run test:catalog && npm run test:release-notes && npm run test:transform && npm run test:baselines && npm run test:svg && npm run test:open-icon && npm run test:vue && npm run test:react && npm run test:records && npm run test:wc && npm run test:ng && npm run test:vite-plugin && npm run test:api && npm run test:site",
     "test:release-notes": "node --test ./scripts/release-notes.test.mjs",
     "test:open-icon": "npm --workspace open-icon run test",
@@ -50,7 +53,8 @@
     "test:vite-plugin": "npm --workspace vite-plugin-open-icon run test",
     "test:api": "npm --workspace open-icon-api run test",
     "test:site": "npm --workspace open-icon-org run test",
-    "clean": "npm --workspace open-icon run clean && npm --workspace vue-open-icon run clean && npm --workspace react-open-icon run clean && npm --workspace wc-open-icon run clean && npm --workspace ng-open-icon run clean && npm --workspace open-icon-transform run clean && npm --workspace open-icon-svg run clean && npm --workspace vite-plugin-open-icon run clean && npm --workspace open-icon-api run clean && npm --workspace open-icon-org run clean"
+    "test:new-site": "npm run build:vue && npm run build:transform && npm --workspace open-icon-site run test",
+    "clean": "npm --workspace open-icon run clean && npm --workspace vue-open-icon run clean && npm --workspace react-open-icon run clean && npm --workspace wc-open-icon run clean && npm --workspace ng-open-icon run clean && npm --workspace open-icon-transform run clean && npm --workspace open-icon-svg run clean && npm --workspace vite-plugin-open-icon run clean && npm --workspace open-icon-api run clean && npm --workspace open-icon-org run clean && npm --workspace open-icon-site run clean"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
