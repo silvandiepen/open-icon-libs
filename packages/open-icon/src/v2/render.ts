@@ -22,8 +22,9 @@ const visibility = ({ from, until }: IconNode): string => {
 	return `clamp(0, ${limits.length > 1 ? `min(${limits.join(', ')})` : limits[0]}, 1)`;
 };
 
-/** Style of one shape, with camelCase properties. */
-export const nodeStyle = (node: IconNode): Style => {
+const isHidden = ({ state }: IconNode, on = false): boolean => state !== undefined && (state === 'on') !== on;
+
+const shapeStyle = (node: IconNode): Style => {
 	const { fill, stroke, width = 1, cap, join, dot, dash, max, from, until } = node;
 	const shown = from === undefined && until === undefined ? undefined : visibility(node);
 	if (!stroke) {
@@ -48,16 +49,24 @@ export const nodeStyle = (node: IconNode): Style => {
 	};
 };
 
+/** Style of one shape, with camelCase properties. */
+export const nodeStyle = (node: IconNode, { on }: IconSettings = {}): Style => ({
+	...shapeStyle(node),
+	...(isHidden(node, on) ? { opacity: '0' } : {}),
+	...(node.turn ? { transformOrigin: '36px 36px', transform: on ? node.turn : 'none' } : {}),
+});
+
 /** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length, and a
- * dashed line would lose its dashes, so it fades in instead. */
-export const nodeAttributes = ({ geometry, part, stroke, dot, dash }: IconNode, { motion }: IconSettings = {}): Record<string, string> => ({
-	...geometry,
-	...(part ? { 'data-part': part } : {}),
-	...(motion === 'draw' && stroke && !dot && !dash ? { pathLength: '1' } : {}),
+  * dashed line would lose its dashes, so it fades in instead. */
+export const nodeAttributes = (node: IconNode, { motion, on }: IconSettings = {}): Record<string, string> => ({
+	...node.geometry,
+	...(isHidden(node, on) ? { 'data-hidden': '' } : {}),
+	...(node.part ? { 'data-part': node.part } : {}),
+	...(motion === 'draw' && node.stroke && !node.dot && !node.dash ? { pathLength: '1' } : {}),
 });
 
 /** Attributes of the svg element. */
-export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load' }: IconSettings = {}): Record<string, string> => {
+export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load', on }: IconSettings = {}): Record<string, string> => {
 	const length = typeof size === 'number' ? String(size) : size;
 	return {
 		xmlns: 'http://www.w3.org/2000/svg',
@@ -65,6 +74,7 @@ export const rootAttributes = ({ size = '1em', label, motion, motionOn = 'load' 
 		width: length,
 		height: length,
 		...(motion ? { 'data-motion': motion, 'data-motion-on': motionOn } : {}),
+		...(on === undefined ? {} : { 'data-on': String(on) }),
 		...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': 'true' }),
 	};
 };
@@ -77,16 +87,17 @@ const escape = (value: string): string =>
 	value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const attributes = (values: Record<string, string>): string =>
 	Object.entries(values).map(([key, value]) => ` ${key}="${escape(value)}"`).join('');
-const css = (style: Style): string =>
+/** A style object as the text of a style attribute. */
+export const styleText = (style: Style): string =>
 	Object.entries(style)
 		.map(([key, value]) => `${key.startsWith('--') ? key : key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`)}:${value}`)
 		.join(';');
 
 /** Renders an icon as an SVG string, for use without a framework. */
 export const toSvg = (icon: IconData, settings: IconSettings = {}): string => {
-	const style = css(rootStyle(settings));
+	const style = styleText(rootStyle(settings));
 	const shapes = icon.nodes.map((node) =>
-		`<${node.tag}${attributes({ ...nodeAttributes(node, settings), style: css(nodeStyle(node)) })}/>`
+		`<${node.tag}${attributes({ ...nodeAttributes(node, settings), style: styleText(nodeStyle(node, settings)) })}/>`
 	);
 	return `<svg${attributes({ ...rootAttributes(settings), ...(style ? { style } : {}) })}>${shapes.join('')}</svg>`;
 };

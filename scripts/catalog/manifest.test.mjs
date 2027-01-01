@@ -15,12 +15,12 @@ const errors = (change) => validateManifest(edit(change)).join('\n');
 
 test('the whole library is real source-backed records', async () => {
 	const result = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'));
-	assert.equal(result.icons.length, 1068);
+	assert.equal(result.icons.length, 1069);
 	assert.deepEqual(validateManifest(result), []);
 });
 
 test('pending visual reviews explicitly block release', () => {
-	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1068);
+	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1069);
 });
 
 test('approved metadata passes the editorial release check', () => {
@@ -121,8 +121,13 @@ test('every source is in the catalogue or has a reason, and every 1.x name says 
 	const sources = (await readdir(path.join(root, 'icons-src'), { recursive: true }))
 		.filter((file) => file.endsWith('.svg')).map((file) => file.split(path.sep).join('/'));
 	const entries = Object.values(renamed);
-	assert.deepEqual(entries.map(({ source }) => source).sort(), sources.sort());
 	const bySource = new Map(manifest.icons.map((icon) => [icon.source, icon.name]));
+	// The 1.x names are fixed. A drawing without one is new in 2.0, and then an icon uses it.
+	assert.equal(entries.length, 1125);
+	const listed = new Set(entries.map(({ source }) => source));
+	assert.equal(listed.size, entries.length);
+	for (const source of listed) assert.ok(sources.includes(source), source);
+	for (const source of sources) assert.ok(listed.has(source) || bySource.has(source), source);
 	const names = new Set(bySource.values());
 	for (const { source, status, name, note } of entries) {
 		assert.ok(['same', 'similar', 'gone'].includes(status), source);

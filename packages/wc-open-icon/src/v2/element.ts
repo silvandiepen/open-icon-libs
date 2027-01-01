@@ -1,4 +1,5 @@
 import { toSvg, type IconData, type IconSettings } from 'open-icon/render';
+import { switchSvg } from 'open-icon/switch';
 
 export interface IconElementOptions {
 	/** Defaults to `open-icon`. */
@@ -17,8 +18,10 @@ export const defineIconElement = ({ tag = 'open-icon', icons = [], load, motion 
 	const known = new Map(icons.map((icon) => [icon.name, icon]));
 
 	class IconElement extends HTMLElement {
-		static observedAttributes = ['name', 'size', 'width', 'label', 'motion', 'motion-on'];
+		static observedAttributes = ['name', 'size', 'width', 'label', 'motion', 'motion-on', 'on'];
 		readonly #root = this.attachShadow({ mode: 'open' });
+		/** What is drawn now, apart from `on`. */
+		#drawn?: { icon: IconData; settings: string };
 
 		connectedCallback(): void {
 			void this.#render();
@@ -43,9 +46,27 @@ export const defineIconElement = ({ tag = 'open-icon', icons = [], load, motion 
 				if (name !== (this.getAttribute('name') ?? '')) return;
 			}
 			const setting = (key: string): string | undefined => this.getAttribute(key) ?? undefined;
-			this.#root.innerHTML = icon
-				? `<style>:host{display:inline-block;line-height:0}${motion}</style>${toSvg(icon, { size: setting('size'), width: setting('width'), label: setting('label'), motion: setting('motion') as IconSettings['motion'], motionOn: setting('motion-on') as IconSettings['motionOn'] })}`
-				: '';
+			if (!icon) {
+				this.#root.innerHTML = '';
+				this.#drawn = undefined;
+				return;
+			}
+			const settings: IconSettings = {
+				size: setting('size'),
+				width: setting('width'),
+				label: setting('label'),
+				motion: setting('motion') as IconSettings['motion'],
+				motionOn: setting('motion-on') as IconSettings['motionOn'],
+			};
+			const on = this.hasAttribute('on');
+			const svg = this.#root.querySelector('svg');
+			const key = JSON.stringify(settings);
+			if (svg && this.#drawn?.icon === icon && this.#drawn.settings === key) {
+				switchSvg(svg, icon, { ...settings, on });
+				return;
+			}
+			this.#root.innerHTML = `<style>:host{display:inline-block;line-height:0}${motion}</style>${toSvg(icon, { ...settings, on: on || icon.nodes.some(({ state, turn }) => state || turn) ? on : undefined })}`;
+			this.#drawn = { icon, settings: key };
 		}
 	}
 	globalThis.customElements.define(tag, IconElement);

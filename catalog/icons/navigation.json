@@ -413,6 +413,31 @@
     "animations": []
   },
   {
+    "id": "menu",
+    "name": "menu",
+    "label": "Menu",
+    "description": "Open the navigation with three lines.",
+    "source": "ui/menu.svg",
+    "category": "navigation",
+    "tags": [
+      "navigation",
+      "lines"
+    ],
+    "aliases": [
+      "hamburger-menu"
+    ],
+    "family": "menu",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
     "id": "more-circle",
     "name": "more-circle",
     "label": "More circle",

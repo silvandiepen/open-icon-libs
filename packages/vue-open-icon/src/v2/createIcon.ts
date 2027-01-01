@@ -10,9 +10,10 @@ export const createIcon = (icon: IconData): IconComponent => {
 		h(
 			'svg',
 			{ ...rootAttributes(settings), style: rootStyle({ width }) },
-			icon.nodes.map((node) => h(node.tag, { ...nodeAttributes(node, settings), style: nodeStyle(node) }))
+			icon.nodes.map((node) => h(node.tag, { ...nodeAttributes(node, settings), style: nodeStyle(node, settings) }))
 		);
-	component.props = ['size', 'width', 'label', 'motion', 'motionOn'];
+	// `default: undefined` keeps a missing `on` apart from `false`; Boolean makes a bare `on` count as true.
+	component.props = { size: null, width: null, label: null, motion: null, motionOn: null, on: { type: Boolean, default: undefined } };
 	component.displayName = `Icon(${icon.name})`;
 	return component;
 };
