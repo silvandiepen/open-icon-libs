@@ -1262,5 +1262,109 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "ruler",
+    "name": "ruler",
+    "label": "Ruler",
+    "description": "A slanted rule with tick marks.",
+    "source": "ui/ruler.svg",
+    "category": "design",
+    "tags": [
+      "measure",
+      "size",
+      "length"
+    ],
+    "aliases": [
+      "straightedge"
+    ],
+    "family": "ruler",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "magic-wand",
+    "name": "magic-wand",
+    "label": "Magic wand",
+    "description": "A slanted wand with three sparks.",
+    "source": "ui/magic-wand.svg",
+    "category": "design",
+    "tags": [
+      "auto",
+      "enhance",
+      "effect"
+    ],
+    "aliases": [
+      "wand"
+    ],
+    "family": "magic-wand",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flip-horizontal",
+    "name": "flip-horizontal",
+    "label": "Flip horizontal",
+    "description": "Two mirrored triangles either side of an upright axis.",
+    "source": "ui/flip-horizontal.svg",
+    "category": "design",
+    "tags": [
+      "transform",
+      "reflect",
+      "editor"
+    ],
+    "aliases": [
+      "mirror-horizontal"
+    ],
+    "family": "flip",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flip-vertical",
+    "name": "flip-vertical",
+    "label": "Flip vertical",
+    "description": "Two mirrored triangles above and below a level axis.",
+    "source": "ui/flip-vertical.svg",
+    "category": "design",
+    "tags": [
+      "transform",
+      "reflect",
+      "editor"
+    ],
+    "aliases": [
+      "mirror-vertical"
+    ],
+    "family": "flip",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

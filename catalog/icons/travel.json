@@ -1645,5 +1645,233 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "passport",
+    "name": "passport",
+    "label": "Passport",
+    "description": "A booklet with a globe on its cover.",
+    "source": "wayfinding/passport.svg",
+    "category": "travel",
+    "tags": [
+      "border",
+      "identity",
+      "travel"
+    ],
+    "aliases": [
+      "travel-document"
+    ],
+    "family": "passport",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "helicopter",
+    "name": "helicopter",
+    "label": "Helicopter",
+    "description": "A cabin under a wide rotor with a tail and skids.",
+    "source": "wayfinding/helicopter.svg",
+    "category": "travel",
+    "tags": [
+      "flight",
+      "aircraft",
+      "transport"
+    ],
+    "aliases": [
+      "chopper"
+    ],
+    "family": "helicopter",
+    "state": "flying",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sailboat",
+    "name": "sailboat",
+    "label": "Sailboat",
+    "description": "A hull with a main sail and a jib.",
+    "source": "wayfinding/sailboat.svg",
+    "category": "travel",
+    "tags": [
+      "water",
+      "sailing",
+      "transport"
+    ],
+    "aliases": [
+      "yacht"
+    ],
+    "family": "sailboat",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hot-air-balloon",
+    "name": "hot-air-balloon",
+    "label": "Hot air balloon",
+    "description": "A striped envelope carrying a basket.",
+    "source": "wayfinding/hot-air-balloon.svg",
+    "category": "travel",
+    "tags": [
+      "flight",
+      "adventure",
+      "travel"
+    ],
+    "aliases": [],
+    "family": "hot-air-balloon",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "charging-station",
+    "name": "charging-station",
+    "label": "Charging station",
+    "description": "A charging post with a bolt and cable.",
+    "source": "wayfinding/charging-station.svg",
+    "category": "travel",
+    "tags": [
+      "electric",
+      "vehicle",
+      "power"
+    ],
+    "aliases": [
+      "ev-charger"
+    ],
+    "family": "charging-station",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "road",
+    "name": "road",
+    "label": "Road",
+    "description": "Two edges closing in on a dashed centre line.",
+    "source": "wayfinding/road.svg",
+    "category": "travel",
+    "tags": [
+      "drive",
+      "street",
+      "journey"
+    ],
+    "aliases": [
+      "highway"
+    ],
+    "family": "road",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "binoculars",
+    "name": "binoculars",
+    "label": "Binoculars",
+    "description": "Two tubes joined by a short bridge.",
+    "source": "wayfinding/binoculars.svg",
+    "category": "travel",
+    "tags": [
+      "search",
+      "view",
+      "explore"
+    ],
+    "aliases": [],
+    "family": "binoculars",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bridge",
+    "name": "bridge",
+    "label": "Bridge",
+    "description": "A deck on posts above a single arch.",
+    "source": "wayfinding/bridge.svg",
+    "category": "travel",
+    "tags": [
+      "crossing",
+      "river",
+      "map"
+    ],
+    "aliases": [],
+    "family": "bridge",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "location-area",
+    "name": "location-area",
+    "label": "Location area",
+    "description": "A pin standing inside a ring on the ground.",
+    "source": "wayfinding/location-area.svg",
+    "category": "travel",
+    "tags": [
+      "map",
+      "radius",
+      "place"
+    ],
+    "aliases": [
+      "geofence"
+    ],
+    "family": "location-area",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

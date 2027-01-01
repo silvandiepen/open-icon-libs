@@ -1196,5 +1196,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "merge-cells",
+    "name": "merge-cells",
+    "label": "Merge cells",
+    "description": "Two arrows meeting across a divided box.",
+    "source": "ui/merge-cells.svg",
+    "category": "layout",
+    "tags": [
+      "table",
+      "spreadsheet",
+      "editor"
+    ],
+    "aliases": [
+      "combine-cells"
+    ],
+    "family": "merge-cells",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="binoculars" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle cx="20" cy="45" r="12" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <circle cx="52" cy="45" r="12" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-part="hinge" x1="32" y1="40.5" x2="40" y2="40.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M8,45l8-29c1-3,3-4.500,5.500-4.500s4.500,2,4.500,4.500l6,29" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M64,45l-8-29c-1-3-3-4.500-5.500-4.500s-4.500,2-4.500,4.500l-6,29" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="20" cy="45" r="12" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="52" cy="45" r="12" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

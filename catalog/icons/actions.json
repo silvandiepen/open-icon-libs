@@ -1831,5 +1831,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "signature",
+    "name": "signature",
+    "label": "Signature",
+    "description": "A handwritten flourish above a line.",
+    "source": "ui/signature.svg",
+    "category": "actions",
+    "tags": [
+      "autograph",
+      "contract",
+      "write"
+    ],
+    "aliases": [
+      "sign-document"
+    ],
+    "family": "signature",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

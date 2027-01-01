@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="drumstick" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M30,42c-5-8-5-17,1-24,7-8,21-10,28-3s6,20-2,27c-7,6-18,6-27,0Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M45,19.500c5-1.500,9,1,10.500,5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="bone" d="M30,42l-9,9" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="bone" d="M21,51c-2-2.500-6.500-2.500-8.500,0s-1.500,6,1.500,7c1,3,4.500,4,7,2s3-6,0-9Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M30,42c-5-8-5-17,1-24,7-8,21-10,28-3s6,20-2,27c-7,6-18,6-27,0Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

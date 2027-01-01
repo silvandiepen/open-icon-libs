@@ -1770,5 +1770,109 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "file-image",
+    "name": "file-image",
+    "label": "Image file",
+    "description": "A page with a small landscape.",
+    "source": "ui/file-image.svg",
+    "category": "files",
+    "tags": [
+      "photo",
+      "format",
+      "document"
+    ],
+    "aliases": [
+      "picture-file"
+    ],
+    "family": "file",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-music",
+    "name": "file-music",
+    "label": "Music file",
+    "description": "A page with a single note.",
+    "source": "ui/file-music.svg",
+    "category": "files",
+    "tags": [
+      "sound",
+      "format",
+      "document"
+    ],
+    "aliases": [
+      "audio-file"
+    ],
+    "family": "file",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-video",
+    "name": "file-video",
+    "label": "Video file",
+    "description": "A page with a play triangle.",
+    "source": "ui/file-video.svg",
+    "category": "files",
+    "tags": [
+      "film",
+      "format",
+      "document"
+    ],
+    "aliases": [
+      "movie-file"
+    ],
+    "family": "file",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-zip",
+    "name": "file-zip",
+    "label": "Zip file",
+    "description": "A page with a zip running down it.",
+    "source": "ui/file-zip.svg",
+    "category": "files",
+    "tags": [
+      "zip",
+      "format",
+      "archive"
+    ],
+    "aliases": [
+      "compressed-file"
+    ],
+    "family": "file",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="chart-area" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M13.5,45l13.5-15,10.500,7.500,21-21v42h-41c-2.210,0-4-1.790-4-4Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <polyline points="13.5 45 27 30 37.5 37.5 58.5 16.5" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="58.5" y1="16.5" x2="58.5" y2="58.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M13.5,13.5v41c0,2.21,1.79,4,4,4h41" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

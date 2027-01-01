@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="flip-vertical" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M12,9h45L12,28.500Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-part="axis" x1="9" y1="36" x2="63" y2="36" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M12,9h45L12,28.500Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M12,63h45L12,43.500Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

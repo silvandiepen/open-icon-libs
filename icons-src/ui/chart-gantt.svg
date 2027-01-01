@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="chart-gantt" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line data-part="bar" data-max="8" x1="27" y1="34.5" x2="51" y2="34.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <line data-part="bar" data-max="8" x1="16.5" y1="19.5" x2="36" y2="19.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <line data-part="bar" data-max="8" x1="40.5" y1="49.5" x2="60" y2="49.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <path d="M9,9v50c0,2.200,1.800,4,4,4h50" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

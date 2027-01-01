@@ -840,5 +840,187 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "cash-register",
+    "name": "cash-register",
+    "label": "Cash register",
+    "description": "A till with a display above its keys and drawer.",
+    "source": "product/cash-register.svg",
+    "category": "commerce",
+    "tags": [
+      "checkout",
+      "shop",
+      "sale"
+    ],
+    "aliases": [
+      "till"
+    ],
+    "family": "cash-register",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hanger",
+    "name": "hanger",
+    "label": "Hanger",
+    "description": "A coat hanger with a curled hook.",
+    "source": "product/hanger.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "wardrobe",
+      "shop"
+    ],
+    "aliases": [
+      "coat-hanger"
+    ],
+    "family": "hanger",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shoe",
+    "name": "shoe",
+    "label": "Shoe",
+    "description": "A laced high top seen from the side.",
+    "source": "product/shoe.svg",
+    "category": "commerce",
+    "tags": [
+      "footwear",
+      "clothes",
+      "fashion"
+    ],
+    "aliases": [
+      "sneaker"
+    ],
+    "family": "shoe",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dress",
+    "name": "dress",
+    "label": "Dress",
+    "description": "A belted dress with shoulder straps.",
+    "source": "product/dress.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "fashion",
+      "shop"
+    ],
+    "aliases": [
+      "gown"
+    ],
+    "family": "dress",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trousers",
+    "name": "trousers",
+    "label": "Trousers",
+    "description": "A pair of trousers with a waistband.",
+    "source": "product/trousers.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "fashion",
+      "shop"
+    ],
+    "aliases": [
+      "pants"
+    ],
+    "family": "trousers",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ring",
+    "name": "ring",
+    "label": "Ring",
+    "description": "A band set with a cut stone.",
+    "source": "product/ring.svg",
+    "category": "commerce",
+    "tags": [
+      "jewellery",
+      "wedding",
+      "gift"
+    ],
+    "aliases": [
+      "engagement-ring"
+    ],
+    "family": "ring",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cap-hat",
+    "name": "cap-hat",
+    "label": "Cap",
+    "description": "A peaked cap with a button on top.",
+    "source": "product/cap-hat.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "hat",
+      "fashion"
+    ],
+    "aliases": [
+      "baseball-cap"
+    ],
+    "family": "cap-hat",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

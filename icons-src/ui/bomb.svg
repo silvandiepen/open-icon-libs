@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="bomb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle cx="31.5" cy="43.5" r="19.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="fuse" d="M48,25.500c2-6,6-9,12-7.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="spark" x1="58.5" y1="7.5" x2="60" y2="10.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="spark" x1="64.5" y1="27" x2="62" y2="24.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M21,40.500c1-4,4-7,8-8" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="8" d="M39,22l11,11" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <circle cx="31.5" cy="43.5" r="19.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

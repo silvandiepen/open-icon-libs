@@ -531,5 +531,335 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "egg",
+    "name": "egg",
+    "label": "Egg",
+    "description": "An egg with a curved highlight.",
+    "source": "food-drinks/egg.svg",
+    "category": "food",
+    "tags": [
+      "breakfast",
+      "ingredient",
+      "cooking"
+    ],
+    "aliases": [],
+    "family": "egg",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "carrot",
+    "name": "carrot",
+    "label": "Carrot",
+    "description": "A tapered root with two leaves.",
+    "source": "food-drinks/carrot.svg",
+    "category": "food",
+    "tags": [
+      "vegetable",
+      "ingredient",
+      "healthy"
+    ],
+    "aliases": [],
+    "family": "carrot",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ice-cream",
+    "name": "ice-cream",
+    "label": "Ice cream",
+    "description": "A scoop in a crossed cone.",
+    "source": "food-drinks/ice-cream.svg",
+    "category": "food",
+    "tags": [
+      "dessert",
+      "sweet",
+      "summer"
+    ],
+    "aliases": [
+      "ice-cream-cone"
+    ],
+    "family": "ice-cream",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "beer",
+    "name": "beer",
+    "label": "Beer",
+    "description": "A mug with a foaming head.",
+    "source": "food-drinks/beer.svg",
+    "category": "food",
+    "tags": [
+      "drink",
+      "bar",
+      "pub"
+    ],
+    "aliases": [
+      "beer-mug"
+    ],
+    "family": "beer",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "soup",
+    "name": "soup",
+    "label": "Soup",
+    "description": "A steaming bowl on a foot.",
+    "source": "food-drinks/soup.svg",
+    "category": "food",
+    "tags": [
+      "meal",
+      "dinner",
+      "lunch"
+    ],
+    "aliases": [
+      "hot-bowl"
+    ],
+    "family": "soup",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "frying-pan",
+    "name": "frying-pan",
+    "label": "Frying pan",
+    "description": "A pan seen from above with a long handle.",
+    "source": "food-drinks/frying-pan.svg",
+    "category": "food",
+    "tags": [
+      "cooking",
+      "kitchen",
+      "fry"
+    ],
+    "aliases": [
+      "skillet"
+    ],
+    "family": "frying-pan",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cooking-pot",
+    "name": "cooking-pot",
+    "label": "Cooking pot",
+    "description": "A lidded pot with two handles.",
+    "source": "food-drinks/cooking-pot.svg",
+    "category": "food",
+    "tags": [
+      "cooking",
+      "kitchen",
+      "boil"
+    ],
+    "aliases": [
+      "saucepan"
+    ],
+    "family": "cooking-pot",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "drumstick",
+    "name": "drumstick",
+    "label": "Drumstick",
+    "description": "A leg of meat on its bone.",
+    "source": "food-drinks/drumstick.svg",
+    "category": "food",
+    "tags": [
+      "food",
+      "dinner",
+      "poultry"
+    ],
+    "aliases": [
+      "meat"
+    ],
+    "family": "drumstick",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cheese",
+    "name": "cheese",
+    "label": "Cheese",
+    "description": "A wedge with three holes.",
+    "source": "food-drinks/cheese.svg",
+    "category": "food",
+    "tags": [
+      "food",
+      "dairy",
+      "ingredient"
+    ],
+    "aliases": [],
+    "family": "cheese",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cherries",
+    "name": "cherries",
+    "label": "Cherries",
+    "description": "Two round fruits on long stalks.",
+    "source": "food-drinks/cherries.svg",
+    "category": "food",
+    "tags": [
+      "fruit",
+      "dessert",
+      "healthy"
+    ],
+    "aliases": [],
+    "family": "cherries",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "mushroom",
+    "name": "mushroom",
+    "label": "Mushroom",
+    "description": "A spotted cap on a thick stem.",
+    "source": "food-drinks/mushroom.svg",
+    "category": "food",
+    "tags": [
+      "vegetable",
+      "ingredient",
+      "forest"
+    ],
+    "aliases": [
+      "toadstool"
+    ],
+    "family": "mushroom",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "milk-carton",
+    "name": "milk-carton",
+    "label": "Milk carton",
+    "description": "A folded carton with a wave across it.",
+    "source": "food-drinks/milk-carton.svg",
+    "category": "food",
+    "tags": [
+      "drink",
+      "dairy",
+      "groceries"
+    ],
+    "aliases": [
+      "milk"
+    ],
+    "family": "milk-carton",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "donut",
+    "name": "donut",
+    "label": "Donut",
+    "description": "A ring with a wavy layer of icing.",
+    "source": "food-drinks/donut.svg",
+    "category": "food",
+    "tags": [
+      "dessert",
+      "sweet",
+      "snack"
+    ],
+    "aliases": [
+      "doughnut"
+    ],
+    "family": "donut",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

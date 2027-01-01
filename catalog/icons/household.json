@@ -1163,5 +1163,363 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "weight-scale",
+    "name": "weight-scale",
+    "label": "Bathroom scale",
+    "description": "A square scale with a needle in its window.",
+    "source": "product/weight-scale.svg",
+    "category": "household",
+    "tags": [
+      "weight",
+      "health",
+      "fitness"
+    ],
+    "aliases": [
+      "bathroom-scale"
+    ],
+    "family": "weight-scale",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hand-saw",
+    "name": "hand-saw",
+    "label": "Hand saw",
+    "description": "A toothed blade with a closed grip.",
+    "source": "product/hand-saw.svg",
+    "category": "household",
+    "tags": [
+      "tool",
+      "cut",
+      "wood"
+    ],
+    "aliases": [
+      "saw"
+    ],
+    "family": "hand-saw",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "broom",
+    "name": "broom",
+    "label": "Broom",
+    "description": "A long handle on a flared brush.",
+    "source": "product/broom.svg",
+    "category": "household",
+    "tags": [
+      "cleaning",
+      "chores",
+      "floor"
+    ],
+    "aliases": [
+      "sweep"
+    ],
+    "family": "broom",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sink",
+    "name": "sink",
+    "label": "Sink",
+    "description": "A basin with a curved tap and one drop.",
+    "source": "product/sink.svg",
+    "category": "household",
+    "tags": [
+      "bathroom",
+      "kitchen",
+      "water"
+    ],
+    "aliases": [
+      "basin"
+    ],
+    "family": "sink",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toilet-bowl",
+    "name": "toilet-bowl",
+    "label": "Toilet",
+    "description": "A bowl with its tank behind it.",
+    "source": "product/toilet-bowl.svg",
+    "category": "household",
+    "tags": [
+      "bathroom",
+      "plumbing",
+      "home"
+    ],
+    "aliases": [
+      "lavatory"
+    ],
+    "family": "toilet-bowl",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ladder",
+    "name": "ladder",
+    "label": "Ladder",
+    "description": "Two rails spreading with four rungs.",
+    "source": "product/ladder.svg",
+    "category": "household",
+    "tags": [
+      "tool",
+      "climb",
+      "height"
+    ],
+    "aliases": [
+      "step-ladder"
+    ],
+    "family": "ladder",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "paint-bucket",
+    "name": "paint-bucket",
+    "label": "Paint bucket",
+    "description": "A pail with paint running down its side.",
+    "source": "product/paint-bucket.svg",
+    "category": "household",
+    "tags": [
+      "decorate",
+      "renovate",
+      "fill"
+    ],
+    "aliases": [
+      "paint-can"
+    ],
+    "family": "paint-bucket",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "drill",
+    "name": "drill",
+    "label": "Drill",
+    "description": "A power drill with its grip and bit.",
+    "source": "product/drill.svg",
+    "category": "household",
+    "tags": [
+      "tool",
+      "repair",
+      "build"
+    ],
+    "aliases": [
+      "power-drill"
+    ],
+    "family": "drill",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "screwdriver",
+    "name": "screwdriver",
+    "label": "Screwdriver",
+    "description": "A slanted shaft with a rounded grip.",
+    "source": "product/screwdriver.svg",
+    "category": "household",
+    "tags": [
+      "tool",
+      "repair",
+      "fix"
+    ],
+    "aliases": [],
+    "family": "screwdriver",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toaster",
+    "name": "toaster",
+    "label": "Toaster",
+    "description": "A toaster with a slice standing up.",
+    "source": "product/toaster.svg",
+    "category": "household",
+    "tags": [
+      "kitchen",
+      "breakfast",
+      "appliance"
+    ],
+    "aliases": [],
+    "family": "toaster",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "electric-fan",
+    "name": "electric-fan",
+    "label": "Fan",
+    "description": "Three blades in a ring on a stand.",
+    "source": "product/electric-fan.svg",
+    "category": "household",
+    "tags": [
+      "cooling",
+      "air",
+      "appliance"
+    ],
+    "aliases": [
+      "ventilator"
+    ],
+    "family": "electric-fan",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dining-chair",
+    "name": "dining-chair",
+    "label": "Dining chair",
+    "description": "A straight chair with a slatted back.",
+    "source": "product/dining-chair.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "seat",
+      "room"
+    ],
+    "aliases": [
+      "kitchen-chair"
+    ],
+    "family": "dining-chair",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "mailbox",
+    "name": "mailbox",
+    "label": "Mailbox",
+    "description": "A post box with its flag raised.",
+    "source": "product/mailbox.svg",
+    "category": "household",
+    "tags": [
+      "post",
+      "delivery",
+      "home"
+    ],
+    "aliases": [
+      "letterbox"
+    ],
+    "family": "mailbox",
+    "state": "flag-up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stapler",
+    "name": "stapler",
+    "label": "Stapler",
+    "description": "A hinged arm over a flat base.",
+    "source": "product/stapler.svg",
+    "category": "household",
+    "tags": [
+      "office",
+      "paper",
+      "desk"
+    ],
+    "aliases": [],
+    "family": "stapler",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

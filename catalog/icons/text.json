@@ -1639,5 +1639,81 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "superscript",
+    "name": "superscript",
+    "label": "Superscript",
+    "description": "A letter x with a small raised two.",
+    "source": "special-characters/superscript.svg",
+    "category": "text",
+    "tags": [
+      "format",
+      "editor",
+      "math"
+    ],
+    "aliases": [
+      "exponent"
+    ],
+    "family": "superscript",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "subscript",
+    "name": "subscript",
+    "label": "Subscript",
+    "description": "A letter x with a small lowered two.",
+    "source": "special-characters/subscript.svg",
+    "category": "text",
+    "tags": [
+      "format",
+      "editor",
+      "chemistry"
+    ],
+    "aliases": [],
+    "family": "subscript",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "line-height",
+    "name": "line-height",
+    "label": "Line height",
+    "description": "A double arrow beside three lines.",
+    "source": "special-characters/line-height.svg",
+    "category": "text",
+    "tags": [
+      "format",
+      "editor",
+      "typography"
+    ],
+    "aliases": [
+      "line-spacing"
+    ],
+    "family": "line-height",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

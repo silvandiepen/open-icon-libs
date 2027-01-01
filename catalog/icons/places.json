@@ -603,5 +603,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "hospital-building",
+    "name": "hospital-building",
+    "label": "Hospital",
+    "description": "A block with a cross above its entrance.",
+    "source": "wayfinding/hospital-building.svg",
+    "category": "places",
+    "tags": [
+      "health",
+      "care",
+      "building"
+    ],
+    "aliases": [
+      "clinic"
+    ],
+    "family": "hospital-building",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]
