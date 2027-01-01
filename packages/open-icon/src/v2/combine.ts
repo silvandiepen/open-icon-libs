@@ -60,7 +60,8 @@ export const IconExclamation: IconData = {
 /** A slash across the whole icon, such as `bell-off`. */
 export const IconOff: IconData = {
 	name: 'off',
-	nodes: [{ tag: 'line', geometry: { x1: '60', y1: '12', x2: '12', y2: '60' }, stroke: 'line' }],
+	// Long enough to cover the corner of a square drawing, which would otherwise stick out beside it.
+	nodes: [{ tag: 'line', geometry: { x1: '62', y1: '10', x2: '10', y2: '62' }, stroke: 'line' }],
 };
 
 type Detail = (node: IconNode) => boolean;
@@ -106,16 +107,21 @@ const BASES: Record<string, Base> = {
 		edge: [66, 68],
 		without: (node) => accent(node) && node.tag === 'line' && Number(node.geometry.x1) > 38,
 	},
-	wallet: { without: (node) => accent(node) && node.tag !== 'rect' },
+	// The clasp is on the right, and cutting it out would leave its hole in the fill.
+	wallet: { at: 'bottom-left' },
 	// Everything inside the outline of a SIM card is its chip.
 	'sim-card': { without: ({ tag }) => tag !== 'path' },
 	// Lower and smaller, so the stand's right side is not left as a loose dash.
 	microphone: { scale: 0.82, edge: [68, 68] },
+	// The mouthpiece is bottom right; cut there it leaves a sharp sliver.
+	phone: { at: 'top-right' },
+	// The waves fill the right side and would be left as crumbs. Under the dot nothing is drawn.
+	nfc: { at: 'bottom-left', scale: 0.82, edge: [4, 68] },
 	'shield-check': { scale: 0.82, edge: [63, 68] },
 	// The sign takes the place of the last bar.
 	'chart-bar': { without: ({ tag, geometry }) => tag === 'rect' && Number(geometry.x) > 45 },
-	// The door would be left in pieces.
-	home: { without: accent },
+	// The door stays whole on this side.
+	home: { at: 'bottom-left' },
 };
 
 /**
@@ -248,7 +254,7 @@ const crossOut = (base: IconData): IconData => {
 	};
 	const slash: IconNode = {
 		...IconOff.nodes[0],
-		geometry: { x1: String(flip(60)), y1: '12', x2: String(flip(12)), y2: '60' },
+		geometry: { x1: String(flip(62)), y1: '10', x2: String(flip(10)), y2: '62' },
 	};
 	return { name: `${base.name}-off`, nodes: [...cutBase(base, shown, clear, {}), slash] };
 };

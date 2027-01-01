@@ -164,8 +164,8 @@ test('the slash has its gap on one side, so a piece on the other stays joined to
 
 test('a drawing that runs along the slash gets the other one', () => {
 	const slash = (icon) => combineIcons(icon, IconOff).nodes.at(-1).geometry.x1;
-	for (const icon of [IconFile, all.IconRuler, all.IconScrewdriver, all.IconStairs]) assert.equal(slash(icon), '12', icon.name);
-	assert.equal(slash(IconFolder), '60');
+	for (const icon of [IconFile, all.IconRuler, all.IconScrewdriver, all.IconStairs]) assert.equal(slash(icon), '10', icon.name);
+	assert.equal(slash(IconFolder), '62');
 });
 
 test('the sign can go to any corner, and some bases have their own', () => {
@@ -175,14 +175,18 @@ test('the sign can go to any corner, and some bases have their own', () => {
 	assert.notEqual(centre(combineIcons(IconCamera, IconAdd)), centre(combineIcons(IconFolder, IconAdd)));
 });
 
+test('a house keeps its door and a wallet its clasp beside a sign', () => {
+	for (const icon of [all.IconHome, all.IconWallet]) {
+		assert.equal(combineIcons(icon, IconAdd).nodes.length, icon.nodes.length + IconAdd.nodes.length, icon.name);
+	}
+});
+
 test('off draws one slash over the icon', () => {
 	const icon = combineIcons(IconBell, IconOff);
 	assert.equal(icon.name, 'bell-off');
 	assert.deepEqual(icon.nodes.at(-1), IconOff.nodes[0]);
-	// A house is crossed out whole, door and all, unlike with a sign in the corner.
-	assert.ok(combineIcons(all.IconHome, IconOff).nodes.length > combineIcons(all.IconHome, IconAdd).nodes.length - 2);
 	// The folded corner of a file is at the top right, so its slash runs the other way.
-	assert.deepEqual(combineIcons(IconFile, IconOff).nodes.at(-1).geometry, { x1: '12', y1: '12', x2: '60', y2: '60' });
+	assert.deepEqual(combineIcons(IconFile, IconOff).nodes.at(-1).geometry, { x1: '10', y1: '10', x2: '62', y2: '62' });
 });
 
 test('an icon that is no good as a sign says which ones are', () => {

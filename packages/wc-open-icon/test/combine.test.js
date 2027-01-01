@@ -34,7 +34,7 @@ test('the 2.0 element puts a sign on a base', async (t) => {
 	assert.match(added, /clip-path:polygon\(/);
 	assert.match(added, /<line x1="57" y1="48"/);
 	assert.notEqual(await draw('test-combine', { name: 'folder', sign: 'add', 'sign-at': 'top-left' }), added);
-	assert.match(await draw('test-combine', { name: 'bell', sign: 'off' }), /x1="60" y1="12"/);
+	assert.match(await draw('test-combine', { name: 'bell', sign: 'off' }), /x1="62" y1="10"/);
 	const element = window.document.body.lastElementChild;
 	assert.match(await redraw(element, { name: 'folder', sign: 'add' }), /clip-path:polygon\(/);
 	// A combined icon given up front needs no sign.
