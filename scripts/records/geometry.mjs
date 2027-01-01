@@ -48,6 +48,74 @@ const dashes = (value, { cap, width, max }, fail) => {
 	return lengths.join(' ');
 };
 
+const ARGUMENTS = { m: 2, l: 2, h: 1, v: 1, c: 6, s: 4, q: 4, t: 2, a: 7 };
+/** Larger gaps are part of the drawing. */
+const ROUNDING = 0.05;
+const tidy = (value) => String(Math.round(value * 1000) / 1000);
+
+/**
+ * Drawing programs round every step, so an outline can end a hair from where it started. Closing it then
+ * adds a tiny line with a direction of its own, which puts a wrong corner in the outline. This moves the
+ * last point onto the first.
+ */
+export const closeOutline = (d) => {
+	const edits = [];
+	let [at, command, x, y, startX, startY, last] = [0, '', 0, 0, 0, 0, undefined];
+	const read = (pattern) => {
+		pattern.lastIndex = at;
+		const match = pattern.exec(d);
+		if (match) at = pattern.lastIndex;
+		return match;
+	};
+	while (at < d.length) {
+		const letter = read(/[\s,]*([a-zA-Z])/y);
+		if (letter) command = letter[1];
+		const kind = command.toLowerCase();
+		const relative = command === kind;
+		if (kind === 'z') {
+			if (!letter) break;
+			const [gapX, gapY] = [startX - x, startY - y];
+			if (last && Math.hypot(gapX, gapY) > 1e-6 && Math.hypot(gapX, gapY) <= ROUNDING) {
+				if (last.x && last.y) edits.push([last.x, gapX], [last.y, gapY]);
+				else if (last.x && Math.abs(gapY) < 1e-6) edits.push([last.x, gapX]);
+				else if (last.y && Math.abs(gapX) < 1e-6) edits.push([last.y, gapY]);
+				else if (last.letter) {
+					// A horizontal or vertical line can only end on the first point as a free one.
+					const { start, end, value } = last.x ?? last.y;
+					const [moved, still] = last.x ? [value + gapX, (last.relative ? 0 : y) + gapY] : [value + gapY, (last.relative ? 0 : x) + gapX];
+					const points = last.x ? [moved, still] : [still, moved];
+					edits.push([{ start: start - 1, end, text: `${last.relative ? 'l' : 'L'}${points.map(tidy).join(' ')}` }]);
+				}
+			}
+			[x, y, last] = [startX, startY, undefined];
+			continue;
+		}
+		const numbers = [];
+		for (let index = 0; index < ARGUMENTS[kind]; index += 1) {
+			// The two flags of an arc may be written without anything between them.
+			const match = read(kind === 'a' && (index === 3 || index === 4) ? /[\s,]*([01])/y : /[\s,]*([-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?)/y);
+			if (!match) return d;
+			numbers.push({ value: Number(match[1]), start: at - match[1].length, end: at });
+		}
+		const endX = kind === 'v' ? undefined : numbers.at(kind === 'h' ? -1 : -2);
+		const endY = kind === 'h' ? undefined : numbers.at(-1);
+		if (endX) x = relative ? x + endX.value : endX.value;
+		if (endY) y = relative ? y + endY.value : endY.value;
+		last = { x: endX, y: endY, relative, letter: letter !== null && d[numbers[0].start - 1] === command };
+		if (kind === 'm') {
+			[startX, startY, last] = [x, y, undefined];
+			command = relative ? 'l' : 'L';
+		}
+	}
+	let closed = d;
+	for (const [{ value, start, end, text }, gap] of edits.sort(([a], [b]) => b.start - a.start)) {
+		const moved = text ?? tidy(value + gap);
+		const before = closed.slice(0, start);
+		closed = `${before}${/[\d.]$/.test(before) && /^[\d.]/.test(moved) ? ' ' : ''}${moved}${closed.slice(end)}`;
+	}
+	return closed;
+};
+
 /** Returns the nodes of one shape: a fill, a stroke, or both in drawing order. */
 const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
 	const nodes = [];
@@ -135,7 +203,8 @@ export const parseSource = (svg, name) => {
 				if (!/^(?:(?:translate|rotate|scale)\([-\d.,\s]+\)\s*)+$/.test(value)) fail(`transform "${value}" is not supported`);
 			} else if (!allowed.includes(key)) fail(`attribute ${key} on <${tag}> is not supported`);
 			else if (key === 'd' ? !/^[MmLlHhVvCcSsQqTtAaZz\d\s.,eE+-]+$/.test(value) : !/^[\d\s.,eE+-]+$/.test(value)) fail(`${key}="${value}" is not valid`);
-			geometry[key] = value.replace(/\s+/g, ' ').trim();
+			const text = value.replace(/\s+/g, ' ').trim();
+			geometry[key] = key === 'd' ? closeOutline(text) : text;
 		}
 		nodes.push(...paint(tag, geometry, merged, { part, ...limits }, fail));
 	});

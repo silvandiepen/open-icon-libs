@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { addHeavy, exportName, loadRecords, renderPackages } from './generate.mjs';
-import { parseSource } from './geometry.mjs';
+import { closeOutline, parseSource } from './geometry.mjs';
 
 const svg = (content, viewBox = '0 0 72 72') => `<svg viewBox="${viewBox}">${content}</svg>`;
 const line = 'x1="9" y1="9" x2="18" y2="9"';
@@ -24,6 +24,17 @@ test('colours become roles, widths become factors', () => {
 test('parts are kept and inherited from a group', () => {
 	const nodes = parseSource(svg(`<g data-part="hand"><line ${line} style="stroke:black;stroke-width:4"/></g>`), 'a');
 	assert.equal(nodes[0].part, 'hand');
+});
+
+test('an outline that ends a hair from its start is closed exactly', () => {
+	assert.equal(closeOutline('M10,10h20v20l-19.98-20.02Z'), 'M10,10h20v20l-20-20Z');
+	assert.equal(closeOutline('M10 10L30 10L30 30L10.02.5L10.03 10Z'), 'M10 10L30 10L30 30L10.02.5L10 10Z');
+	assert.equal(closeOutline('M10,10h20v20h-20v-19.98Zm5,5h2v2l-2-2z'), 'M10,10h20v20h-20v-20Zm5,5h2v2l-2-2z');
+	assert.equal(closeOutline('M10,10h20v20h-19.98V10Z'), 'M10,10h20v20h-19.98L10 10Z');
+	assert.equal(closeOutline('M10,10v20h20v-19.98h-20Z'), 'M10,10v20h20v-19.98l-20 -0.02Z');
+	// Arc flags without separators, and a gap that is part of the drawing.
+	assert.equal(closeOutline('M10 10a5 5 0 0110 0a5 5 0 01-10 .01z'), 'M10 10a5 5 0 0110 0a5 5 0 01-10 0z');
+	for (const same of ['M0 0L9 0L9 9L1 1Z', 'M10 10L20 20L10.02 10', 'M1,1h5v5h-5z']) assert.equal(closeOutline(same), same);
 });
 
 test('width limits are read, inherited from a group and checked', () => {
