@@ -536,7 +536,7 @@
     "id": "egg",
     "name": "egg",
     "label": "Egg",
-    "description": "An egg with a curved highlight.",
+    "description": "A plain egg, narrower at the top.",
     "source": "food-drinks/egg.svg",
     "category": "food",
     "tags": [
@@ -662,7 +662,7 @@
     "id": "frying-pan",
     "name": "frying-pan",
     "label": "Frying pan",
-    "description": "A pan seen from above with a long handle.",
+    "description": "A pan seen from above with a fried egg.",
     "source": "food-drinks/frying-pan.svg",
     "category": "food",
     "tags": [
@@ -714,7 +714,7 @@
     "id": "drumstick",
     "name": "drumstick",
     "label": "Drumstick",
-    "description": "A leg of meat on its bone.",
+    "description": "A leg of meat on its knobbed bone.",
     "source": "food-drinks/drumstick.svg",
     "category": "food",
     "tags": [
@@ -840,7 +840,7 @@
     "id": "donut",
     "name": "donut",
     "label": "Donut",
-    "description": "A ring with a wavy layer of icing.",
+    "description": "A bitten ring scattered with sprinkles.",
     "source": "food-drinks/donut.svg",
     "category": "food",
     "tags": [

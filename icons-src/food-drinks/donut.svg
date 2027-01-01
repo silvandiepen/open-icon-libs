@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="donut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <circle cx="36" cy="36" r="27" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M18,36c0-6,3-6,4.500-10s5-8,9.500-7,5-1,10-.5,6,4,9,7,3,6,3,10.500" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle cx="36" cy="36" r="8" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle cx="36" cy="36" r="27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M45.23,10.63C43.500,18.500,46.500,24,52.500,23.500C52,29.500,56.500,33,62.590,31.310C62.860,32.850,63,34.400,63,36c0,14.900-12.100,27-27,27S9,50.900,9,36S21.100,9,36,9C39.200,9,42.300,9.560,45.230,10.630Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="5" x1="19" y1="33" x2="22" y2="28" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="29" y1="19" x2="34" y2="20" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="50" y1="41" x2="47" y2="46" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="37" y1="53" x2="32" y2="52" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="20" y1="45" x2="24" y2="48" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="36" cy="36" r="9" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M45.23,10.63C43.500,18.500,46.500,24,52.500,23.500C52,29.500,56.500,33,62.590,31.310C62.860,32.850,63,34.400,63,36c0,14.900-12.100,27-27,27S9,50.900,9,36S21.100,9,36,9C39.200,9,42.300,9.560,45.230,10.630Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
