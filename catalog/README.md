@@ -1,9 +1,13 @@
 # Open Icon 2.0 manifest
 
-`manifest.json` is the proposed editorial source of truth for the 2.0 beta slice.
-It references actual files under `icons-src/`; it does not duplicate SVG geometry.
-The current 1.x generators still operate independently. Switching their consumers is a
-separate, tested migration, not implied by adding this file.
+The editorial source of truth for 2.0: `manifest.json` lists the categories and
+`icons/<category>.json` holds the records of one category. `readManifest` and `loadManifest`
+give both as one manifest. Records reference files under `icons-src/`; they do not duplicate
+SVG geometry. The 1.x generators still operate independently.
+
+`renamed.json` says for every 1.x name what became of it: `same` (the same drawing under a new
+name), `similar` (a fixed size or weight that became a setting, or a drawing with a corrected line
+width) or `gone`, with the reason. A new or removed source in `icons-src/` needs a line there.
 
 ## Identity and discovery
 
@@ -31,9 +35,16 @@ or proof of visual quality.
 Historical `icon_` filenames remain source references for now, not new public naming rules.
 There are no compatibility aliases for the old API. A clean 2.0 break is intentional.
 
+## Names and categories
+
+A name says what is drawn. It has no number, size or category prefix, and a variant gets a word
+(`tree-pine`). A sign breaking out of a corner is `-corner` (`folder-add-corner`), a solid arrowhead
+is `-triangle`, and a thick outlined arrow is `-block`. The check refuses a name or alias that ends
+in a number or a size suffix, and a category with more than 120 icons.
+
 ## Editing and validation
 
-Edit metadata directly in the manifest, then run:
+Edit a record in its category file, then run:
 
 ```bash
 npm run check:catalog
@@ -41,7 +52,7 @@ npm run test:catalog
 ```
 
 Use `npm run check:catalog:release` for the stricter editorial release gate. It should
-fail today because all 50 entries are pending visual review. Do not mark them approved
+fail today because all entries are pending visual review. Do not mark them approved
 to make CI green. Approval requires the visual matrix described in the beta plan.
 
 The new search module is a site/tooling foundation: exact canonical names rank first,

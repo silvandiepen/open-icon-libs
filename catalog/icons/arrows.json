@@ -1,0 +1,1814 @@
+[
+  {
+    "id": "arrow-corner-down-right",
+    "name": "arrow-corner-down-right",
+    "label": "Arrow corner down right",
+    "description": "An arrow that runs down and turns right.",
+    "source": "arrows/icon_arrow-corner-right.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "direction",
+      "reply"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-down-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-corner-left-down",
+    "name": "arrow-corner-left-down",
+    "label": "Arrow corner left down",
+    "description": "An arrow that runs left and turns down.",
+    "source": "arrows/icon_arrow-corner-down.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-left-down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-corner-right-up",
+    "name": "arrow-corner-right-up",
+    "label": "Arrow corner right up",
+    "description": "An arrow that runs right and turns up.",
+    "source": "arrows/icon_arrow-corner-up.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-right-up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-corner-up-left",
+    "name": "arrow-corner-up-left",
+    "label": "Arrow corner up left",
+    "description": "An arrow that runs up and turns left.",
+    "source": "arrows/icon_arrow-corner-left.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-up-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-down-right",
+    "name": "arrow-curve-down-right",
+    "label": "Arrow curve down right",
+    "description": "A curved arrow with heads pointing down and right.",
+    "source": "arrows/icon_arrow-rounded-right-down.svg",
+    "category": "arrows",
+    "tags": [
+      "bend",
+      "both-ways"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-down-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-left-down",
+    "name": "arrow-curve-left-down",
+    "label": "Arrow curve left down",
+    "description": "A curved arrow with heads pointing left and down.",
+    "source": "arrows/icon_arrow-rounded-left-down.svg",
+    "category": "arrows",
+    "tags": [
+      "bend",
+      "both-ways"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-left-down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-left-up",
+    "name": "arrow-curve-left-up",
+    "label": "Arrow curve left up",
+    "description": "A curved arrow with heads pointing left and up.",
+    "source": "arrows/icon_arrow-rounded-left-up.svg",
+    "category": "arrows",
+    "tags": [
+      "bend",
+      "both-ways"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-left-up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-up-right",
+    "name": "arrow-curve-up-right",
+    "label": "Arrow curve up right",
+    "description": "A curved arrow with heads pointing up and right.",
+    "source": "arrows/icon_arrow-rounded-right-up.svg",
+    "category": "arrows",
+    "tags": [
+      "bend",
+      "both-ways"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-up-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-diagonal-falling",
+    "name": "arrow-diagonal-falling",
+    "label": "Arrow diagonal falling",
+    "description": "A diagonal double arrow from top left to bottom right.",
+    "source": "arrows/icon_arrow-diagonal-tl-br.svg",
+    "category": "arrows",
+    "tags": [
+      "resize",
+      "both-ways",
+      "stretch"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-diagonal-rising",
+    "name": "arrow-diagonal-rising",
+    "label": "Arrow diagonal rising",
+    "description": "A diagonal double arrow from bottom left to top right.",
+    "source": "arrows/icon_arrow-diagonal-tr-bl.svg",
+    "category": "arrows",
+    "tags": [
+      "resize",
+      "both-ways",
+      "stretch"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down",
+    "name": "arrow-down",
+    "label": "Arrow down",
+    "description": "Point downward or move an item down.",
+    "source": "arrows/icon_arrow-down.svg",
+    "category": "arrows",
+    "tags": [
+      "direction",
+      "below"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "default",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-left",
+    "name": "arrow-down-left",
+    "label": "Arrow down left",
+    "description": "An arrow pointing diagonally down and left.",
+    "source": "arrows/icon_arrow-down-left.svg",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction",
+      "incoming"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-right",
+    "name": "arrow-down-right",
+    "label": "Arrow down right",
+    "description": "An arrow pointing diagonally down and right.",
+    "source": "arrows/icon_arrow-down-right.svg",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-to-line",
+    "name": "arrow-down-to-line",
+    "label": "Arrow down to line",
+    "description": "An arrow pointing down at a straight line.",
+    "source": "arrows/icon_arrow-down copy.svg",
+    "category": "arrows",
+    "tags": [
+      "bottom",
+      "end",
+      "save"
+    ],
+    "aliases": [
+      "move-to-bottom"
+    ],
+    "family": "arrow",
+    "state": "down-to-line",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left",
+    "name": "arrow-left",
+    "label": "Arrow left",
+    "description": "Point left or navigate back.",
+    "source": "arrows/icon_arrow-left.svg",
+    "category": "arrows",
+    "tags": [
+      "direction",
+      "previous"
+    ],
+    "aliases": [
+      "back"
+    ],
+    "family": "arrow",
+    "state": "default",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-right",
+    "name": "arrow-left-right",
+    "label": "Arrow left right",
+    "description": "A horizontal arrow with a head at both ends.",
+    "source": "arrows/icon_arrow-left-right.svg",
+    "category": "arrows",
+    "tags": [
+      "width",
+      "both-ways",
+      "horizontal"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-to-line",
+    "name": "arrow-left-to-line",
+    "label": "Arrow left to line",
+    "description": "An arrow pointing left at a straight line.",
+    "source": "arrows/icon_arrow-left-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "start",
+      "first",
+      "beginning"
+    ],
+    "aliases": [
+      "move-to-start"
+    ],
+    "family": "arrow",
+    "state": "left-to-line",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right",
+    "name": "arrow-right",
+    "label": "Arrow right",
+    "description": "Point right or navigate forward.",
+    "source": "arrows/icon_arrow-right.svg",
+    "category": "arrows",
+    "tags": [
+      "direction",
+      "next"
+    ],
+    "aliases": [
+      "forward"
+    ],
+    "family": "arrow",
+    "state": "default",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right-to-line",
+    "name": "arrow-right-to-line",
+    "label": "Arrow right to line",
+    "description": "An arrow pointing right at a straight line.",
+    "source": "arrows/icon_arrow-right-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "end",
+      "last",
+      "tab"
+    ],
+    "aliases": [
+      "move-to-end"
+    ],
+    "family": "arrow",
+    "state": "right-to-line",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-down",
+    "name": "arrow-u-turn-down",
+    "label": "Arrow u turn down",
+    "description": "A U-shaped arrow ending downward.",
+    "source": "arrows/icon_arrow-return-down.svg",
+    "category": "arrows",
+    "tags": [
+      "turn-back",
+      "reverse"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-down",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-left",
+    "name": "arrow-u-turn-left",
+    "label": "Arrow u turn left",
+    "description": "A U-shaped arrow ending toward the left.",
+    "source": "arrows/icon_arrow-return-left.svg",
+    "category": "arrows",
+    "tags": [
+      "turn-back",
+      "return"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-left",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-right",
+    "name": "arrow-u-turn-right",
+    "label": "Arrow u turn right",
+    "description": "A U-shaped arrow ending toward the right.",
+    "source": "arrows/icon_arrow-return-right.svg",
+    "category": "arrows",
+    "tags": [
+      "turn-back",
+      "redo"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-right",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-up",
+    "name": "arrow-u-turn-up",
+    "label": "Arrow u turn up",
+    "description": "A U-shaped arrow ending upward.",
+    "source": "arrows/icon_arrow-return-up.svg",
+    "category": "arrows",
+    "tags": [
+      "turn-back",
+      "reverse"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-up",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up",
+    "name": "arrow-up",
+    "label": "Arrow up",
+    "description": "Point upward or move an item up.",
+    "source": "arrows/icon_arrow-up.svg",
+    "category": "arrows",
+    "tags": [
+      "direction",
+      "above"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "default",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-down",
+    "name": "arrow-up-down",
+    "label": "Arrow up down",
+    "description": "A vertical arrow with a head at both ends.",
+    "source": "arrows/icon_arrow-up-down.svg",
+    "category": "arrows",
+    "tags": [
+      "height",
+      "both-ways",
+      "vertical"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-left",
+    "name": "arrow-up-left",
+    "label": "Arrow up left",
+    "description": "An arrow pointing diagonally up and left.",
+    "source": "arrows/icon_arrow-up-left.svg",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-right",
+    "name": "arrow-up-right",
+    "label": "Arrow up right",
+    "description": "An arrow pointing diagonally up and right.",
+    "source": "arrows/icon_arrow-up-right.svg",
+    "category": "arrows",
+    "tags": [
+      "diagonal",
+      "external",
+      "open"
+    ],
+    "aliases": [
+      "external-link"
+    ],
+    "family": "arrow",
+    "state": "up-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-to-line",
+    "name": "arrow-up-to-line",
+    "label": "Arrow up to line",
+    "description": "An arrow pointing up at a straight line.",
+    "source": "arrows/icon_arrow-up copy.svg",
+    "category": "arrows",
+    "tags": [
+      "top",
+      "start",
+      "upload"
+    ],
+    "aliases": [
+      "move-to-top"
+    ],
+    "family": "arrow",
+    "state": "up-to-line",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-horizontal",
+    "name": "arrows-apart-horizontal",
+    "label": "Arrows apart horizontal",
+    "description": "Two arrows pointing away from each other, left and right.",
+    "source": "arrows/icon_arrow-left-right-split.svg",
+    "category": "arrows",
+    "tags": [
+      "separate",
+      "spread",
+      "width"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-horizontal-divided",
+    "name": "arrows-apart-horizontal-divided",
+    "label": "Arrows apart horizontal divided",
+    "description": "Two arrows pointing left and right from a vertical line.",
+    "source": "arrows/icon_arrow-left-right-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "column-width",
+      "split",
+      "resize"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-horizontal-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-vertical",
+    "name": "arrows-apart-vertical",
+    "label": "Arrows apart vertical",
+    "description": "Two arrows pointing away from each other, up and down.",
+    "source": "arrows/icon_arrow-up-down-split.svg",
+    "category": "arrows",
+    "tags": [
+      "separate",
+      "spread",
+      "height"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-vertical-divided",
+    "name": "arrows-apart-vertical-divided",
+    "label": "Arrows apart vertical divided",
+    "description": "Two arrows pointing up and down from a horizontal line.",
+    "source": "arrows/icon_arrow-up-down-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "row-height",
+      "split",
+      "resize"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-vertical-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-diagonal-cross",
+    "name": "arrows-diagonal-cross",
+    "label": "Arrows diagonal cross",
+    "description": "Two crossing diagonal double arrows.",
+    "source": "arrows/icon_arrow-spread.svg",
+    "category": "arrows",
+    "tags": [
+      "move",
+      "spread",
+      "fullscreen"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "diagonal-cross",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-in",
+    "name": "arrows-in",
+    "label": "Arrows in",
+    "description": "Four arrows pointing to the centre from above, below and both sides.",
+    "source": "arrows/icon_arrows-inward.svg",
+    "category": "arrows",
+    "tags": [
+      "converge",
+      "center",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "in",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-diagonal-falling",
+    "name": "arrows-swap-diagonal-falling",
+    "label": "Arrows swap diagonal falling",
+    "description": "Two opposite arrows running diagonally between top left and bottom right.",
+    "source": "arrows/icon_arrow-twoway-diagonal-lr.svg",
+    "category": "arrows",
+    "tags": [
+      "exchange",
+      "transfer",
+      "opposite"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-diagonal-rising",
+    "name": "arrows-swap-diagonal-rising",
+    "label": "Arrows swap diagonal rising",
+    "description": "Two opposite arrows running diagonally between bottom left and top right.",
+    "source": "arrows/icon_arrow-twoway-diagonal-rl.svg",
+    "category": "arrows",
+    "tags": [
+      "exchange",
+      "transfer",
+      "opposite"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-horizontal",
+    "name": "arrows-swap-horizontal",
+    "label": "Arrows swap horizontal",
+    "description": "Two arrows pointing in opposite horizontal directions.",
+    "source": "arrows/icon_arrow-twoway-horizontal.svg",
+    "category": "arrows",
+    "tags": [
+      "exchange",
+      "transfer",
+      "switch"
+    ],
+    "aliases": [
+      "exchange"
+    ],
+    "family": "arrows",
+    "state": "swap-horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-vertical",
+    "name": "arrows-swap-vertical",
+    "label": "Arrows swap vertical",
+    "description": "Two arrows pointing in opposite vertical directions.",
+    "source": "arrows/icon_arrow-twoway-vertical.svg",
+    "category": "arrows",
+    "tags": [
+      "exchange",
+      "sort",
+      "switch"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-down",
+    "name": "circle-arrow-down",
+    "label": "Circle arrow down",
+    "description": "An arrow leaving the bottom of an open circle.",
+    "source": "ui/circle-arrow-180deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "out",
+      "drop"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-down-left",
+    "name": "circle-arrow-down-left",
+    "label": "Circle arrow down left",
+    "description": "An arrow leaving an open circle toward the bottom left.",
+    "source": "ui/circle-arrow-225deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "out",
+      "diagonal"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-down-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-down-right",
+    "name": "circle-arrow-down-right",
+    "label": "Circle arrow down right",
+    "description": "An arrow leaving an open circle toward the bottom right.",
+    "source": "ui/circle-arrow-135deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "out",
+      "diagonal"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-down-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-left",
+    "name": "circle-arrow-left",
+    "label": "Circle arrow left",
+    "description": "An arrow leaving the left of an open circle.",
+    "source": "ui/circle-arrow-270deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "out",
+      "sign-out"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-right",
+    "name": "circle-arrow-right",
+    "label": "Circle arrow right",
+    "description": "An arrow leaving the right of an open circle.",
+    "source": "ui/circle-arrow-90deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "logout",
+      "sign-out"
+    ],
+    "aliases": [
+      "log-out"
+    ],
+    "family": "circle",
+    "state": "arrow-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-up",
+    "name": "circle-arrow-up",
+    "label": "Circle arrow up",
+    "description": "An arrow leaving the top of an open circle.",
+    "source": "ui/circle-arrow-0deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "power",
+      "out"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-up-left",
+    "name": "circle-arrow-up-left",
+    "label": "Circle arrow up left",
+    "description": "An arrow leaving an open circle toward the top left.",
+    "source": "ui/circle-arrow-315deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "out",
+      "diagonal"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-up-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-arrow-up-right",
+    "name": "circle-arrow-up-right",
+    "label": "Circle arrow up right",
+    "description": "An arrow leaving an open circle toward the top right.",
+    "source": "ui/circle-arrow-45deg.svg",
+    "category": "arrows",
+    "tags": [
+      "exit",
+      "out",
+      "external"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "arrow-up-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse",
+    "name": "collapse",
+    "label": "Collapse",
+    "description": "Four arrows pointing diagonally inward.",
+    "source": "arrows/icon_arrow-invert.svg",
+    "category": "arrows",
+    "tags": [
+      "exit-fullscreen",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [
+      "exit-fullscreen"
+    ],
+    "family": "collapse",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-center",
+    "name": "collapse-center",
+    "label": "Collapse center",
+    "description": "Four arrows pointing diagonally toward a central ring.",
+    "source": "arrows/icon_arrow-in-center.svg",
+    "category": "arrows",
+    "tags": [
+      "focus",
+      "inward",
+      "minimize"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-falling",
+    "name": "collapse-diagonal-falling",
+    "label": "Collapse diagonal falling",
+    "description": "Two arrows pointing inward from the top left and bottom right.",
+    "source": "arrows/icon_arrow-diagonal-in-lt-br.svg",
+    "category": "arrows",
+    "tags": [
+      "minimize",
+      "resize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-falling-divided",
+    "name": "collapse-diagonal-falling-divided",
+    "label": "Collapse diagonal falling divided",
+    "description": "Two arrows pointing at each other diagonally from top left and bottom right, with a dividing line.",
+    "source": "arrows/icon_arrow-diagonal-br-tl-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "minimize",
+      "resize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-falling-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-rising",
+    "name": "collapse-diagonal-rising",
+    "label": "Collapse diagonal rising",
+    "description": "Two arrows pointing inward from the top right and bottom left.",
+    "source": "arrows/icon_arrow-diagonal-in-tr-bl.svg",
+    "category": "arrows",
+    "tags": [
+      "minimize",
+      "resize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [
+      "minimize-diagonal"
+    ],
+    "family": "collapse",
+    "state": "diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-rising-divided",
+    "name": "collapse-diagonal-rising-divided",
+    "label": "Collapse diagonal rising divided",
+    "description": "Two arrows pointing at each other diagonally from bottom left and top right, with a dividing line.",
+    "source": "arrows/icon_arrow-diagonal-bl-tr-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "minimize",
+      "resize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-rising-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand",
+    "name": "expand",
+    "label": "Expand",
+    "description": "Four arrows pointing diagonally outward.",
+    "source": "arrows/icon_arrow-spread-split.svg",
+    "category": "arrows",
+    "tags": [
+      "fullscreen",
+      "maximize",
+      "outward"
+    ],
+    "aliases": [
+      "fullscreen",
+      "maximize"
+    ],
+    "family": "expand",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-center",
+    "name": "expand-center",
+    "label": "Expand center",
+    "description": "Four arrows pointing diagonally away from a central ring.",
+    "source": "arrows/icon_arrow-out-center.svg",
+    "category": "arrows",
+    "tags": [
+      "spread",
+      "outward",
+      "maximize"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-falling",
+    "name": "expand-diagonal-falling",
+    "label": "Expand diagonal falling",
+    "description": "Two arrows pointing outward to the top left and bottom right.",
+    "source": "arrows/icon_arrow-diagonal-tl-br-split.svg",
+    "category": "arrows",
+    "tags": [
+      "maximize",
+      "resize",
+      "fullscreen",
+      "outward"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-falling-divided",
+    "name": "expand-diagonal-falling-divided",
+    "label": "Expand diagonal falling divided",
+    "description": "Two arrows pointing apart to the top left and bottom right, with a dividing line.",
+    "source": "arrows/icon_arrow-diagonal-tl-br-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "maximize",
+      "resize",
+      "split"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-falling-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-rising",
+    "name": "expand-diagonal-rising",
+    "label": "Expand diagonal rising",
+    "description": "Two arrows pointing outward to the top right and bottom left.",
+    "source": "arrows/icon_arrow-diagonal-tr-bl-split.svg",
+    "category": "arrows",
+    "tags": [
+      "maximize",
+      "resize",
+      "fullscreen",
+      "outward"
+    ],
+    "aliases": [
+      "maximize-diagonal"
+    ],
+    "family": "expand",
+    "state": "diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-rising-divided",
+    "name": "expand-diagonal-rising-divided",
+    "label": "Expand diagonal rising divided",
+    "description": "Two arrows pointing apart to the top right and bottom left, with a dividing line.",
+    "source": "arrows/icon_arrow-diagonal-tr-bl-stop.svg",
+    "category": "arrows",
+    "tags": [
+      "maximize",
+      "resize",
+      "split"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-rising-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat",
+    "name": "repeat",
+    "label": "Repeat",
+    "description": "Two curved arrows cycling clockwise, above and below.",
+    "source": "arrows/icon_arrow-reload-right-left.svg",
+    "category": "arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "loop",
+      "refresh"
+    ],
+    "aliases": [
+      "sync"
+    ],
+    "family": "repeat",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-reverse",
+    "name": "repeat-reverse",
+    "label": "Repeat reverse",
+    "description": "Two curved arrows cycling anticlockwise, above and below.",
+    "source": "arrows/icon_arrow-reload-left-right.svg",
+    "category": "arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "refresh"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "reverse",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-vertical",
+    "name": "repeat-vertical",
+    "label": "Repeat vertical",
+    "description": "Two curved arrows cycling clockwise, one on each side.",
+    "source": "arrows/icon_arrow-reload-up-down.svg",
+    "category": "arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "loop"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-vertical-reverse",
+    "name": "repeat-vertical-reverse",
+    "label": "Repeat vertical reverse",
+    "description": "Two curved arrows cycling anticlockwise, one on each side.",
+    "source": "arrows/icon_arrow-reload-down-up.svg",
+    "category": "arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "refresh"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "vertical-reverse",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-clockwise",
+    "name": "rotate-clockwise",
+    "label": "Rotate clockwise",
+    "description": "A circular arrow turning clockwise.",
+    "source": "arrows/icon_arrow-rotate-top-right.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "reload",
+      "refresh",
+      "redo"
+    ],
+    "aliases": [
+      "reload",
+      "refresh"
+    ],
+    "family": "rotate",
+    "state": "clockwise",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-clockwise-bottom",
+    "name": "rotate-clockwise-bottom",
+    "label": "Rotate clockwise bottom",
+    "description": "A circular arrow moving clockwise along the bottom.",
+    "source": "arrows/icon_arrow-rotate-bottom-left.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "circular",
+      "spin"
+    ],
+    "aliases": [],
+    "family": "rotate",
+    "state": "clockwise-bottom",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-counterclockwise",
+    "name": "rotate-counterclockwise",
+    "label": "Rotate counterclockwise",
+    "description": "A circular arrow turning anticlockwise.",
+    "source": "arrows/icon_arrow-rotate-top-left.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "undo",
+      "revert",
+      "spin"
+    ],
+    "aliases": [
+      "undo"
+    ],
+    "family": "rotate",
+    "state": "counterclockwise",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-counterclockwise-bottom",
+    "name": "rotate-counterclockwise-bottom",
+    "label": "Rotate counterclockwise bottom",
+    "description": "A circular arrow moving anticlockwise along the bottom.",
+    "source": "arrows/icon_arrow-roate-bottom-right.svg",
+    "category": "arrows",
+    "tags": [
+      "turn",
+      "circular",
+      "spin"
+    ],
+    "aliases": [],
+    "family": "rotate",
+    "state": "counterclockwise-bottom",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "share-tray",
+    "name": "share-tray",
+    "label": "Share tray",
+    "description": "A curved arrow leaving an open tray toward the left.",
+    "source": "arrows/icon_arrow-share.svg",
+    "category": "arrows",
+    "tags": [
+      "send",
+      "export",
+      "forward"
+    ],
+    "aliases": [
+      "share"
+    ],
+    "family": "share",
+    "state": "tray",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "step-over",
+    "name": "step-over",
+    "label": "Step over",
+    "description": "A round arrow jumping from the first of three dots to the last.",
+    "source": "arrows/icon_arrow-skip.svg",
+    "category": "arrows",
+    "tags": [
+      "skip",
+      "jump",
+      "sequence"
+    ],
+    "aliases": [
+      "skip-step"
+    ],
+    "family": "step",
+    "state": "over",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "step-over-gap",
+    "name": "step-over-gap",
+    "label": "Step over gap",
+    "description": "A round arrow that starts above two dots and lands on the third.",
+    "source": "arrows/icon_arrow-skip-3.svg",
+    "category": "arrows",
+    "tags": [
+      "skip",
+      "jump",
+      "sequence"
+    ],
+    "aliases": [],
+    "family": "step",
+    "state": "over-gap",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "step-over-square",
+    "name": "step-over-square",
+    "label": "Step over square",
+    "description": "A square-cornered arrow jumping from the first of three dots to the last.",
+    "source": "arrows/icon_arrow-skip-2.svg",
+    "category": "arrows",
+    "tags": [
+      "skip",
+      "jump",
+      "sequence"
+    ],
+    "aliases": [],
+    "family": "step",
+    "state": "over-square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "transfer-diagonal-falling",
+    "name": "transfer-diagonal-falling",
+    "label": "Transfer diagonal falling",
+    "description": "Two half-headed arrows passing each other along the falling diagonal.",
+    "source": "arrows/icon_arrow-transfer-lt-br.svg",
+    "category": "arrows",
+    "tags": [
+      "swap",
+      "exchange",
+      "half-arrow"
+    ],
+    "aliases": [],
+    "family": "transfer",
+    "state": "diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "transfer-diagonal-rising",
+    "name": "transfer-diagonal-rising",
+    "label": "Transfer diagonal rising",
+    "description": "Two half-headed arrows passing each other along the rising diagonal.",
+    "source": "arrows/icon_arrow-transfer-bl-tr.svg",
+    "category": "arrows",
+    "tags": [
+      "swap",
+      "exchange",
+      "half-arrow"
+    ],
+    "aliases": [],
+    "family": "transfer",
+    "state": "diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "transfer-horizontal",
+    "name": "transfer-horizontal",
+    "label": "Transfer horizontal",
+    "description": "Two half-headed arrows pointing opposite ways, left and right.",
+    "source": "arrows/icon_arrow-transfer-left-right.svg",
+    "category": "arrows",
+    "tags": [
+      "swap",
+      "exchange",
+      "half-arrow"
+    ],
+    "aliases": [
+      "swap"
+    ],
+    "family": "transfer",
+    "state": "horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "transfer-vertical",
+    "name": "transfer-vertical",
+    "label": "Transfer vertical",
+    "description": "Two half-headed arrows pointing opposite ways, down and up.",
+    "source": "arrows/icon_arrow-transfer-up-down.svg",
+    "category": "arrows",
+    "tags": [
+      "swap",
+      "exchange",
+      "sort"
+    ],
+    "aliases": [],
+    "family": "transfer",
+    "state": "vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

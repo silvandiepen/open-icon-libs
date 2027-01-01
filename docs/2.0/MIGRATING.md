@@ -13,7 +13,8 @@ whole library has moved.
 
 ### One component per icon
 
-The first 53 icons are available as components for Vue and React, and as data for plain SVG.
+The whole library, 1069 icons, is available as components for Vue and React, and as data for plain
+SVG. [`catalog/renamed.json`](../../catalog/renamed.json) gives the new name for every 1.x name.
 
 ```ts
 // 1.x
@@ -104,6 +105,11 @@ These move up, with exact old and new names, when they are built.
 
 ## Name list
 
-The full list of old and new names is generated from the icon records, with for each name whether the
-new icon is the same, similar or gone. A command will apply the exact ones to your code and report the
-rest. Both come with step 7 of [the plan](PLAN.md); until then no new name is final.
+[`catalog/renamed.json`](../../catalog/renamed.json) lists every 1.x name, such as `ui/folder`, with
+its 2.0 name and whether the new icon is the same, similar or gone. A command that applies the exact
+ones to your code and reports the rest comes with step 7 of [the plan](PLAN.md). New names are not
+final until the icons are approved.
+
+Five icons have no 2.0 version yet, because they use a colour that has no role: `media/volume-i`,
+`media/volume-ii`, `media/volume-off`, `ui/stopwatch` and `ui/timer`. There is a new `volume-off`, a
+crossed speaker, which was `media/volume-mute`.

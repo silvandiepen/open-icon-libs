@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "accessibility",
+    "name": "accessibility",
+    "label": "Accessibility",
+    "description": "A figure with outstretched arms.",
+    "source": "ui/accessibility-person.svg",
+    "category": "people",
+    "tags": [
+      "inclusive",
+      "a11y",
+      "person"
+    ],
+    "aliases": [
+      "a11y"
+    ],
+    "family": "accessibility",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "accessibility-circle",
+    "name": "accessibility-circle",
+    "label": "Accessibility circle",
+    "description": "A figure with outstretched arms inside a circle.",
+    "source": "ui/accessibility-person-circled.svg",
+    "category": "people",
+    "tags": [
+      "inclusive",
+      "a11y",
+      "person"
+    ],
+    "aliases": [],
+    "family": "accessibility",
+    "state": "circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "boy",
+    "name": "boy",
+    "label": "Boy",
+    "description": "The face of a boy with a fringe.",
+    "source": "ui/boy.svg",
+    "category": "people",
+    "tags": [
+      "child",
+      "kid",
+      "face"
+    ],
+    "aliases": [],
+    "family": "boy",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "brain",
+    "name": "brain",
+    "label": "Brain",
+    "description": "A brain seen from above.",
+    "source": "misc/brain.svg",
+    "category": "people",
+    "tags": [
+      "mind",
+      "think",
+      "intelligence"
+    ],
+    "aliases": [],
+    "family": "brain",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "changing-table",
+    "name": "changing-table",
+    "label": "Changing table",
+    "description": "An adult changing a baby on a table.",
+    "source": "wayfinding/icon_changing-area.svg",
+    "category": "people",
+    "tags": [
+      "baby",
+      "nappy",
+      "restroom"
+    ],
+    "aliases": [
+      "baby-changing"
+    ],
+    "family": "changing",
+    "state": "table",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "family",
+    "name": "family",
+    "label": "Family",
+    "description": "Two adults holding hands with a child.",
+    "source": "wayfinding/icon_family.svg",
+    "category": "people",
+    "tags": [
+      "parents",
+      "children",
+      "group"
+    ],
+    "aliases": [],
+    "family": "family",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fire-extinguisher",
+    "name": "fire-extinguisher",
+    "label": "Fire extinguisher",
+    "description": "A fire extinguisher with its hose.",
+    "source": "wayfinding/icon_fire-extinguisher.svg",
+    "category": "people",
+    "tags": [
+      "safety",
+      "emergency",
+      "fire"
+    ],
+    "aliases": [],
+    "family": "fire",
+    "state": "extinguisher",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "first-aid-kit",
+    "name": "first-aid-kit",
+    "label": "First aid kit",
+    "description": "A case with a medical cross.",
+    "source": "wayfinding/icon_briefcase-cross.svg",
+    "category": "people",
+    "tags": [
+      "medical",
+      "emergency",
+      "health"
+    ],
+    "aliases": [
+      "medical-kit"
+    ],
+    "family": "first",
+    "state": "aid-kit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "follower",
+    "name": "follower",
+    "label": "Follower",
+    "description": "A large person with a smaller one up to the left.",
+    "source": "ui/followed-by.svg",
+    "category": "people",
+    "tags": [
+      "followed-by",
+      "audience",
+      "social"
+    ],
+    "aliases": [],
+    "family": "follower",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "follower-add",
+    "name": "follower-add",
+    "label": "Follower add",
+    "description": "A large person with a smaller one on the left and a plus sign.",
+    "source": "ui/followed-by-arrow.svg",
+    "category": "people",
+    "tags": [
+      "followed-by",
+      "invite",
+      "social"
+    ],
+    "aliases": [],
+    "family": "follower",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "follower-incoming",
+    "name": "follower-incoming",
+    "label": "Follower incoming",
+    "description": "A large person with a smaller one and an arrow pointing toward the large one.",
+    "source": "ui/followed-by-add.svg",
+    "category": "people",
+    "tags": [
+      "followed-by",
+      "request",
+      "social"
+    ],
+    "aliases": [],
+    "family": "follower",
+    "state": "incoming",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "following",
+    "name": "following",
+    "label": "Following",
+    "description": "A large person with a smaller one up to the right.",
+    "source": "ui/following.svg",
+    "category": "people",
+    "tags": [
+      "follow",
+      "social",
+      "subscribed"
+    ],
+    "aliases": [],
+    "family": "following",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "following-add",
+    "name": "following-add",
+    "label": "Following add",
+    "description": "A large person with a smaller one on the right and a plus sign.",
+    "source": "ui/following-add.svg",
+    "category": "people",
+    "tags": [
+      "follow",
+      "subscribe",
+      "social"
+    ],
+    "aliases": [
+      "follow"
+    ],
+    "family": "following",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "following-outgoing",
+    "name": "following-outgoing",
+    "label": "Following outgoing",
+    "description": "A large person with a smaller one and an arrow pointing toward the small one.",
+    "source": "ui/following-arrow.svg",
+    "category": "people",
+    "tags": [
+      "follow",
+      "social",
+      "connection"
+    ],
+    "aliases": [],
+    "family": "following",
+    "state": "outgoing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "girl",
+    "name": "girl",
+    "label": "Girl",
+    "description": "The face of a girl with bunches.",
+    "source": "ui/girl.svg",
+    "category": "people",
+    "tags": [
+      "child",
+      "kid",
+      "face"
+    ],
+    "aliases": [],
+    "family": "girl",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hypoallergenic",
+    "name": "hypoallergenic",
+    "label": "Hypoallergenic",
+    "description": "A drop with a check mark.",
+    "source": "product/hypoallergenic.svg",
+    "category": "people",
+    "tags": [
+      "skin",
+      "safe",
+      "allergy",
+      "drop"
+    ],
+    "aliases": [],
+    "family": "hypoallergenic",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "medical-cross",
+    "name": "medical-cross",
+    "label": "Medical cross",
+    "description": "A thick medical cross.",
+    "source": "wayfinding/icon_cross.svg",
+    "category": "people",
+    "tags": [
+      "health",
+      "hospital",
+      "pharmacy"
+    ],
+    "aliases": [
+      "hospital",
+      "pharmacy"
+    ],
+    "family": "medical",
+    "state": "cross",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "medical-cross-circle",
+    "name": "medical-cross-circle",
+    "label": "Medical cross circle",
+    "description": "A medical cross inside a circle.",
+    "source": "wayfinding/icon_cross-circled.svg",
+    "category": "people",
+    "tags": [
+      "health",
+      "hospital",
+      "first-aid"
+    ],
+    "aliases": [],
+    "family": "medical",
+    "state": "cross-circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "no-smoking",
+    "name": "no-smoking",
+    "label": "No smoking",
+    "description": "A smoking cigarette crossed out.",
+    "source": "wayfinding/icon_no-smoking.svg",
+    "category": "people",
+    "tags": [
+      "forbidden",
+      "cigarette",
+      "smoke-free"
+    ],
+    "aliases": [],
+    "family": "no",
+    "state": "smoking",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "no-smoking-circle",
+    "name": "no-smoking-circle",
+    "label": "No smoking circle",
+    "description": "A cigarette crossed out inside a circle.",
+    "source": "wayfinding/icon_no-smoking-circled.svg",
+    "category": "people",
+    "tags": [
+      "forbidden",
+      "cigarette",
+      "sign"
+    ],
+    "aliases": [],
+    "family": "no",
+    "state": "smoking-circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "person-female",
+    "name": "person-female",
+    "label": "Person female",
+    "description": "A simple standing figure with a tapered body.",
+    "source": "ui/female-simplified.svg",
+    "category": "people",
+    "tags": [
+      "woman",
+      "figure",
+      "simple"
+    ],
+    "aliases": [
+      "woman"
+    ],
+    "family": "person",
+    "state": "female",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "person-male",
+    "name": "person-male",
+    "label": "Person male",
+    "description": "A simple standing figure with a rounded body.",
+    "source": "ui/male-simplified.svg",
+    "category": "people",
+    "tags": [
+      "man",
+      "figure",
+      "simple"
+    ],
+    "aliases": [
+      "man"
+    ],
+    "family": "person",
+    "state": "male",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plaster",
+    "name": "plaster",
+    "label": "Plaster",
+    "description": "A sticking plaster.",
+    "source": "wayfinding/icon_plaster.svg",
+    "category": "people",
+    "tags": [
+      "bandage",
+      "wound",
+      "first-aid"
+    ],
+    "aliases": [
+      "bandage",
+      "band-aid"
+    ],
+    "family": "plaster",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plasters-crossed",
+    "name": "plasters-crossed",
+    "label": "Plasters crossed",
+    "description": "Two sticking plasters crossed.",
+    "source": "wayfinding/icon_plasters.svg",
+    "category": "people",
+    "tags": [
+      "bandage",
+      "injury",
+      "first-aid"
+    ],
+    "aliases": [],
+    "family": "plasters",
+    "state": "crossed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "podium-speaker",
+    "name": "podium-speaker",
+    "label": "Podium speaker",
+    "description": "A person speaking behind a podium.",
+    "source": "misc/politician 2.svg",
+    "category": "people",
+    "tags": [
+      "politician",
+      "speech",
+      "debate"
+    ],
+    "aliases": [
+      "podium"
+    ],
+    "family": "podium",
+    "state": "speaker",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "restroom",
+    "name": "restroom",
+    "label": "Restroom",
+    "description": "A man and a woman figure.",
+    "source": "wayfinding/icon_restroom.svg",
+    "category": "people",
+    "tags": [
+      "toilet",
+      "men",
+      "women"
+    ],
+    "aliases": [
+      "toilet",
+      "wc"
+    ],
+    "family": "restroom",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "smoking",
+    "name": "smoking",
+    "label": "Smoking",
+    "description": "A lit cigarette with smoke.",
+    "source": "wayfinding/icon_smoking.svg",
+    "category": "people",
+    "tags": [
+      "cigarette",
+      "smoke",
+      "area"
+    ],
+    "aliases": [],
+    "family": "smoking",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speaker-desk",
+    "name": "speaker-desk",
+    "label": "Speaker desk",
+    "description": "A person speaking at a desk with microphones.",
+    "source": "misc/politician.svg",
+    "category": "people",
+    "tags": [
+      "politician",
+      "conference",
+      "panel"
+    ],
+    "aliases": [],
+    "family": "speaker",
+    "state": "desk",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stroller",
+    "name": "stroller",
+    "label": "Stroller",
+    "description": "A baby stroller with a hood.",
+    "source": "product/baby-stroller.svg",
+    "category": "people",
+    "tags": [
+      "baby",
+      "pram",
+      "child"
+    ],
+    "aliases": [
+      "pram",
+      "baby-carriage"
+    ],
+    "family": "stroller",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user",
+    "name": "user",
+    "label": "User",
+    "description": "Represent a person's account using a head and shoulders.",
+    "source": "ui/user-m.svg",
+    "category": "people",
+    "tags": [
+      "profile",
+      "member"
+    ],
+    "aliases": [
+      "person",
+      "account"
+    ],
+    "family": "user",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-add",
+    "name": "user-add",
+    "label": "User add",
+    "description": "A person with a plus sign on the body.",
+    "source": "ui/user-add.svg",
+    "category": "people",
+    "tags": [
+      "invite",
+      "register",
+      "signup"
+    ],
+    "aliases": [
+      "add-user",
+      "invite"
+    ],
+    "family": "user",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-add-badge",
+    "name": "user-add-badge",
+    "label": "User add badge",
+    "description": "A person with a plus sign cut into the shoulder.",
+    "source": "ui/user-add 3.svg",
+    "category": "people",
+    "tags": [
+      "invite",
+      "new",
+      "member"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "add-badge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-add-corner",
+    "name": "user-add-corner",
+    "label": "User add corner",
+    "description": "A person with a plus sign beside the head.",
+    "source": "ui/user-add-2.svg",
+    "category": "people",
+    "tags": [
+      "invite",
+      "new",
+      "account"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "add-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-group",
+    "name": "user-group",
+    "label": "User group",
+    "description": "One person in front of two others.",
+    "source": "ui/user-group.svg",
+    "category": "people",
+    "tags": [
+      "team",
+      "crowd",
+      "members"
+    ],
+    "aliases": [
+      "team",
+      "group"
+    ],
+    "family": "user",
+    "state": "group",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-heart",
+    "name": "user-heart",
+    "label": "User heart",
+    "description": "A person with a heart on the body.",
+    "source": "ui/user-heart.svg",
+    "category": "people",
+    "tags": [
+      "favorite",
+      "health",
+      "care"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-heart-corner",
+    "name": "user-heart-corner",
+    "label": "User heart corner",
+    "description": "A person with a heart cut into the shoulder.",
+    "source": "ui/user-heart-2.svg",
+    "category": "people",
+    "tags": [
+      "favorite",
+      "follow",
+      "partner"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "heart-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-shield",
+    "name": "user-shield",
+    "label": "User shield",
+    "description": "A person with a shield on the body.",
+    "source": "ui/user-shield.svg",
+    "category": "people",
+    "tags": [
+      "admin",
+      "security",
+      "privacy"
+    ],
+    "aliases": [
+      "admin"
+    ],
+    "family": "user",
+    "state": "shield",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-shield-corner",
+    "name": "user-shield-corner",
+    "label": "User shield corner",
+    "description": "A person with a shield cut into the shoulder.",
+    "source": "ui/user-shield-2.svg",
+    "category": "people",
+    "tags": [
+      "admin",
+      "protected",
+      "privacy"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "shield-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-x",
+    "name": "user-x",
+    "label": "User x",
+    "description": "A person with a cross on the body.",
+    "source": "ui/user-delete.svg",
+    "category": "people",
+    "tags": [
+      "delete",
+      "remove",
+      "block"
+    ],
+    "aliases": [
+      "remove-user"
+    ],
+    "family": "user",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-x-badge",
+    "name": "user-x-badge",
+    "label": "User x badge",
+    "description": "A person with a cross cut into the shoulder.",
+    "source": "ui/user-delete 3.svg",
+    "category": "people",
+    "tags": [
+      "delete",
+      "remove",
+      "member"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "x-badge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "user-x-corner",
+    "name": "user-x-corner",
+    "label": "User x corner",
+    "description": "A person with a cross beside the head.",
+    "source": "ui/user-delete-2.svg",
+    "category": "people",
+    "tags": [
+      "delete",
+      "remove",
+      "account"
+    ],
+    "aliases": [],
+    "family": "user",
+    "state": "x-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "users",
+    "name": "users",
+    "label": "Users",
+    "description": "Represent multiple people or accounts.",
+    "source": "ui/users.svg",
+    "category": "people",
+    "tags": [
+      "group",
+      "team",
+      "members"
+    ],
+    "aliases": [],
+    "family": "users",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wheelchair",
+    "name": "wheelchair",
+    "label": "Wheelchair",
+    "description": "A person seated in a wheelchair.",
+    "source": "ui/wheelchair.svg",
+    "category": "people",
+    "tags": [
+      "accessible",
+      "disability",
+      "parking"
+    ],
+    "aliases": [
+      "accessible"
+    ],
+    "family": "wheelchair",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wheelchair-active",
+    "name": "wheelchair-active",
+    "label": "Wheelchair active",
+    "description": "A person leaning forward in a moving wheelchair.",
+    "source": "ui/wheelchair-action.svg",
+    "category": "people",
+    "tags": [
+      "accessible",
+      "disability",
+      "sport"
+    ],
+    "aliases": [],
+    "family": "wheelchair",
+    "state": "active",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]
