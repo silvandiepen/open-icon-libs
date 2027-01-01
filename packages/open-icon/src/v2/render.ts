@@ -13,16 +13,34 @@ const FILLS = {
 	second: 'var(--icon-fill-secondary, white)',
 };
 
+/** 1 inside the range and 0 outside it. CSS has no "if", so a steep slope just below the limit does it. */
+const visibility = ({ from, until }: IconNode): string => {
+	const limits = [
+		...(from === undefined ? [] : [`(${WIDTH} - ${from}) * 1000 + 1`]),
+		...(until === undefined ? [] : [`(${until} - ${WIDTH}) * 1000`]),
+	];
+	return `clamp(0, ${limits.length > 1 ? `min(${limits.join(', ')})` : limits[0]}, 1)`;
+};
+
 /** Style of one shape, with camelCase properties. */
-export const nodeStyle = ({ fill, stroke, width = 1, cap, join, dot }: IconNode): Style => {
+export const nodeStyle = (node: IconNode): Style => {
+	const { fill, stroke, width = 1, cap, join, dot, max, from, until } = node;
+	const shown = from === undefined && until === undefined ? undefined : visibility(node);
 	if (!stroke) {
-		return { fill: FILLS[fill ?? 'line'], ...(fill === 'area' ? { opacity: 'var(--icon-fill-opacity, 1)' } : {}) };
+		const opacity = [...(fill === 'area' ? ['var(--icon-fill-opacity, 1)'] : []), ...(shown ? [shown] : [])];
+		return {
+			fill: FILLS[fill ?? 'line'],
+			...(opacity.length ? { opacity: opacity.length > 1 ? `calc(${opacity.join(' * ')})` : opacity[0] } : {}),
+		};
 	}
-	const strokeWidth = stroke === 'accent' ? ACCENT_WIDTH : WIDTH;
+	const chosen = stroke === 'accent' ? ACCENT_WIDTH : WIDTH;
+	const limited = max === undefined ? chosen : `min(${chosen}, ${max})`;
 	return {
+		...(shown ? { opacity: shown } : {}),
 		fill: 'none',
 		stroke: stroke === 'accent' ? `var(--icon-stroke-color-secondary, ${LINE_COLOR})` : LINE_COLOR,
-		strokeWidth: width === 1 ? strokeWidth : `calc(${strokeWidth} * ${width})`,
+		// Firefox drops a calculated width without a unit and draws a hairline.
+		strokeWidth: width === 1 && max === undefined ? chosen : `calc(${limited} * ${width}px)`,
 		strokeLinecap: dot && cap ? cap : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,
 		strokeLinejoin: `var(--icon-stroke-linejoin, ${join ?? 'miter'})`,
 		strokeMiterlimit: '10',

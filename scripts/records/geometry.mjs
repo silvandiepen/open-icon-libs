@@ -31,9 +31,17 @@ const parseStyle = (value, fail) => {
 };
 
 /** Returns the nodes of one shape: a fill, a stroke, or both in drawing order. */
-const paint = (tag, geometry, style, part, fail) => {
+const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
 	const nodes = [];
-	const add = (roles) => nodes.push({ tag, geometry, ...roles, ...(part ? { part } : {}) });
+	const add = (roles) => nodes.push({
+		tag,
+		geometry,
+		...roles,
+		...(max !== undefined && roles.stroke ? { max } : {}),
+		...(from === undefined ? {} : { from }),
+		...(until === undefined ? {} : { until }),
+		...(part ? { part } : {}),
+	});
 	const fill = style.fill ?? 'black';
 	const stroke = style.stroke ?? 'none';
 
@@ -76,10 +84,17 @@ export const parseSource = (svg, name) => {
 	parser.on('text', (text) => text.trim() && fail('text is not allowed'));
 	parser.on('opentag', ({ name: tag, attributes }) => {
 		const parent = stack.at(-1) ?? { style: {} };
-		const { id, style = '', 'data-part': part = parent.part, ...rest } = attributes;
+		const { id, style = '', 'data-part': part = parent.part, 'data-max': max, 'data-from': from, 'data-until': until, ...rest } = attributes;
+		const limits = { max: parent.max, from: parent.from, until: parent.until };
+		for (const [key, value] of Object.entries({ max, from, until })) {
+			if (value === undefined) continue;
+			if (!/^\d+(?:\.\d+)?$/.test(value) || Number(value) <= 0) fail(`data-${key}="${value}" must be a line width above 0`);
+			limits[key] = Number(value);
+		}
+		if (limits.from >= limits.until) fail(`data-from ${limits.from} must be lower than data-until ${limits.until}`);
 		if (part !== undefined && !SLUG.test(part)) fail(`part "${part}" must be lowercase words with dashes`);
 		const merged = { ...parent.style, ...parseStyle(style, fail) };
-		stack.push({ style: merged, part });
+		stack.push({ style: merged, part, ...limits });
 
 		if (tag === 'svg') {
 			if (stack.length > 1) fail('a nested svg is not allowed');
@@ -102,7 +117,7 @@ export const parseSource = (svg, name) => {
 			else if (key === 'd' ? !/^[MmLlHhVvCcSsQqTtAaZz\d\s.,eE+-]+$/.test(value) : !/^[\d\s.,eE+-]+$/.test(value)) fail(`${key}="${value}" is not valid`);
 			geometry[key] = value.replace(/\s+/g, ' ').trim();
 		}
-		nodes.push(...paint(tag, geometry, merged, part, fail));
+		nodes.push(...paint(tag, geometry, merged, { part, ...limits }, fail));
 	});
 	parser.on('closetag', () => stack.pop());
 	parser.write(svg).close();

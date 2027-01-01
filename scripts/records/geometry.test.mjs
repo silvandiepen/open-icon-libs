@@ -26,6 +26,18 @@ test('parts are kept and inherited from a group', () => {
 	assert.equal(nodes[0].part, 'hand');
 });
 
+test('width limits are read, inherited from a group and checked', () => {
+	const shape = `<line ${line} style="stroke:black;stroke-width:4"/>`;
+	const [limited, plain] = parseSource(svg(`<g data-until="7"><line data-max="4.5" ${line} style="stroke:black;stroke-width:4"/></g>${shape}`), 'a');
+	assert.deepEqual([limited.max, limited.until, limited.from], [4.5, 7, undefined]);
+	assert.ok(!('max' in plain || 'until' in plain || 'from' in plain));
+	for (const [limit, reason] of [
+		['data-max="thin"', /data-max="thin" must be a line width/],
+		['data-from="0"', /data-from="0" must be/],
+		['data-from="7" data-until="7"', /must be lower than data-until/],
+	]) assert.throws(() => parseSource(svg(`<g ${limit}>${shape}</g>`), 'bad'), reason);
+});
+
 test('anything outside the drawing rules is refused with a reason', () => {
 	const shape = `<line ${line} style="stroke:black;stroke-width:4"/>`;
 	for (const [content, reason] of [
