@@ -71,12 +71,10 @@ const links = [
 
   &__nav {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.25rem;
     order: 3;
     width: 100%;
-    overflow-x: auto;
-    // Room for the focus ring inside the scrolling box.
-    padding: 0.25rem;
   }
 
   &__link {

@@ -79,7 +79,7 @@ usePageMeta({
       <h2 class="page__heading">Set defaults with CSS</h2>
       <p class="page__text">
         The line width runs on the 72-unit grid; {{ DEFAULTS.width }} is the default. Lines follow the text colour
-        until you set one.
+        until you set one. Write the width as a number, without a unit.
       </p>
       <CodeBlock :code="css" label="CSS variables" />
     </section>

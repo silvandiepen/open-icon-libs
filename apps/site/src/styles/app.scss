@@ -6,6 +6,17 @@ body {
   overflow-x: clip;
 }
 
+// Keeps a focused element from ending up under the sticky icon settings.
+html {
+  scroll-padding-top: 5rem;
+}
+
+@media (min-width: 52rem) {
+  html {
+    scroll-padding-top: 12rem;
+  }
+}
+
 body {
   margin: 0;
   min-width: 20rem;
