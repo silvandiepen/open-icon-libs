@@ -762,5 +762,159 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "guitar",
+    "name": "guitar",
+    "label": "Guitar",
+    "description": "An acoustic guitar held at a slant.",
+    "source": "media/guitar.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "instrument",
+      "song"
+    ],
+    "aliases": [
+      "acoustic-guitar"
+    ],
+    "family": "guitar",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "piano",
+    "name": "piano",
+    "label": "Piano keys",
+    "description": "A keyboard with three black keys.",
+    "source": "media/piano.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "instrument",
+      "song"
+    ],
+    "aliases": [
+      "piano-keys"
+    ],
+    "family": "piano",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "drum",
+    "name": "drum",
+    "label": "Drum",
+    "description": "A laced drum struck by two sticks.",
+    "source": "media/drum.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "instrument",
+      "rhythm"
+    ],
+    "aliases": [
+      "percussion"
+    ],
+    "family": "drum",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vinyl-record",
+    "name": "vinyl-record",
+    "label": "Vinyl record",
+    "description": "A disc with a label and a highlight.",
+    "source": "media/vinyl-record.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "album",
+      "turntable"
+    ],
+    "aliases": [
+      "vinyl"
+    ],
+    "family": "vinyl-record",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "radio-receiver",
+    "name": "radio-receiver",
+    "label": "Radio",
+    "description": "A small set with an aerial, speaker and dials.",
+    "source": "media/radio-receiver.svg",
+    "category": "media",
+    "tags": [
+      "broadcast",
+      "audio",
+      "station"
+    ],
+    "aliases": [
+      "transistor-radio"
+    ],
+    "family": "radio-receiver",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "metronome",
+    "name": "metronome",
+    "label": "Metronome",
+    "description": "A tapered case with a swinging arm.",
+    "source": "media/metronome.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "tempo",
+      "practice"
+    ],
+    "aliases": [],
+    "family": "metronome",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

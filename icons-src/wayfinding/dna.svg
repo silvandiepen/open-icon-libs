@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="dna" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line data-max="5" x1="27" y1="18" x2="45" y2="18" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="30" y1="30" x2="42" y2="30" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="30" y1="42" x2="42" y2="42" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="27" y1="54" x2="45" y2="54" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="strand-a" d="M22.5,9c0,13.5,27,13.5,27,27s-27,13.5-27,27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="strand-b" d="M49.5,9c0,13.5-27,13.5-27,27s27,13.5,27,27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

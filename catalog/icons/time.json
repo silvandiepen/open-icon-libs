@@ -251,5 +251,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "stopwatch",
+    "name": "stopwatch",
+    "label": "Stopwatch",
+    "description": "A round timer with a button on top.",
+    "source": "sports/stopwatch.svg",
+    "category": "time",
+    "tags": [
+      "time",
+      "sport",
+      "measure"
+    ],
+    "aliases": [
+      "chronometer"
+    ],
+    "family": "stopwatch",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

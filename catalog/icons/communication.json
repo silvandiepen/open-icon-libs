@@ -850,5 +850,57 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "speech-bubble-typing",
+    "name": "speech-bubble-typing",
+    "label": "Typing",
+    "description": "A speech bubble holding three dots.",
+    "source": "ui/speech-bubble-typing.svg",
+    "category": "communication",
+    "tags": [
+      "chat",
+      "message",
+      "writing"
+    ],
+    "aliases": [
+      "typing-indicator"
+    ],
+    "family": "speech-bubble-typing",
+    "state": "typing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "phone-ringing",
+    "name": "phone-ringing",
+    "label": "Ringing phone",
+    "description": "A handset with two waves beside it.",
+    "source": "ui/phone-ringing.svg",
+    "category": "communication",
+    "tags": [
+      "call",
+      "contact",
+      "ring"
+    ],
+    "aliases": [
+      "incoming-call"
+    ],
+    "family": "phone-ringing",
+    "state": "ringing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

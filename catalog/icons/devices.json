@@ -857,5 +857,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "projector",
+    "name": "projector",
+    "label": "Projector",
+    "description": "A box with a lens throwing three beams.",
+    "source": "product/projector.svg",
+    "category": "devices",
+    "tags": [
+      "presentation",
+      "video",
+      "meeting"
+    ],
+    "aliases": [
+      "beamer"
+    ],
+    "family": "projector",
+    "state": "on",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

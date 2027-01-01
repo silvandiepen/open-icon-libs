@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="chart-radar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M36,22.500l13.500,9-9,16.500H27l-4.500-18Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="data" d="M36,22.500l13.500,9-9,16.500H27l-4.500-18Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,9l25.500,18.500-10,30h-31l-10-30Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>
