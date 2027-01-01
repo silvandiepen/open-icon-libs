@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sizes": [16, 20, 24],
+  "weights": [
+    { "id": "default", "value": 5, "note": "The runtime fallback of --icon-stroke-width." },
+    { "id": "heavier", "value": 6, "note": "The heavier setting for 2.0 reviews, chosen by Sil on 2027-01-01." }
+  ],
+  "references": [
+    { "source": "ui/add-m.svg", "shape": "simple", "why": "Plus modifier; straight butt-capped lines." },
+    { "source": "ui/check-m.svg", "shape": "simple", "why": "Check modifier; one open path with a mitred corner." },
+    { "source": "arrows/icon_chevron-right.svg", "shape": "simple", "why": "Open path with a round join." },
+    { "source": "ui/folder.svg", "shape": "simple", "why": "Pilot base; closed outline with an accent line." },
+    { "source": "ui/folder-add.svg", "shape": "dense", "why": "Hand-drawn equivalent of folder plus add." },
+    { "source": "ui/file.svg", "shape": "asymmetric", "why": "Pilot base; folded corner on one side." },
+    { "source": "ui/file-text.svg", "shape": "dense", "why": "Three text lines inside the document base." },
+    { "source": "media/icon_alarm-bell.svg", "shape": "asymmetric", "why": "Pilot base; top and bottom differ, accent clapper." },
+    { "source": "ui/lock.svg", "shape": "asymmetric", "why": "Lock modifier; thin shackle over a filled body." },
+    { "source": "media/icon_paperplane.svg", "shape": "asymmetric", "why": "Diagonal shape with no straight edges on the grid." },
+    { "source": "ui/calendar.svg", "shape": "dense", "why": "Two stroke widths and dots drawn as zero-length lines." },
+    { "source": "ui/settings.svg", "shape": "dense", "why": "Lines interrupted by circles." }
+  ],
+  "deviations": []
+}
