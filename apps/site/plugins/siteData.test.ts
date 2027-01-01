@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
@@ -9,25 +9,22 @@ import { loadLegacyDrawings, loadSiteData } from "./siteData.ts";
 const root = fileURLToPath(new URL("../../../", import.meta.url));
 
 describe("site data", () => {
-  it("counts the drawings from the repository", async () => {
-    const { icons, progress } = await loadSiteData();
-    const manifest = JSON.parse(readFileSync(`${root}catalog/manifest.json`, "utf8"));
-    const files = readdirSync(`${root}icons-src`, { recursive: true }).filter((file) => String(file).endsWith(".svg"));
-
-    expect(icons).toHaveLength(manifest.icons.length);
-    expect(progress.total).toBe(files.length);
-    expect(progress.folders.reduce((sum, folder) => sum + folder.total, 0)).toBe(progress.total);
-    expect(progress.folders.reduce((sum, folder) => sum + folder.moved, 0)).toBe(progress.moved);
-    expect((await loadLegacyDrawings()).length).toBe(progress.total - progress.moved);
+  it("says what became of every 1.x icon", async () => {
+    const { icons } = await loadSiteData();
+    const legacy = await loadLegacyDrawings();
+    const names = new Set(icons.map(({ name }) => name));
+    for (const { name, status, replacement, note, svg } of legacy) {
+      expect(status === "gone" ? Boolean(note) : names.has(replacement ?? ""), name).toBe(true);
+      expect(svg, name).toContain("<svg");
+    }
+    expect(legacy.find(({ name }) => name === "ui/search-fat")?.svg).toContain("--icon-stroke-width");
+    expect(icons.flatMap(({ formerly }) => formerly)).toHaveLength(legacy.filter(({ status }) => status !== "gone").length);
   });
 
-  it("gives each icon its 1.x drawing with settable width", async () => {
+  it("knows which drawing each icon comes from", async () => {
     const { icons } = await loadSiteData();
-    for (const icon of icons) {
-      expect(existsSync(`${root}icons-src/${icon.source}`)).toBe(true);
-      expect(icon.legacySvg).toContain("<svg");
-    }
-    expect(icons.find((icon) => icon.name === "search")?.legacySvg).toContain("--icon-stroke-width");
+    for (const icon of icons) expect(existsSync(`${root}icons-src/${icon.source}`)).toBe(true);
+    expect(icons.find(({ name }) => name === "menu")?.formerly).toEqual([]);
   });
 });
 

@@ -10,8 +10,8 @@ export interface SiteIcon {
   aliases: string[];
   /** File in `icons-src` the icon was drawn from. */
   source: string;
-  /** The 1.x drawing of that file, as the 1.x transform renders it. */
-  legacySvg: string;
+  /** Its names in 1.x. Empty for an icon that is new in 2.0. */
+  formerly: string[];
 }
 
 export interface SiteCategory {
@@ -20,31 +20,21 @@ export interface SiteCategory {
   description: string;
 }
 
-export interface FolderProgress {
-  folder: string;
-  total: number;
-  moved: number;
-}
-
-export interface SiteProgress {
-  /** SVG files in `icons-src`. */
-  total: number;
-  /** Of those files, how many a 2.0 icon is drawn from. */
-  moved: number;
-  folders: FolderProgress[];
-}
-
 export interface SiteData {
   icons: SiteIcon[];
   categories: SiteCategory[];
-  progress: SiteProgress;
 }
 
+/** What became of one 1.x icon. */
 export interface LegacyDrawing {
-  /** Path below `icons-src`. */
-  source: string;
+  /** Its name in 1.x, such as `ui/folder-add`. */
   name: string;
-  folder: string;
+  /** `same` drawing, a `similar` one that replaces it, or `gone`. */
+  status: "same" | "similar" | "gone";
+  /** The icon to use in 2.0. */
+  replacement?: string;
+  note?: string;
+  /** The drawing, as the 1.x transform renders it. */
   svg: string;
 }
 

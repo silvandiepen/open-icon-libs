@@ -14,9 +14,10 @@ const PROPERTIES = [
   "stroke-linecap",
   "stroke-linejoin",
   "stroke-miterlimit",
+  "stroke-dasharray",
 ] as const;
 
-const SVG_DEFAULTS: Record<string, string> = { opacity: "1", stroke: "none" };
+const SVG_DEFAULTS: Record<string, string> = { opacity: "1", stroke: "none", "stroke-dasharray": "none" };
 
 export interface StaticSvgOptions {
   size: number;
@@ -37,6 +38,7 @@ export const toHex = (value: string): string => {
 const plain = (property: string, value: string): string => {
   if (value === CURRENT) return "currentColor";
   if (property === "fill" || property === "stroke") return toHex(value);
+  if (property === "stroke-dasharray") return value.replace(/px/g, "");
   if (property === "stroke-width") return String(Math.round(parseFloat(value) * 1000) / 1000);
   return value;
 };

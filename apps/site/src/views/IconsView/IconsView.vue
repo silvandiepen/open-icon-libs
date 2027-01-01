@@ -54,6 +54,9 @@ for (const icon of icons) counts.set(icon.category, (counts.get(icon.category) ?
 const current = computed(() => categories.find((entry) => entry.id === category.value));
 const styleOpen = ref(false);
 
+/** Everything at once is easier to look through per category. */
+const groups = categories.map((entry) => ({ ...entry, icons: search("", entry.id) }));
+
 usePageMeta({
   title: "Icons",
   description: `Search all ${icons.length} Open Icon 2.0 icons by name, synonym or meaning, and set their width, size and colours.`,
@@ -116,19 +119,25 @@ usePageMeta({
         <p :class="bemm('count')" role="status">{{ results.length }} {{ results.length === 1 ? "icon" : "icons" }}</p>
       </div>
 
-      <IconGrid v-if="results.length" :icons="results" />
+      <template v-if="!query && !category">
+        <section v-for="group in groups" :key="group.id" :class="bemm('group')" :aria-labelledby="`category-${group.id}`">
+          <h2 :id="`category-${group.id}`" :class="bemm('group-title')">{{ group.label }}</h2>
+          <IconGrid :icons="group.icons" />
+        </section>
+      </template>
+      <IconGrid v-else-if="results.length" :icons="results" />
       <div v-else :class="bemm('empty')">
         <h2 class="page__heading">No icon matches “{{ query }}”</h2>
         <p v-if="inOtherCategories">
           Other categories have {{ inOtherCategories }}.
           <button type="button" class="button" @click="category = ''">Search all categories</button>
         </p>
-        <p v-else>Try another word for what it means. 2.0 doesn't have every 1.x icon yet.</p>
+        <p v-else>Try another word for what it means.</p>
         <template v-if="suggestions.length">
           <p>Did you mean one of these?</p>
           <IconGrid :icons="suggestions" />
         </template>
-        <p><RouterLink class="page__link" to="/progress">See which drawings are still in 1.x</RouterLink></p>
+        <p><RouterLink class="page__link" to="/from-1x">Look up a 1.x name</RouterLink></p>
       </div>
     </div>
 
@@ -255,6 +264,15 @@ usePageMeta({
       background: var(--color-background);
       box-shadow: 0 0 2rem rgb(0 0 0 / 25%);
     }
+  }
+
+  &__group + &__group {
+    margin-top: 2.5rem;
+  }
+
+  &__group-title {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
   }
 
   &__empty {

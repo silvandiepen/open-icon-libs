@@ -1,3 +1,3 @@
-# ProgressView
+# LegacyView
 
-The move from 1.x drawings to 2.0, counted from the repository.
+Look up a 1.x icon and see which 2.0 icon to use, with both drawings.

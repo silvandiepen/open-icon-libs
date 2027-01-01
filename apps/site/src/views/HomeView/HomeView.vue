@@ -24,8 +24,14 @@ const query = ref("");
 /** The headline gets heavier together with the icons. */
 const weight = computed(() => Math.round(200 + ((settings.width - 2) / 6) * 700));
 
-const WALL = 40;
-const wall = icons.filter((_, index) => index % Math.max(1, Math.floor(icons.length / WALL)) === 0).slice(0, WALL);
+/** One screen that shows how wide the library is. */
+const wall = [
+  "home", "search", "bell", "heart", "camera", "gear", "user", "mail",
+  "calendar", "folder", "lock", "star", "shopping-cart", "edit", "trash", "cloud-sun",
+  "rocket", "coffee-cup", "cat", "butterfly", "headphones", "map-marker", "light-bulb", "airplane",
+  "bicycle", "fingerprint", "brain", "gamepad", "git-branch", "chart-growth", "color-palette", "cactus",
+  "parasol", "turtle", "robot", "film-strip", "key", "anchor", "burger", "moka-pot",
+].map(requireIcon);
 
 const submit = (): void => {
   void router.push({ path: "/icons", query: query.value ? { q: query.value } : {} });
@@ -73,11 +79,11 @@ const PAINTED = ["camera", "calendar", "wallet", "home"].map((name) => requireIc
 const framework = ref<"vue" | "react" | "angular" | "wc">("vue");
 const code = computed(() => snippet(framework.value, requireIcon("bell"), { ...settings, size: 24 }));
 
-// Measured with the library's own bundle test: a Vue app, minified, without Vue itself.
+// Measured with esbuild on the icons of the wall above, minified, without Vue itself.
 const SIZES = [
-  { icons: "1 icon", size: "2.3 kB" },
-  { icons: "10 icons", size: "5.5 kB" },
-  { icons: "50 icons", size: "25 kB" },
+  { icons: "1 icon", size: "2.7 kB" },
+  { icons: "10 icons", size: "9.6 kB" },
+  { icons: "50 icons", size: "44 kB" },
 ];
 
 usePageMeta({

@@ -4,7 +4,6 @@ import { computed, ref, watch } from "vue";
 
 import CodeBlock from "@/components/CodeBlock";
 import IconGrid from "@/components/IconGrid";
-import LegacyDrawing from "@/components/LegacyDrawing";
 import SignPicker from "@/components/SignPicker";
 import StylePanel from "@/components/StylePanel";
 import { styleVariables, useIconSettings } from "@/composables/useIconSettings/useIconSettings";
@@ -136,7 +135,11 @@ if (icon) {
 
     <section :class="bemm('facts')">
       <p v-if="icon.aliases.length"><strong>Also found as</strong> {{ [...icon.aliases, ...icon.tags].join(", ") }}</p>
-      <p :class="bemm('legacy')"><strong>In 1.x</strong> <LegacyDrawing :svg="icon.legacySvg" :size="32" /> <span class="page__mono">{{ icon.source }}</span></p>
+      <p v-if="icon.formerly.length">
+        <strong>In 1.x</strong>
+        <RouterLink class="page__link" :to="{ path: '/from-1x', query: { q: icon.formerly[0] } }">{{ icon.formerly.join(", ") }}</RouterLink>
+      </p>
+      <p v-else><strong>New in 2.0</strong></p>
     </section>
 
     <section :class="bemm('related')">
@@ -291,13 +294,6 @@ if (icon) {
     flex-direction: column;
     gap: 1rem;
     padding-inline: var(--page-padding);
-  }
-
-  &__legacy {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem;
   }
 }
 

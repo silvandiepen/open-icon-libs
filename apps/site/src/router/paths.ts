@@ -2,7 +2,7 @@
 export const sitemapPaths = (icons: string[], docs: string[]): string[] => [
   "/",
   "/icons",
-  "/progress",
+  "/from-1x",
   "/start",
   "/migrating",
   "/docs",

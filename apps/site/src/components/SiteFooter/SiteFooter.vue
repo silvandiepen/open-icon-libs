@@ -11,7 +11,7 @@ const bemm = useBemm("site-footer", { includeBaseClass: true });
     <div :class="bemm('inner')">
       <p :class="bemm('text')">Open Icon is free and open source, under the MIT licence.</p>
       <nav :class="bemm('nav')" aria-label="Footer">
-        <RouterLink :class="bemm('link')" to="/progress">Progress of 2.0</RouterLink>
+        <RouterLink :class="bemm('link')" to="/from-1x">Find a 1.x icon</RouterLink>
         <RouterLink :class="bemm('link')" to="/migrating">Moving from 1.x</RouterLink>
         <RouterLink :class="bemm('link')" to="/support">Support</RouterLink>
         <RouterLink :class="bemm('link')" to="/docs/contributing">Contributing</RouterLink>

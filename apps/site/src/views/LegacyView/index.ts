@@ -1,1 +1,1 @@
-export { default } from "./ProgressView.vue";
+export { default } from "./LegacyView.vue";

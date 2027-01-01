@@ -1,221 +1,150 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
-import { computed, ref, shallowRef } from "vue";
+import { computed, ref, watch } from "vue";
+import { useRoute, useRouter } from "vue-router";
+import drawings from "virtual:site-legacy";
 
 import LegacyDrawing from "@/components/LegacyDrawing";
 import WidthSlider from "@/components/WidthSlider";
-import { useIconSettings } from "@/composables/useIconSettings/useIconSettings";
 import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
-import { icons, progress } from "@/library/library";
-import type { LegacyDrawing as Drawing } from "../../../plugins/siteData.model";
+import { findIcon } from "@/library/library";
 
-const bemm = useBemm("progress-view", { includeBaseClass: true });
-const { settings } = useIconSettings();
+const bemm = useBemm("legacy-view", { includeBaseClass: true });
+const route = useRoute();
+const router = useRouter();
 
-const number = (value: number): string => value.toLocaleString("en");
-const percent = ((progress.moved / progress.total) * 100).toFixed(1);
+const PAGE = 120;
+const SIZE = 48;
+const total = drawings.length.toLocaleString("en");
 
-const PAGE = 96;
-const pending = shallowRef<Drawing[]>();
-const loading = ref(false);
-const failed = ref(false);
-const filter = ref("");
+const query = ref(typeof route.query.q === "string" ? route.query.q : "");
 const count = ref(PAGE);
-
-const matching = computed(() => {
-  const words = filter.value.trim().toLowerCase();
-  return (pending.value ?? []).filter((drawing) => drawing.source.toLowerCase().includes(words));
+watch(query, (value) => {
+  count.value = PAGE;
+  void router.replace({ query: value ? { q: value } : {} });
 });
 
-const load = async (): Promise<void> => {
-  loading.value = true;
-  failed.value = false;
-  try {
-    pending.value = (await import("virtual:site-legacy")).default;
-  } catch (error) {
-    console.error(error);
-    failed.value = true;
-  } finally {
-    loading.value = false;
-  }
-};
+/** File names and component names differ only in these. */
+const plain = (value: string): string => value.toLowerCase().replace(/^icon[-_ ]?/, "").replace(/[-_ ]/g, "");
+const rows = drawings.map((drawing) => ({
+  ...drawing,
+  icon: drawing.replacement ? findIcon(drawing.replacement) : undefined,
+  searched: plain(`${drawing.name} ${drawing.replacement ?? ""}`),
+}));
+const matching = computed(() => {
+  const words = plain(query.value.trim());
+  return rows.filter(({ searched }) => searched.includes(words));
+});
 
 usePageMeta({
-  title: "Progress",
-  description: `${progress.moved} of ${number(progress.total)} Open Icon source drawings have moved to 2.0. Compare each with its 1.x drawing.`,
-  path: "/progress",
+  title: "Find a 1.x icon",
+  description: `Look up any of the ${total} Open Icon 1.x names and see which 2.0 icon to use.`,
+  path: "/from-1x",
 });
 </script>
 
 <template>
   <div :class="['page', bemm()]">
     <div class="page__intro">
-      <h1 class="page__title">{{ progress.moved }} of {{ number(progress.total) }} drawings are in 2.0</h1>
-      <progress :class="bemm('bar')" :max="progress.total" :value="progress.moved" aria-label="Drawings moved to 2.0" />
+      <h1 class="page__title">Find a 1.x icon</h1>
       <p class="page__lead">
-        {{ percent }}% of the source drawings. Counted from the repository when this site was built.
+        Look up an old name to see the new one. <RouterLink class="page__link" to="/migrating">What else changes in 2.0</RouterLink>
       </p>
     </div>
 
-    <section class="page__section">
-      <h2 class="page__heading">By source folder</h2>
-      <table :class="bemm('table')">
-        <thead>
-          <tr>
-            <th :class="bemm('cell')" scope="col">Folder</th>
-            <th :class="bemm('cell', 'number')" scope="col">In 2.0</th>
-            <th :class="bemm('cell', 'number')" scope="col">Drawings</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr v-for="folder in progress.folders" :key="folder.folder">
-            <th :class="bemm('cell')" scope="row">{{ folder.folder }}</th>
-            <td :class="bemm('cell', 'number')">{{ folder.moved }}</td>
-            <td :class="bemm('cell', 'number')">{{ number(folder.total) }}</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="page__section">
-      <h2 class="page__heading">1.x and 2.0 side by side</h2>
-      <p class="page__text">Each pair shows the 1.x drawing on the left and the 2.0 icon on the right.</p>
+    <div :class="bemm('tools')">
+      <label :class="bemm('search')">
+        <span>Old or new name</span>
+        <input v-model="query" type="search" class="field" autocomplete="off" maxlength="200" placeholder="ui/folder-add" />
+      </label>
       <WidthSlider />
-      <ul :class="bemm('pairs')" :style="{ '--progress-view-size': `${settings.size}px` }">
-        <li v-for="icon in icons" :key="icon.name" :class="bemm('pair')">
-          <RouterLink :class="bemm('pair-link')" :to="`/icons/${icon.name}`">
-            <span :class="bemm('drawings')">
-              <LegacyDrawing :svg="icon.legacySvg" :size="settings.size" />
-              <component :is="icon.component" :size="settings.size" :class="bemm('new')" />
-            </span>
-            <span :class="bemm('name')">{{ icon.name }}</span>
-          </RouterLink>
-        </li>
-      </ul>
-    </section>
+    </div>
 
-    <section class="page__section">
-      <h2 class="page__heading">Still only in 1.x</h2>
-      <template v-if="pending">
-        <label>
-          <span class="visually-hidden">Filter the 1.x drawings by file name</span>
-          <input v-model="filter" type="search" class="field" placeholder="Filter by file name" @input="count = PAGE" />
-        </label>
-        <p role="status">{{ number(matching.length) }} drawings</p>
-        <ul :class="bemm('pending')">
-          <li v-for="drawing in matching.slice(0, count)" :key="drawing.source" :class="bemm('old')">
-            <LegacyDrawing :svg="drawing.svg" :size="settings.size" />
-            <span :class="bemm('name')">{{ drawing.name }}</span>
-          </li>
-        </ul>
-        <button v-if="matching.length > count" type="button" class="button" @click="count += PAGE">
-          Show more ({{ number(matching.length - count) }} left)
-        </button>
-        <p v-if="!matching.length">No file name matches “{{ filter }}”.</p>
-      </template>
-      <template v-else>
-        <p class="page__text">
-          {{ number(progress.total - progress.moved) }} drawings have not moved yet. They are still available in 1.x.
-        </p>
-        <div class="page__actions">
-          <button type="button" class="button" :disabled="loading" @click="load">
-            {{ loading ? "Loading" : "Show them" }}
-          </button>
-          <p v-if="failed" role="alert">The drawings could not be loaded. Check your connection and try again.</p>
-        </div>
-      </template>
-    </section>
+    <p role="status">{{ matching.length.toLocaleString("en") }} of {{ total }} names</p>
+    <ul :class="bemm('list')">
+      <li v-for="row in matching.slice(0, count)" :key="row.name" :class="bemm('row')">
+        <span :class="bemm('side')">
+          <LegacyDrawing :svg="row.svg" :size="SIZE" />
+          <span class="page__mono">{{ row.name }}</span>
+        </span>
+        <RouterLink v-if="row.icon" :class="bemm('side', 'new')" :to="`/icons/${row.icon.name}`">
+          <component :is="row.icon.component" :size="SIZE" />
+          <span>
+            <span class="page__mono">{{ row.icon.name }}</span>
+            <small v-if="row.status === 'similar'" :class="bemm('note')">Replaced by a similar drawing</small>
+          </span>
+        </RouterLink>
+        <span v-else :class="bemm('side')">
+          <span><strong>Not in 2.0</strong><small :class="bemm('note')">{{ row.note }}</small></span>
+        </span>
+      </li>
+    </ul>
+    <button v-if="matching.length > count" type="button" class="button" @click="count += PAGE">
+      Show more ({{ (matching.length - count).toLocaleString("en") }} left)
+    </button>
+    <p v-if="!matching.length">No name matches “{{ query }}”.</p>
   </div>
 </template>
 
 <style lang="scss">
-.progress-view {
-  &__bar {
-    width: 100%;
-    max-width: 40rem;
-    height: 0.75rem;
-    accent-color: var(--color-primary);
-  }
+.page.legacy-view {
+  gap: 1.5rem;
+}
 
-  &__table {
-    width: 100%;
-    max-width: 32rem;
-    border-collapse: collapse;
-    font-variant-numeric: tabular-nums;
-  }
-
-  &__cell {
-    padding: 0.375rem 0;
-    border-bottom: 1px solid var(--color-line);
-    font-weight: 400;
-    text-align: left;
-
-    &--number {
-      text-align: right;
-    }
-  }
-
-  &__pairs,
-  &__pending {
+.legacy-view {
+  &__tools {
     display: grid;
-    gap: 1px;
+    gap: 1.5rem;
+    max-width: 40rem;
+  }
+
+  &__search {
+    display: grid;
+    gap: 0.375rem;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr));
+    gap: 0.5rem;
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  &__pairs {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(9rem, calc(var(--progress-view-size) * 2 + 2.5rem))), 1fr));
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: var(--border-radius);
+    background: var(--color-tint);
+    content-visibility: auto;
+    contain-intrinsic-size: auto 5rem;
   }
 
-  &__pending {
-    grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
-  }
-
-  &__pair,
-  &__old {
+  &__side {
     display: flex;
-    flex-direction: column;
-    outline: 1px solid var(--color-line);
-  }
-
-  &__pair-link,
-  &__old {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
     gap: 0.75rem;
-    padding: 1rem 0.5rem 0.625rem;
+    min-width: 0;
+    padding: 1rem;
+    border-radius: var(--border-radius);
     color: inherit;
-    text-decoration: none;
-  }
-
-  &__pair-link {
-    &:hover {
-      background: var(--color-tint);
-    }
-
-    &:focus-visible {
-      outline-offset: -3px;
-    }
-  }
-
-  &__drawings {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    margin: auto 0;
-  }
-
-  &__name {
-    max-width: 100%;
-    color: var(--color-quiet);
-    font-size: 0.8125rem;
     overflow-wrap: anywhere;
-    text-align: center;
+    text-decoration: none;
+
+    > svg {
+      flex-shrink: 0;
+    }
+
+    &--new:hover {
+      background: var(--color-yellow);
+      color: var(--color-ink);
+    }
+  }
+
+  &__note {
+    display: block;
+    font-size: 0.8125rem;
   }
 }
 </style>

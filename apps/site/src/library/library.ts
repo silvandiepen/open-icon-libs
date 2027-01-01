@@ -26,7 +26,6 @@ export const icons: LibraryIcon[] = site.icons
   .sort((a, b) => a.name.localeCompare(b.name, "en"));
 
 export const categories = site.categories;
-export const progress = site.progress;
 
 const byName = new Map(icons.map((icon) => [icon.name, icon]));
 
@@ -43,7 +42,7 @@ const index = createSearchIndex({ icons });
 
 /** Matches on name, synonym and meaning, best first. Without a query: everything, by name. */
 export const search = (query: string, category = ""): LibraryIcon[] =>
-  searchIcons<LibraryIcon>(index, query.slice(0, 200), { category: category || undefined, limit: 1000 });
+  searchIcons<LibraryIcon>(index, query.slice(0, 200), { category: category || undefined, limit: icons.length });
 
 /** Icons the writer probably meant when nothing matches. */
 export const suggest = (query: string): LibraryIcon[] =>
