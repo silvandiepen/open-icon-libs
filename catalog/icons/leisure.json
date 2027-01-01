@@ -746,5 +746,83 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "trophy",
+    "name": "trophy",
+    "label": "Trophy",
+    "description": "A two handled cup on a stem.",
+    "source": "ui/trophy.svg",
+    "category": "leisure",
+    "tags": [
+      "win",
+      "achievement",
+      "prize"
+    ],
+    "aliases": [
+      "cup-award"
+    ],
+    "family": "award",
+    "state": "trophy",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "medal",
+    "name": "medal",
+    "label": "Medal",
+    "description": "A round medal hanging from a ribbon.",
+    "source": "ui/medal.svg",
+    "category": "leisure",
+    "tags": [
+      "win",
+      "achievement",
+      "rank"
+    ],
+    "aliases": [
+      "award"
+    ],
+    "family": "award",
+    "state": "medal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dumbbell",
+    "name": "dumbbell",
+    "label": "Dumbbell",
+    "description": "A weight with a plate on each end.",
+    "source": "misc/dumbbell.svg",
+    "category": "leisure",
+    "tags": [
+      "fitness",
+      "gym",
+      "sport"
+    ],
+    "aliases": [
+      "weights"
+    ],
+    "family": "dumbbell",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

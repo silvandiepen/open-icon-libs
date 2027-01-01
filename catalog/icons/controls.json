@@ -1871,5 +1871,110 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "toggle-on",
+    "name": "toggle-on",
+    "label": "Toggle on",
+    "description": "A switch with its knob to the right.",
+    "source": "ui/toggle-on.svg",
+    "category": "controls",
+    "tags": [
+      "setting",
+      "enabled",
+      "control"
+    ],
+    "aliases": [
+      "switch-on"
+    ],
+    "family": "toggle",
+    "state": "on",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toggle-off",
+    "name": "toggle-off",
+    "label": "Toggle off",
+    "description": "A switch with its knob to the left.",
+    "source": "ui/toggle-off.svg",
+    "category": "controls",
+    "tags": [
+      "setting",
+      "disabled",
+      "control"
+    ],
+    "aliases": [
+      "switch-off"
+    ],
+    "family": "toggle",
+    "state": "off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-percent",
+    "name": "seal-percent",
+    "label": "Percent seal",
+    "description": "A rounded seal carrying a percent sign.",
+    "source": "ui/seal-percent.svg",
+    "category": "controls",
+    "tags": [
+      "sale",
+      "offer",
+      "price"
+    ],
+    "aliases": [
+      "discount",
+      "percent-badge"
+    ],
+    "family": "seal",
+    "state": "percent",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "octagon",
+    "name": "octagon",
+    "label": "Octagon",
+    "description": "An eight sided outline.",
+    "source": "ui/octagon.svg",
+    "category": "controls",
+    "tags": [
+      "shape",
+      "blocked",
+      "warning"
+    ],
+    "aliases": [
+      "stop-sign"
+    ],
+    "family": "octagon",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

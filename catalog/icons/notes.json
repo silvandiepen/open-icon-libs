@@ -1066,5 +1066,57 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "paste",
+    "name": "paste",
+    "label": "Paste",
+    "description": "A page laid over a clipboard.",
+    "source": "ui/paste.svg",
+    "category": "notes",
+    "tags": [
+      "insert",
+      "clipboard",
+      "copy"
+    ],
+    "aliases": [
+      "clipboard-paste"
+    ],
+    "family": "clipboard",
+    "state": "paste",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "newspaper",
+    "name": "newspaper",
+    "label": "Newspaper",
+    "description": "A folded paper with a picture and a line of text.",
+    "source": "ui/newspaper.svg",
+    "category": "notes",
+    "tags": [
+      "article",
+      "press",
+      "blog"
+    ],
+    "aliases": [
+      "news"
+    ],
+    "family": "newspaper",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

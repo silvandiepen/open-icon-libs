@@ -1143,5 +1143,58 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "kanban",
+    "name": "kanban",
+    "label": "Kanban board",
+    "description": "A board with three columns of different depth.",
+    "source": "ui/kanban.svg",
+    "category": "layout",
+    "tags": [
+      "tasks",
+      "project",
+      "columns"
+    ],
+    "aliases": [
+      "kanban-board"
+    ],
+    "family": "board",
+    "state": "kanban",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sitemap",
+    "name": "sitemap",
+    "label": "Sitemap",
+    "description": "One box branching into two below it.",
+    "source": "ui/sitemap.svg",
+    "category": "layout",
+    "tags": [
+      "structure",
+      "tree",
+      "navigation"
+    ],
+    "aliases": [
+      "hierarchy",
+      "org-chart"
+    ],
+    "family": "sitemap",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

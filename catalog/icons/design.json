@@ -1105,5 +1105,162 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "scissors",
+    "name": "scissors",
+    "label": "Scissors",
+    "description": "An open pair of scissors with round handles.",
+    "source": "ui/scissors.svg",
+    "category": "design",
+    "tags": [
+      "trim",
+      "clipboard",
+      "edit"
+    ],
+    "aliases": [
+      "cut"
+    ],
+    "family": "scissors",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eyedropper",
+    "name": "eyedropper",
+    "label": "Eyedropper",
+    "description": "A pipette holding a little colour in its tip.",
+    "source": "ui/eyedropper.svg",
+    "category": "design",
+    "tags": [
+      "colour",
+      "sample",
+      "picker"
+    ],
+    "aliases": [
+      "color-picker",
+      "pipette"
+    ],
+    "family": "eyedropper",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eraser",
+    "name": "eraser",
+    "label": "Eraser",
+    "description": "A rubber held at a slant over a line.",
+    "source": "ui/eraser.svg",
+    "category": "design",
+    "tags": [
+      "erase",
+      "clear",
+      "remove"
+    ],
+    "aliases": [
+      "rubber"
+    ],
+    "family": "eraser",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crop",
+    "name": "crop",
+    "label": "Crop",
+    "description": "Two crossing corners that frame a picture.",
+    "source": "ui/crop.svg",
+    "category": "design",
+    "tags": [
+      "image",
+      "resize",
+      "edit"
+    ],
+    "aliases": [
+      "trim-frame"
+    ],
+    "family": "crop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lasso",
+    "name": "lasso",
+    "label": "Lasso",
+    "description": "A dashed loop with a knot and a loose end.",
+    "source": "ui/lasso.svg",
+    "category": "design",
+    "tags": [
+      "selection",
+      "draw",
+      "region"
+    ],
+    "aliases": [
+      "freeform-select"
+    ],
+    "family": "selection",
+    "state": "lasso",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "contrast",
+    "name": "contrast",
+    "label": "Contrast",
+    "description": "A circle with one half filled.",
+    "source": "ui/contrast.svg",
+    "category": "design",
+    "tags": [
+      "theme",
+      "brightness",
+      "display"
+    ],
+    "aliases": [
+      "half-circle"
+    ],
+    "family": "contrast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

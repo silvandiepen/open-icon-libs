@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="nfc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line x1="18" y1="36" x2="18" y2="36" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path data-part="wave-one" d="M26.49,27.51C31.17,32.2 31.17,39.8 26.49,44.49" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-two" d="M34.97,19.03C44.34,28.4 44.34,43.6 34.97,52.97" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-three" d="M43.46,10.54C57.51,24.6 57.51,47.4 43.46,61.46" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

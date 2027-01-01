@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="toggle-off" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect x="9" y="22.5" width="54" height="27" rx="13.5" ry="13.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-part="knob" data-max="6" cx="22.5" cy="36" r="6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="unlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path data-part="link-upper" d="M36,23.27L42.36,16.91C45.88,13.39 51.58,13.39 55.09,16.91C58.61,20.42 58.61,26.12 55.09,29.64L48.73,36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="link-lower" d="M23.27,36L16.91,42.36C13.39,45.88 13.39,51.58 16.91,55.09C20.42,58.61 26.12,58.61 29.64,55.09L36,48.73" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="break" d="M22.21,22.21L28.58,28.58" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="break" d="M43.42,43.42L49.79,49.79" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

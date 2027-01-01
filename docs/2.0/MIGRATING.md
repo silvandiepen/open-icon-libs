@@ -13,7 +13,7 @@ whole library has moved.
 
 ### One component per icon
 
-The whole library, 1069 icons, is available as components for Vue and React, and as data for plain
+The whole library, 1189 icons, is available as components for Vue and React, and as data for plain
 SVG. [`catalog/renamed.json`](../../catalog/renamed.json) gives the new name for every 1.x name.
 
 ```ts

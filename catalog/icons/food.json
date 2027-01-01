@@ -455,5 +455,81 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "cake",
+    "name": "cake",
+    "label": "Cake",
+    "description": "An iced cake with one lit candle.",
+    "source": "misc/cake.svg",
+    "category": "food",
+    "tags": [
+      "birthday",
+      "party",
+      "dessert"
+    ],
+    "aliases": [
+      "birthday-cake"
+    ],
+    "family": "cake",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pizza",
+    "name": "pizza",
+    "label": "Pizza",
+    "description": "A slice of pizza with its crust at the top.",
+    "source": "misc/pizza.svg",
+    "category": "food",
+    "tags": [
+      "food",
+      "order",
+      "restaurant"
+    ],
+    "aliases": [
+      "pizza-slice"
+    ],
+    "family": "pizza",
+    "state": "slice",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "apple",
+    "name": "apple",
+    "label": "Apple",
+    "description": "An apple with a curved stem.",
+    "source": "misc/apple.svg",
+    "category": "food",
+    "tags": [
+      "fruit",
+      "food",
+      "health"
+    ],
+    "aliases": [],
+    "family": "apple",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

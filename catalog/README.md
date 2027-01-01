@@ -7,7 +7,7 @@ SVG geometry. The 1.x generators still operate independently.
 
 `renamed.json` says for every 1.x name what became of it: `same` (the same drawing under a new
 name), `similar` (a fixed size or weight that became a setting, or a drawing with a corrected line
-width) or `gone`, with the reason. A new or removed source in `icons-src/` needs a line there.
+width) or `gone`, with the reason. A removed or renamed source in `icons-src/` needs a line there; a drawing that is new in 2.0 has no 1.x name and needs none.
 
 ## Identity and discovery
 

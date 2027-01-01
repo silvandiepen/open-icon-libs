@@ -961,5 +961,207 @@
     "animations": [
       "nudge-down"
     ]
+  },
+  {
+    "id": "wrench",
+    "name": "wrench",
+    "label": "Wrench",
+    "description": "An open ended spanner held at a slant.",
+    "source": "misc/wrench.svg",
+    "category": "household",
+    "tags": [
+      "tools",
+      "repair",
+      "maintenance"
+    ],
+    "aliases": [
+      "spanner"
+    ],
+    "family": "tool",
+    "state": "wrench",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hammer",
+    "name": "hammer",
+    "label": "Hammer",
+    "description": "A claw hammer standing on its handle.",
+    "source": "misc/hammer.svg",
+    "category": "household",
+    "tags": [
+      "tools",
+      "build",
+      "repair"
+    ],
+    "aliases": [],
+    "family": "tool",
+    "state": "hammer",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lamp",
+    "name": "lamp",
+    "label": "Lamp",
+    "description": "A table lamp with a wide shade.",
+    "source": "misc/lamp.svg",
+    "category": "household",
+    "tags": [
+      "light",
+      "furniture",
+      "room"
+    ],
+    "aliases": [
+      "table-lamp"
+    ],
+    "family": "lamp",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "door",
+    "name": "door",
+    "label": "Door",
+    "description": "A closed door with its knob on the floor line.",
+    "source": "misc/door.svg",
+    "category": "household",
+    "tags": [
+      "room",
+      "entrance",
+      "home"
+    ],
+    "aliases": [
+      "doorway"
+    ],
+    "family": "door",
+    "state": "closed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "magnet",
+    "name": "magnet",
+    "label": "Magnet",
+    "description": "A horseshoe magnet with banded poles.",
+    "source": "misc/magnet.svg",
+    "category": "household",
+    "tags": [
+      "attract",
+      "snap",
+      "physics"
+    ],
+    "aliases": [],
+    "family": "magnet",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flashlight",
+    "name": "flashlight",
+    "label": "Flashlight",
+    "description": "A torch throwing three short beams.",
+    "source": "misc/flashlight.svg",
+    "category": "household",
+    "tags": [
+      "light",
+      "search",
+      "battery"
+    ],
+    "aliases": [
+      "torch"
+    ],
+    "family": "flashlight",
+    "state": "on",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shower",
+    "name": "shower",
+    "label": "Shower",
+    "description": "A shower head on a bent pipe with falling drops.",
+    "source": "misc/shower.svg",
+    "category": "household",
+    "tags": [
+      "bathroom",
+      "wash",
+      "hotel"
+    ],
+    "aliases": [],
+    "family": "shower",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bath",
+    "name": "bath",
+    "label": "Bath",
+    "description": "A bathtub on two feet with its tap.",
+    "source": "misc/bath.svg",
+    "category": "household",
+    "tags": [
+      "bathroom",
+      "wash",
+      "hotel"
+    ],
+    "aliases": [
+      "bathtub"
+    ],
+    "family": "bath",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

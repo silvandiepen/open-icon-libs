@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="lifebuoy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M63,36C63,50.91 50.91,63 36,63C21.09,63 9,50.91 9,36C9,21.09 21.09,9 36,9C50.91,9 63,21.09 63,36ZM48,36C48,29.37 42.63,24 36,24C29.37,24 24,29.37 24,36C24,42.63 29.37,48 36,48C42.63,48 48,42.63 48,36Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M44.49,44.49L55.09,55.09" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M27.51,44.49L16.91,55.09" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M27.51,27.51L16.91,16.91" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M44.49,27.51L55.09,16.91" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="36" cy="36" r="27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="36" cy="36" r="12" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>
