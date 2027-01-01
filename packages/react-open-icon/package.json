@@ -15,6 +15,18 @@
       "types": "./dist/static.d.ts",
       "import": "./dist/static.js"
     },
+    "./create": {
+      "types": "./dist/v2/createIcon.d.ts",
+      "import": "./dist/v2/createIcon.js"
+    },
+    "./icons": {
+      "types": "./dist/v2/icons/index.d.ts",
+      "import": "./dist/v2/icons/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/v2/icons/*.d.ts",
+      "import": "./dist/v2/icons/*.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [
@@ -51,5 +63,6 @@
     "type": "git",
     "url": "git+https://github.com/silvandiepen/open-icon-libs.git",
     "directory": "packages/react-open-icon"
-  }
+  },
+  "sideEffects": false
 }

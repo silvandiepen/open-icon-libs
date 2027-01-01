@@ -11,6 +11,8 @@
     "check:catalog": "node scripts/catalog/check.mjs",
     "check:catalog:release": "node scripts/catalog/check.mjs --release",
     "test:catalog": "node --test scripts/catalog/*.test.mjs",
+    "build:records": "node scripts/records/generate.mjs",
+    "test:records": "node --test scripts/records/*.test.mjs",
     "build:baselines": "npm run build:transform && node scripts/baselines/build.mjs",
     "capture:baselines": "npm run build:baselines && node scripts/baselines/capture.mjs",
     "test:baselines": "npm run build:transform && node --test scripts/baselines/*.test.mjs",
@@ -36,7 +38,7 @@
     "typecheck:vite-plugin": "npm --workspace vite-plugin-open-icon run typecheck",
     "typecheck:api": "npm --workspace open-icon-api run typecheck",
     "typecheck:site": "npm --workspace open-icon-org run typecheck",
-    "test": "npm run check:catalog && npm run test:catalog && npm run test:release-notes && npm run test:transform && npm run test:baselines && npm run test:svg && npm run test:open-icon && npm run test:vue && npm run test:react && npm run test:wc && npm run test:ng && npm run test:vite-plugin && npm run test:api && npm run test:site",
+    "test": "npm run check:catalog && npm run test:catalog && npm run test:release-notes && npm run test:transform && npm run test:baselines && npm run test:svg && npm run test:open-icon && npm run test:vue && npm run test:react && npm run test:records && npm run test:wc && npm run test:ng && npm run test:vite-plugin && npm run test:api && npm run test:site",
     "test:release-notes": "node --test ./scripts/release-notes.test.mjs",
     "test:open-icon": "npm --workspace open-icon run test",
     "test:vue": "npm --workspace vue-open-icon run test",
@@ -52,6 +54,8 @@
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "saxes": "^6.0.0",
+    "esbuild": "^0.27.3"
   }
 }

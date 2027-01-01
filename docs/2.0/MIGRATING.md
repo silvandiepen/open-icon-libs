@@ -8,7 +8,37 @@ request: what it was, what it is now, and how to change it.
 
 ## Changed so far
 
-Nothing yet. The `2.0` branch still has the 1.x names and packages.
+The 1.x names and packages still work on the `2.0` branch, next to the new way below. They go once the
+whole library has moved.
+
+### One component per icon
+
+The first 50 icons are available as components for Vue and React, and as data for plain SVG.
+
+```ts
+// 1.x
+import { Icon } from 'vue-open-icon';
+// <Icon name="media/alarm-bell" title="Notifications" />
+
+// 2.0
+import { IconBell } from 'vue-open-icon/icons';
+// <IconBell label="Notifications" :size="24" :width="6" />
+```
+
+| In 1.x | In 2.0 |
+| --- | --- |
+| A `span` around the SVG | The `svg` itself. Classes, styles and events go on it |
+| `title` | `label`, read aloud by screen readers. There is no tooltip any more |
+| Size set with CSS | `size`, `1em` by default. CSS still works |
+| Width set with `--icon-stroke-width` | `width`, or the same variable |
+| `--icon-stroke-width-xs`, `-s`, `-m`, `-l`, `-fat`, `-xl` and their `-secondary-` versions | Gone. Lines scale with `--icon-stroke-width`, accent lines with `--icon-stroke-width-secondary` |
+| `--icon-line-color` | Gone. Use `--icon-stroke-color` |
+| Loaded after the page shows | In your bundle, and only the icons you import |
+| `--hours-handle` and `--minutes-handle` on `ui/clock` | Gone. The clock has normal hands |
+
+Your own drawing becomes a component with `createIcon` from `vue-open-icon/create` or
+`react-open-icon/create`. Without a framework, use `toSvg` from `open-icon/render` with an icon from
+`open-icon/icons/bell`.
 
 ## Decided, not built yet
 

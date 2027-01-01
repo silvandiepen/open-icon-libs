@@ -1,0 +1,71 @@
+// Checks the built packages the way an app uses them. Run a build first.
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { build } from 'esbuild';
+import { exportName, loadRecords } from './generate.mjs';
+
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const names = (await loadRecords()).map(({ name }) => name);
+
+const bundle = async (contents, external) => {
+	const { outputFiles } = await build({
+		stdin: { contents, resolveDir: root },
+		bundle: true, write: false, minify: true, format: 'esm', external, logLevel: 'silent',
+	});
+	return outputFiles[0].text;
+};
+const iconsIn = (code) => names.filter((name) => new RegExp(`name:"${name}"`).test(code));
+
+for (const [framework, external] of [['vue', ['vue']], ['react', ['react']]]) {
+	test(`${framework}: an app contains only the icons it imports`, async () => {
+		const sizes = {};
+		for (const count of [1, 10, 50]) {
+			const used = names.slice(0, count);
+			const list = used.map(exportName).join(', ');
+			const code = await bundle(`import { ${list} } from '${framework}-open-icon/icons'; console.log(${list});`, external);
+			assert.deepEqual(iconsIn(code), used);
+			assert.doesNotMatch(code, /"aliases"|aliases:|description:/);
+			sizes[count] = code.length;
+		}
+		console.log(`${framework} bytes for 1, 10 and 50 icons: ${Object.values(sizes).join(', ')}`);
+		const single = await bundle(`export { IconBell } from '${framework}-open-icon/icons/bell';`, external);
+		assert.deepEqual(iconsIn(single), ['bell']);
+		assert.ok(single.length < 3500, `one icon is ${single.length} bytes`);
+	});
+}
+
+const { toSvg } = await import('open-icon/render');
+const { IconBell, IconClock } = await import('open-icon/icons/all');
+
+test('plain SVG: labels are escaped and unlabelled icons are hidden', () => {
+	assert.match(toSvg(IconBell), /^<svg [^>]*aria-hidden="true"/);
+	const svg = toSvg(IconBell, { size: 24, width: 6, label: '"><script>' });
+	assert.match(svg, /width="24" height="24" role="img" aria-label="&quot;&gt;&lt;script&gt;" style="--icon-stroke-width:6"/);
+	assert.match(toSvg(IconClock), /data-part="minute"/);
+});
+
+test('Vue and React render the same icon on the server', async () => {
+	const vueRequire = createRequire(new URL('../../packages/vue-open-icon/package.json', import.meta.url));
+	const reactRequire = createRequire(new URL('../../packages/react-open-icon/package.json', import.meta.url));
+	const vue = await import('vue-open-icon/icons/bell');
+	const react = await import('react-open-icon/icons/bell');
+	const settings = { size: 24, width: 6, label: 'Notifications', class: 'a' };
+	const { createSSRApp, h } = vueRequire('vue');
+	const fromVue = await vueRequire('@vue/server-renderer').renderToString(createSSRApp({ render: () => h(vue.IconBell, settings) }));
+	const { class: className, ...rest } = settings;
+	const fromReact = reactRequire('react-dom/server').renderToStaticMarkup(reactRequire('react').createElement(react.IconBell, { ...rest, className }));
+	const shape = (html) => ({
+		tags: html.match(/<[a-z]+/g),
+		label: html.match(/aria-label="[^"]*"/)?.[0],
+		role: html.match(/role="[^"]*"/)?.[0],
+		size: html.match(/ width="[^"]*"/)?.[0],
+		classes: html.match(/class="[^"]*"/)?.[0],
+		root: html.match(/--icon-stroke-width:\s*6/)?.length,
+		colours: html.match(/stroke:\s*var\([^;"]*/g)?.map((value) => value.replace(/\s/g, '')),
+	});
+	assert.deepEqual(shape(fromVue), shape(fromReact));
+	assert.deepEqual(shape(fromVue).classes, 'class="a"');
+	assert.equal(shape(fromVue).root, 1);
+});
