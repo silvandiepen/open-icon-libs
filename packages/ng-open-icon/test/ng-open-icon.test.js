@@ -122,3 +122,24 @@ test('built entrypoints keep runtime and static icon loading separate', async ()
 	assert.doesNotMatch(runtimeSource, /open-icon\/static/);
 	assert.match(staticSource, /open-icon\/static/);
 });
+
+test('the 2.0 component renders icon data inside a real Angular SSR app', async () => {
+	const { OpenIcon } = await import('../dist/v2/open-icon.component.js');
+	const { IconBell } = await import('open-icon/icons/bell');
+	class TestIconAppComponent {
+		constructor() {
+			this.bell = IconBell;
+		}
+	}
+	Component({
+		selector: 'test-icon-app',
+		standalone: true,
+		imports: [OpenIcon],
+		template: `<open-icon [icon]="bell" [size]="24" [width]="6" label="Notifications" />`,
+	})(TestIconAppComponent);
+
+	const html = await renderAngularApplication(TestIconAppComponent, 'test-icon-app');
+
+	assert.match(html, /<svg [^>]*width="24"[^>]*aria-label="Notifications"[^>]*--icon-stroke-width:\s*6/);
+	assert.match(html, /<path d="M36,13.5/);
+});

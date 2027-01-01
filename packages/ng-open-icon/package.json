@@ -15,6 +15,10 @@
       "types": "./dist/static.d.ts",
       "import": "./dist/static.js"
     },
+    "./component": {
+      "types": "./dist/v2/open-icon.component.d.ts",
+      "import": "./dist/v2/open-icon.component.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [

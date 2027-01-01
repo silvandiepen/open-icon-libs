@@ -27,6 +27,10 @@
       "types": "./dist/auto.d.ts",
       "import": "./dist/auto.js"
     },
+    "./element": {
+      "types": "./dist/v2/element.d.ts",
+      "import": "./dist/v2/element.js"
+    },
     "./package.json": "./package.json"
   },
   "unpkg": "./dist/cdn/auto.js",
