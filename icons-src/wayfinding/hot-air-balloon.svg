@@ -7,5 +7,5 @@
   <line data-max="4" x1="30" y1="48.5" x2="31.5" y2="55.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-max="4" x1="42" y1="48.5" x2="40.5" y2="55.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M36,6c-12,0-21,9-21,20.500,0,10,10,18,15,22h12c5-4,15-12,15-22C57,15,48,6,36,6Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <rect x="28.5" y="55.5" width="15" height="9" rx="2" ry="2" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect data-max="5" x="28.5" y="55.5" width="15" height="9" rx="2" ry="2" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
