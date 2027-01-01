@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="microphone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M36,9c-3.87,0-7,3.13-7,7v15.5c0,3.87,3.13,7,7,7s7-3.13,7-7v-15.5c0-3.87-3.13-7-7-7Z" style="fill: #ed2024; opacity: .5;"/>
+  <line x1="24" y1="63" x2="48" y2="63" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="36" y1="51.5" x2="36" y2="63" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,9c-3.87,0-7,3.13-7,7v15.5c0,3.87,3.13,7,7,7s7-3.13,7-7v-15.5c0-3.87-3.13-7-7-7Z" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M56,31.5c0,11.05-8.95,20-20,20s-20-8.95-20-20" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

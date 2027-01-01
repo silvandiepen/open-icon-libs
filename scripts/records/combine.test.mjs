@@ -75,8 +75,10 @@ test('a shape with a transform is cut in the same place as the others', () => {
 });
 
 test('dots that would be cut in half go', () => {
-	const dots = (icon) => icon.nodes.filter(({ dot, cut }) => dot && cut).length;
-	assert.equal(IconCalendar.nodes.filter(({ dot }) => dot).length, 15);
+	// The normal drawing; the heavy one has dots of its own.
+	const normal = (icon) => icon.nodes.filter(({ dot, from }) => dot && from === undefined);
+	const dots = (icon) => normal(icon).filter(({ cut }) => cut).length;
+	assert.equal(normal(IconCalendar).length, 15);
 	// The two by two block in the bottom right corner makes way for the plus.
 	assert.equal(dots(combineIcons(IconCalendar, IconAdd)), 11);
 });
