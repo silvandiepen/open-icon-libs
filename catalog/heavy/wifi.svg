@@ -2,5 +2,5 @@
 <svg id="wifi" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path data-part="wave-3" d="M13.73,29.94c12.3-12.3,32.25-12.3,44.55,0" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-part="wave-2" d="M23.27,39.48c7.03-7.03,18.43-7.03,25.46,0" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5.625" x1="36" y1="50.5" x2="36" y2="50.5" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 8px; stroke-linecap: round; stroke-linejoin: round;"/>
+  <line data-part="wave-1" data-max="5.625" x1="36" y1="50.5" x2="36" y2="50.5" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 8px; stroke-linecap: round; stroke-linejoin: round;"/>
 </svg>
