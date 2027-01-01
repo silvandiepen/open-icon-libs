@@ -552,12 +552,12 @@ open-icon-render-controls {
 }
 
 body {
-	--icon-stroke-width-secondary-xs: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 0.25);
-	--icon-stroke-width-secondary-s: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 0.5);
-	--icon-stroke-width-secondary-m: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1);
-	--icon-stroke-width-secondary-l: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1.5);
-	--icon-stroke-width-secondary-fat: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1.6);
-	--icon-stroke-width-secondary-xl: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 3);
+	--icon-stroke-width-secondary-xs: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 0.25px);
+	--icon-stroke-width-secondary-s: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 0.5px);
+	--icon-stroke-width-secondary-m: var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5));
+	--icon-stroke-width-secondary-l: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1.5px);
+	--icon-stroke-width-secondary-fat: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 1.6px);
+	--icon-stroke-width-secondary-xl: calc(var(--icon-stroke-width-secondary, var(--icon-stroke-width, 5)) * 3px);
 }
 
 [data-inline-icon-ready="true"] [style*="var(--icon-stroke-color-secondary"][style*="--icon-stroke-width-xs"] {

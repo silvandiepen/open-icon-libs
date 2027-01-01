@@ -32,7 +32,7 @@ test('default replaceData maps fill and stroke variants', () => {
 	assert.equal(output.includes('var(--icon-stroke-color-secondary'), true);
 	assert.equal(
 		output.includes(
-			'var(--icon-stroke-width-secondary-m, var(--icon-stroke-width-m, calc(var(--icon-stroke-width, 5) * 1)))'
+			'var(--icon-stroke-width-secondary-m, var(--icon-stroke-width-m, var(--icon-stroke-width, 5)))'
 		),
 		true
 	);
@@ -180,11 +180,11 @@ test('source widths 5 and 8 follow the stroke width and keep their default size'
 	const input = `<svg><path style="stroke: black; stroke-width: 5px;"/><path style="stroke: black; stroke-width: 8px;"/><path style="stroke: red; stroke-width:8;"/></svg>`;
 	const output = transformOpenIconSvg(input, '/tmp/icon_widths.svg');
 
-	assert.equal(output.includes('stroke-width:var(--icon-stroke-width-m, calc(var(--icon-stroke-width, 5) * 1));'), true);
-	assert.equal(output.includes('stroke-width:var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, 5) * 1.6));'), true);
+	assert.equal(output.includes('stroke-width:var(--icon-stroke-width-m, var(--icon-stroke-width, 5));'), true);
+	assert.equal(output.includes('stroke-width:var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, 5) * 1.6px));'), true);
 	assert.equal(
 		output.includes(
-			'stroke-width:var(--icon-stroke-width-secondary-fat, var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, 5) * 1.6)));'
+			'stroke-width:var(--icon-stroke-width-secondary-fat, var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, 5) * 1.6px)));'
 		),
 		true
 	);
@@ -222,4 +222,12 @@ test('dots are recognised with single-quoted coordinates too', () => {
 
 	assert.match(dot, /stroke-linecap: round;/);
 	assert.match(line, /stroke-linecap: var\(--icon-stroke-linecap, round\);/);
+});
+
+test('calculated line widths have a unit, because Firefox ignores them without one', () => {
+	const widths = [2, 4, 5, 6, 8, 12].map((width) => `<path d="M0 0h9" style="fill: none; stroke: #000; stroke-width: ${width}px;"/>`);
+	const output = transformOpenIconSvg(`<svg viewBox="0 0 72 72">${widths.join('')}</svg>`, 'a.svg');
+	const calculations = output.match(/calc\([^;]*\* [\d.]+[a-z]*\)/g);
+	assert.equal(calculations.length, 4);
+	for (const calculation of calculations) assert.match(calculation, /\* [\d.]+px\)$/);
 });
