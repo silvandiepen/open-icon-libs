@@ -1,0 +1,174 @@
+// Page-level base and the few shared blocks. The bare element selectors are global resets.
+@use "./tokens.scss";
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-width: 20rem;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-family);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3rem) var(--page-padding) var(--section-gap);
+
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  &__display {
+    max-width: 18ch;
+    font-size: var(--font-size-display);
+    letter-spacing: -0.02em;
+  }
+
+  &__title {
+    font-size: var(--font-size-title);
+    letter-spacing: -0.015em;
+  }
+
+  &__heading {
+    font-size: var(--font-size-heading);
+  }
+
+  &__lead {
+    max-width: 60ch;
+    color: var(--color-quiet);
+    font-size: 1.125rem;
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+  }
+
+  &__text {
+    max-width: 64ch;
+  }
+
+  &__link {
+    color: var(--color-accent);
+    text-underline-offset: 0.2em;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+  }
+
+  &__mono {
+    font-family: var(--font-family-code);
+    font-size: 0.9375em;
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--border-radius);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--color-tint);
+  }
+
+  &--primary {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: #fff;
+
+    &:hover {
+      background: color-mix(in srgb, var(--color-primary), black 12%);
+    }
+  }
+
+  &--selected,
+  &--selected:hover {
+    background: var(--color-selected);
+  }
+}
+
+.field {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--border-radius);
+  background: var(--color-background);
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
