@@ -1,0 +1,108 @@
+/*
+ * Movements for any element. Import once, then add data-motion to what should move:
+ * <button data-motion="pulse" data-motion-on="hover">.
+ * data-motion-on: load (default), hover, loop or click (with playMotion).
+ * Adjust with --motion-duration and --motion-count.
+ * People who ask for less motion see a still element.
+ * Movements use translate, rotate and scale, so an element keeps its own transform.
+ */
+@media (prefers-reduced-motion: no-preference) {
+	/* Keeps the choice of one element from leaking to the ones inside it. */
+	:where([data-motion]) {
+		--_name: initial;
+		--_time: initial;
+		--_ease: initial;
+		--_origin: initial;
+		--_loop: initial;
+		--_x: initial;
+		--_y: initial;
+	}
+
+	[data-motion='pulse'] { --_name: motion-pulse; }
+	[data-motion='pop'] { --_name: motion-pop; --_time: 0.5s; --_ease: ease-out; }
+	[data-motion='shrink'] { --_name: motion-shrink; --_time: 0.7s; }
+	[data-motion='beat'] { --_name: motion-beat; --_time: 1.1s; }
+	[data-motion='bounce'] { --_name: motion-bounce; --_time: 0.7s; --_ease: ease-out; }
+	[data-motion='float'] { --_name: motion-float; --_time: 2s; }
+	[data-motion='shake'] { --_name: motion-shake; --_time: 0.5s; }
+	[data-motion='wiggle'] { --_name: motion-wiggle; --_time: 0.7s; }
+	[data-motion='swing'] { --_name: motion-swing; --_time: 1s; --_origin: 50% 0; }
+	[data-motion='sway'] { --_name: motion-sway; --_time: 1.8s; --_origin: 50% 100%; }
+	[data-motion='spin'] { --_name: motion-spin; --_time: 1s; --_ease: linear; }
+	[data-motion='spin-back'] { --_name: motion-spin-back; --_time: 1s; --_ease: linear; }
+	[data-motion='flip'] { --_name: motion-flip; --_time: 0.8s; }
+	[data-motion='fade'] { --_name: motion-fade; --_time: 1.2s; }
+	[data-motion='blink'] { --_name: motion-blink; --_time: 1s; }
+	[data-motion='nudge-up'] { --_name: motion-nudge; --_time: 0.7s; --_x: 0%; --_y: -10%; }
+	[data-motion='nudge-right'] { --_name: motion-nudge; --_time: 0.7s; --_x: 10%; --_y: 0%; }
+	[data-motion='nudge-down'] { --_name: motion-nudge; --_time: 0.7s; --_x: 0%; --_y: 10%; }
+	[data-motion='nudge-left'] { --_name: motion-nudge; --_time: 0.7s; --_x: -10%; --_y: 0%; }
+	[data-motion='nudge-up-right'] { --_name: motion-nudge; --_time: 0.7s; --_x: 8%; --_y: -8%; }
+	[data-motion='nudge-down-right'] { --_name: motion-nudge; --_time: 0.7s; --_x: 8%; --_y: 8%; }
+	[data-motion='nudge-down-left'] { --_name: motion-nudge; --_time: 0.7s; --_x: -8%; --_y: 8%; }
+	[data-motion='nudge-up-left'] { --_name: motion-nudge; --_time: 0.7s; --_x: -8%; --_y: -8%; }
+	/* Your own keyframes, with the same triggers: --motion-name: my-keyframes. */
+	[data-motion='own'] { --_name: var(--motion-name); }
+
+	[data-motion-on='loop'] { --_loop: infinite; }
+
+	:is(
+		[data-motion='draw'], [data-motion='pulse'], [data-motion='pop'], [data-motion='shrink'], [data-motion='beat'],
+		[data-motion='bounce'], [data-motion='float'], [data-motion='shake'], [data-motion='wiggle'], [data-motion='swing'],
+		[data-motion='sway'], [data-motion='spin'], [data-motion='spin-back'], [data-motion='flip'], [data-motion='fade'],
+		[data-motion='blink'], [data-motion='nudge-up'], [data-motion='nudge-right'], [data-motion='nudge-down'], [data-motion='nudge-left'],
+		[data-motion='nudge-up-right'], [data-motion='nudge-down-right'], [data-motion='nudge-down-left'], [data-motion='nudge-up-left'],
+		[data-motion='own']
+	):is(
+		:not([data-motion-on]),
+		[data-motion-on='load'],
+		[data-motion-on='loop'],
+		[data-motion-playing],
+		[data-motion-on='hover']:is(:hover, :focus-visible),
+		:host(:hover) [data-motion-on='hover'],
+		:is(a, button, summary, label, [role='button']):is(:hover, :focus-visible) [data-motion-on='hover']
+	) {
+		animation: var(--_name, none) var(--motion-duration, var(--icon-motion-duration, var(--_time, 0.9s))) var(--_ease, ease-in-out)
+			var(--_loop, var(--motion-count, var(--icon-motion-count, 1)));
+		transform-origin: var(--_origin, 50% 50%);
+	}
+
+	/* Draws the lines of an SVG. Give a line pathLength="1"; shapes without it fade in. */
+	svg[data-motion='draw']:is(
+		:not([data-motion-on]),
+		[data-motion-on='load'],
+		[data-motion-on='loop'],
+		[data-motion-playing],
+		[data-motion-on='hover']:is(:hover, :focus-visible),
+		:host(:hover) [data-motion-on='hover'],
+		:is(a, button, summary, label, [role='button']):is(:hover, :focus-visible) [data-motion-on='hover']
+	) {
+		& > [pathLength] {
+			animation: motion-draw var(--motion-duration, var(--icon-motion-duration, 0.9s)) ease-in-out
+				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
+		}
+		& > :not([pathLength]) {
+			animation: motion-appear var(--motion-duration, var(--icon-motion-duration, 0.9s)) ease-in
+				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
+		}
+	}
+}
+
+@keyframes motion-pulse { 50% { scale: 1.14; } }
+@keyframes motion-pop { 0% { scale: 0.8; opacity: 0.4; } 60% { scale: 1.1; } }
+@keyframes motion-shrink { 50% { scale: 0.84; } }
+@keyframes motion-beat { 14% { scale: 1.16; } 28% { scale: 1; } 42% { scale: 1.1; } 70% { scale: 1; } }
+@keyframes motion-bounce { 30% { translate: 0 -18%; } 60% { translate: 0 0; } 80% { translate: 0 -6%; } }
+@keyframes motion-float { 50% { translate: 0 -9%; } }
+@keyframes motion-shake { 20%, 60% { translate: -7% 0; } 40%, 80% { translate: 7% 0; } }
+@keyframes motion-wiggle { 20% { rotate: -10deg; } 40% { rotate: 9deg; } 60% { rotate: -6deg; } 80% { rotate: 3deg; } }
+@keyframes motion-swing { 20% { rotate: 14deg; } 40% { rotate: -10deg; } 60% { rotate: 6deg; } 80% { rotate: -3deg; } }
+@keyframes motion-sway { 30% { rotate: 7deg; } 70% { rotate: -7deg; } }
+@keyframes motion-spin { to { rotate: 360deg; } }
+@keyframes motion-spin-back { to { rotate: -360deg; } }
+@keyframes motion-flip { from { rotate: y 0deg; } to { rotate: y 360deg; } }
+@keyframes motion-fade { 50% { opacity: 0.25; } }
+@keyframes motion-blink { 20%, 60% { opacity: 0.15; } 40%, 80% { opacity: 1; } }
+@keyframes motion-nudge { 40% { translate: var(--_x) var(--_y); } 70% { translate: 0 0; } }
+@keyframes motion-draw { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+@keyframes motion-appear { from, 50% { opacity: 0; } }

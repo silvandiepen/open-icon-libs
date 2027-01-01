@@ -1,0 +1,47 @@
+{
+  "name": "open-icon-motion",
+  "version": "0.1.9",
+  "description": "Small CSS movements for any element: pulse, spin, nudge, wiggle and more, on load, hover, loop or click.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./motion.css": "./dist/motion.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist src/generated",
+    "generate": "node ./scripts/generate.mjs",
+    "build": "npm run clean && npm run generate && tsc -p tsconfig.json && cp src/motion.css dist/motion.css",
+    "typecheck": "npm run generate && tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test ./test/*.test.js"
+  },
+  "keywords": [
+    "animation",
+    "css",
+    "motion",
+    "svg"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/silvandiepen/open-icon-libs.git",
+    "directory": "packages/open-icon-motion"
+  },
+  "devDependencies": {
+    "jsdom": "^16.7.0"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}
