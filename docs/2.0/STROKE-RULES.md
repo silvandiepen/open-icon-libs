@@ -105,6 +105,29 @@ it inside the base instead, for example in folder-add, so composed icons deliber
 
 The pilot tests the proposed values. Sil approves them there.
 
+### How composition is built
+
+`open-icon/combine` follows the rules above, with these choices. Sil approves them from the contact sheet.
+
+- The sign's **outer corner** is placed, not its centre: 6 units from the edge of the viewBox, so small and
+  large signs line up. Narrow signs claim the width of a wider one, so an upright line does not read as part
+  of the base's side.
+- Clear space is `2 + 0.4 × width` units from the sign's painted box: 4.4 at weight 6. The cut is square, so
+  straight base lines end square.
+- Bell, shopping cart, camera, user and file have their own placement, in `combine.ts`.
+- The slash runs like the one in `eye-off`, from the top right. On `file` it runs the other way, to keep the
+  folded corner whole.
+
+The cut is a CSS `clip-path: polygon()` with `view-box`, whose corners are calculated from
+`--icon-stroke-width`. Rejected:
+
+| Candidate | Why not |
+| --- | --- |
+| `clip-path: path()` | Takes no `calc()` or variables, so the gap can't follow the width |
+| CSS mask from an image | An image can't read the page's variables |
+| SVG `<mask>` with an id | In Chrome and Firefox the cut broke when the first copy on the page was `display: none`; ids must also match between server and browser |
+| Cutting the paths at build time | One gap for all widths, and code to split curves |
+
 ## What v1 shows at small sizes
 
 - `calendar` is too dense at weight 6, and at 16 px on a 1× display its dots already merge at weight 5.
