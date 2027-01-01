@@ -1,0 +1,922 @@
+[
+  {
+    "id": "bluetooth",
+    "name": "bluetooth",
+    "label": "Bluetooth",
+    "description": "Represent Bluetooth connectivity with its standard symbol.",
+    "source": "media/icon_bluetooth.svg",
+    "category": "connectivity",
+    "tags": [
+      "wireless",
+      "pair",
+      "device"
+    ],
+    "aliases": [],
+    "family": "bluetooth",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-down",
+    "name": "node-down",
+    "label": "Node down",
+    "description": "A node with a link going down.",
+    "source": "ui/connect-down.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "endpoint",
+      "flow"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-horizontal",
+    "name": "node-horizontal",
+    "label": "Node horizontal",
+    "description": "A node with links to the left and right.",
+    "source": "ui/connect-left-right.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "pass-through",
+      "flow"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-junction",
+    "name": "node-junction",
+    "label": "Node junction",
+    "description": "A node joined on all four sides.",
+    "source": "ui/connect-4-way.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "hub",
+      "four-way"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "junction",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-junction-down",
+    "name": "node-junction-down",
+    "label": "Node junction down",
+    "description": "A node joined to the left, right and below.",
+    "source": "ui/connect-3-way-down.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "branch",
+      "three-way"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "junction-down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-junction-left",
+    "name": "node-junction-left",
+    "label": "Node junction left",
+    "description": "A node joined above, below and to the left.",
+    "source": "ui/connect-3-way-left.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "branch",
+      "three-way"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "junction-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-junction-right",
+    "name": "node-junction-right",
+    "label": "Node junction right",
+    "description": "A node joined above, below and to the right.",
+    "source": "ui/connect-3-way-right.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "branch",
+      "three-way"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "junction-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-junction-up",
+    "name": "node-junction-up",
+    "label": "Node junction up",
+    "description": "A node joined to the left, right and above.",
+    "source": "ui/connect-3-way-up.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "branch",
+      "three-way"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "junction-up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-left",
+    "name": "node-left",
+    "label": "Node left",
+    "description": "A node with a link going left.",
+    "source": "ui/connect-left.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "endpoint",
+      "flow"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-right",
+    "name": "node-right",
+    "label": "Node right",
+    "description": "A node with a link going right.",
+    "source": "ui/connect-right.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "endpoint",
+      "flow"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-up",
+    "name": "node-up",
+    "label": "Node up",
+    "description": "A node with a link going up.",
+    "source": "ui/connect-up.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "endpoint",
+      "flow"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "node-vertical",
+    "name": "node-vertical",
+    "label": "Node vertical",
+    "description": "A node with links above and below.",
+    "source": "ui/connect-top-bottom.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "pass-through",
+      "flow"
+    ],
+    "aliases": [],
+    "family": "node",
+    "state": "vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-a",
+    "name": "plug-type-a",
+    "label": "Plug type a",
+    "description": "A type A mains plug.",
+    "source": "ui/plug-type-a.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "america",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-a",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-b",
+    "name": "plug-type-b",
+    "label": "Plug type b",
+    "description": "A type B mains plug.",
+    "source": "ui/plug-type-b.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "america",
+      "grounded"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-b",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-c",
+    "name": "plug-type-c",
+    "label": "Plug type c",
+    "description": "A type C mains plug.",
+    "source": "ui/plug-type-c.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "europlug",
+      "electricity"
+    ],
+    "aliases": [
+      "europlug"
+    ],
+    "family": "plug",
+    "state": "type-c",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-d",
+    "name": "plug-type-d",
+    "label": "Plug type d",
+    "description": "A type D mains plug.",
+    "source": "ui/plug-type-d.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "india",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-d",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-g",
+    "name": "plug-type-g",
+    "label": "Plug type g",
+    "description": "A type G mains plug.",
+    "source": "ui/plug-type-g.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "britain",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-g",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-i",
+    "name": "plug-type-i",
+    "label": "Plug type i",
+    "description": "A type I mains plug.",
+    "source": "ui/plug-type-I.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "australia",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-i",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-j",
+    "name": "plug-type-j",
+    "label": "Plug type j",
+    "description": "A type J mains plug.",
+    "source": "ui/plug-type-j.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "switzerland",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-j",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-k",
+    "name": "plug-type-k",
+    "label": "Plug type k",
+    "description": "A type K mains plug.",
+    "source": "ui/plug-type-k.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "denmark",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-k",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug-type-l-italian",
+    "name": "plug-type-l-italian",
+    "label": "Plug type l italian",
+    "description": "A type L mains plug.",
+    "source": "ui/plug-type-l.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "italy",
+      "electricity"
+    ],
+    "aliases": [],
+    "family": "plug",
+    "state": "type-l-italian",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sim-card",
+    "name": "sim-card",
+    "label": "SIM card",
+    "description": "Represent a mobile subscription using a SIM card with its chip.",
+    "source": "ui/sim.svg",
+    "category": "connectivity",
+    "tags": [
+      "mobile",
+      "phone",
+      "carrier",
+      "cellular"
+    ],
+    "aliases": [
+      "sim"
+    ],
+    "family": "sim-card",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-a",
+    "name": "socket-type-a",
+    "label": "Socket type a",
+    "description": "A type A wall socket.",
+    "source": "ui/socket-type-a.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "america"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-a",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-b",
+    "name": "socket-type-b",
+    "label": "Socket type b",
+    "description": "A type B wall socket.",
+    "source": "ui/socket-type-b.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "america"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-b",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-c",
+    "name": "socket-type-c",
+    "label": "Socket type c",
+    "description": "A type C wall socket with two holes.",
+    "source": "ui/socket-type-c.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "europe"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-c",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-d",
+    "name": "socket-type-d",
+    "label": "Socket type d",
+    "description": "A type D wall socket.",
+    "source": "ui/socket-type-d.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "india"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-d",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-e",
+    "name": "socket-type-e",
+    "label": "Socket type e",
+    "description": "A type E wall socket.",
+    "source": "ui/socket-type-e.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "france"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-e",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-f",
+    "name": "socket-type-f",
+    "label": "Socket type f",
+    "description": "A type F wall socket with side clips.",
+    "source": "ui/socket-type-f.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "schuko"
+    ],
+    "aliases": [
+      "schuko"
+    ],
+    "family": "socket",
+    "state": "type-f",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-g",
+    "name": "socket-type-g",
+    "label": "Socket type g",
+    "description": "A type G wall socket.",
+    "source": "ui/socket-type-g.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "britain"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-g",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-i",
+    "name": "socket-type-i",
+    "label": "Socket type i",
+    "description": "A type I wall socket.",
+    "source": "ui/socket-type-i.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "australia"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-i",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-j",
+    "name": "socket-type-j",
+    "label": "Socket type j",
+    "description": "A type J wall socket.",
+    "source": "ui/socket-type-j.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "switzerland"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-j",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-k",
+    "name": "socket-type-k",
+    "label": "Socket type k",
+    "description": "A type K wall socket.",
+    "source": "ui/socket-type-k.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "denmark"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-k",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-l-italian",
+    "name": "socket-type-l-italian",
+    "label": "Socket type l italian",
+    "description": "A round type L wall socket with three holes in a row.",
+    "source": "ui/socket-type-l-circle.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "italy"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-l-italian",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "socket-type-l-italian-strip",
+    "name": "socket-type-l-italian-strip",
+    "label": "Socket type l italian strip",
+    "description": "A narrow rectangular type L socket.",
+    "source": "ui/socket-type-l-rectangle.svg",
+    "category": "connectivity",
+    "tags": [
+      "power",
+      "outlet",
+      "italy"
+    ],
+    "aliases": [],
+    "family": "socket",
+    "state": "type-l-italian-strip",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wifi",
+    "name": "wifi",
+    "label": "Wi-Fi",
+    "description": "Represent wireless connectivity using curved signal bars.",
+    "source": "media/icon_wifi.svg",
+    "category": "connectivity",
+    "tags": [
+      "network",
+      "internet"
+    ],
+    "aliases": [
+      "wireless"
+    ],
+    "family": "wifi",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wifi-fine",
+    "name": "wifi-fine",
+    "label": "Wi-Fi fine",
+    "description": "Wireless signal arcs with a very small dot.",
+    "source": "media/icon_wifi-2.svg",
+    "category": "connectivity",
+    "tags": [
+      "network",
+      "wireless",
+      "signal"
+    ],
+    "aliases": [],
+    "family": "wifi",
+    "state": "fine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wifi-ring",
+    "name": "wifi-ring",
+    "label": "Wi-Fi ring",
+    "description": "Wireless signal arcs with a hollow dot.",
+    "source": "media/icon_wifi-rounded.svg",
+    "category": "connectivity",
+    "tags": [
+      "network",
+      "wireless",
+      "signal"
+    ],
+    "aliases": [],
+    "family": "wifi",
+    "state": "ring",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wifi-wedge",
+    "name": "wifi-wedge",
+    "label": "Wi-Fi wedge",
+    "description": "Wireless signal arcs ending in a pointed wedge.",
+    "source": "media/icon_wifi-3.svg",
+    "category": "connectivity",
+    "tags": [
+      "network",
+      "wireless",
+      "signal"
+    ],
+    "aliases": [],
+    "family": "wifi",
+    "state": "wedge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

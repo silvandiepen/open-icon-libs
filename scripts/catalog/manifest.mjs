@@ -1,9 +1,13 @@
-import { readFile, realpath, stat } from 'node:fs/promises';
+import { readdir, readFile, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 
 const slug = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
 const statuses = new Set(['pending', 'approved']);
 const directions = new Set(['none', 'up', 'right', 'down', 'left']);
+// A name says what is drawn: no numbering, and no size or weight, which are settings.
+const numbered = /\d$/;
+const sized = /(?:^|-)(?:s|m|l|xl|fat)$/;
+export const MAX_CATEGORY_SIZE = 120;
 const object = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 const text = (value) => typeof value === 'string' && value.trim() === value && value.length > 0;
 
@@ -43,6 +47,8 @@ export function validateManifest(manifest, { release = false } = {}) {
 	const lookup = new Map();
 	const claim = (name, id) => {
 		if (!text(name)) return;
+		if (numbered.test(name)) errors.push(`${id}: name ${name} ends in a number; say what differs`);
+		if (sized.test(name)) errors.push(`${id}: name ${name} has a size suffix`);
 		if (lookup.has(name)) errors.push(`lookup collision: ${name} (${lookup.get(name)}, ${id})`);
 		else lookup.set(name, id);
 	};
@@ -70,12 +76,39 @@ export function validateManifest(manifest, { release = false } = {}) {
 		// No motion implementation has passed review yet. Never advertise proposed presets as working.
 		if (!Array.isArray(icon.animations) || icon.animations.length) errors.push(`${at}.animations: must be empty until tested motion support is implemented`);
 	}
+	const icons = Array.isArray(manifest.icons) ? manifest.icons : [];
+	for (const category of categories) {
+		const size = icons.filter((icon) => icon?.category === category).length;
+		if (size > MAX_CATEGORY_SIZE) errors.push(`category ${category}: ${size} icons, more than ${MAX_CATEGORY_SIZE}; split it`);
+	}
 	return errors;
+}
+
+/**
+ * Reads the categories and, unless the file lists its icons itself, the records in `icons/<category>.json`
+ * next to it. Both give the same shape.
+ */
+export async function readManifest(manifestPath) {
+	const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+	if (manifest.icons) return manifest;
+	const folder = path.join(path.dirname(manifestPath), 'icons');
+	const order = manifest.categories.map(({ id }) => `${id}.json`);
+	const files = (await readdir(folder)).filter((file) => file.endsWith('.json'));
+	const stray = files.find((file) => !order.includes(file));
+	if (stray) throw new Error(`catalog/icons/${stray} has no category with that name`);
+	const icons = [];
+	for (const file of order.filter((name) => files.includes(name))) {
+		const records = JSON.parse(await readFile(path.join(folder, file), 'utf8'));
+		const misfiled = records.find((icon) => `${icon?.category}.json` !== file);
+		if (misfiled) throw new Error(`catalog/icons/${file}: ${misfiled?.id} belongs in ${misfiled?.category}.json`);
+		icons.push(...records);
+	}
+	return { ...manifest, icons };
 }
 
 /** Resolve sources physically, rejecting missing files and symlinks outside the source root. */
 export async function loadManifest(manifestPath, sourceRoot, options) {
-	const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+	const manifest = await readManifest(manifestPath);
 	const errors = validateManifest(manifest, options);
 	if (errors.length) throw new Error(`Invalid Open Icon manifest:\n${errors.join('\n')}`);
 	const root = await realpath(sourceRoot);

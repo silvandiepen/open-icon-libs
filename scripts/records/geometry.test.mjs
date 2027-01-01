@@ -55,17 +55,36 @@ test('anything outside the drawing rules is refused with a reason', () => {
 	assert.throws(() => parseSource(`<svg viewBox="0 0 72 72">${shape}`, 'bad'), /bad: /);
 });
 
-test('the 52 records all parse, and generation is repeatable', async () => {
+test('a dashed line keeps its pattern, and a dotted one must stay dotted at every width', () => {
+	const dashed = (pattern, extra = '', limit = '') =>
+		parseSource(svg(`<line ${limit} ${line} style="stroke:black;stroke-width:4;stroke-dasharray:${pattern};${extra}"/>`), 'bad')[0];
+	assert.equal(dashed('3.92, 3.92').dash, '3.92 3.92');
+	assert.equal(dashed('0 5.92', 'stroke-linecap:round', 'data-max="4"').dash, '0 5.92');
+	for (const [args, reason] of [
+		[['3'], /pairs of a dash and a gap/],
+		[['3 x'], /pairs of a dash and a gap/],
+		[['3 0'], /empty gap/],
+		[['0 5'], /invisible/],
+		[['0 5.92', 'stroke-linecap:round'], /closes up/],
+		[['0 4', 'stroke-linecap:round', 'data-max="4"'], /closes up/],
+	]) assert.throws(() => dashed(...args), reason);
+});
+
+test('every record parses, and generation is repeatable', async () => {
 	const records = await loadRecords();
-	assert.equal(records.length, 52);
-	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 52);
+	assert.equal(records.length, 1069);
+	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 1069);
 	const files = renderPackages(records);
-	assert.equal(Object.keys(files).length, 160);
+	assert.equal(Object.keys(files).length, 1069 * 3 + 4);
 	assert.deepEqual(files, renderPackages(await loadRecords()));
 });
 
 test('a heavy drawing takes over at width 7 and shares what stays the same', () => {
 	const [outline, detail, simple] = ['a', 'b', 'c'].map((d) => ({ tag: 'path', geometry: { d }, stroke: 'line' }));
 	assert.deepEqual(addHeavy([outline, detail], [outline, simple], 'a'), [outline, { ...detail, until: 7 }, { ...simple, from: 7 }]);
-	assert.throws(() => addHeavy([{ ...outline, from: 3 }], [simple], 'bad'), /bad: data-from/);
+	// What the heavy drawing puts under a shared shape stays under it.
+	assert.deepEqual(addHeavy([detail, outline], [simple, outline], 'a'), [{ ...detail, until: 7 }, { ...simple, from: 7 }, outline]);
+	assert.deepEqual(addHeavy([detail], [{ ...simple, from: 6 }], 'a'), [{ ...detail, until: 6 }, { ...simple, from: 6 }]);
+	assert.throws(() => addHeavy([{ ...outline, from: 3 }], [simple], 'bad'), /bad: with a heavy drawing/);
+	assert.throws(() => addHeavy([outline], [{ ...simple, from: 6 }, detail], 'bad'), /bad: with a heavy drawing/);
 });

@@ -1,0 +1,459 @@
+[
+  {
+    "id": "barbecue",
+    "name": "barbecue",
+    "label": "Barbecue",
+    "description": "A kettle barbecue with rising smoke.",
+    "source": "misc/barbecue.svg",
+    "category": "food",
+    "tags": [
+      "grill",
+      "outdoor",
+      "cooking"
+    ],
+    "aliases": [
+      "bbq",
+      "grill"
+    ],
+    "family": "barbecue",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bottle",
+    "name": "bottle",
+    "label": "Bottle",
+    "description": "A single bottle with a narrow neck.",
+    "source": "food-drinks/icon_bottle.svg",
+    "category": "food",
+    "tags": [
+      "drink",
+      "wine",
+      "beer"
+    ],
+    "aliases": [],
+    "family": "bottle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bottles",
+    "name": "bottles",
+    "label": "Bottles",
+    "description": "Two bottles standing side by side.",
+    "source": "food-drinks/icon_bottles.svg",
+    "category": "food",
+    "tags": [
+      "drinks",
+      "bar",
+      "wine"
+    ],
+    "aliases": [],
+    "family": "bottles",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bread",
+    "name": "bread",
+    "label": "Bread",
+    "description": "A slice of bread.",
+    "source": "food-drinks/icon_bread slice.svg",
+    "category": "food",
+    "tags": [
+      "bakery",
+      "toast",
+      "loaf"
+    ],
+    "aliases": [
+      "toast"
+    ],
+    "family": "bread",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "burger",
+    "name": "burger",
+    "label": "Burger",
+    "description": "A burger with a bun and filling.",
+    "source": "food-drinks/icon_hamburger.svg",
+    "category": "food",
+    "tags": [
+      "hamburger",
+      "fast-food",
+      "meal"
+    ],
+    "aliases": [
+      "hamburger"
+    ],
+    "family": "burger",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "coffee-beans",
+    "name": "coffee-beans",
+    "label": "Coffee beans",
+    "description": "Two coffee beans.",
+    "source": "food-drinks/icon_coffee-beans.svg",
+    "category": "food",
+    "tags": [
+      "roast",
+      "cafe",
+      "ingredient"
+    ],
+    "aliases": [],
+    "family": "coffee",
+    "state": "beans",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "coffee-cup",
+    "name": "coffee-cup",
+    "label": "Coffee cup",
+    "description": "A steaming cup with a handle.",
+    "source": "food-drinks/icon_coffee cup.svg",
+    "category": "food",
+    "tags": [
+      "hot",
+      "drink",
+      "cafe",
+      "mug"
+    ],
+    "aliases": [
+      "coffee"
+    ],
+    "family": "coffee",
+    "state": "cup",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "coffee-maker",
+    "name": "coffee-maker",
+    "label": "Coffee maker",
+    "description": "A drip coffee maker with a glass jug.",
+    "source": "food-drinks/icon_coffee machine.svg",
+    "category": "food",
+    "tags": [
+      "drip",
+      "kitchen",
+      "appliance"
+    ],
+    "aliases": [
+      "coffee-machine"
+    ],
+    "family": "coffee",
+    "state": "maker",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cognac-glass",
+    "name": "cognac-glass",
+    "label": "Cognac glass",
+    "description": "A rounded brandy glass with liquid in it.",
+    "source": "food-drinks/icon_cognac glass.svg",
+    "category": "food",
+    "tags": [
+      "brandy",
+      "whisky",
+      "drink"
+    ],
+    "aliases": [
+      "snifter"
+    ],
+    "family": "cognac",
+    "state": "glass",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cookie",
+    "name": "cookie",
+    "label": "Cookie",
+    "description": "A cookie with a bite taken out.",
+    "source": "ui/cookie.svg",
+    "category": "food",
+    "tags": [
+      "biscuit",
+      "snack",
+      "privacy"
+    ],
+    "aliases": [
+      "biscuit"
+    ],
+    "family": "cookie",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cooking-utensils",
+    "name": "cooking-utensils",
+    "label": "Cooking utensils",
+    "description": "A spatula, spoon and whisk.",
+    "source": "misc/kitchen-cutlery.svg",
+    "category": "food",
+    "tags": [
+      "kitchen",
+      "whisk",
+      "spatula"
+    ],
+    "aliases": [
+      "utensils"
+    ],
+    "family": "cooking",
+    "state": "utensils",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cutlery",
+    "name": "cutlery",
+    "label": "Cutlery",
+    "description": "A fork, knife and spoon.",
+    "source": "misc/kitchen-utensils.svg",
+    "category": "food",
+    "tags": [
+      "fork",
+      "knife",
+      "spoon",
+      "dining"
+    ],
+    "aliases": [
+      "restaurant"
+    ],
+    "family": "cutlery",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "espresso-machine",
+    "name": "espresso-machine",
+    "label": "Espresso machine",
+    "description": "An espresso machine with a cup shelf and spout.",
+    "source": "food-drinks/icon_espresso machine.svg",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "barista",
+      "appliance"
+    ],
+    "aliases": [],
+    "family": "espresso",
+    "state": "machine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "espresso-machine-cup",
+    "name": "espresso-machine-cup",
+    "label": "Espresso machine cup",
+    "description": "An espresso machine pouring into a cup.",
+    "source": "food-drinks/icon_espresso machine 2.svg",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "barista",
+      "cafe"
+    ],
+    "aliases": [],
+    "family": "espresso",
+    "state": "machine-cup",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "espresso-machine-lever",
+    "name": "espresso-machine-lever",
+    "label": "Espresso machine lever",
+    "description": "An espresso machine with a large lever group head.",
+    "source": "food-drinks/icon_espresso machine e61.svg",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "barista",
+      "group-head"
+    ],
+    "aliases": [],
+    "family": "espresso",
+    "state": "machine-lever",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "moka-pot",
+    "name": "moka-pot",
+    "label": "Moka pot",
+    "description": "An eight-sided stovetop coffee pot.",
+    "source": "food-drinks/icon_perculator.svg",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "percolator",
+      "stovetop"
+    ],
+    "aliases": [
+      "percolator"
+    ],
+    "family": "moka",
+    "state": "pot",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "portafilter",
+    "name": "portafilter",
+    "label": "Portafilter",
+    "description": "The handled filter holder of an espresso machine.",
+    "source": "food-drinks/icon_espresso pistol.svg",
+    "category": "food",
+    "tags": [
+      "coffee",
+      "barista",
+      "espresso"
+    ],
+    "aliases": [],
+    "family": "portafilter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wine-glass",
+    "name": "wine-glass",
+    "label": "Wine glass",
+    "description": "A stemmed glass partly filled with wine.",
+    "source": "food-drinks/icon_wine glass.svg",
+    "category": "food",
+    "tags": [
+      "drink",
+      "bar",
+      "alcohol"
+    ],
+    "aliases": [
+      "wine"
+    ],
+    "family": "wine",
+    "state": "glass",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

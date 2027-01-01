@@ -1,0 +1,1147 @@
+[
+  {
+    "id": "align-bottom",
+    "name": "align-bottom",
+    "label": "Align bottom",
+    "description": "Two bars aligned to a line at the bottom.",
+    "source": "ui/align-y-bottom.svg",
+    "category": "layout",
+    "tags": [
+      "objects",
+      "arrange",
+      "baseline"
+    ],
+    "aliases": [],
+    "family": "align",
+    "state": "bottom",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "align-center-horizontal",
+    "name": "align-center-horizontal",
+    "label": "Align center horizontal",
+    "description": "Two bars centred on a vertical line.",
+    "source": "ui/align-x-center.svg",
+    "category": "layout",
+    "tags": [
+      "objects",
+      "arrange",
+      "middle"
+    ],
+    "aliases": [],
+    "family": "align",
+    "state": "center-horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "align-center-vertical",
+    "name": "align-center-vertical",
+    "label": "Align center vertical",
+    "description": "Two bars centred on a horizontal line.",
+    "source": "ui/align-y-center.svg",
+    "category": "layout",
+    "tags": [
+      "objects",
+      "arrange",
+      "middle"
+    ],
+    "aliases": [],
+    "family": "align",
+    "state": "center-vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "align-left",
+    "name": "align-left",
+    "label": "Align left",
+    "description": "Two bars aligned to a line on the left.",
+    "source": "ui/align-x-left.svg",
+    "category": "layout",
+    "tags": [
+      "objects",
+      "arrange",
+      "start"
+    ],
+    "aliases": [],
+    "family": "align",
+    "state": "left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "align-right",
+    "name": "align-right",
+    "label": "Align right",
+    "description": "Two bars aligned to a line on the right.",
+    "source": "ui/align-x-right.svg",
+    "category": "layout",
+    "tags": [
+      "objects",
+      "arrange",
+      "end"
+    ],
+    "aliases": [],
+    "family": "align",
+    "state": "right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "align-top",
+    "name": "align-top",
+    "label": "Align top",
+    "description": "Two bars aligned to a line at the top.",
+    "source": "ui/align-y-top.svg",
+    "category": "layout",
+    "tags": [
+      "objects",
+      "arrange"
+    ],
+    "aliases": [],
+    "family": "align",
+    "state": "top",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "board",
+    "name": "board",
+    "label": "Board",
+    "description": "A plain square panel.",
+    "source": "ui/board.svg",
+    "category": "layout",
+    "tags": [
+      "square",
+      "canvas",
+      "panel"
+    ],
+    "aliases": [
+      "square"
+    ],
+    "family": "board",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "columns-two",
+    "name": "columns-two",
+    "label": "Columns two",
+    "description": "Two tall panels side by side.",
+    "source": "ui/board-multi-2-vertical.svg",
+    "category": "layout",
+    "tags": [
+      "panels",
+      "dashboard",
+      "split"
+    ],
+    "aliases": [],
+    "family": "columns",
+    "state": "two",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dashboard-panels",
+    "name": "dashboard-panels",
+    "label": "Dashboard panels",
+    "description": "Four panels of different heights.",
+    "source": "ui/board-multi-dashboard.svg",
+    "category": "layout",
+    "tags": [
+      "widgets",
+      "overview",
+      "grid"
+    ],
+    "aliases": [
+      "widgets"
+    ],
+    "family": "dashboard",
+    "state": "panels",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "distribute-bottom-aligned",
+    "name": "distribute-bottom-aligned",
+    "label": "Distribute bottom aligned",
+    "description": "Two bars each resting on a horizontal line.",
+    "source": "ui/distribute-x-top.svg",
+    "category": "layout",
+    "tags": [
+      "spacing",
+      "arrange",
+      "rows"
+    ],
+    "aliases": [],
+    "family": "distribute",
+    "state": "bottom-aligned",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "distribute-columns-center",
+    "name": "distribute-columns-center",
+    "label": "Distribute columns center",
+    "description": "Two bars each centred on a vertical line.",
+    "source": "ui/distribute-y-center.svg",
+    "category": "layout",
+    "tags": [
+      "spacing",
+      "arrange",
+      "columns"
+    ],
+    "aliases": [],
+    "family": "distribute",
+    "state": "columns-center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "distribute-left-aligned",
+    "name": "distribute-left-aligned",
+    "label": "Distribute left aligned",
+    "description": "Two bars each starting at a vertical line.",
+    "source": "ui/distribute-y-bottom.svg",
+    "category": "layout",
+    "tags": [
+      "spacing",
+      "arrange",
+      "columns"
+    ],
+    "aliases": [],
+    "family": "distribute",
+    "state": "left-aligned",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "distribute-right-aligned",
+    "name": "distribute-right-aligned",
+    "label": "Distribute right aligned",
+    "description": "Two bars each ending at a vertical line.",
+    "source": "ui/distribute-y-top.svg",
+    "category": "layout",
+    "tags": [
+      "spacing",
+      "arrange",
+      "columns"
+    ],
+    "aliases": [],
+    "family": "distribute",
+    "state": "right-aligned",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "distribute-rows-center",
+    "name": "distribute-rows-center",
+    "label": "Distribute rows center",
+    "description": "Two bars each centred on a horizontal line.",
+    "source": "ui/distribute-x-center.svg",
+    "category": "layout",
+    "tags": [
+      "spacing",
+      "arrange",
+      "rows"
+    ],
+    "aliases": [],
+    "family": "distribute",
+    "state": "rows-center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "distribute-top-aligned",
+    "name": "distribute-top-aligned",
+    "label": "Distribute top aligned",
+    "description": "Two bars each hanging from a horizontal line.",
+    "source": "ui/distribute-x-bottom.svg",
+    "category": "layout",
+    "tags": [
+      "spacing",
+      "arrange",
+      "rows"
+    ],
+    "aliases": [],
+    "family": "distribute",
+    "state": "top-aligned",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "grid",
+    "name": "grid",
+    "label": "Grid",
+    "description": "A square divided by a three by three line grid.",
+    "source": "ui/grid.svg",
+    "category": "layout",
+    "tags": [
+      "lines",
+      "table",
+      "guides"
+    ],
+    "aliases": [],
+    "family": "grid",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "grid-four",
+    "name": "grid-four",
+    "label": "Grid four",
+    "description": "Four equal square panels.",
+    "source": "ui/board-multi.svg",
+    "category": "layout",
+    "tags": [
+      "tiles",
+      "apps",
+      "dashboard"
+    ],
+    "aliases": [
+      "apps",
+      "grid-view"
+    ],
+    "family": "grid",
+    "state": "four",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "layers",
+    "name": "layers",
+    "label": "Layers",
+    "description": "Three overlapping squares.",
+    "source": "ui/layers-3.svg",
+    "category": "layout",
+    "tags": [
+      "stack",
+      "order",
+      "arrange"
+    ],
+    "aliases": [
+      "stack"
+    ],
+    "family": "layers",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "layers-three-dashed",
+    "name": "layers-three-dashed",
+    "label": "Layers three dashed",
+    "description": "A square over two dashed outlines.",
+    "source": "ui/layers-3-dotted.svg",
+    "category": "layout",
+    "tags": [
+      "stack",
+      "selection",
+      "arrange"
+    ],
+    "aliases": [],
+    "family": "layers",
+    "state": "three-dashed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "layers-two",
+    "name": "layers-two",
+    "label": "Layers two",
+    "description": "Two overlapping squares.",
+    "source": "ui/layers-2.svg",
+    "category": "layout",
+    "tags": [
+      "stack",
+      "duplicate",
+      "copy"
+    ],
+    "aliases": [
+      "copy",
+      "duplicate"
+    ],
+    "family": "layers",
+    "state": "two",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "layers-two-dashed",
+    "name": "layers-two-dashed",
+    "label": "Layers two dashed",
+    "description": "A square over a dashed outline.",
+    "source": "ui/layers-2-dotted.svg",
+    "category": "layout",
+    "tags": [
+      "stack",
+      "duplicate",
+      "selection"
+    ],
+    "aliases": [],
+    "family": "layers",
+    "state": "two-dashed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "panels-bottom-pair",
+    "name": "panels-bottom-pair",
+    "label": "Panels bottom pair",
+    "description": "One wide panel above two small panels.",
+    "source": "ui/board-multi-t-up.svg",
+    "category": "layout",
+    "tags": [
+      "dashboard",
+      "tiles",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "panels",
+    "state": "bottom-pair",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "panels-left-pair",
+    "name": "panels-left-pair",
+    "label": "Panels left pair",
+    "description": "Two small panels left of one tall panel.",
+    "source": "ui/board-multi-t-left.svg",
+    "category": "layout",
+    "tags": [
+      "dashboard",
+      "tiles",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "panels",
+    "state": "left-pair",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "panels-right-pair",
+    "name": "panels-right-pair",
+    "label": "Panels right pair",
+    "description": "One tall panel left of two small panels.",
+    "source": "ui/board-multi-t-right.svg",
+    "category": "layout",
+    "tags": [
+      "dashboard",
+      "tiles",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "panels",
+    "state": "right-pair",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "panels-top-pair",
+    "name": "panels-top-pair",
+    "label": "Panels top pair",
+    "description": "Two small panels above one wide panel.",
+    "source": "ui/board-multi-t-down.svg",
+    "category": "layout",
+    "tags": [
+      "dashboard",
+      "tiles",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "panels",
+    "state": "top-pair",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rows-two",
+    "name": "rows-two",
+    "label": "Rows two",
+    "description": "Two wide panels stacked.",
+    "source": "ui/board-multi-2-horizontal.svg",
+    "category": "layout",
+    "tags": [
+      "panels",
+      "dashboard",
+      "stack"
+    ],
+    "aliases": [],
+    "family": "rows",
+    "state": "two",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "section",
+    "name": "section",
+    "label": "Section",
+    "description": "A panel with a label tab at the top.",
+    "source": "ui/section.svg",
+    "category": "layout",
+    "tags": [
+      "label",
+      "group",
+      "frame"
+    ],
+    "aliases": [],
+    "family": "section",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "selection-align",
+    "name": "selection-align",
+    "label": "Selection align",
+    "description": "A selection box with handles and a centre point.",
+    "source": "ui/align-selection.svg",
+    "category": "layout",
+    "tags": [
+      "handles",
+      "transform",
+      "bounds"
+    ],
+    "aliases": [],
+    "family": "selection",
+    "state": "align",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sidebar-left",
+    "name": "sidebar-left",
+    "label": "Sidebar left",
+    "description": "A window with a panel on the left.",
+    "source": "ui/window-sidebar-left.svg",
+    "category": "layout",
+    "tags": [
+      "panel",
+      "navigation",
+      "drawer"
+    ],
+    "aliases": [
+      "sidebar"
+    ],
+    "family": "sidebar",
+    "state": "left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sidebar-right",
+    "name": "sidebar-right",
+    "label": "Sidebar right",
+    "description": "A window with a panel on the right.",
+    "source": "ui/window-sidebar-right.svg",
+    "category": "layout",
+    "tags": [
+      "panel",
+      "inspector",
+      "drawer"
+    ],
+    "aliases": [],
+    "family": "sidebar",
+    "state": "right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-bottom-quarter",
+    "name": "split-bottom-quarter",
+    "label": "Split bottom quarter",
+    "description": "A square with a line a quarter from the bottom.",
+    "source": "ui/board-split-3-1-horizontal.svg",
+    "category": "layout",
+    "tags": [
+      "footer",
+      "section",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "bottom-quarter",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-columns",
+    "name": "split-columns",
+    "label": "Split columns",
+    "description": "A square divided into two equal columns.",
+    "source": "ui/board-split-2-vertical.svg",
+    "category": "layout",
+    "tags": [
+      "halves",
+      "vertical",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "columns",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-columns-four",
+    "name": "split-columns-four",
+    "label": "Split columns four",
+    "description": "A square divided into four columns.",
+    "source": "ui/board-split-4-vertical.svg",
+    "category": "layout",
+    "tags": [
+      "quarters",
+      "vertical",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "columns-four",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-columns-three",
+    "name": "split-columns-three",
+    "label": "Split columns three",
+    "description": "A square divided into three columns.",
+    "source": "ui/board-split-3-vertical.svg",
+    "category": "layout",
+    "tags": [
+      "thirds",
+      "vertical",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "columns-three",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-left-quarter",
+    "name": "split-left-quarter",
+    "label": "Split left quarter",
+    "description": "A square with a line a quarter from the left.",
+    "source": "ui/board-split-1-3-vertical.svg",
+    "category": "layout",
+    "tags": [
+      "sidebar",
+      "column",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "left-quarter",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-right-quarter",
+    "name": "split-right-quarter",
+    "label": "Split right quarter",
+    "description": "A square with a line a quarter from the right.",
+    "source": "ui/board-split-3-1-vertical.svg",
+    "category": "layout",
+    "tags": [
+      "sidebar",
+      "column",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "right-quarter",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-rows",
+    "name": "split-rows",
+    "label": "Split rows",
+    "description": "A square divided into two equal rows.",
+    "source": "ui/board-split-2-horizontal.svg",
+    "category": "layout",
+    "tags": [
+      "halves",
+      "horizontal",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "rows",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-rows-four",
+    "name": "split-rows-four",
+    "label": "Split rows four",
+    "description": "A square divided into four rows.",
+    "source": "ui/board-split-4-horizontal.svg",
+    "category": "layout",
+    "tags": [
+      "quarters",
+      "horizontal",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "rows-four",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-rows-three",
+    "name": "split-rows-three",
+    "label": "Split rows three",
+    "description": "A square divided into three rows.",
+    "source": "ui/board-split-3-horizontal.svg",
+    "category": "layout",
+    "tags": [
+      "thirds",
+      "horizontal",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "rows-three",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-tee-bottom",
+    "name": "split-tee-bottom",
+    "label": "Split tee bottom",
+    "description": "A square with one cell above two.",
+    "source": "ui/board-split-t-up.svg",
+    "category": "layout",
+    "tags": [
+      "layout",
+      "sections",
+      "tiles"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "tee-bottom",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-tee-left",
+    "name": "split-tee-left",
+    "label": "Split tee left",
+    "description": "A square with two cells left of one.",
+    "source": "ui/board-split-t-left.svg",
+    "category": "layout",
+    "tags": [
+      "layout",
+      "sections",
+      "tiles"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "tee-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-tee-right",
+    "name": "split-tee-right",
+    "label": "Split tee right",
+    "description": "A square with one cell left of two.",
+    "source": "ui/board-split-t-right.svg",
+    "category": "layout",
+    "tags": [
+      "layout",
+      "sections",
+      "tiles"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "tee-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-tee-top",
+    "name": "split-tee-top",
+    "label": "Split tee top",
+    "description": "A square with two cells above one.",
+    "source": "ui/board-split-t-down.svg",
+    "category": "layout",
+    "tags": [
+      "layout",
+      "sections",
+      "tiles"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "tee-top",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "split-top-quarter",
+    "name": "split-top-quarter",
+    "label": "Split top quarter",
+    "description": "A square with a line a quarter from the top.",
+    "source": "ui/board-split-1-3-horizontal.svg",
+    "category": "layout",
+    "tags": [
+      "header",
+      "section",
+      "layout"
+    ],
+    "aliases": [],
+    "family": "split",
+    "state": "top-quarter",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "table",
+    "name": "table",
+    "label": "Table",
+    "description": "A table with a header row and three columns.",
+    "source": "ui/tables.svg",
+    "category": "layout",
+    "tags": [
+      "columns",
+      "rows",
+      "data"
+    ],
+    "aliases": [
+      "tables"
+    ],
+    "family": "table",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "window",
+    "name": "window",
+    "label": "Window",
+    "description": "A plain window with three title bar dots.",
+    "source": "ui/window.svg",
+    "category": "layout",
+    "tags": [
+      "app",
+      "frame",
+      "dialog"
+    ],
+    "aliases": [],
+    "family": "window",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "windows",
+    "name": "windows",
+    "label": "Windows",
+    "description": "Two overlapping windows.",
+    "source": "ui/window-multi.svg",
+    "category": "layout",
+    "tags": [
+      "multiple",
+      "tabs",
+      "copies"
+    ],
+    "aliases": [
+      "tabs"
+    ],
+    "family": "windows",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

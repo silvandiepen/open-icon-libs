@@ -1,0 +1,608 @@
+[
+  {
+    "id": "arrow-down-small",
+    "name": "arrow-down-small",
+    "label": "Arrow down small",
+    "description": "A short downward arrow as printed on a keyboard key.",
+    "source": "ui/key-down.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "arrow-key",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-small",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-small",
+    "name": "arrow-up-small",
+    "label": "Arrow up small",
+    "description": "A short upward arrow as printed on a keyboard key.",
+    "source": "ui/key-up.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "arrow-key",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-small",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "backspace",
+    "name": "backspace",
+    "label": "Backspace",
+    "description": "A backspace key shape with a cross.",
+    "source": "ui/key-backspace.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "delete",
+      "erase"
+    ],
+    "aliases": [
+      "erase"
+    ],
+    "family": "backspace",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "caps-lock",
+    "name": "caps-lock",
+    "label": "Caps lock",
+    "description": "A hollow upward arrow above a bar.",
+    "source": "ui/key-tab.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "uppercase",
+      "shift"
+    ],
+    "aliases": [],
+    "family": "caps",
+    "state": "lock",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chip",
+    "name": "chip",
+    "label": "Chip",
+    "description": "A square computer chip with pins.",
+    "source": "misc/chip.svg",
+    "category": "devices",
+    "tags": [
+      "processor",
+      "cpu",
+      "hardware"
+    ],
+    "aliases": [
+      "cpu"
+    ],
+    "family": "chip",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "command-key",
+    "name": "command-key",
+    "label": "Command key",
+    "description": "The looped square command symbol.",
+    "source": "ui/key-mac-command.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "mac",
+      "shortcut"
+    ],
+    "aliases": [
+      "command",
+      "cmd"
+    ],
+    "family": "command",
+    "state": "key",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "delete-box",
+    "name": "delete-box",
+    "label": "Delete box",
+    "description": "A square key with a cross.",
+    "source": "ui/key-delete.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "remove",
+      "clear"
+    ],
+    "aliases": [
+      "key-delete"
+    ],
+    "family": "delete",
+    "state": "box",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "desktop",
+    "name": "desktop",
+    "label": "Desktop",
+    "description": "A computer monitor on a stand.",
+    "source": "media/icon_desktop.svg",
+    "category": "devices",
+    "tags": [
+      "computer",
+      "screen",
+      "monitor"
+    ],
+    "aliases": [
+      "monitor"
+    ],
+    "family": "desktop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eject",
+    "name": "eject",
+    "label": "Eject",
+    "description": "A triangle above a bar.",
+    "source": "ui/key-eject.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "disc",
+      "remove"
+    ],
+    "aliases": [],
+    "family": "eject",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "enter",
+    "name": "enter",
+    "label": "Enter",
+    "description": "An arrow that drops and turns left, as on the enter key.",
+    "source": "ui/key-enter.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "return",
+      "newline"
+    ],
+    "aliases": [
+      "return"
+    ],
+    "family": "enter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "function-key",
+    "name": "function-key",
+    "label": "Function key",
+    "description": "The letters fn for the function key.",
+    "source": "ui/key-function.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "fn",
+      "modifier"
+    ],
+    "aliases": [
+      "fn"
+    ],
+    "family": "function",
+    "state": "key",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gamepad",
+    "name": "gamepad",
+    "label": "Gamepad",
+    "description": "A modern game controller with two grips.",
+    "source": "media/icon_gamepad.svg",
+    "category": "devices",
+    "tags": [
+      "game",
+      "controller",
+      "play"
+    ],
+    "aliases": [
+      "game-controller"
+    ],
+    "family": "gamepad",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gamepad-classic",
+    "name": "gamepad-classic",
+    "label": "Gamepad classic",
+    "description": "A pill-shaped game controller with a directional pad and two buttons.",
+    "source": "media/icon_gamepad-classic.svg",
+    "category": "devices",
+    "tags": [
+      "game",
+      "controller",
+      "retro"
+    ],
+    "aliases": [],
+    "family": "gamepad",
+    "state": "classic",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gamepad-retro",
+    "name": "gamepad-retro",
+    "label": "Gamepad retro",
+    "description": "A rectangular game controller with a cable.",
+    "source": "media/icon_nes-controller.svg",
+    "category": "devices",
+    "tags": [
+      "game",
+      "controller",
+      "console",
+      "cable"
+    ],
+    "aliases": [],
+    "family": "gamepad",
+    "state": "retro",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "headphones",
+    "name": "headphones",
+    "label": "Headphones",
+    "description": "A pair of over-ear headphones.",
+    "source": "media/icon_headphones.svg",
+    "category": "devices",
+    "tags": [
+      "audio",
+      "music",
+      "listen"
+    ],
+    "aliases": [
+      "headset"
+    ],
+    "family": "headphones",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "joystick",
+    "name": "joystick",
+    "label": "Joystick",
+    "description": "An arcade joystick on a square base.",
+    "source": "media/icon_joystick.svg",
+    "category": "devices",
+    "tags": [
+      "game",
+      "arcade",
+      "controller"
+    ],
+    "aliases": [],
+    "family": "joystick",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "laptop",
+    "name": "laptop",
+    "label": "Laptop",
+    "description": "An open laptop.",
+    "source": "media/icon_laptop.svg",
+    "category": "devices",
+    "tags": [
+      "computer",
+      "notebook"
+    ],
+    "aliases": [],
+    "family": "laptop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "mouse",
+    "name": "mouse",
+    "label": "Mouse",
+    "description": "A computer mouse with a cable.",
+    "source": "ui/pointer-mouse.svg",
+    "category": "devices",
+    "tags": [
+      "computer",
+      "click",
+      "scroll"
+    ],
+    "aliases": [],
+    "family": "mouse",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "option-key",
+    "name": "option-key",
+    "label": "Option key",
+    "description": "The Mac option key symbol.",
+    "source": "ui/key-option.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "mac",
+      "alt"
+    ],
+    "aliases": [
+      "option",
+      "alt"
+    ],
+    "family": "option",
+    "state": "key",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "printer",
+    "name": "printer",
+    "label": "Printer",
+    "description": "A printer with a sheet of paper.",
+    "source": "media/icon_printer.svg",
+    "category": "devices",
+    "tags": [
+      "print",
+      "paper",
+      "office"
+    ],
+    "aliases": [
+      "print"
+    ],
+    "family": "printer",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shift-key",
+    "name": "shift-key",
+    "label": "Shift key",
+    "description": "A hollow upward arrow as on the shift key.",
+    "source": "ui/key-shift.svg",
+    "category": "devices",
+    "tags": [
+      "keyboard",
+      "uppercase",
+      "modifier"
+    ],
+    "aliases": [
+      "shift"
+    ],
+    "family": "shift",
+    "state": "key",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tablet",
+    "name": "tablet",
+    "label": "Tablet",
+    "description": "A tablet held upright.",
+    "source": "media/icon_tablet.svg",
+    "category": "devices",
+    "tags": [
+      "device",
+      "screen",
+      "mobile"
+    ],
+    "aliases": [
+      "ipad"
+    ],
+    "family": "tablet",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tablet-landscape",
+    "name": "tablet-landscape",
+    "label": "Tablet landscape",
+    "description": "A tablet held sideways.",
+    "source": "media/icon_tablet-landscape.svg",
+    "category": "devices",
+    "tags": [
+      "device",
+      "screen",
+      "horizontal"
+    ],
+    "aliases": [],
+    "family": "tablet",
+    "state": "landscape",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "television",
+    "name": "television",
+    "label": "Television",
+    "description": "A television with an antenna and two knobs.",
+    "source": "media/icon_television.svg",
+    "category": "devices",
+    "tags": [
+      "screen",
+      "broadcast",
+      "show"
+    ],
+    "aliases": [
+      "tv"
+    ],
+    "family": "television",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

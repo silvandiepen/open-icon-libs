@@ -13,6 +13,8 @@ export interface IconNode {
 	join?: 'round' | 'bevel';
 	/** A zero-length line. Only its cap shows, so the cap setting leaves it alone. */
 	dot?: boolean;
+	/** Dash and gap lengths on the 72-unit grid. The cap shapes the dashes, so the cap setting leaves it alone. */
+	dash?: string;
 	/** Chosen width at which this line stops growing, so small openings stay open. */
 	max?: number;
 	/** Shown from this chosen width. */
@@ -21,6 +23,10 @@ export interface IconNode {
 	until?: number;
 	/** CSS `clip-path` that keeps this shape clear of a sign, set by `open-icon/combine`. */
 	cut?: string;
+	/** In a pair of icons: only shown while `on` is off, or only while it is on. */
+	state?: 'off' | 'on';
+	/** CSS transform while `on` is on, around the middle of the icon. */
+	turn?: string;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }
@@ -39,8 +45,10 @@ export interface IconSettings {
 	width?: number | string;
 	/** Needs `open-icon/motion.css`. `own` is the movement made for this icon, if it has one. */
 	motion?: 'draw' | 'pulse' | 'spin' | 'bounce' | 'shake' | 'own';
-	/** When it moves. Defaults to `load`. `hover` also works on the button or link around the icon. */
-	motionOn?: 'load' | 'hover' | 'loop';
+	/** When it moves. Defaults to `load`. `hover` also works on the button or link around the icon. `click` needs `playMotion`. */
+	motionOn?: 'load' | 'hover' | 'loop' | 'click';
+	/** Shows the second icon of a pair, such as `IconPlayPause`. */
+	on?: boolean;
 	/** What the icon means, for people who can't see it. Leave it out when nearby text says it. */
 	label?: string;
 }
