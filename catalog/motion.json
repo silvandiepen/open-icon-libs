@@ -34,7 +34,7 @@
       "motion": "shrink"
     },
     {
-      "name": "(?:rotate-counterclockwise|repeat-reverse|repeat-vertical-reverse)(?:-.*)?|history|clock-recent",
+      "name": "(?:rotate-counterclockwise|repeat-reverse|repeat-vertical-reverse)(?:-.*)?",
       "motion": "spin-back"
     },
     {
@@ -218,11 +218,7 @@
       "motion": "wiggle"
     },
     {
-      "name": ".*-key|mouse",
-      "motion": "pop"
-    },
-    {
-      "family": "socket",
+      "name": ".*-key",
       "motion": "pop"
     },
     {
@@ -248,10 +244,6 @@
     {
       "name": "boy|girl|family|restroom",
       "motion": "bounce"
-    },
-    {
-      "family": "user|users|person|follower|following",
-      "motion": "pop"
     },
     {
       "name": "smoking",
@@ -286,20 +278,12 @@
       "motion": "nudge-right"
     },
     {
-      "name": "box-open",
-      "motion": "pop"
-    },
-    {
       "name": "treehouse",
       "motion": "sway"
     },
     {
       "family": "grave|gravestone",
       "motion": "fade"
-    },
-    {
-      "category": "places",
-      "motion": "pop"
     },
     {
       "name": "soap-bubbles|cloud.*",
@@ -312,10 +296,6 @@
     {
       "name": "soap-dispenser",
       "motion": "bounce"
-    },
-    {
-      "category": "household",
-      "motion": "pop"
     },
     {
       "name": "bottle|bottles|cognac-glass|wine-glass|cutlery|cooking-utensils|portafilter",
@@ -398,19 +378,11 @@
       "motion": "bounce"
     },
     {
-      "name": "map.*|route.*|signpost.*|campsite|tent",
-      "motion": "pop"
-    },
-    {
       "category": "actions",
       "motion": "pop"
     },
     {
       "category": "controls",
-      "motion": "pop"
-    },
-    {
-      "category": "devices",
       "motion": "pop"
     }
   ]
