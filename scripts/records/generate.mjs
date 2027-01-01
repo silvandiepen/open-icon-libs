@@ -88,6 +88,8 @@ export const renderPackages = (icons) => {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 	const records = await loadRecords();
 	const files = renderPackages(records);
+	const motion = await readFile(path.join(root, 'packages/open-icon/src/v2/motion.css'), 'utf8');
+	files['packages/open-icon/src/v2/generated/motion.ts'] = `${HEADER}export const motionCss = ${JSON.stringify(motion.replace(/\/\*[^]*?\*\//g, '').replace(/\s+/g, ' ').trim())};\n`;
 	const folders = [...new Set(Object.keys(files).map((file) => path.dirname(path.join(root, file))))];
 	await Promise.all(folders.map(async (folder) => {
 		await rm(folder, { recursive: true, force: true });

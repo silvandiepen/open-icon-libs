@@ -1,0 +1,581 @@
+[
+  {
+    "id": "a-frame-house",
+    "name": "a-frame-house",
+    "label": "A frame house",
+    "description": "A triangular A-frame cabin.",
+    "source": "misc/aframe.svg",
+    "category": "places",
+    "tags": [
+      "cabin",
+      "triangle",
+      "home"
+    ],
+    "aliases": [
+      "a-frame"
+    ],
+    "family": "a",
+    "state": "frame-house",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "church",
+    "name": "church",
+    "label": "Church",
+    "description": "A church with a cross on the roof.",
+    "source": "ui/building-church.svg",
+    "category": "places",
+    "tags": [
+      "religion",
+      "chapel",
+      "worship"
+    ],
+    "aliases": [
+      "chapel"
+    ],
+    "family": "church",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "conveyor-belt",
+    "name": "conveyor-belt",
+    "label": "Conveyor belt",
+    "description": "A conveyor belt carrying a box under overhead tools.",
+    "source": "misc/factory-belt.svg",
+    "category": "places",
+    "tags": [
+      "factory",
+      "production",
+      "assembly"
+    ],
+    "aliases": [],
+    "family": "conveyor",
+    "state": "belt",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "factory",
+    "name": "factory",
+    "label": "Factory",
+    "description": "A factory with a chimney and saw-tooth roof.",
+    "source": "misc/factory.svg",
+    "category": "places",
+    "tags": [
+      "industry",
+      "plant",
+      "manufacturing"
+    ],
+    "aliases": [],
+    "family": "factory",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "factory-connected",
+    "name": "factory-connected",
+    "label": "Factory connected",
+    "description": "A factory sending out wireless signal arcs.",
+    "source": "misc/industry-3.svg",
+    "category": "places",
+    "tags": [
+      "industry",
+      "smart",
+      "wireless"
+    ],
+    "aliases": [
+      "smart-factory"
+    ],
+    "family": "factory",
+    "state": "connected",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "grave-cross",
+    "name": "grave-cross",
+    "label": "Grave cross",
+    "description": "A cross-shaped grave marker.",
+    "source": "wayfinding/icon_gravestone-3.svg",
+    "category": "places",
+    "tags": [
+      "grave",
+      "cemetery",
+      "christian"
+    ],
+    "aliases": [],
+    "family": "grave",
+    "state": "cross",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gravestone",
+    "name": "gravestone",
+    "label": "Gravestone",
+    "description": "A rounded headstone.",
+    "source": "wayfinding/icon_gravestone.svg",
+    "category": "places",
+    "tags": [
+      "grave",
+      "cemetery",
+      "memorial"
+    ],
+    "aliases": [
+      "tombstone"
+    ],
+    "family": "gravestone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gravestone-cross",
+    "name": "gravestone-cross",
+    "label": "Gravestone cross",
+    "description": "A headstone with a small cross on top.",
+    "source": "wayfinding/icon_gravestone-2.svg",
+    "category": "places",
+    "tags": [
+      "grave",
+      "cemetery",
+      "memorial"
+    ],
+    "aliases": [],
+    "family": "gravestone",
+    "state": "cross",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "greenhouse",
+    "name": "greenhouse",
+    "label": "Greenhouse",
+    "description": "A house outline with a potted plant inside.",
+    "source": "product/home-garden.svg",
+    "category": "places",
+    "tags": [
+      "garden",
+      "plant",
+      "indoor"
+    ],
+    "aliases": [
+      "home-garden"
+    ],
+    "family": "greenhouse",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "house-plain",
+    "name": "house-plain",
+    "label": "House plain",
+    "description": "A house shape without a door.",
+    "source": "ui/building-house-2.svg",
+    "category": "places",
+    "tags": [
+      "home",
+      "building",
+      "shape"
+    ],
+    "aliases": [],
+    "family": "house",
+    "state": "plain",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "landscape-hills",
+    "name": "landscape-hills",
+    "label": "Landscape hills",
+    "description": "A house and pine tree on rolling hills.",
+    "source": "misc/hill-landscape.svg",
+    "category": "places",
+    "tags": [
+      "house",
+      "tree",
+      "countryside"
+    ],
+    "aliases": [],
+    "family": "landscape",
+    "state": "hills",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "landscape-lake",
+    "name": "landscape-lake",
+    "label": "Landscape lake",
+    "description": "A house and pine tree beside water.",
+    "source": "misc/lake-view.svg",
+    "category": "places",
+    "tags": [
+      "water",
+      "house",
+      "tree"
+    ],
+    "aliases": [
+      "lake"
+    ],
+    "family": "landscape",
+    "state": "lake",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "landscape-mountain",
+    "name": "landscape-mountain",
+    "label": "Landscape mountain",
+    "description": "A mountain, pine tree and winding river.",
+    "source": "misc/mountain-scape.svg",
+    "category": "places",
+    "tags": [
+      "peak",
+      "river",
+      "hiking"
+    ],
+    "aliases": [
+      "mountain"
+    ],
+    "family": "landscape",
+    "state": "mountain",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "mansion",
+    "name": "mansion",
+    "label": "Mansion",
+    "description": "A large house with two wings.",
+    "source": "misc/mansion.svg",
+    "category": "places",
+    "tags": [
+      "house",
+      "estate",
+      "manor"
+    ],
+    "aliases": [],
+    "family": "mansion",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "office-buildings",
+    "name": "office-buildings",
+    "label": "Office buildings",
+    "description": "Two office buildings side by side.",
+    "source": "ui/company.svg",
+    "category": "places",
+    "tags": [
+      "company",
+      "business",
+      "city"
+    ],
+    "aliases": [
+      "company"
+    ],
+    "family": "office",
+    "state": "buildings",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "robot-arm",
+    "name": "robot-arm",
+    "label": "Robot arm",
+    "description": "An industrial robot arm holding with a claw.",
+    "source": "misc/factory-arm.svg",
+    "category": "places",
+    "tags": [
+      "factory",
+      "automation",
+      "industry"
+    ],
+    "aliases": [
+      "factory-arm"
+    ],
+    "family": "robot",
+    "state": "arm",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shop",
+    "name": "shop",
+    "label": "Shop",
+    "description": "A shop front with a scalloped awning.",
+    "source": "ui/building-shop.svg",
+    "category": "places",
+    "tags": [
+      "store",
+      "market",
+      "retail"
+    ],
+    "aliases": [
+      "store"
+    ],
+    "family": "shop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "temple",
+    "name": "temple",
+    "label": "Temple",
+    "description": "A classical building with columns and a pediment.",
+    "source": "misc/temple.svg",
+    "category": "places",
+    "tags": [
+      "museum",
+      "monument",
+      "columns"
+    ],
+    "aliases": [
+      "museum",
+      "bank"
+    ],
+    "family": "temple",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "temple-dome",
+    "name": "temple-dome",
+    "label": "Temple dome",
+    "description": "A domed building on columns.",
+    "source": "misc/temple 2.svg",
+    "category": "places",
+    "tags": [
+      "government",
+      "monument",
+      "columns"
+    ],
+    "aliases": [
+      "capitol"
+    ],
+    "family": "temple",
+    "state": "dome",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "treehouse",
+    "name": "treehouse",
+    "label": "Treehouse",
+    "description": "A small house on a tree trunk.",
+    "source": "misc/treehouse.svg",
+    "category": "places",
+    "tags": [
+      "cabin",
+      "tree",
+      "play"
+    ],
+    "aliases": [],
+    "family": "treehouse",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "villa",
+    "name": "villa",
+    "label": "Villa",
+    "description": "A modern house with a slanted roof.",
+    "source": "misc/luxe-villa.svg",
+    "category": "places",
+    "tags": [
+      "house",
+      "modern",
+      "luxury"
+    ],
+    "aliases": [],
+    "family": "villa",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "workspace",
+    "name": "workspace",
+    "label": "Workspace",
+    "description": "A person working at a desk with a laptop.",
+    "source": "wayfinding/icon_office-space.svg",
+    "category": "places",
+    "tags": [
+      "office",
+      "desk",
+      "coworking"
+    ],
+    "aliases": [
+      "office"
+    ],
+    "family": "workspace",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "yurt",
+    "name": "yurt",
+    "label": "Yurt",
+    "description": "A round yurt with a low roof.",
+    "source": "misc/yurt.svg",
+    "category": "places",
+    "tags": [
+      "tent",
+      "round-house",
+      "nomad"
+    ],
+    "aliases": [],
+    "family": "yurt",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

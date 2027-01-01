@@ -8,8 +8,9 @@ The `2.0` branch is preparing a free, open-source icon system with curated metad
 dependable styling, optional micro-animations, minimal per-icon imports and migration tools.
 See the [beta roadmap](docs/2.0/PLAN.md) and [manifest contract](catalog/README.md).
 
-The first implemented step is a 50-icon editorial manifest with validation and metadata
-search tests. The existing packages, API and website **do not yet consume this manifest**.
+The catalogue holds 1068 icons with validation and metadata search tests, and is generated into
+components and data for the `open-icon`, Vue and React packages. The API and website **do not yet
+consume it**.
 No icon has received 2.0 visual approval and no 2.0 animation is advertised as implemented.
 
 ```bash

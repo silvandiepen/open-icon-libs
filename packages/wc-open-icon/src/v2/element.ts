@@ -1,4 +1,4 @@
-import { toSvg, type IconData } from 'open-icon/render';
+import { toSvg, type IconData, type IconSettings } from 'open-icon/render';
 
 export interface IconElementOptions {
 	/** Defaults to `open-icon`. */
@@ -7,15 +7,17 @@ export interface IconElementOptions {
 	icons?: IconData[];
 	/** Called for a name that is not in `icons`, such as `loadIcon` from `open-icon/lookup`. */
 	load?: (name: string) => Promise<IconData>;
+	/** `motionCss` from `open-icon/motion`, when icons may move. Page styles don't reach inside the element. */
+	motion?: string;
 }
 
 /** Registers `<open-icon name="bell" size="24" width="6" label="Notifications">`. Does nothing on a server. */
-export const defineIconElement = ({ tag = 'open-icon', icons = [], load }: IconElementOptions = {}): void => {
+export const defineIconElement = ({ tag = 'open-icon', icons = [], load, motion = '' }: IconElementOptions = {}): void => {
 	if (!globalThis.customElements || globalThis.customElements.get(tag)) return;
 	const known = new Map(icons.map((icon) => [icon.name, icon]));
 
 	class IconElement extends HTMLElement {
-		static observedAttributes = ['name', 'size', 'width', 'label'];
+		static observedAttributes = ['name', 'size', 'width', 'label', 'motion', 'motion-on'];
 		readonly #root = this.attachShadow({ mode: 'open' });
 
 		connectedCallback(): void {
@@ -42,7 +44,7 @@ export const defineIconElement = ({ tag = 'open-icon', icons = [], load }: IconE
 			}
 			const setting = (key: string): string | undefined => this.getAttribute(key) ?? undefined;
 			this.#root.innerHTML = icon
-				? `<style>:host{display:inline-block;line-height:0}</style>${toSvg(icon, { size: setting('size'), width: setting('width'), label: setting('label') })}`
+				? `<style>:host{display:inline-block;line-height:0}${motion}</style>${toSvg(icon, { size: setting('size'), width: setting('width'), label: setting('label'), motion: setting('motion') as IconSettings['motion'], motionOn: setting('motion-on') as IconSettings['motionOn'] })}`
 				: '';
 		}
 	}

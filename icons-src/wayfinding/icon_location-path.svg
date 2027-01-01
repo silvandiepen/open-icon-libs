@@ -10,7 +10,7 @@
   </g>
   <g>
     <line x1="36" y1="22.5" x2="36" y2="22.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
-    <path d="M30.08,22.5h-11.35c-2.89,0-5.23,2.34-5.23,5.23,0,2.25,1.44,4.25,3.58,4.96l33.35,11.12c2.14.71,3.58,2.71,3.58,4.96,0,2.89-2.34,5.23-5.23,5.23h-9.81" style="fill: none; stroke: #ed2024; stroke-dasharray: 0 0 0 5.92; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
+    <path data-max="4" d="M30.08,22.5h-11.35c-2.89,0-5.23,2.34-5.23,5.23,0,2.25,1.44,4.25,3.58,4.96l33.35,11.12c2.14.71,3.58,2.71,3.58,4.96,0,2.89-2.34,5.23-5.23,5.23h-9.81" style="fill: none; stroke: #ed2024; stroke-dasharray: 0 5.92; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
     <line x1="36" y1="54" x2="36" y2="54" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
   </g>
 </svg>

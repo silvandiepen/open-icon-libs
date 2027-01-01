@@ -1,0 +1,5684 @@
+{
+  "animals/animal-step": {
+    "source": "animals/icon_animal-step.svg",
+    "status": "same",
+    "name": "paw-print"
+  },
+  "animals/butterfly": {
+    "source": "animals/icon_butterfly.svg",
+    "status": "same",
+    "name": "butterfly"
+  },
+  "animals/cat": {
+    "source": "animals/icon_cat.svg",
+    "status": "same",
+    "name": "cat-sitting-side"
+  },
+  "animals/cat-head": {
+    "source": "animals/icon_cat-head.svg",
+    "status": "same",
+    "name": "cat-face"
+  },
+  "animals/cat-head2": {
+    "source": "animals/icon_cat-head2.svg",
+    "status": "same",
+    "name": "cat-face-ears"
+  },
+  "animals/cat2": {
+    "source": "animals/icon_cat2.svg",
+    "status": "same",
+    "name": "cat"
+  },
+  "animals/cat3": {
+    "source": "animals/icon_cat3.svg",
+    "status": "same",
+    "name": "cat-sitting-wavy-tail"
+  },
+  "animals/fish": {
+    "source": "animals/icon_fish.svg",
+    "status": "same",
+    "name": "fish"
+  },
+  "animals/fish2": {
+    "source": "animals/icon_fish2.svg",
+    "status": "same",
+    "name": "fish-clownfish"
+  },
+  "animals/jellyfish": {
+    "source": "animals/icon_jellyfish.svg",
+    "status": "same",
+    "name": "jellyfish"
+  },
+  "animals/lobster": {
+    "source": "animals/icon_lobster.svg",
+    "status": "same",
+    "name": "lobster"
+  },
+  "animals/pufferfish": {
+    "source": "animals/icon_pufferfish.svg",
+    "status": "same",
+    "name": "pufferfish"
+  },
+  "animals/sea-star": {
+    "source": "animals/icon_sea-star.svg",
+    "status": "same",
+    "name": "starfish"
+  },
+  "animals/squid": {
+    "source": "animals/icon_squid.svg",
+    "status": "same",
+    "name": "squid"
+  },
+  "animals/stingray": {
+    "source": "animals/icon_stingray.svg",
+    "status": "same",
+    "name": "stingray"
+  },
+  "animals/turtle": {
+    "source": "animals/icon_turtle.svg",
+    "status": "same",
+    "name": "turtle"
+  },
+  "animals/whale": {
+    "source": "animals/icon_whale.svg",
+    "status": "same",
+    "name": "whale"
+  },
+  "arrows/arrow-corner-down": {
+    "source": "arrows/icon_arrow-corner-down.svg",
+    "status": "same",
+    "name": "arrow-corner-left-down"
+  },
+  "arrows/arrow-corner-left": {
+    "source": "arrows/icon_arrow-corner-left.svg",
+    "status": "same",
+    "name": "arrow-corner-up-left"
+  },
+  "arrows/arrow-corner-right": {
+    "source": "arrows/icon_arrow-corner-right.svg",
+    "status": "same",
+    "name": "arrow-corner-down-right"
+  },
+  "arrows/arrow-corner-up": {
+    "source": "arrows/icon_arrow-corner-up.svg",
+    "status": "same",
+    "name": "arrow-corner-right-up"
+  },
+  "arrows/arrow-diagonal-bl-tr-stop": {
+    "source": "arrows/icon_arrow-diagonal-bl-tr-stop.svg",
+    "status": "same",
+    "name": "collapse-diagonal-rising-divided"
+  },
+  "arrows/arrow-diagonal-br-tl-stop": {
+    "source": "arrows/icon_arrow-diagonal-br-tl-stop.svg",
+    "status": "same",
+    "name": "collapse-diagonal-falling-divided"
+  },
+  "arrows/arrow-diagonal-in-lt-br": {
+    "source": "arrows/icon_arrow-diagonal-in-lt-br.svg",
+    "status": "same",
+    "name": "collapse-diagonal-falling"
+  },
+  "arrows/arrow-diagonal-in-tr-bl": {
+    "source": "arrows/icon_arrow-diagonal-in-tr-bl.svg",
+    "status": "same",
+    "name": "collapse-diagonal-rising"
+  },
+  "arrows/arrow-diagonal-tl-br": {
+    "source": "arrows/icon_arrow-diagonal-tl-br.svg",
+    "status": "same",
+    "name": "arrow-diagonal-falling"
+  },
+  "arrows/arrow-diagonal-tl-br-split": {
+    "source": "arrows/icon_arrow-diagonal-tl-br-split.svg",
+    "status": "same",
+    "name": "expand-diagonal-falling"
+  },
+  "arrows/arrow-diagonal-tl-br-stop": {
+    "source": "arrows/icon_arrow-diagonal-tl-br-stop.svg",
+    "status": "same",
+    "name": "expand-diagonal-falling-divided"
+  },
+  "arrows/arrow-diagonal-tr-bl": {
+    "source": "arrows/icon_arrow-diagonal-tr-bl.svg",
+    "status": "same",
+    "name": "arrow-diagonal-rising"
+  },
+  "arrows/arrow-diagonal-tr-bl-split": {
+    "source": "arrows/icon_arrow-diagonal-tr-bl-split.svg",
+    "status": "same",
+    "name": "expand-diagonal-rising"
+  },
+  "arrows/arrow-diagonal-tr-bl-stop": {
+    "source": "arrows/icon_arrow-diagonal-tr-bl-stop.svg",
+    "status": "same",
+    "name": "expand-diagonal-rising-divided"
+  },
+  "arrows/arrow-down": {
+    "source": "arrows/icon_arrow-down.svg",
+    "status": "same",
+    "name": "arrow-down"
+  },
+  "arrows/arrow-down-copy": {
+    "source": "arrows/icon_arrow-down copy.svg",
+    "status": "same",
+    "name": "arrow-down-to-line"
+  },
+  "arrows/arrow-down-left": {
+    "source": "arrows/icon_arrow-down-left.svg",
+    "status": "same",
+    "name": "arrow-down-left"
+  },
+  "arrows/arrow-down-right": {
+    "source": "arrows/icon_arrow-down-right.svg",
+    "status": "same",
+    "name": "arrow-down-right"
+  },
+  "arrows/arrow-download": {
+    "source": "arrows/icon_arrow-download.svg",
+    "status": "same",
+    "name": "download"
+  },
+  "arrows/arrow-headed-corner-down": {
+    "source": "arrows/icon_arrow-headed-corner-down.svg",
+    "status": "same",
+    "name": "arrow-corner-left-down-triangle"
+  },
+  "arrows/arrow-headed-corner-left": {
+    "source": "arrows/icon_arrow-headed-corner-left-.svg",
+    "status": "same",
+    "name": "arrow-corner-up-left-triangle"
+  },
+  "arrows/arrow-headed-corner-right": {
+    "source": "arrows/icon_arrow-headed-corner-right.svg",
+    "status": "same",
+    "name": "arrow-corner-down-right-triangle"
+  },
+  "arrows/arrow-headed-corner-up": {
+    "source": "arrows/icon_arrow-headed-corner-up.svg",
+    "status": "same",
+    "name": "arrow-corner-right-up-triangle"
+  },
+  "arrows/arrow-headed-diagonal-bl-tr-stop": {
+    "source": "arrows/icon_arrow-headed-diagonal-bl-tr-stop.svg",
+    "status": "same",
+    "name": "collapse-diagonal-rising-divided-triangle"
+  },
+  "arrows/arrow-headed-diagonal-br-tl-stop": {
+    "source": "arrows/icon_arrow-headed-diagonal-br-tl-stop.svg",
+    "status": "same",
+    "name": "collapse-diagonal-falling-divided-triangle"
+  },
+  "arrows/arrow-headed-diagonal-in-lt-br": {
+    "source": "arrows/icon_arrow-headed-diagonal-in-lt-br.svg",
+    "status": "same",
+    "name": "collapse-diagonal-falling-triangle"
+  },
+  "arrows/arrow-headed-diagonal-in-tr-bl": {
+    "source": "arrows/icon_arrow-headed-diagonal-in-tr-bl.svg",
+    "status": "same",
+    "name": "collapse-diagonal-rising-triangle"
+  },
+  "arrows/arrow-headed-diagonal-tl-br": {
+    "source": "arrows/icon_arrow-headed-diagonal-tl-br.svg",
+    "status": "same",
+    "name": "arrow-diagonal-falling-triangle"
+  },
+  "arrows/arrow-headed-diagonal-tl-br-split": {
+    "source": "arrows/icon_arrow-headed-diagonal-tl-br-split.svg",
+    "status": "same",
+    "name": "expand-diagonal-falling-triangle"
+  },
+  "arrows/arrow-headed-diagonal-tl-br-stop": {
+    "source": "arrows/icon_arrow-headed-diagonal-tl-br-stop.svg",
+    "status": "same",
+    "name": "expand-diagonal-falling-divided-triangle"
+  },
+  "arrows/arrow-headed-diagonal-tr-bl": {
+    "source": "arrows/icon_arrow-headed-diagonal-tr-bl.svg",
+    "status": "same",
+    "name": "arrow-diagonal-rising-triangle"
+  },
+  "arrows/arrow-headed-diagonal-tr-bl-split": {
+    "source": "arrows/icon_arrow-headed-diagonal-tr-bl-split.svg",
+    "status": "same",
+    "name": "expand-diagonal-rising-triangle"
+  },
+  "arrows/arrow-headed-diagonal-tr-bl-stop": {
+    "source": "arrows/icon_arrow-headed-diagonal-tr-bl-stop.svg",
+    "status": "same",
+    "name": "expand-diagonal-rising-divided-triangle"
+  },
+  "arrows/arrow-headed-down": {
+    "source": "arrows/icon_arrow-headed-down.svg",
+    "status": "same",
+    "name": "arrow-down-triangle"
+  },
+  "arrows/arrow-headed-down-left": {
+    "source": "arrows/icon_arrow-headed-down-left.svg",
+    "status": "same",
+    "name": "arrow-down-left-triangle"
+  },
+  "arrows/arrow-headed-down-right": {
+    "source": "arrows/icon_arrow-headed-down-right.svg",
+    "status": "same",
+    "name": "arrow-down-right-triangle"
+  },
+  "arrows/arrow-headed-down-stop": {
+    "source": "arrows/icon_arrow-headed-down-stop.svg",
+    "status": "same",
+    "name": "arrow-down-to-line-triangle"
+  },
+  "arrows/arrow-headed-download": {
+    "source": "arrows/icon_arrow-headed-download.svg",
+    "status": "same",
+    "name": "download-triangle"
+  },
+  "arrows/arrow-headed-in": {
+    "source": "arrows/icon_arrow-headed-in.svg",
+    "status": "same",
+    "name": "arrows-in-triangle"
+  },
+  "arrows/arrow-headed-in-center": {
+    "source": "arrows/icon_arrow-headed-in-center.svg",
+    "status": "same",
+    "name": "collapse-center-triangle"
+  },
+  "arrows/arrow-headed-in-diagonal": {
+    "source": "arrows/icon_arrow-headed-in-diagonal.svg",
+    "status": "same",
+    "name": "collapse-triangle"
+  },
+  "arrows/arrow-headed-left": {
+    "source": "arrows/icon_arrow-headed-left.svg",
+    "status": "same",
+    "name": "arrow-left-triangle"
+  },
+  "arrows/arrow-headed-left-right": {
+    "source": "arrows/icon_arrow-headed-left-right.svg",
+    "status": "same",
+    "name": "arrow-left-right-triangle"
+  },
+  "arrows/arrow-headed-left-right-split": {
+    "source": "arrows/icon_arrow-headed-left-right-split.svg",
+    "status": "same",
+    "name": "arrows-apart-horizontal-triangle"
+  },
+  "arrows/arrow-headed-left-right-stop": {
+    "source": "arrows/icon_arrow-headed-left-right-stop.svg",
+    "status": "same",
+    "name": "arrows-apart-horizontal-divided-triangle"
+  },
+  "arrows/arrow-headed-left-stop": {
+    "source": "arrows/icon_arrow-headed-left-stop.svg",
+    "status": "same",
+    "name": "arrow-left-to-line-triangle"
+  },
+  "arrows/arrow-headed-out-center": {
+    "source": "arrows/icon_arrow-headed-out-center.svg",
+    "status": "same",
+    "name": "expand-center-triangle"
+  },
+  "arrows/arrow-headed-reload-down-up": {
+    "source": "arrows/icon_arrow-headed-reload-down-up.svg",
+    "status": "same",
+    "name": "repeat-vertical-reverse-triangle"
+  },
+  "arrows/arrow-headed-reload-left-right": {
+    "source": "arrows/icon_arrow-headed-reload-left-right.svg",
+    "status": "same",
+    "name": "repeat-reverse-triangle"
+  },
+  "arrows/arrow-headed-reload-right-left": {
+    "source": "arrows/icon_arrow-headed-reload-right-left.svg",
+    "status": "same",
+    "name": "repeat-triangle"
+  },
+  "arrows/arrow-headed-reload-up-down": {
+    "source": "arrows/icon_arrow-headed-reload-up-down.svg",
+    "status": "same",
+    "name": "repeat-vertical-triangle"
+  },
+  "arrows/arrow-headed-return-down": {
+    "source": "arrows/icon_arrow-headed-return-down.svg",
+    "status": "same",
+    "name": "arrow-u-turn-down-triangle"
+  },
+  "arrows/arrow-headed-return-left": {
+    "source": "arrows/icon_arrow-headed-return-left.svg",
+    "status": "same",
+    "name": "arrow-u-turn-left-triangle"
+  },
+  "arrows/arrow-headed-return-right": {
+    "source": "arrows/icon_arrow-headed-return-right.svg",
+    "status": "same",
+    "name": "arrow-u-turn-right-triangle"
+  },
+  "arrows/arrow-headed-return-up": {
+    "source": "arrows/icon_arrow-headed-return-up.svg",
+    "status": "same",
+    "name": "arrow-u-turn-up-triangle"
+  },
+  "arrows/arrow-headed-right": {
+    "source": "arrows/icon_arrow-headed-right.svg",
+    "status": "same",
+    "name": "arrow-right-triangle"
+  },
+  "arrows/arrow-headed-rotate-bottom-left": {
+    "source": "arrows/icon_arrow-headed-rotate-bottom-left.svg",
+    "status": "same",
+    "name": "rotate-clockwise-bottom-triangle"
+  },
+  "arrows/arrow-headed-rotate-bottom-right": {
+    "source": "arrows/icon_arrow-headed-rotate-bottom-right.svg",
+    "status": "same",
+    "name": "rotate-counterclockwise-bottom-triangle"
+  },
+  "arrows/arrow-headed-rotate-top-left": {
+    "source": "arrows/icon_arrow-headed-rotate-top-left.svg",
+    "status": "same",
+    "name": "rotate-counterclockwise-triangle"
+  },
+  "arrows/arrow-headed-rotate-top-right": {
+    "source": "arrows/icon_arrow-headed-rotate-top-right.svg",
+    "status": "same",
+    "name": "rotate-clockwise-triangle"
+  },
+  "arrows/arrow-headed-rounded-left-up": {
+    "source": "arrows/icon_arrow-headed-rounded-left-up.svg",
+    "status": "same",
+    "name": "arrow-curve-left-up-triangle"
+  },
+  "arrows/arrow-headed-rounded-right-down": {
+    "source": "arrows/icon_arrow-headed-rounded-right-down.svg",
+    "status": "same",
+    "name": "arrow-curve-down-right-triangle"
+  },
+  "arrows/arrow-headed-rounded-right-up": {
+    "source": "arrows/icon_arrow-headed-rounded-right-up.svg",
+    "status": "same",
+    "name": "arrow-curve-up-right-triangle"
+  },
+  "arrows/arrow-headed-rouned-left-down": {
+    "source": "arrows/icon_arrow-headed-rouned-left-down.svg",
+    "status": "same",
+    "name": "arrow-curve-left-down-triangle"
+  },
+  "arrows/arrow-headed-share": {
+    "source": "arrows/icon_arrow-headed-share.svg",
+    "status": "same",
+    "name": "share-tray-triangle"
+  },
+  "arrows/arrow-headed-spread": {
+    "source": "arrows/icon_arrow-headed-spread.svg",
+    "status": "same",
+    "name": "arrows-diagonal-cross-triangle"
+  },
+  "arrows/arrow-headed-spread-split": {
+    "source": "arrows/icon_arrow-headed-spread-split.svg",
+    "status": "same",
+    "name": "expand-triangle"
+  },
+  "arrows/arrow-headed-twoway-diagonal-lr": {
+    "source": "arrows/icon_arrow-headed-twoway-diagonal-lr.svg",
+    "status": "same",
+    "name": "arrows-swap-diagonal-falling-triangle"
+  },
+  "arrows/arrow-headed-twoway-diagonal-rl": {
+    "source": "arrows/icon_arrow-headed-twoway-diagonal-rl.svg",
+    "status": "same",
+    "name": "arrows-swap-diagonal-rising-triangle"
+  },
+  "arrows/arrow-headed-twoway-horizontal": {
+    "source": "arrows/icon_arrow-headed-twoway-horizontal.svg",
+    "status": "same",
+    "name": "arrows-swap-horizontal-triangle"
+  },
+  "arrows/arrow-headed-twoway-vertical": {
+    "source": "arrows/icon_arrow-headed-twoway-vertical.svg",
+    "status": "same",
+    "name": "arrows-swap-vertical-triangle"
+  },
+  "arrows/arrow-headed-up": {
+    "source": "arrows/icon_arrow-headed-up.svg",
+    "status": "same",
+    "name": "arrow-up-triangle"
+  },
+  "arrows/arrow-headed-up-down": {
+    "source": "arrows/icon_arrow-headed-up-down.svg",
+    "status": "same",
+    "name": "arrow-up-down-triangle"
+  },
+  "arrows/arrow-headed-up-down-split": {
+    "source": "arrows/icon_arrow-headed-up-down-split.svg",
+    "status": "same",
+    "name": "arrows-apart-vertical-triangle"
+  },
+  "arrows/arrow-headed-up-down-stop": {
+    "source": "arrows/icon_arrow-headed-up-down-stop.svg",
+    "status": "same",
+    "name": "arrows-apart-vertical-divided-triangle"
+  },
+  "arrows/arrow-headed-up-left": {
+    "source": "arrows/icon_arrow-headed-up-left.svg",
+    "status": "same",
+    "name": "arrow-up-left-triangle"
+  },
+  "arrows/arrow-headed-up-right": {
+    "source": "arrows/icon_arrow-headed-up-right.svg",
+    "status": "same",
+    "name": "arrow-up-right-triangle"
+  },
+  "arrows/arrow-headed-up-stop-76": {
+    "source": "arrows/icon_arrow-headed-up-stop-76.svg",
+    "status": "same",
+    "name": "arrow-right-to-line-triangle"
+  },
+  "arrows/arrow-headed-up-stop-78": {
+    "source": "arrows/icon_arrow-headed-up-stop-78.svg",
+    "status": "same",
+    "name": "arrow-up-to-line-triangle"
+  },
+  "arrows/arrow-headed-upload": {
+    "source": "arrows/icon_arrow-headed-upload.svg",
+    "status": "same",
+    "name": "upload-triangle"
+  },
+  "arrows/arrow-in-center": {
+    "source": "arrows/icon_arrow-in-center.svg",
+    "status": "same",
+    "name": "collapse-center"
+  },
+  "arrows/arrow-invert": {
+    "source": "arrows/icon_arrow-invert.svg",
+    "status": "same",
+    "name": "collapse"
+  },
+  "arrows/arrow-left": {
+    "source": "arrows/icon_arrow-left.svg",
+    "status": "same",
+    "name": "arrow-left"
+  },
+  "arrows/arrow-left-right": {
+    "source": "arrows/icon_arrow-left-right.svg",
+    "status": "same",
+    "name": "arrow-left-right"
+  },
+  "arrows/arrow-left-right-split": {
+    "source": "arrows/icon_arrow-left-right-split.svg",
+    "status": "same",
+    "name": "arrows-apart-horizontal"
+  },
+  "arrows/arrow-left-right-stop": {
+    "source": "arrows/icon_arrow-left-right-stop.svg",
+    "status": "same",
+    "name": "arrows-apart-horizontal-divided"
+  },
+  "arrows/arrow-left-stop": {
+    "source": "arrows/icon_arrow-left-stop.svg",
+    "status": "same",
+    "name": "arrow-left-to-line"
+  },
+  "arrows/arrow-out-center": {
+    "source": "arrows/icon_arrow-out-center.svg",
+    "status": "same",
+    "name": "expand-center"
+  },
+  "arrows/arrow-reload-down-up": {
+    "source": "arrows/icon_arrow-reload-down-up.svg",
+    "status": "same",
+    "name": "repeat-vertical-reverse"
+  },
+  "arrows/arrow-reload-left-right": {
+    "source": "arrows/icon_arrow-reload-left-right.svg",
+    "status": "same",
+    "name": "repeat-reverse"
+  },
+  "arrows/arrow-reload-right-left": {
+    "source": "arrows/icon_arrow-reload-right-left.svg",
+    "status": "same",
+    "name": "repeat"
+  },
+  "arrows/arrow-reload-up-down": {
+    "source": "arrows/icon_arrow-reload-up-down.svg",
+    "status": "same",
+    "name": "repeat-vertical"
+  },
+  "arrows/arrow-return-down": {
+    "source": "arrows/icon_arrow-return-down.svg",
+    "status": "same",
+    "name": "arrow-u-turn-down"
+  },
+  "arrows/arrow-return-left": {
+    "source": "arrows/icon_arrow-return-left.svg",
+    "status": "same",
+    "name": "arrow-u-turn-left"
+  },
+  "arrows/arrow-return-right": {
+    "source": "arrows/icon_arrow-return-right.svg",
+    "status": "same",
+    "name": "arrow-u-turn-right"
+  },
+  "arrows/arrow-return-up": {
+    "source": "arrows/icon_arrow-return-up.svg",
+    "status": "same",
+    "name": "arrow-u-turn-up"
+  },
+  "arrows/arrow-right": {
+    "source": "arrows/icon_arrow-right.svg",
+    "status": "same",
+    "name": "arrow-right"
+  },
+  "arrows/arrow-right-stop": {
+    "source": "arrows/icon_arrow-right-stop.svg",
+    "status": "same",
+    "name": "arrow-right-to-line"
+  },
+  "arrows/arrow-roate-bottom-right": {
+    "source": "arrows/icon_arrow-roate-bottom-right.svg",
+    "status": "same",
+    "name": "rotate-counterclockwise-bottom"
+  },
+  "arrows/arrow-rotate-bottom-left": {
+    "source": "arrows/icon_arrow-rotate-bottom-left.svg",
+    "status": "same",
+    "name": "rotate-clockwise-bottom"
+  },
+  "arrows/arrow-rotate-top-left": {
+    "source": "arrows/icon_arrow-rotate-top-left.svg",
+    "status": "same",
+    "name": "rotate-counterclockwise"
+  },
+  "arrows/arrow-rotate-top-right": {
+    "source": "arrows/icon_arrow-rotate-top-right.svg",
+    "status": "same",
+    "name": "rotate-clockwise"
+  },
+  "arrows/arrow-rounded-left-down": {
+    "source": "arrows/icon_arrow-rounded-left-down.svg",
+    "status": "same",
+    "name": "arrow-curve-left-down"
+  },
+  "arrows/arrow-rounded-left-up": {
+    "source": "arrows/icon_arrow-rounded-left-up.svg",
+    "status": "same",
+    "name": "arrow-curve-left-up"
+  },
+  "arrows/arrow-rounded-right-down": {
+    "source": "arrows/icon_arrow-rounded-right-down.svg",
+    "status": "same",
+    "name": "arrow-curve-down-right"
+  },
+  "arrows/arrow-rounded-right-up": {
+    "source": "arrows/icon_arrow-rounded-right-up.svg",
+    "status": "same",
+    "name": "arrow-curve-up-right"
+  },
+  "arrows/arrow-share": {
+    "source": "arrows/icon_arrow-share.svg",
+    "status": "same",
+    "name": "share-tray"
+  },
+  "arrows/arrow-skip": {
+    "source": "arrows/icon_arrow-skip.svg",
+    "status": "same",
+    "name": "step-over"
+  },
+  "arrows/arrow-skip-2": {
+    "source": "arrows/icon_arrow-skip-2.svg",
+    "status": "same",
+    "name": "step-over-square"
+  },
+  "arrows/arrow-skip-3": {
+    "source": "arrows/icon_arrow-skip-3.svg",
+    "status": "same",
+    "name": "step-over-gap"
+  },
+  "arrows/arrow-spread": {
+    "source": "arrows/icon_arrow-spread.svg",
+    "status": "same",
+    "name": "arrows-diagonal-cross"
+  },
+  "arrows/arrow-spread-split": {
+    "source": "arrows/icon_arrow-spread-split.svg",
+    "status": "same",
+    "name": "expand"
+  },
+  "arrows/arrow-thick-bottom-left": {
+    "source": "arrows/icon_arrow-thick-bottom-left.svg",
+    "status": "same",
+    "name": "arrow-down-left-block"
+  },
+  "arrows/arrow-thick-down": {
+    "source": "arrows/icon_arrow-thick-down.svg",
+    "status": "same",
+    "name": "arrow-down-block"
+  },
+  "arrows/arrow-thick-left": {
+    "source": "arrows/icon_arrow-thick-left.svg",
+    "status": "same",
+    "name": "arrow-left-block"
+  },
+  "arrows/arrow-thick-left-top": {
+    "source": "arrows/icon_arrow-thick-left-top.svg",
+    "status": "same",
+    "name": "arrow-up-left-block"
+  },
+  "arrows/arrow-thick-right": {
+    "source": "arrows/icon_arrow-thick-right.svg",
+    "status": "same",
+    "name": "arrow-right-block"
+  },
+  "arrows/arrow-thick-right-bottom": {
+    "source": "arrows/icon_arrow-thick-right-bottom.svg",
+    "status": "same",
+    "name": "arrow-down-right-block"
+  },
+  "arrows/arrow-thick-tall-bottom-left": {
+    "source": "arrows/icon_arrow-thick-tall-bottom-left.svg",
+    "status": "same",
+    "name": "arrow-down-left-block-long"
+  },
+  "arrows/arrow-thick-tall-down": {
+    "source": "arrows/icon_arrow-thick-tall-down.svg",
+    "status": "same",
+    "name": "arrow-down-block-long"
+  },
+  "arrows/arrow-thick-tall-left": {
+    "source": "arrows/icon_arrow-thick-tall-left.svg",
+    "status": "same",
+    "name": "arrow-left-block-long"
+  },
+  "arrows/arrow-thick-tall-left-top": {
+    "source": "arrows/icon_arrow-thick-tall-left -top.svg",
+    "status": "same",
+    "name": "arrow-up-left-block-long"
+  },
+  "arrows/arrow-thick-tall-right": {
+    "source": "arrows/icon_arrow-thick-tall-right.svg",
+    "status": "same",
+    "name": "arrow-right-block-long"
+  },
+  "arrows/arrow-thick-tall-right-bottom": {
+    "source": "arrows/icon_arrow-thick-tall-right-bottom.svg",
+    "status": "same",
+    "name": "arrow-down-right-block-long"
+  },
+  "arrows/arrow-thick-tall-top-right": {
+    "source": "arrows/icon_arrow-thick-tall-top-right.svg",
+    "status": "same",
+    "name": "arrow-up-right-block-long"
+  },
+  "arrows/arrow-thick-tall-up": {
+    "source": "arrows/icon_arrow-thick-tall-up.svg",
+    "status": "same",
+    "name": "arrow-up-block-long"
+  },
+  "arrows/arrow-thick-top-right": {
+    "source": "arrows/icon_arrow-thick-top-right.svg",
+    "status": "same",
+    "name": "arrow-up-right-block"
+  },
+  "arrows/arrow-thick-up": {
+    "source": "arrows/icon_arrow-thick-up.svg",
+    "status": "same",
+    "name": "arrow-up-block"
+  },
+  "arrows/arrow-thick-wide-bottom-left": {
+    "source": "arrows/icon_arrow-thick-wide-bottom-left.svg",
+    "status": "same",
+    "name": "arrow-down-left-block-wide"
+  },
+  "arrows/arrow-thick-wide-down": {
+    "source": "arrows/icon_arrow-thick-wide-down.svg",
+    "status": "same",
+    "name": "arrow-down-block-wide"
+  },
+  "arrows/arrow-thick-wide-left": {
+    "source": "arrows/icon_arrow-thick-wide-left.svg",
+    "status": "same",
+    "name": "arrow-left-block-wide"
+  },
+  "arrows/arrow-thick-wide-left-top": {
+    "source": "arrows/icon_arrow-thick-wide-left-top.svg",
+    "status": "same",
+    "name": "arrow-up-left-block-wide"
+  },
+  "arrows/arrow-thick-wide-right": {
+    "source": "arrows/icon_arrow-thick-wide-right.svg",
+    "status": "same",
+    "name": "arrow-right-block-wide"
+  },
+  "arrows/arrow-thick-wide-right-bottom": {
+    "source": "arrows/icon_arrow-thick-wide-right-bottom.svg",
+    "status": "same",
+    "name": "arrow-down-right-block-wide"
+  },
+  "arrows/arrow-thick-wide-top-right": {
+    "source": "arrows/icon_arrow-thick-wide-top-right.svg",
+    "status": "same",
+    "name": "arrow-up-right-block-wide"
+  },
+  "arrows/arrow-thick-wide-up": {
+    "source": "arrows/icon_arrow-thick-wide-up.svg",
+    "status": "same",
+    "name": "arrow-up-block-wide"
+  },
+  "arrows/arrow-time-past": {
+    "source": "arrows/icon_arrow-time-past.svg",
+    "status": "same",
+    "name": "history"
+  },
+  "arrows/arrow-time-recent": {
+    "source": "arrows/icon_arrow-time-recent.svg",
+    "status": "same",
+    "name": "clock-recent"
+  },
+  "arrows/arrow-transfer-bl-tr": {
+    "source": "arrows/icon_arrow-transfer-bl-tr.svg",
+    "status": "same",
+    "name": "transfer-diagonal-rising"
+  },
+  "arrows/arrow-transfer-left-right": {
+    "source": "arrows/icon_arrow-transfer-left-right.svg",
+    "status": "same",
+    "name": "transfer-horizontal"
+  },
+  "arrows/arrow-transfer-lt-br": {
+    "source": "arrows/icon_arrow-transfer-lt-br.svg",
+    "status": "same",
+    "name": "transfer-diagonal-falling"
+  },
+  "arrows/arrow-transfer-up-down": {
+    "source": "arrows/icon_arrow-transfer-up-down.svg",
+    "status": "same",
+    "name": "transfer-vertical"
+  },
+  "arrows/arrow-twoway-diagonal-lr": {
+    "source": "arrows/icon_arrow-twoway-diagonal-lr.svg",
+    "status": "same",
+    "name": "arrows-swap-diagonal-falling"
+  },
+  "arrows/arrow-twoway-diagonal-rl": {
+    "source": "arrows/icon_arrow-twoway-diagonal-rl.svg",
+    "status": "same",
+    "name": "arrows-swap-diagonal-rising"
+  },
+  "arrows/arrow-twoway-horizontal": {
+    "source": "arrows/icon_arrow-twoway-horizontal.svg",
+    "status": "same",
+    "name": "arrows-swap-horizontal"
+  },
+  "arrows/arrow-twoway-vertical": {
+    "source": "arrows/icon_arrow-twoway-vertical.svg",
+    "status": "same",
+    "name": "arrows-swap-vertical"
+  },
+  "arrows/arrow-up": {
+    "source": "arrows/icon_arrow-up.svg",
+    "status": "same",
+    "name": "arrow-up"
+  },
+  "arrows/arrow-up-copy": {
+    "source": "arrows/icon_arrow-up copy.svg",
+    "status": "same",
+    "name": "arrow-up-to-line"
+  },
+  "arrows/arrow-up-down": {
+    "source": "arrows/icon_arrow-up-down.svg",
+    "status": "same",
+    "name": "arrow-up-down"
+  },
+  "arrows/arrow-up-down-split": {
+    "source": "arrows/icon_arrow-up-down-split.svg",
+    "status": "same",
+    "name": "arrows-apart-vertical"
+  },
+  "arrows/arrow-up-down-stop": {
+    "source": "arrows/icon_arrow-up-down-stop.svg",
+    "status": "same",
+    "name": "arrows-apart-vertical-divided"
+  },
+  "arrows/arrow-up-left": {
+    "source": "arrows/icon_arrow-up-left.svg",
+    "status": "same",
+    "name": "arrow-up-left"
+  },
+  "arrows/arrow-up-right": {
+    "source": "arrows/icon_arrow-up-right.svg",
+    "status": "same",
+    "name": "arrow-up-right"
+  },
+  "arrows/arrow-upload": {
+    "source": "arrows/icon_arrow-upload.svg",
+    "status": "same",
+    "name": "upload"
+  },
+  "arrows/arrows-inward": {
+    "source": "arrows/icon_arrows-inward.svg",
+    "status": "same",
+    "name": "arrows-in"
+  },
+  "arrows/chevron-connect": {
+    "source": "arrows/icon_chevron-connect.svg",
+    "status": "same",
+    "name": "chevrons-close-horizontal"
+  },
+  "arrows/chevron-connect-2": {
+    "source": "arrows/icon_chevron-connect 2.svg",
+    "status": "same",
+    "name": "chevrons-close-vertical"
+  },
+  "arrows/chevron-disconnect": {
+    "source": "arrows/icon_chevron-disconnect.svg",
+    "status": "same",
+    "name": "chevrons-open-horizontal"
+  },
+  "arrows/chevron-disconnect-2": {
+    "source": "arrows/icon_chevron-disconnect 2.svg",
+    "status": "same",
+    "name": "chevrons-open-vertical"
+  },
+  "arrows/chevron-double-down": {
+    "source": "arrows/icon_chevron-double-down.svg",
+    "status": "same",
+    "name": "chevron-double-down"
+  },
+  "arrows/chevron-double-left": {
+    "source": "arrows/icon_chevron-double-left.svg",
+    "status": "same",
+    "name": "chevron-double-left"
+  },
+  "arrows/chevron-double-right": {
+    "source": "arrows/icon_chevron-double-right.svg",
+    "status": "same",
+    "name": "chevron-double-right"
+  },
+  "arrows/chevron-double-up": {
+    "source": "arrows/icon_chevron-double-up.svg",
+    "status": "same",
+    "name": "chevron-double-up"
+  },
+  "arrows/chevron-down": {
+    "source": "arrows/icon_chevron-down.svg",
+    "status": "same",
+    "name": "chevron-down"
+  },
+  "arrows/chevron-left": {
+    "source": "arrows/icon_chevron-left.svg",
+    "status": "same",
+    "name": "chevron-left"
+  },
+  "arrows/chevron-right": {
+    "source": "arrows/icon_chevron-right.svg",
+    "status": "same",
+    "name": "chevron-right"
+  },
+  "arrows/chevron-up": {
+    "source": "arrows/icon_chevron-up.svg",
+    "status": "same",
+    "name": "chevron-up"
+  },
+  "food-drinks/bottle": {
+    "source": "food-drinks/icon_bottle.svg",
+    "status": "same",
+    "name": "bottle"
+  },
+  "food-drinks/bottles": {
+    "source": "food-drinks/icon_bottles.svg",
+    "status": "same",
+    "name": "bottles"
+  },
+  "food-drinks/bread-slice": {
+    "source": "food-drinks/icon_bread slice.svg",
+    "status": "same",
+    "name": "bread"
+  },
+  "food-drinks/coffee-beans": {
+    "source": "food-drinks/icon_coffee-beans.svg",
+    "status": "same",
+    "name": "coffee-beans"
+  },
+  "food-drinks/coffee-cup": {
+    "source": "food-drinks/icon_coffee cup.svg",
+    "status": "same",
+    "name": "coffee-cup"
+  },
+  "food-drinks/coffee-machine": {
+    "source": "food-drinks/icon_coffee machine.svg",
+    "status": "same",
+    "name": "coffee-maker"
+  },
+  "food-drinks/cognac-glass": {
+    "source": "food-drinks/icon_cognac glass.svg",
+    "status": "same",
+    "name": "cognac-glass"
+  },
+  "food-drinks/espress-machine-2": {
+    "source": "food-drinks/icon_espress machine 2.svg",
+    "status": "same",
+    "name": "espresso-machine-cup",
+    "note": "Had the same drawing as another 1.x icon."
+  },
+  "food-drinks/espresso-machine": {
+    "source": "food-drinks/icon_espresso machine.svg",
+    "status": "same",
+    "name": "espresso-machine"
+  },
+  "food-drinks/espresso-machine-2": {
+    "source": "food-drinks/icon_espresso machine 2.svg",
+    "status": "same",
+    "name": "espresso-machine-cup"
+  },
+  "food-drinks/espresso-machine-e61": {
+    "source": "food-drinks/icon_espresso machine e61.svg",
+    "status": "same",
+    "name": "espresso-machine-lever"
+  },
+  "food-drinks/espresso-pistol": {
+    "source": "food-drinks/icon_espresso pistol.svg",
+    "status": "same",
+    "name": "portafilter"
+  },
+  "food-drinks/hamburger": {
+    "source": "food-drinks/icon_hamburger.svg",
+    "status": "same",
+    "name": "burger"
+  },
+  "food-drinks/perculator": {
+    "source": "food-drinks/icon_perculator.svg",
+    "status": "same",
+    "name": "moka-pot"
+  },
+  "food-drinks/wine-glass": {
+    "source": "food-drinks/icon_wine glass.svg",
+    "status": "same",
+    "name": "wine-glass"
+  },
+  "media/alarm-bell": {
+    "source": "media/icon_alarm-bell.svg",
+    "status": "same",
+    "name": "bell"
+  },
+  "media/alarm-bell-2": {
+    "source": "media/icon_alarm-bell-2.svg",
+    "status": "same",
+    "name": "bell-ringing-tilted"
+  },
+  "media/alarm-bell-3": {
+    "source": "media/icon_alarm-bell-3.svg",
+    "status": "same",
+    "name": "bell-ringing"
+  },
+  "media/art-supplies": {
+    "source": "media/icon_art-supplies.svg",
+    "status": "same",
+    "name": "art-supplies"
+  },
+  "media/audio-waves": {
+    "source": "media/icon_audio-waves.svg",
+    "status": "same",
+    "name": "audio-waveform"
+  },
+  "media/bluetooth": {
+    "source": "media/icon_bluetooth.svg",
+    "status": "same",
+    "name": "bluetooth"
+  },
+  "media/camera": {
+    "source": "media/icon_camera.svg",
+    "status": "same",
+    "name": "camera"
+  },
+  "media/clipboard": {
+    "source": "media/icon_clipboard.svg",
+    "status": "same",
+    "name": "clipboard"
+  },
+  "media/color-pallette": {
+    "source": "media/icon_color-pallette.svg",
+    "status": "same",
+    "name": "color-palette"
+  },
+  "media/color-rgb": {
+    "source": "media/icon_color-rgb.svg",
+    "status": "same",
+    "name": "color-rgb"
+  },
+  "media/color-swatches": {
+    "source": "media/icon_color-swatches.svg",
+    "status": "same",
+    "name": "color-fan"
+  },
+  "media/desktop": {
+    "source": "media/icon_desktop.svg",
+    "status": "same",
+    "name": "desktop"
+  },
+  "media/filmroll": {
+    "source": "media/icon_filmroll.svg",
+    "status": "same",
+    "name": "film-strip"
+  },
+  "media/gamepad": {
+    "source": "media/icon_gamepad.svg",
+    "status": "same",
+    "name": "gamepad"
+  },
+  "media/gamepad-classic": {
+    "source": "media/icon_gamepad-classic.svg",
+    "status": "same",
+    "name": "gamepad-classic"
+  },
+  "media/headphones": {
+    "source": "media/icon_headphones.svg",
+    "status": "same",
+    "name": "headphones"
+  },
+  "media/highlight": {
+    "source": "media/icon_highlight.svg",
+    "status": "same",
+    "name": "highlighter"
+  },
+  "media/image": {
+    "source": "media/icon_image.svg",
+    "status": "same",
+    "name": "image"
+  },
+  "media/joystick": {
+    "source": "media/icon_joystick.svg",
+    "status": "same",
+    "name": "joystick"
+  },
+  "media/laptop": {
+    "source": "media/icon_laptop.svg",
+    "status": "same",
+    "name": "laptop"
+  },
+  "media/mail": {
+    "source": "media/icon_mail.svg",
+    "status": "same",
+    "name": "mail"
+  },
+  "media/mail-open": {
+    "source": "media/icon_mail-open.svg",
+    "status": "same",
+    "name": "mail-open"
+  },
+  "media/media": {
+    "source": "media/icon_media.svg",
+    "status": "same",
+    "name": "media"
+  },
+  "media/microphone": {
+    "source": "media/icon_microphone.svg",
+    "status": "same",
+    "name": "microphone"
+  },
+  "media/music-note": {
+    "source": "media/icon_music-note.svg",
+    "status": "same",
+    "name": "music-notes"
+  },
+  "media/music-note-single": {
+    "source": "media/icon_music-note-single.svg",
+    "status": "same",
+    "name": "music-note"
+  },
+  "media/nes-controller": {
+    "source": "media/icon_nes-controller.svg",
+    "status": "same",
+    "name": "gamepad-retro"
+  },
+  "media/pacman": {
+    "source": "media/icon_pacman.svg",
+    "status": "same",
+    "name": "arcade-muncher"
+  },
+  "media/paint-roller": {
+    "source": "media/icon_paint-roller.svg",
+    "status": "same",
+    "name": "paint-roller"
+  },
+  "media/paperplane": {
+    "source": "media/icon_paperplane.svg",
+    "status": "same",
+    "name": "send"
+  },
+  "media/playback-backward": {
+    "source": "media/icon_playback-backward.svg",
+    "status": "same",
+    "name": "rewind"
+  },
+  "media/playback-end": {
+    "source": "media/icon_playback-end.svg",
+    "status": "same",
+    "name": "skip-to-end"
+  },
+  "media/playback-forward": {
+    "source": "media/icon_playback-forward.svg",
+    "status": "same",
+    "name": "fast-forward"
+  },
+  "media/playback-next": {
+    "source": "media/icon_playback-next.svg",
+    "status": "same",
+    "name": "skip-next"
+  },
+  "media/playback-pause": {
+    "source": "media/icon_playback-pause.svg",
+    "status": "same",
+    "name": "pause"
+  },
+  "media/playback-play": {
+    "source": "media/icon_playback-play.svg",
+    "status": "same",
+    "name": "play"
+  },
+  "media/playback-previous": {
+    "source": "media/icon_playback-previous.svg",
+    "status": "same",
+    "name": "skip-previous"
+  },
+  "media/playback-start": {
+    "source": "media/icon_playback-start.svg",
+    "status": "same",
+    "name": "skip-to-start"
+  },
+  "media/playback-stop": {
+    "source": "media/icon_playback-stop.svg",
+    "status": "same",
+    "name": "stop"
+  },
+  "media/printer": {
+    "source": "media/icon_printer.svg",
+    "status": "same",
+    "name": "printer"
+  },
+  "media/record": {
+    "source": "media/icon_record.svg",
+    "status": "same",
+    "name": "record-circle"
+  },
+  "media/reels": {
+    "source": "media/icon_reels.svg",
+    "status": "same",
+    "name": "clapperboard-play"
+  },
+  "media/tablet": {
+    "source": "media/icon_tablet.svg",
+    "status": "same",
+    "name": "tablet"
+  },
+  "media/tablet-landscape": {
+    "source": "media/icon_tablet-landscape.svg",
+    "status": "same",
+    "name": "tablet-landscape"
+  },
+  "media/television": {
+    "source": "media/icon_television.svg",
+    "status": "same",
+    "name": "television"
+  },
+  "media/terminal": {
+    "source": "media/icon_terminal.svg",
+    "status": "same",
+    "name": "terminal"
+  },
+  "media/video-camera": {
+    "source": "media/icon_video-camera.svg",
+    "status": "same",
+    "name": "video-camera"
+  },
+  "media/videos": {
+    "source": "media/icon_videos.svg",
+    "status": "same",
+    "name": "videos"
+  },
+  "media/volume-i": {
+    "source": "media/icon_volume-I.svg",
+    "status": "gone",
+    "note": "Draws inactive sound waves in blue, a colour with no role in 2.0."
+  },
+  "media/volume-ii": {
+    "source": "media/icon_volume-II.svg",
+    "status": "gone",
+    "note": "Draws inactive sound waves in blue, a colour with no role in 2.0."
+  },
+  "media/volume-iii": {
+    "source": "media/icon_volume-III.svg",
+    "status": "same",
+    "name": "volume-high"
+  },
+  "media/volume-mute": {
+    "source": "media/icon_volume-mute.svg",
+    "status": "same",
+    "name": "volume-off"
+  },
+  "media/volume-off": {
+    "source": "media/icon_volume-off.svg",
+    "status": "gone",
+    "note": "Draws all its sound waves in blue, a colour with no role in 2.0. The new volume-off is the crossed speaker."
+  },
+  "media/website": {
+    "source": "media/icon_website.svg",
+    "status": "same",
+    "name": "website"
+  },
+  "media/wifi": {
+    "source": "media/icon_wifi.svg",
+    "status": "same",
+    "name": "wifi"
+  },
+  "media/wifi-2": {
+    "source": "media/icon_wifi-2.svg",
+    "status": "same",
+    "name": "wifi-fine"
+  },
+  "media/wifi-3": {
+    "source": "media/icon_wifi-3.svg",
+    "status": "same",
+    "name": "wifi-wedge"
+  },
+  "media/wifi-rounded": {
+    "source": "media/icon_wifi-rounded.svg",
+    "status": "same",
+    "name": "wifi-ring"
+  },
+  "misc/aframe": {
+    "source": "misc/aframe.svg",
+    "status": "same",
+    "name": "a-frame-house"
+  },
+  "misc/ai-face": {
+    "source": "misc/AI-face.svg",
+    "status": "same",
+    "name": "ai-face"
+  },
+  "misc/ai-letters": {
+    "source": "misc/AI-letters.svg",
+    "status": "same",
+    "name": "ai"
+  },
+  "misc/ai-letters-blocked": {
+    "source": "misc/AI-letters-blocked.svg",
+    "status": "same",
+    "name": "ai-square"
+  },
+  "misc/ai-letters-circled": {
+    "source": "misc/AI-letters-circled.svg",
+    "status": "same",
+    "name": "ai-circle"
+  },
+  "misc/ai-robot": {
+    "source": "misc/ai-robot.svg",
+    "status": "same",
+    "name": "robot"
+  },
+  "misc/ai-stars": {
+    "source": "misc/ai-stars.svg",
+    "status": "same",
+    "name": "sparkles"
+  },
+  "misc/ai-stars-2": {
+    "source": "misc/ai-stars-2.svg",
+    "status": "same",
+    "name": "sparkles-pair"
+  },
+  "misc/ai-stars-3": {
+    "source": "misc/ai-stars-3.svg",
+    "status": "same",
+    "name": "sparkles-cluster"
+  },
+  "misc/artwork-frame": {
+    "source": "misc/artwork-frame.svg",
+    "status": "same",
+    "name": "frame"
+  },
+  "misc/barbecue": {
+    "source": "misc/barbecue.svg",
+    "status": "same",
+    "name": "barbecue"
+  },
+  "misc/bathroom-essentials": {
+    "source": "misc/bathroom-essentials.svg",
+    "status": "same",
+    "name": "toiletries"
+  },
+  "misc/binoculars": {
+    "source": "misc/binoculars.svg",
+    "status": "same",
+    "name": "spyglass"
+  },
+  "misc/blender": {
+    "source": "misc/blender.svg",
+    "status": "same",
+    "name": "blender"
+  },
+  "misc/bookcase": {
+    "source": "misc/bookcase.svg",
+    "status": "same",
+    "name": "bookcase"
+  },
+  "misc/brain": {
+    "source": "misc/brain.svg",
+    "status": "same",
+    "name": "brain"
+  },
+  "misc/branch": {
+    "source": "misc/branch.svg",
+    "status": "same",
+    "name": "branch-bare"
+  },
+  "misc/branch-2": {
+    "source": "misc/branch-2.svg",
+    "status": "same",
+    "name": "branch-leaves"
+  },
+  "misc/branch-3": {
+    "source": "misc/branch-3.svg",
+    "status": "same",
+    "name": "branch-blossoming"
+  },
+  "misc/bulb": {
+    "source": "misc/bulb.svg",
+    "status": "same",
+    "name": "light-bulb"
+  },
+  "misc/cactus": {
+    "source": "misc/cactus.svg",
+    "status": "same",
+    "name": "cactus"
+  },
+  "misc/camper": {
+    "source": "misc/camper.svg",
+    "status": "same",
+    "name": "camper-van"
+  },
+  "misc/caravan": {
+    "source": "misc/caravan.svg",
+    "status": "same",
+    "name": "caravan"
+  },
+  "misc/chip": {
+    "source": "misc/chip.svg",
+    "status": "same",
+    "name": "chip"
+  },
+  "misc/cleaning-bucket": {
+    "source": "misc/cleaning-bucket.svg",
+    "status": "same",
+    "name": "cleaning-bucket"
+  },
+  "misc/cleaning-spray": {
+    "source": "misc/cleaning-spray.svg",
+    "status": "same",
+    "name": "spray-bottle"
+  },
+  "misc/closet": {
+    "source": "misc/closet.svg",
+    "status": "same",
+    "name": "wardrobe"
+  },
+  "misc/coins": {
+    "source": "misc/coins.svg",
+    "status": "same",
+    "name": "coins"
+  },
+  "misc/compass": {
+    "source": "misc/compass.svg",
+    "status": "same",
+    "name": "compass"
+  },
+  "misc/compass-2": {
+    "source": "misc/compass 2.svg",
+    "status": "same",
+    "name": "compass-pocket"
+  },
+  "misc/credit-card": {
+    "source": "misc/credit-card.svg",
+    "status": "same",
+    "name": "credit-card"
+  },
+  "misc/cube-3d": {
+    "source": "misc/cube-3d.svg",
+    "status": "same",
+    "name": "cube"
+  },
+  "misc/education": {
+    "source": "misc/education.svg",
+    "status": "same",
+    "name": "graduation-cap"
+  },
+  "misc/factory": {
+    "source": "misc/factory.svg",
+    "status": "same",
+    "name": "factory"
+  },
+  "misc/factory-arm": {
+    "source": "misc/factory-arm.svg",
+    "status": "same",
+    "name": "robot-arm"
+  },
+  "misc/factory-belt": {
+    "source": "misc/factory-belt.svg",
+    "status": "same",
+    "name": "conveyor-belt"
+  },
+  "misc/fingerprint": {
+    "source": "misc/fingerprint.svg",
+    "status": "same",
+    "name": "fingerprint"
+  },
+  "misc/fire": {
+    "source": "misc/fire.svg",
+    "status": "same",
+    "name": "fire"
+  },
+  "misc/fridge": {
+    "source": "misc/fridge.svg",
+    "status": "same",
+    "name": "fridge"
+  },
+  "misc/furniture-bed": {
+    "source": "misc/furniture-bed.svg",
+    "status": "same",
+    "name": "bed"
+  },
+  "misc/furniture-bed-2": {
+    "source": "misc/furniture-bed-2.svg",
+    "status": "same",
+    "name": "bed-double-striped"
+  },
+  "misc/furniture-bed-king": {
+    "source": "misc/furniture-bed-king.svg",
+    "status": "same",
+    "name": "bed-king"
+  },
+  "misc/furniture-bed-king-2": {
+    "source": "misc/furniture-bed-king-2.svg",
+    "status": "same",
+    "name": "bed-king-striped"
+  },
+  "misc/furniture-bed-single": {
+    "source": "misc/furniture-bed-single.svg",
+    "status": "same",
+    "name": "bed-single"
+  },
+  "misc/furniture-bed-single-2": {
+    "source": "misc/furniture-bed-single-2.svg",
+    "status": "same",
+    "name": "bed-single-striped"
+  },
+  "misc/furniture-bedside-table": {
+    "source": "misc/furniture-bedside-table.svg",
+    "status": "same",
+    "name": "bedside-table"
+  },
+  "misc/furniture-chair": {
+    "source": "misc/furniture-chair.svg",
+    "status": "same",
+    "name": "armchair"
+  },
+  "misc/furniture-chair-2": {
+    "source": "misc/furniture-chair 2.svg",
+    "status": "same",
+    "name": "armchair-low"
+  },
+  "misc/furniture-chair-3": {
+    "source": "misc/furniture-chair 3.svg",
+    "status": "same",
+    "name": "armchair-wide"
+  },
+  "misc/furniture-chair-4": {
+    "source": "misc/furniture-chair 4.svg",
+    "status": "same",
+    "name": "armchair-rounded"
+  },
+  "misc/furniture-couch": {
+    "source": "misc/furniture-couch.svg",
+    "status": "same",
+    "name": "sofa-raised"
+  },
+  "misc/furniture-couch-2": {
+    "source": "misc/furniture-couch 2.svg",
+    "status": "same",
+    "name": "sofa"
+  },
+  "misc/furniture-couch-3": {
+    "source": "misc/furniture-couch 3.svg",
+    "status": "same",
+    "name": "sofa-cushions"
+  },
+  "misc/furniture-couch-4": {
+    "source": "misc/furniture-couch 4.svg",
+    "status": "same",
+    "name": "sofa-rounded"
+  },
+  "misc/furniture-desk": {
+    "source": "misc/furniture-desk.svg",
+    "status": "same",
+    "name": "desk"
+  },
+  "misc/furniture-dressoir": {
+    "source": "misc/furniture-dressoir.svg",
+    "status": "same",
+    "name": "dresser"
+  },
+  "misc/graph-up": {
+    "source": "misc/graph-up.svg",
+    "status": "same",
+    "name": "chart-growth"
+  },
+  "misc/graph-up-round": {
+    "source": "misc/graph-up-round.svg",
+    "status": "same",
+    "name": "chart-growth-curve"
+  },
+  "misc/hairdryer": {
+    "source": "misc/hairdryer.svg",
+    "status": "same",
+    "name": "hair-dryer"
+  },
+  "misc/hill-landscape": {
+    "source": "misc/hill-landscape.svg",
+    "status": "same",
+    "name": "landscape-hills"
+  },
+  "misc/idea-factory": {
+    "source": "misc/idea-factory.svg",
+    "status": "same",
+    "name": "idea-process"
+  },
+  "misc/industry-3": {
+    "source": "misc/industry-3.svg",
+    "status": "same",
+    "name": "factory-connected"
+  },
+  "misc/iron": {
+    "source": "misc/iron.svg",
+    "status": "same",
+    "name": "iron"
+  },
+  "misc/key": {
+    "source": "misc/key.svg",
+    "status": "same",
+    "name": "key-horizontal"
+  },
+  "misc/key2": {
+    "source": "misc/key2.svg",
+    "status": "same",
+    "name": "key-jagged"
+  },
+  "misc/key3": {
+    "source": "misc/key3.svg",
+    "status": "same",
+    "name": "key-ornate"
+  },
+  "misc/key4": {
+    "source": "misc/key4.svg",
+    "status": "same",
+    "name": "key-square"
+  },
+  "misc/kitchen-cutlery": {
+    "source": "misc/kitchen-cutlery.svg",
+    "status": "same",
+    "name": "cooking-utensils"
+  },
+  "misc/kitchen-utensils": {
+    "source": "misc/kitchen-utensils.svg",
+    "status": "same",
+    "name": "cutlery"
+  },
+  "misc/lake-view": {
+    "source": "misc/lake-view.svg",
+    "status": "same",
+    "name": "landscape-lake"
+  },
+  "misc/leaf": {
+    "source": "misc/leaf.svg",
+    "status": "same",
+    "name": "leaf"
+  },
+  "misc/leaf-2": {
+    "source": "misc/leaf 2.svg",
+    "status": "same",
+    "name": "leaf-round"
+  },
+  "misc/leaf-3": {
+    "source": "misc/leaf 3.svg",
+    "status": "same",
+    "name": "leaf-curved"
+  },
+  "misc/leafs": {
+    "source": "misc/leafs.svg",
+    "status": "same",
+    "name": "leaves"
+  },
+  "misc/liquid-soap": {
+    "source": "misc/liquid-soap.svg",
+    "status": "same",
+    "name": "soap-bubbles"
+  },
+  "misc/liquid-soap-2": {
+    "source": "misc/liquid-soap 2.svg",
+    "status": "same",
+    "name": "soap-dispenser"
+  },
+  "misc/lock": {
+    "source": "misc/lock.svg",
+    "status": "same",
+    "name": "padlock"
+  },
+  "misc/lock-2": {
+    "source": "misc/lock-2.svg",
+    "status": "same",
+    "name": "padlock-rounded"
+  },
+  "misc/luxe-villa": {
+    "source": "misc/luxe-villa.svg",
+    "status": "same",
+    "name": "villa"
+  },
+  "misc/mansion": {
+    "source": "misc/mansion.svg",
+    "status": "same",
+    "name": "mansion"
+  },
+  "misc/measure-tools": {
+    "source": "misc/measure-tools.svg",
+    "status": "same",
+    "name": "measure-tools"
+  },
+  "misc/microwave": {
+    "source": "misc/microwave.svg",
+    "status": "same",
+    "name": "microwave"
+  },
+  "misc/money": {
+    "source": "misc/money.svg",
+    "status": "same",
+    "name": "banknote"
+  },
+  "misc/moneybag": {
+    "source": "misc/moneybag.svg",
+    "status": "same",
+    "name": "money-bag"
+  },
+  "misc/mountain-scape": {
+    "source": "misc/mountain-scape.svg",
+    "status": "same",
+    "name": "landscape-mountain"
+  },
+  "misc/oven": {
+    "source": "misc/oven.svg",
+    "status": "same",
+    "name": "oven"
+  },
+  "misc/plant": {
+    "source": "misc/plant.svg",
+    "status": "same",
+    "name": "potted-plant"
+  },
+  "misc/politician": {
+    "source": "misc/politician.svg",
+    "status": "same",
+    "name": "speaker-desk"
+  },
+  "misc/politician-2": {
+    "source": "misc/politician 2.svg",
+    "status": "same",
+    "name": "podium-speaker"
+  },
+  "misc/rocket": {
+    "source": "misc/rocket.svg",
+    "status": "same",
+    "name": "rocket"
+  },
+  "misc/room-shade": {
+    "source": "misc/room-shade.svg",
+    "status": "same",
+    "name": "window-blind"
+  },
+  "misc/shield": {
+    "source": "misc/shield.svg",
+    "status": "same",
+    "name": "shield"
+  },
+  "misc/shield-2": {
+    "source": "misc/shield-2.svg",
+    "status": "same",
+    "name": "shield-rounded"
+  },
+  "misc/shield-2-line": {
+    "source": "misc/shield-2-line.svg",
+    "status": "same",
+    "name": "shield-rounded-divided"
+  },
+  "misc/shield-3": {
+    "source": "misc/shield-3.svg",
+    "status": "same",
+    "name": "shield-badge"
+  },
+  "misc/shield-3-line": {
+    "source": "misc/shield-3-line.svg",
+    "status": "same",
+    "name": "shield-badge-banded"
+  },
+  "misc/shield-4": {
+    "source": "misc/shield-4.svg",
+    "status": "same",
+    "name": "shield-crest"
+  },
+  "misc/shield-4-line": {
+    "source": "misc/shield-4-line.svg",
+    "status": "same",
+    "name": "shield-crest-banded"
+  },
+  "misc/shield-check": {
+    "source": "misc/shield-check.svg",
+    "status": "same",
+    "name": "shield-check"
+  },
+  "misc/shield-key": {
+    "source": "misc/shield-key.svg",
+    "status": "same",
+    "name": "shield-key"
+  },
+  "misc/shield-line": {
+    "source": "misc/shield-line.svg",
+    "status": "same",
+    "name": "shield-divided"
+  },
+  "misc/stove": {
+    "source": "misc/stove.svg",
+    "status": "same",
+    "name": "stovetop"
+  },
+  "misc/surfboard": {
+    "source": "misc/surfboard.svg",
+    "status": "same",
+    "name": "surfboard"
+  },
+  "misc/swimming-pool": {
+    "source": "misc/swimming-pool.svg",
+    "status": "same",
+    "name": "swimming-pool"
+  },
+  "misc/temple": {
+    "source": "misc/temple.svg",
+    "status": "same",
+    "name": "temple"
+  },
+  "misc/temple-2": {
+    "source": "misc/temple 2.svg",
+    "status": "same",
+    "name": "temple-dome"
+  },
+  "misc/tent": {
+    "source": "misc/tent.svg",
+    "status": "same",
+    "name": "tent"
+  },
+  "misc/tent-camping": {
+    "source": "misc/tent-camping.svg",
+    "status": "same",
+    "name": "campsite"
+  },
+  "misc/toy-blocks": {
+    "source": "misc/toy-blocks.svg",
+    "status": "same",
+    "name": "toy-brick"
+  },
+  "misc/toy-blocks-2": {
+    "source": "misc/toy-blocks-2.svg",
+    "status": "same",
+    "name": "toy-bricks-pyramid"
+  },
+  "misc/toy-blocks-3": {
+    "source": "misc/toy-blocks-3.svg",
+    "status": "same",
+    "name": "toy-castle"
+  },
+  "misc/toy-head": {
+    "source": "misc/toy-head.svg",
+    "status": "same",
+    "name": "toy-figure-head"
+  },
+  "misc/tree": {
+    "source": "misc/tree.svg",
+    "status": "same",
+    "name": "tree-round"
+  },
+  "misc/tree-2": {
+    "source": "misc/tree 2.svg",
+    "status": "same",
+    "name": "tree"
+  },
+  "misc/tree-3": {
+    "source": "misc/tree 3.svg",
+    "status": "same",
+    "name": "tree-pine"
+  },
+  "misc/treehouse": {
+    "source": "misc/treehouse.svg",
+    "status": "same",
+    "name": "treehouse"
+  },
+  "misc/trees": {
+    "source": "misc/trees.svg",
+    "status": "same",
+    "name": "trees"
+  },
+  "misc/trees-2": {
+    "source": "misc/trees 2.svg",
+    "status": "same",
+    "name": "forest"
+  },
+  "misc/trunk-1": {
+    "source": "misc/trunk-1.svg",
+    "status": "same",
+    "name": "tree-stump-branch"
+  },
+  "misc/trunk-2": {
+    "source": "misc/trunk-2.svg",
+    "status": "same",
+    "name": "log"
+  },
+  "misc/ufo": {
+    "source": "misc/ufo.svg",
+    "status": "same",
+    "name": "ufo"
+  },
+  "misc/unlock": {
+    "source": "misc/unlock.svg",
+    "status": "same",
+    "name": "padlock-open"
+  },
+  "misc/unlock-2": {
+    "source": "misc/unlock-2.svg",
+    "status": "same",
+    "name": "padlock-open-rounded"
+  },
+  "misc/vote": {
+    "source": "misc/vote.svg",
+    "status": "same",
+    "name": "vote"
+  },
+  "misc/wallet": {
+    "source": "misc/wallet.svg",
+    "status": "same",
+    "name": "wallet"
+  },
+  "misc/wallet-115": {
+    "source": "misc/wallet-115.svg",
+    "status": "same",
+    "name": "wallet-flat"
+  },
+  "misc/wallet-31": {
+    "source": "misc/wallet-31.svg",
+    "status": "same",
+    "name": "wallet",
+    "note": "Had the same drawing as another 1.x icon."
+  },
+  "misc/washing-machine": {
+    "source": "misc/washing machine.svg",
+    "status": "same",
+    "name": "washing-machine"
+  },
+  "misc/watercooker": {
+    "source": "misc/watercooker.svg",
+    "status": "same",
+    "name": "kettle"
+  },
+  "misc/yurt": {
+    "source": "misc/yurt.svg",
+    "status": "same",
+    "name": "yurt"
+  },
+  "product/baby-stroller": {
+    "source": "product/baby-stroller.svg",
+    "status": "same",
+    "name": "stroller"
+  },
+  "product/bag-2": {
+    "source": "product/bag-2.svg",
+    "status": "same",
+    "name": "bag-square"
+  },
+  "product/bag-3": {
+    "source": "product/bag-3.svg",
+    "status": "same",
+    "name": "bag-round"
+  },
+  "product/basket": {
+    "source": "product/basket.svg",
+    "status": "same",
+    "name": "basket-grid"
+  },
+  "product/basket-rounded": {
+    "source": "product/basket-rounded.svg",
+    "status": "same",
+    "name": "basket"
+  },
+  "product/cart": {
+    "source": "product/cart.svg",
+    "status": "same",
+    "name": "shopping-cart"
+  },
+  "product/cart-fast": {
+    "source": "product/cart-fast.svg",
+    "status": "same",
+    "name": "shopping-cart-fast"
+  },
+  "product/clothing-tshirt": {
+    "source": "product/clothing-tshirt.svg",
+    "status": "same",
+    "name": "t-shirt"
+  },
+  "product/cotton": {
+    "source": "product/cotton.svg",
+    "status": "same",
+    "name": "cotton"
+  },
+  "product/home-garden": {
+    "source": "product/home-garden.svg",
+    "status": "same",
+    "name": "greenhouse"
+  },
+  "product/hypoallergenic": {
+    "source": "product/hypoallergenic.svg",
+    "status": "same",
+    "name": "hypoallergenic"
+  },
+  "product/label": {
+    "source": "product/label.svg",
+    "status": "same",
+    "name": "tag"
+  },
+  "product/labels": {
+    "source": "product/labels.svg",
+    "status": "same",
+    "name": "tags"
+  },
+  "product/no-leaks": {
+    "source": "product/no-leaks.svg",
+    "status": "same",
+    "name": "leak-proof"
+  },
+  "product/shopping-bag": {
+    "source": "product/shopping-bag.svg",
+    "status": "same",
+    "name": "shopping-bag"
+  },
+  "product/shopping-bag-discount": {
+    "source": "product/shopping-bag-discount.svg",
+    "status": "same",
+    "name": "shopping-bag-discount"
+  },
+  "product/suitcase-jobs": {
+    "source": "product/suitcase-jobs.svg",
+    "status": "same",
+    "name": "briefcase"
+  },
+  "special-characters/baht-symbol": {
+    "source": "special-characters/baht-symbol.svg",
+    "status": "same",
+    "name": "baht"
+  },
+  "special-characters/dice-1": {
+    "source": "special-characters/dice-1.svg",
+    "status": "same",
+    "name": "dice-one"
+  },
+  "special-characters/dice-2": {
+    "source": "special-characters/dice-2.svg",
+    "status": "same",
+    "name": "dice-two"
+  },
+  "special-characters/dice-3": {
+    "source": "special-characters/dice-3.svg",
+    "status": "same",
+    "name": "dice-three"
+  },
+  "special-characters/dice-4": {
+    "source": "special-characters/dice-4.svg",
+    "status": "same",
+    "name": "dice-four"
+  },
+  "special-characters/dice-5": {
+    "source": "special-characters/dice-5.svg",
+    "status": "same",
+    "name": "dice-five"
+  },
+  "special-characters/dice-6": {
+    "source": "special-characters/dice-6.svg",
+    "status": "same",
+    "name": "dice-six"
+  },
+  "special-characters/dice-7": {
+    "source": "special-characters/dice-7.svg",
+    "status": "same",
+    "name": "dice-seven"
+  },
+  "special-characters/dice-8": {
+    "source": "special-characters/dice-8.svg",
+    "status": "same",
+    "name": "dice-eight"
+  },
+  "special-characters/dice-9": {
+    "source": "special-characters/dice-9.svg",
+    "status": "same",
+    "name": "dice-nine"
+  },
+  "special-characters/digit-digital-1": {
+    "source": "special-characters/digit-digital-1.svg",
+    "status": "same",
+    "name": "digit-one"
+  },
+  "special-characters/digit-digital-2": {
+    "source": "special-characters/digit-digital-2.svg",
+    "status": "same",
+    "name": "digit-two"
+  },
+  "special-characters/digit-digital-3": {
+    "source": "special-characters/digit-digital-3.svg",
+    "status": "same",
+    "name": "digit-three"
+  },
+  "special-characters/digit-digital-4": {
+    "source": "special-characters/digit-digital-4.svg",
+    "status": "same",
+    "name": "digit-four"
+  },
+  "special-characters/digit-digital-5": {
+    "source": "special-characters/digit-digital-5.svg",
+    "status": "same",
+    "name": "digit-five"
+  },
+  "special-characters/digit-digital-6": {
+    "source": "special-characters/digit-digital-6.svg",
+    "status": "same",
+    "name": "digit-six"
+  },
+  "special-characters/digit-digital-7": {
+    "source": "special-characters/digit-digital-7.svg",
+    "status": "same",
+    "name": "digit-seven"
+  },
+  "special-characters/digit-digital-8": {
+    "source": "special-characters/digit-digital-8.svg",
+    "status": "same",
+    "name": "digit-eight"
+  },
+  "special-characters/digit-digital-9": {
+    "source": "special-characters/digit-digital-9.svg",
+    "status": "same",
+    "name": "digit-nine"
+  },
+  "special-characters/digit-digtal-0": {
+    "source": "special-characters/digit-digtal-0.svg",
+    "status": "same",
+    "name": "digit-zero"
+  },
+  "special-characters/dollar": {
+    "source": "special-characters/dollar.svg",
+    "status": "same",
+    "name": "dollar"
+  },
+  "special-characters/euro": {
+    "source": "special-characters/euro.svg",
+    "status": "same",
+    "name": "euro"
+  },
+  "special-characters/percentage": {
+    "source": "special-characters/percentage.svg",
+    "status": "same",
+    "name": "percent"
+  },
+  "special-characters/pound-symbol": {
+    "source": "special-characters/pound-symbol.svg",
+    "status": "same",
+    "name": "pound"
+  },
+  "special-characters/promille": {
+    "source": "special-characters/promille.svg",
+    "status": "same",
+    "name": "per-mille"
+  },
+  "special-characters/rubles-symbol": {
+    "source": "special-characters/rubles-symbol.svg",
+    "status": "same",
+    "name": "ruble"
+  },
+  "special-characters/rupee-symbol": {
+    "source": "special-characters/rupee-symbol.svg",
+    "status": "same",
+    "name": "rupee"
+  },
+  "special-characters/rupee-symbol-copy": {
+    "source": "special-characters/rupee-symbol copy.svg",
+    "status": "same",
+    "name": "won"
+  },
+  "special-characters/symbol-female": {
+    "source": "special-characters/symbol-female.svg",
+    "status": "same",
+    "name": "female"
+  },
+  "special-characters/symbol-male": {
+    "source": "special-characters/symbol-male.svg",
+    "status": "same",
+    "name": "male"
+  },
+  "special-characters/symbol-unisex": {
+    "source": "special-characters/symbol-unisex.svg",
+    "status": "same",
+    "name": "unisex"
+  },
+  "special-characters/three-dots-circled": {
+    "source": "special-characters/three-dots-circled.svg",
+    "status": "same",
+    "name": "more-circle"
+  },
+  "special-characters/three-dots-diagonal-major": {
+    "source": "special-characters/three-dots-diagonal-major.svg",
+    "status": "same",
+    "name": "more-diagonal-falling"
+  },
+  "special-characters/three-dots-diagonal-minor": {
+    "source": "special-characters/three-dots-diagonal-minor.svg",
+    "status": "same",
+    "name": "more-diagonal-rising"
+  },
+  "special-characters/three-dots-horizontal": {
+    "source": "special-characters/three-dots-horizontal.svg",
+    "status": "same",
+    "name": "more-horizontal"
+  },
+  "special-characters/three-dots-lines": {
+    "source": "special-characters/three-dots-lines.svg",
+    "status": "same",
+    "name": "more-outline"
+  },
+  "special-characters/three-dots-vertical": {
+    "source": "special-characters/three-dots-vertical.svg",
+    "status": "same",
+    "name": "more-vertical"
+  },
+  "special-characters/two-dots-diagonal-major": {
+    "source": "special-characters/two-dots-diagonal-major.svg",
+    "status": "same",
+    "name": "two-dots-diagonal-rising"
+  },
+  "special-characters/two-dots-diagonal-minor": {
+    "source": "special-characters/two-dots-diagonal-minor.svg",
+    "status": "same",
+    "name": "two-dots-diagonal-falling"
+  },
+  "special-characters/two-dots-horizontal": {
+    "source": "special-characters/two-dots-horizontal.svg",
+    "status": "same",
+    "name": "two-dots-horizontal"
+  },
+  "special-characters/two-dots-lines": {
+    "source": "special-characters/two-dots-lines.svg",
+    "status": "same",
+    "name": "two-dots-outline"
+  },
+  "special-characters/two-dots-vertical": {
+    "source": "special-characters/two-dots-vertical.svg",
+    "status": "same",
+    "name": "two-dots-vertical"
+  },
+  "special-characters/yen": {
+    "source": "special-characters/yen.svg",
+    "status": "same",
+    "name": "yen"
+  },
+  "sports/ball-basketball": {
+    "source": "sports/ball-basketball.svg",
+    "status": "same",
+    "name": "basketball"
+  },
+  "sports/ball-football": {
+    "source": "sports/ball-football.svg",
+    "status": "same",
+    "name": "soccer-ball"
+  },
+  "sports/ball-rugby": {
+    "source": "sports/ball-rugby.svg",
+    "status": "same",
+    "name": "american-football"
+  },
+  "sports/ball-tennis": {
+    "source": "sports/ball-tennis.svg",
+    "status": "same",
+    "name": "tennis-ball"
+  },
+  "ui/accessibility-person": {
+    "source": "ui/accessibility-person.svg",
+    "status": "same",
+    "name": "accessibility"
+  },
+  "ui/accessibility-person-circled": {
+    "source": "ui/accessibility-person-circled.svg",
+    "status": "same",
+    "name": "accessibility-circle"
+  },
+  "ui/add-fat": {
+    "source": "ui/add-fat.svg",
+    "status": "similar",
+    "name": "add",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/add-l": {
+    "source": "ui/add-l.svg",
+    "status": "similar",
+    "name": "add",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/add-lines": {
+    "source": "ui/add-lines.svg",
+    "status": "same",
+    "name": "list-add"
+  },
+  "ui/add-m": {
+    "source": "ui/add-m.svg",
+    "status": "same",
+    "name": "add"
+  },
+  "ui/add-s": {
+    "source": "ui/add-s.svg",
+    "status": "similar",
+    "name": "add",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/align-selection": {
+    "source": "ui/align-selection.svg",
+    "status": "same",
+    "name": "selection-align"
+  },
+  "ui/align-stroke-center": {
+    "source": "ui/align-stroke-center.svg",
+    "status": "same",
+    "name": "stroke-align-center"
+  },
+  "ui/align-stroke-inside": {
+    "source": "ui/align-stroke-inside.svg",
+    "status": "same",
+    "name": "stroke-align-inside"
+  },
+  "ui/align-stroke-outside": {
+    "source": "ui/align-stroke-outside.svg",
+    "status": "same",
+    "name": "stroke-align-outside"
+  },
+  "ui/align-x-center": {
+    "source": "ui/align-x-center.svg",
+    "status": "same",
+    "name": "align-center-horizontal"
+  },
+  "ui/align-x-left": {
+    "source": "ui/align-x-left.svg",
+    "status": "same",
+    "name": "align-left"
+  },
+  "ui/align-x-right": {
+    "source": "ui/align-x-right.svg",
+    "status": "same",
+    "name": "align-right"
+  },
+  "ui/align-y-bottom": {
+    "source": "ui/align-y-bottom.svg",
+    "status": "same",
+    "name": "align-bottom"
+  },
+  "ui/align-y-center": {
+    "source": "ui/align-y-center.svg",
+    "status": "same",
+    "name": "align-center-vertical"
+  },
+  "ui/align-y-top": {
+    "source": "ui/align-y-top.svg",
+    "status": "same",
+    "name": "align-top"
+  },
+  "ui/angle-45-bottom-left": {
+    "source": "ui/angle-45-bottom-left.svg",
+    "status": "same",
+    "name": "angle-bottom-left"
+  },
+  "ui/angle-45-bottom-right": {
+    "source": "ui/angle-45-bottom-right.svg",
+    "status": "same",
+    "name": "angle-bottom-right"
+  },
+  "ui/angle-45-top-left": {
+    "source": "ui/angle-45-top-left.svg",
+    "status": "same",
+    "name": "angle-top-left"
+  },
+  "ui/angle-45-top-right": {
+    "source": "ui/angle-45-top-right.svg",
+    "status": "same",
+    "name": "angle-top-right"
+  },
+  "ui/at-sign": {
+    "source": "ui/at-sign.svg",
+    "status": "same",
+    "name": "at-sign"
+  },
+  "ui/block-partials": {
+    "source": "ui/block-partials.svg",
+    "status": "same",
+    "name": "block-handles"
+  },
+  "ui/board": {
+    "source": "ui/board.svg",
+    "status": "same",
+    "name": "board"
+  },
+  "ui/board-add": {
+    "source": "ui/board-add.svg",
+    "status": "same",
+    "name": "button-add-corner"
+  },
+  "ui/board-multi": {
+    "source": "ui/board-multi.svg",
+    "status": "same",
+    "name": "grid-four"
+  },
+  "ui/board-multi-2-horizontal": {
+    "source": "ui/board-multi-2-horizontal.svg",
+    "status": "same",
+    "name": "rows-two"
+  },
+  "ui/board-multi-2-vertical": {
+    "source": "ui/board-multi-2-vertical.svg",
+    "status": "same",
+    "name": "columns-two"
+  },
+  "ui/board-multi-dashboard": {
+    "source": "ui/board-multi-dashboard.svg",
+    "status": "same",
+    "name": "dashboard-panels"
+  },
+  "ui/board-multi-t-down": {
+    "source": "ui/board-multi-t-down.svg",
+    "status": "same",
+    "name": "panels-top-pair"
+  },
+  "ui/board-multi-t-left": {
+    "source": "ui/board-multi-t-left.svg",
+    "status": "same",
+    "name": "panels-left-pair"
+  },
+  "ui/board-multi-t-right": {
+    "source": "ui/board-multi-t-right.svg",
+    "status": "same",
+    "name": "panels-right-pair"
+  },
+  "ui/board-multi-t-up": {
+    "source": "ui/board-multi-t-up.svg",
+    "status": "same",
+    "name": "panels-bottom-pair"
+  },
+  "ui/board-multiply-2": {
+    "source": "ui/board-multiply-2.svg",
+    "status": "same",
+    "name": "button-x-corner"
+  },
+  "ui/board-split-1-3-horizontal": {
+    "source": "ui/board-split-1-3-horizontal.svg",
+    "status": "same",
+    "name": "split-top-quarter"
+  },
+  "ui/board-split-1-3-vertical": {
+    "source": "ui/board-split-1-3-vertical.svg",
+    "status": "same",
+    "name": "split-left-quarter"
+  },
+  "ui/board-split-2-horizontal": {
+    "source": "ui/board-split-2-horizontal.svg",
+    "status": "same",
+    "name": "split-rows"
+  },
+  "ui/board-split-2-vertical": {
+    "source": "ui/board-split-2-vertical.svg",
+    "status": "same",
+    "name": "split-columns"
+  },
+  "ui/board-split-3-1-horizontal": {
+    "source": "ui/board-split-3-1-horizontal.svg",
+    "status": "same",
+    "name": "split-bottom-quarter"
+  },
+  "ui/board-split-3-1-vertical": {
+    "source": "ui/board-split-3-1-vertical.svg",
+    "status": "same",
+    "name": "split-right-quarter"
+  },
+  "ui/board-split-3-horizontal": {
+    "source": "ui/board-split-3-horizontal.svg",
+    "status": "same",
+    "name": "split-rows-three"
+  },
+  "ui/board-split-3-vertical": {
+    "source": "ui/board-split-3-vertical.svg",
+    "status": "same",
+    "name": "split-columns-three"
+  },
+  "ui/board-split-4-horizontal": {
+    "source": "ui/board-split-4-horizontal.svg",
+    "status": "same",
+    "name": "split-rows-four"
+  },
+  "ui/board-split-4-vertical": {
+    "source": "ui/board-split-4-vertical.svg",
+    "status": "same",
+    "name": "split-columns-four"
+  },
+  "ui/board-split-t-down": {
+    "source": "ui/board-split-t-down.svg",
+    "status": "same",
+    "name": "split-tee-top"
+  },
+  "ui/board-split-t-left": {
+    "source": "ui/board-split-t-left.svg",
+    "status": "same",
+    "name": "split-tee-left"
+  },
+  "ui/board-split-t-right": {
+    "source": "ui/board-split-t-right.svg",
+    "status": "same",
+    "name": "split-tee-right"
+  },
+  "ui/board-split-t-up": {
+    "source": "ui/board-split-t-up.svg",
+    "status": "same",
+    "name": "split-tee-bottom"
+  },
+  "ui/board-subtract-2": {
+    "source": "ui/board-subtract-2.svg",
+    "status": "same",
+    "name": "button-minus-corner"
+  },
+  "ui/book": {
+    "source": "ui/book.svg",
+    "status": "same",
+    "name": "book"
+  },
+  "ui/book-bottom": {
+    "source": "ui/book-bottom.svg",
+    "status": "same",
+    "name": "book-open-pages"
+  },
+  "ui/book-pages": {
+    "source": "ui/book-pages.svg",
+    "status": "same",
+    "name": "book-turning"
+  },
+  "ui/book-side": {
+    "source": "ui/book-side.svg",
+    "status": "same",
+    "name": "book-closed"
+  },
+  "ui/books": {
+    "source": "ui/books.svg",
+    "status": "same",
+    "name": "books"
+  },
+  "ui/box": {
+    "source": "ui/box.svg",
+    "status": "same",
+    "name": "box"
+  },
+  "ui/box-closed": {
+    "source": "ui/box-closed.svg",
+    "status": "same",
+    "name": "package"
+  },
+  "ui/box-in": {
+    "source": "ui/box-in.svg",
+    "status": "same",
+    "name": "package-in"
+  },
+  "ui/box-line": {
+    "source": "ui/box-line.svg",
+    "status": "same",
+    "name": "package-stacking"
+  },
+  "ui/box-open": {
+    "source": "ui/box-open.svg",
+    "status": "same",
+    "name": "box-open"
+  },
+  "ui/box-out": {
+    "source": "ui/box-out.svg",
+    "status": "same",
+    "name": "package-out"
+  },
+  "ui/boy": {
+    "source": "ui/boy.svg",
+    "status": "same",
+    "name": "boy"
+  },
+  "ui/broken-heart-f": {
+    "source": "ui/broken-heart-f.svg",
+    "status": "similar",
+    "name": "heart-broken",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/broken-heart-l": {
+    "source": "ui/broken-heart-l.svg",
+    "status": "similar",
+    "name": "heart-broken",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/broken-heart-m": {
+    "source": "ui/broken-heart-m.svg",
+    "status": "same",
+    "name": "heart-broken"
+  },
+  "ui/bug": {
+    "source": "ui/bug.svg",
+    "status": "same",
+    "name": "bug"
+  },
+  "ui/bug-2": {
+    "source": "ui/bug-2.svg",
+    "status": "same",
+    "name": "beetle"
+  },
+  "ui/bug-3": {
+    "source": "ui/bug-3.svg",
+    "status": "same",
+    "name": "cockroach"
+  },
+  "ui/building-church": {
+    "source": "ui/building-church.svg",
+    "status": "same",
+    "name": "church"
+  },
+  "ui/building-house": {
+    "source": "ui/building-house.svg",
+    "status": "same",
+    "name": "home"
+  },
+  "ui/building-house-2": {
+    "source": "ui/building-house-2.svg",
+    "status": "same",
+    "name": "house-plain"
+  },
+  "ui/building-shop": {
+    "source": "ui/building-shop.svg",
+    "status": "same",
+    "name": "shop"
+  },
+  "ui/button": {
+    "source": "ui/button.svg",
+    "status": "same",
+    "name": "button"
+  },
+  "ui/button-add": {
+    "source": "ui/button-add.svg",
+    "status": "same",
+    "name": "button-add"
+  },
+  "ui/button-broken-heart": {
+    "source": "ui/button-broken-heart.svg",
+    "status": "same",
+    "name": "button-heart-broken"
+  },
+  "ui/button-broken-heart-2": {
+    "source": "ui/button-broken-heart-2.svg",
+    "status": "same",
+    "name": "button-heart-broken-corner"
+  },
+  "ui/button-check": {
+    "source": "ui/button-check.svg",
+    "status": "same",
+    "name": "button-check"
+  },
+  "ui/button-check-2": {
+    "source": "ui/button-check-2.svg",
+    "status": "same",
+    "name": "button-check-corner"
+  },
+  "ui/button-edit": {
+    "source": "ui/button-edit.svg",
+    "status": "same",
+    "name": "button-edit"
+  },
+  "ui/button-edit-2": {
+    "source": "ui/button-edit-2.svg",
+    "status": "same",
+    "name": "button-edit-corner"
+  },
+  "ui/button-exclamation-mark": {
+    "source": "ui/button-exclamation-mark.svg",
+    "status": "same",
+    "name": "button-exclamation"
+  },
+  "ui/button-exclamation-mark-2": {
+    "source": "ui/button-exclamation-mark-2.svg",
+    "status": "same",
+    "name": "button-exclamation-corner"
+  },
+  "ui/button-heart": {
+    "source": "ui/button-heart.svg",
+    "status": "same",
+    "name": "button-heart"
+  },
+  "ui/button-heart-2": {
+    "source": "ui/button-heart-2.svg",
+    "status": "same",
+    "name": "button-heart-corner"
+  },
+  "ui/button-info": {
+    "source": "ui/button-info.svg",
+    "status": "same",
+    "name": "button-info"
+  },
+  "ui/button-info-2": {
+    "source": "ui/button-info-2.svg",
+    "status": "same",
+    "name": "button-info-corner"
+  },
+  "ui/button-invisible": {
+    "source": "ui/button-invisible.svg",
+    "status": "same",
+    "name": "button-eye-off"
+  },
+  "ui/button-invisible-2": {
+    "source": "ui/button-invisible-2.svg",
+    "status": "same",
+    "name": "button-eye-off-corner"
+  },
+  "ui/button-multiply": {
+    "source": "ui/button-multiply.svg",
+    "status": "same",
+    "name": "button-x"
+  },
+  "ui/button-question-mark": {
+    "source": "ui/button-question-mark.svg",
+    "status": "same",
+    "name": "button-help"
+  },
+  "ui/button-question-mark-2": {
+    "source": "ui/button-question-mark-2.svg",
+    "status": "same",
+    "name": "button-help-corner"
+  },
+  "ui/button-search": {
+    "source": "ui/button-search.svg",
+    "status": "same",
+    "name": "button-search"
+  },
+  "ui/button-search-2": {
+    "source": "ui/button-search-2.svg",
+    "status": "same",
+    "name": "button-search-corner"
+  },
+  "ui/button-star": {
+    "source": "ui/button-star.svg",
+    "status": "same",
+    "name": "button-star"
+  },
+  "ui/button-star-2": {
+    "source": "ui/button-star-2.svg",
+    "status": "same",
+    "name": "button-star-corner"
+  },
+  "ui/button-subtract": {
+    "source": "ui/button-subtract.svg",
+    "status": "same",
+    "name": "button-minus"
+  },
+  "ui/button-user": {
+    "source": "ui/button-user.svg",
+    "status": "same",
+    "name": "button-user"
+  },
+  "ui/button-user-2": {
+    "source": "ui/button-user-2.svg",
+    "status": "same",
+    "name": "button-user-corner"
+  },
+  "ui/button-visible": {
+    "source": "ui/button-visible.svg",
+    "status": "same",
+    "name": "button-eye"
+  },
+  "ui/button-visible-2": {
+    "source": "ui/button-visible-2.svg",
+    "status": "same",
+    "name": "button-eye-corner"
+  },
+  "ui/calendar": {
+    "source": "ui/calendar.svg",
+    "status": "same",
+    "name": "calendar"
+  },
+  "ui/calendar-2": {
+    "source": "ui/calendar-2.svg",
+    "status": "same",
+    "name": "calendar-dots"
+  },
+  "ui/cap-butt": {
+    "source": "ui/cap-butt.svg",
+    "status": "same",
+    "name": "cap-butt"
+  },
+  "ui/cap-projecting": {
+    "source": "ui/cap-projecting.svg",
+    "status": "same",
+    "name": "cap-square"
+  },
+  "ui/cap-round": {
+    "source": "ui/cap-round.svg",
+    "status": "same",
+    "name": "cap-round"
+  },
+  "ui/chart-bars-squared": {
+    "source": "ui/chart-bars-squared.svg",
+    "status": "same",
+    "name": "chart-bar-square"
+  },
+  "ui/chart-bubbles": {
+    "source": "ui/chart-bubbles.svg",
+    "status": "same",
+    "name": "chart-bubbles"
+  },
+  "ui/chart-candles": {
+    "source": "ui/chart-candles.svg",
+    "status": "same",
+    "name": "chart-candles"
+  },
+  "ui/chart-half-circle": {
+    "source": "ui/chart-half-circle.svg",
+    "status": "same",
+    "name": "chart-gauge"
+  },
+  "ui/chart-line": {
+    "source": "ui/chart-line.svg",
+    "status": "same",
+    "name": "chart-line"
+  },
+  "ui/chart-line-squared": {
+    "source": "ui/chart-line-squared.svg",
+    "status": "same",
+    "name": "chart-line-square"
+  },
+  "ui/chart-pie": {
+    "source": "ui/chart-pie.svg",
+    "status": "same",
+    "name": "chart-pie"
+  },
+  "ui/check-fat": {
+    "source": "ui/check-fat.svg",
+    "status": "similar",
+    "name": "check",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/check-l": {
+    "source": "ui/check-l.svg",
+    "status": "similar",
+    "name": "check",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/check-list": {
+    "source": "ui/check-list.svg",
+    "status": "same",
+    "name": "check-squares"
+  },
+  "ui/check-m": {
+    "source": "ui/check-m.svg",
+    "status": "same",
+    "name": "check"
+  },
+  "ui/check-s": {
+    "source": "ui/check-s.svg",
+    "status": "similar",
+    "name": "check",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/checklist-empty": {
+    "source": "ui/checklist-empty.svg",
+    "status": "same",
+    "name": "checklist-pending"
+  },
+  "ui/checklist-empty-error": {
+    "source": "ui/checklist-empty-error.svg",
+    "status": "same",
+    "name": "checklist-pending-failed"
+  },
+  "ui/checklist-empty-success": {
+    "source": "ui/checklist-empty-success.svg",
+    "status": "same",
+    "name": "checklist-pending-done"
+  },
+  "ui/checklist-error": {
+    "source": "ui/checklist-error.svg",
+    "status": "same",
+    "name": "checklist-failed"
+  },
+  "ui/checklist-multi": {
+    "source": "ui/checklist-multi.svg",
+    "status": "same",
+    "name": "checklist-mixed"
+  },
+  "ui/checklist-success": {
+    "source": "ui/checklist-success.svg",
+    "status": "same",
+    "name": "checklist-done"
+  },
+  "ui/checklist-success-error": {
+    "source": "ui/checklist-success-error.svg",
+    "status": "same",
+    "name": "checklist-done-failed"
+  },
+  "ui/circle-arrow-0deg": {
+    "source": "ui/circle-arrow-0deg.svg",
+    "status": "same",
+    "name": "circle-arrow-up"
+  },
+  "ui/circle-arrow-135deg": {
+    "source": "ui/circle-arrow-135deg.svg",
+    "status": "same",
+    "name": "circle-arrow-down-right"
+  },
+  "ui/circle-arrow-180deg": {
+    "source": "ui/circle-arrow-180deg.svg",
+    "status": "same",
+    "name": "circle-arrow-down"
+  },
+  "ui/circle-arrow-225deg": {
+    "source": "ui/circle-arrow-225deg.svg",
+    "status": "same",
+    "name": "circle-arrow-down-left"
+  },
+  "ui/circle-arrow-270deg": {
+    "source": "ui/circle-arrow-270deg.svg",
+    "status": "same",
+    "name": "circle-arrow-left"
+  },
+  "ui/circle-arrow-315deg": {
+    "source": "ui/circle-arrow-315deg.svg",
+    "status": "same",
+    "name": "circle-arrow-up-left"
+  },
+  "ui/circle-arrow-45deg": {
+    "source": "ui/circle-arrow-45deg.svg",
+    "status": "same",
+    "name": "circle-arrow-up-right"
+  },
+  "ui/circle-arrow-90deg": {
+    "source": "ui/circle-arrow-90deg.svg",
+    "status": "same",
+    "name": "circle-arrow-right"
+  },
+  "ui/circle-invisible": {
+    "source": "ui/circle-invisible.svg",
+    "status": "same",
+    "name": "circle-eye-off"
+  },
+  "ui/circle-subtract": {
+    "source": "ui/circle-subtract.svg",
+    "status": "same",
+    "name": "circle-minus"
+  },
+  "ui/circle-user": {
+    "source": "ui/circle-user.svg",
+    "status": "same",
+    "name": "circle-user"
+  },
+  "ui/circled": {
+    "source": "ui/circled.svg",
+    "status": "same",
+    "name": "circle"
+  },
+  "ui/circled-add": {
+    "source": "ui/circled-add.svg",
+    "status": "same",
+    "name": "circle-add"
+  },
+  "ui/circled-broken-heart": {
+    "source": "ui/circled-broken-heart.svg",
+    "status": "same",
+    "name": "circle-heart-broken"
+  },
+  "ui/circled-check": {
+    "source": "ui/circled-check.svg",
+    "status": "same",
+    "name": "circle-check"
+  },
+  "ui/circled-edit": {
+    "source": "ui/circled-edit.svg",
+    "status": "same",
+    "name": "circle-edit"
+  },
+  "ui/circled-exclamation-mark": {
+    "source": "ui/circled-exclamation-mark.svg",
+    "status": "same",
+    "name": "circle-exclamation"
+  },
+  "ui/circled-heart": {
+    "source": "ui/circled-heart.svg",
+    "status": "same",
+    "name": "circle-heart"
+  },
+  "ui/circled-info": {
+    "source": "ui/circled-info.svg",
+    "status": "same",
+    "name": "circle-info"
+  },
+  "ui/circled-multiply": {
+    "source": "ui/circled-multiply.svg",
+    "status": "same",
+    "name": "circle-x"
+  },
+  "ui/circled-question-mark": {
+    "source": "ui/circled-question-mark.svg",
+    "status": "same",
+    "name": "circle-help"
+  },
+  "ui/circled-search": {
+    "source": "ui/circled-search.svg",
+    "status": "same",
+    "name": "circle-search"
+  },
+  "ui/circled-star": {
+    "source": "ui/circled-star.svg",
+    "status": "same",
+    "name": "circle-star"
+  },
+  "ui/circled-visible": {
+    "source": "ui/circled-visible.svg",
+    "status": "same",
+    "name": "circle-eye"
+  },
+  "ui/circular-loader": {
+    "source": "ui/circular-loader.svg",
+    "status": "same",
+    "name": "radio-button"
+  },
+  "ui/clock": {
+    "source": "ui/clock.svg",
+    "status": "same",
+    "name": "clock"
+  },
+  "ui/code-brackets": {
+    "source": "ui/code-brackets.svg",
+    "status": "same",
+    "name": "braces"
+  },
+  "ui/code-brackets-circled": {
+    "source": "ui/code-brackets-circled.svg",
+    "status": "same",
+    "name": "braces-circle"
+  },
+  "ui/code-chevrons": {
+    "source": "ui/code-chevrons.svg",
+    "status": "same",
+    "name": "code-slash"
+  },
+  "ui/code-chevrons-circled": {
+    "source": "ui/code-chevrons-circled.svg",
+    "status": "same",
+    "name": "code-slash-circle"
+  },
+  "ui/code-chevrons-open": {
+    "source": "ui/code-chevrons-open.svg",
+    "status": "same",
+    "name": "code"
+  },
+  "ui/code-chevrons-open-circled": {
+    "source": "ui/code-chevrons-open-circled.svg",
+    "status": "same",
+    "name": "code-circle"
+  },
+  "ui/company": {
+    "source": "ui/company.svg",
+    "status": "same",
+    "name": "office-buildings"
+  },
+  "ui/connect-3-way-down": {
+    "source": "ui/connect-3-way-down.svg",
+    "status": "same",
+    "name": "node-junction-down"
+  },
+  "ui/connect-3-way-left": {
+    "source": "ui/connect-3-way-left.svg",
+    "status": "same",
+    "name": "node-junction-left"
+  },
+  "ui/connect-3-way-right": {
+    "source": "ui/connect-3-way-right.svg",
+    "status": "same",
+    "name": "node-junction-right"
+  },
+  "ui/connect-3-way-up": {
+    "source": "ui/connect-3-way-up.svg",
+    "status": "same",
+    "name": "node-junction-up"
+  },
+  "ui/connect-4-way": {
+    "source": "ui/connect-4-way.svg",
+    "status": "same",
+    "name": "node-junction"
+  },
+  "ui/connect-down": {
+    "source": "ui/connect-down.svg",
+    "status": "same",
+    "name": "node-down"
+  },
+  "ui/connect-left": {
+    "source": "ui/connect-left.svg",
+    "status": "same",
+    "name": "node-left"
+  },
+  "ui/connect-left-right": {
+    "source": "ui/connect-left-right.svg",
+    "status": "same",
+    "name": "node-horizontal"
+  },
+  "ui/connect-right": {
+    "source": "ui/connect-right.svg",
+    "status": "same",
+    "name": "node-right"
+  },
+  "ui/connect-top-bottom": {
+    "source": "ui/connect-top-bottom.svg",
+    "status": "same",
+    "name": "node-vertical"
+  },
+  "ui/connect-up": {
+    "source": "ui/connect-up.svg",
+    "status": "same",
+    "name": "node-up"
+  },
+  "ui/cookie": {
+    "source": "ui/cookie.svg",
+    "status": "same",
+    "name": "cookie"
+  },
+  "ui/crown": {
+    "source": "ui/crown.svg",
+    "status": "same",
+    "name": "crown"
+  },
+  "ui/crown-2": {
+    "source": "ui/crown-2.svg",
+    "status": "same",
+    "name": "crown-rounded"
+  },
+  "ui/dashboard": {
+    "source": "ui/dashboard.svg",
+    "status": "same",
+    "name": "dashboard"
+  },
+  "ui/dislike": {
+    "source": "ui/dislike.svg",
+    "status": "same",
+    "name": "thumbs-down"
+  },
+  "ui/distribute-x-bottom": {
+    "source": "ui/distribute-x-bottom.svg",
+    "status": "same",
+    "name": "distribute-top-aligned"
+  },
+  "ui/distribute-x-center": {
+    "source": "ui/distribute-x-center.svg",
+    "status": "same",
+    "name": "distribute-rows-center"
+  },
+  "ui/distribute-x-top": {
+    "source": "ui/distribute-x-top.svg",
+    "status": "same",
+    "name": "distribute-bottom-aligned"
+  },
+  "ui/distribute-y-bottom": {
+    "source": "ui/distribute-y-bottom.svg",
+    "status": "same",
+    "name": "distribute-left-aligned"
+  },
+  "ui/distribute-y-center": {
+    "source": "ui/distribute-y-center.svg",
+    "status": "same",
+    "name": "distribute-columns-center"
+  },
+  "ui/distribute-y-top": {
+    "source": "ui/distribute-y-top.svg",
+    "status": "same",
+    "name": "distribute-right-aligned"
+  },
+  "ui/edit-fat": {
+    "source": "ui/edit-fat.svg",
+    "status": "similar",
+    "name": "edit",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/edit-l": {
+    "source": "ui/edit-l.svg",
+    "status": "similar",
+    "name": "edit",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/edit-line": {
+    "source": "ui/edit-line.svg",
+    "status": "same",
+    "name": "edit-underline"
+  },
+  "ui/edit-line-swirl": {
+    "source": "ui/edit-line-swirl.svg",
+    "status": "same",
+    "name": "edit-scribble"
+  },
+  "ui/edit-m": {
+    "source": "ui/edit-m.svg",
+    "status": "same",
+    "name": "edit"
+  },
+  "ui/edit-s": {
+    "source": "ui/edit-s.svg",
+    "status": "similar",
+    "name": "edit",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/exclamation-mark-fat": {
+    "source": "ui/exclamation-mark-fat.svg",
+    "status": "similar",
+    "name": "exclamation",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/exclamation-mark-l": {
+    "source": "ui/exclamation-mark-l.svg",
+    "status": "similar",
+    "name": "exclamation",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/exclamation-mark-m": {
+    "source": "ui/exclamation-mark-m.svg",
+    "status": "same",
+    "name": "exclamation"
+  },
+  "ui/exclamation-mark-s": {
+    "source": "ui/exclamation-mark-s.svg",
+    "status": "similar",
+    "name": "exclamation",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/female-simplified": {
+    "source": "ui/female-simplified.svg",
+    "status": "same",
+    "name": "person-female"
+  },
+  "ui/file": {
+    "source": "ui/file.svg",
+    "status": "same",
+    "name": "file"
+  },
+  "ui/file-add": {
+    "source": "ui/file-add.svg",
+    "status": "same",
+    "name": "file-add"
+  },
+  "ui/file-add-2": {
+    "source": "ui/file-add-2.svg",
+    "status": "same",
+    "name": "file-add-corner"
+  },
+  "ui/file-archive": {
+    "source": "ui/file-archive.svg",
+    "status": "same",
+    "name": "archive"
+  },
+  "ui/file-arrow-up": {
+    "source": "ui/file-arrow-up.svg",
+    "status": "same",
+    "name": "file-trend-up"
+  },
+  "ui/file-binary": {
+    "source": "ui/file-binary.svg",
+    "status": "same",
+    "name": "file-binary"
+  },
+  "ui/file-broken-heart": {
+    "source": "ui/file-broken-heart.svg",
+    "status": "same",
+    "name": "file-heart-broken"
+  },
+  "ui/file-broken-heart-2": {
+    "source": "ui/file-broken-heart-2.svg",
+    "status": "same",
+    "name": "file-heart-broken-corner"
+  },
+  "ui/file-check": {
+    "source": "ui/file-check.svg",
+    "status": "same",
+    "name": "file-check"
+  },
+  "ui/file-check-2": {
+    "source": "ui/file-check-2.svg",
+    "status": "same",
+    "name": "file-check-corner"
+  },
+  "ui/file-cloud": {
+    "source": "ui/file-cloud.svg",
+    "status": "same",
+    "name": "file-cloud"
+  },
+  "ui/file-code": {
+    "source": "ui/file-code.svg",
+    "status": "same",
+    "name": "file-code"
+  },
+  "ui/file-columns": {
+    "source": "ui/file-columns.svg",
+    "status": "same",
+    "name": "file-table"
+  },
+  "ui/file-edit": {
+    "source": "ui/file-edit.svg",
+    "status": "same",
+    "name": "file-edit"
+  },
+  "ui/file-edit-2": {
+    "source": "ui/file-edit-2.svg",
+    "status": "same",
+    "name": "file-edit-corner"
+  },
+  "ui/file-exclamation-mark": {
+    "source": "ui/file-exclamation-mark.svg",
+    "status": "same",
+    "name": "file-exclamation"
+  },
+  "ui/file-exclamation-mark-2": {
+    "source": "ui/file-exclamation-mark-2.svg",
+    "status": "same",
+    "name": "file-exclamation-corner"
+  },
+  "ui/file-graphs": {
+    "source": "ui/file-graphs.svg",
+    "status": "same",
+    "name": "file-chart"
+  },
+  "ui/file-heart": {
+    "source": "ui/file-heart.svg",
+    "status": "same",
+    "name": "file-heart"
+  },
+  "ui/file-heart-2": {
+    "source": "ui/file-heart-2.svg",
+    "status": "same",
+    "name": "file-heart-corner"
+  },
+  "ui/file-info": {
+    "source": "ui/file-info.svg",
+    "status": "same",
+    "name": "file-info"
+  },
+  "ui/file-info-2": {
+    "source": "ui/file-info-2.svg",
+    "status": "same",
+    "name": "file-info-corner"
+  },
+  "ui/file-invisible": {
+    "source": "ui/file-invisible.svg",
+    "status": "same",
+    "name": "file-eye-off"
+  },
+  "ui/file-invisible-2": {
+    "source": "ui/file-invisible-2.svg",
+    "status": "same",
+    "name": "file-eye-off-corner"
+  },
+  "ui/file-multiply": {
+    "source": "ui/file-multiply.svg",
+    "status": "same",
+    "name": "file-x"
+  },
+  "ui/file-question-mark": {
+    "source": "ui/file-question-mark.svg",
+    "status": "same",
+    "name": "file-help"
+  },
+  "ui/file-question-mark-2": {
+    "source": "ui/file-question-mark-2.svg",
+    "status": "same",
+    "name": "file-help-corner"
+  },
+  "ui/file-remove": {
+    "source": "ui/file-remove.svg",
+    "status": "same",
+    "name": "file-x-corner"
+  },
+  "ui/file-search": {
+    "source": "ui/file-search.svg",
+    "status": "same",
+    "name": "file-search"
+  },
+  "ui/file-search-2": {
+    "source": "ui/file-search-2.svg",
+    "status": "same",
+    "name": "file-search-corner"
+  },
+  "ui/file-star": {
+    "source": "ui/file-star.svg",
+    "status": "same",
+    "name": "file-star"
+  },
+  "ui/file-star-2": {
+    "source": "ui/file-star-2.svg",
+    "status": "same",
+    "name": "file-star-corner"
+  },
+  "ui/file-subtract": {
+    "source": "ui/file-subtract.svg",
+    "status": "same",
+    "name": "file-minus"
+  },
+  "ui/file-subtract-2": {
+    "source": "ui/file-subtract-2.svg",
+    "status": "same",
+    "name": "file-minus-corner"
+  },
+  "ui/file-text": {
+    "source": "ui/file-text.svg",
+    "status": "same",
+    "name": "file-text"
+  },
+  "ui/file-tray": {
+    "source": "ui/file-tray.svg",
+    "status": "same",
+    "name": "tray"
+  },
+  "ui/file-tray-stack": {
+    "source": "ui/file-tray-stack.svg",
+    "status": "same",
+    "name": "trays"
+  },
+  "ui/file-user": {
+    "source": "ui/file-user.svg",
+    "status": "same",
+    "name": "file-user"
+  },
+  "ui/file-user-2": {
+    "source": "ui/file-user-2.svg",
+    "status": "same",
+    "name": "file-user-corner"
+  },
+  "ui/file-visible": {
+    "source": "ui/file-visible.svg",
+    "status": "same",
+    "name": "file-eye"
+  },
+  "ui/file-visible-2": {
+    "source": "ui/file-visible-2.svg",
+    "status": "same",
+    "name": "file-eye-corner"
+  },
+  "ui/flag-1": {
+    "source": "ui/flag-1.svg",
+    "status": "same",
+    "name": "flag"
+  },
+  "ui/flag-2": {
+    "source": "ui/flag-2.svg",
+    "status": "same",
+    "name": "flag-swallowtail"
+  },
+  "ui/flag-3": {
+    "source": "ui/flag-3.svg",
+    "status": "same",
+    "name": "flag-pennant"
+  },
+  "ui/flag-golf": {
+    "source": "ui/flag-golf.svg",
+    "status": "same",
+    "name": "flag-golf"
+  },
+  "ui/folder": {
+    "source": "ui/folder.svg",
+    "status": "same",
+    "name": "folder"
+  },
+  "ui/folder-add": {
+    "source": "ui/folder-add.svg",
+    "status": "same",
+    "name": "folder-add"
+  },
+  "ui/folder-add-2": {
+    "source": "ui/folder-add-2.svg",
+    "status": "same",
+    "name": "folder-add-corner"
+  },
+  "ui/folder-broken-heart": {
+    "source": "ui/folder-broken-heart.svg",
+    "status": "same",
+    "name": "folder-heart-broken"
+  },
+  "ui/folder-broken-heart-2": {
+    "source": "ui/folder-broken-heart-2.svg",
+    "status": "same",
+    "name": "folder-heart-broken-corner"
+  },
+  "ui/folder-check": {
+    "source": "ui/folder-check.svg",
+    "status": "same",
+    "name": "folder-check"
+  },
+  "ui/folder-check-2": {
+    "source": "ui/folder-check-2.svg",
+    "status": "same",
+    "name": "folder-check-corner"
+  },
+  "ui/folder-edit": {
+    "source": "ui/folder-edit.svg",
+    "status": "same",
+    "name": "folder-edit"
+  },
+  "ui/folder-edit-2": {
+    "source": "ui/folder-edit-2.svg",
+    "status": "same",
+    "name": "folder-edit-corner"
+  },
+  "ui/folder-exclamation-mark": {
+    "source": "ui/folder-exclamation-mark.svg",
+    "status": "same",
+    "name": "folder-exclamation"
+  },
+  "ui/folder-exclamation-mark-2": {
+    "source": "ui/folder-exclamation-mark-2.svg",
+    "status": "same",
+    "name": "folder-exclamation-corner"
+  },
+  "ui/folder-heart": {
+    "source": "ui/folder-heart.svg",
+    "status": "same",
+    "name": "folder-heart"
+  },
+  "ui/folder-heart-2": {
+    "source": "ui/folder-heart-2.svg",
+    "status": "same",
+    "name": "folder-heart-corner"
+  },
+  "ui/folder-info": {
+    "source": "ui/folder-info.svg",
+    "status": "same",
+    "name": "folder-info"
+  },
+  "ui/folder-info-2": {
+    "source": "ui/folder-info-2.svg",
+    "status": "same",
+    "name": "folder-info-corner"
+  },
+  "ui/folder-invisible": {
+    "source": "ui/folder-invisible.svg",
+    "status": "same",
+    "name": "folder-eye-off"
+  },
+  "ui/folder-invisible-2": {
+    "source": "ui/folder-invisible-2.svg",
+    "status": "same",
+    "name": "folder-eye-off-corner"
+  },
+  "ui/folder-multiply": {
+    "source": "ui/folder-multiply.svg",
+    "status": "same",
+    "name": "folder-x"
+  },
+  "ui/folder-multiply-2": {
+    "source": "ui/folder-multiply-2.svg",
+    "status": "same",
+    "name": "folder-x-corner"
+  },
+  "ui/folder-question-mark": {
+    "source": "ui/folder-question-mark.svg",
+    "status": "same",
+    "name": "folder-help"
+  },
+  "ui/folder-question-mark-2": {
+    "source": "ui/folder-question-mark-2.svg",
+    "status": "same",
+    "name": "folder-help-corner"
+  },
+  "ui/folder-search": {
+    "source": "ui/folder-search.svg",
+    "status": "same",
+    "name": "folder-search"
+  },
+  "ui/folder-search-2": {
+    "source": "ui/folder-search-2.svg",
+    "status": "same",
+    "name": "folder-search-corner"
+  },
+  "ui/folder-star": {
+    "source": "ui/folder-star.svg",
+    "status": "same",
+    "name": "folder-star"
+  },
+  "ui/folder-star-2": {
+    "source": "ui/folder-star-2.svg",
+    "status": "same",
+    "name": "folder-star-corner"
+  },
+  "ui/folder-subtract": {
+    "source": "ui/folder-subtract.svg",
+    "status": "same",
+    "name": "folder-minus"
+  },
+  "ui/folder-subtract-2": {
+    "source": "ui/folder-subtract-2.svg",
+    "status": "same",
+    "name": "folder-minus-corner"
+  },
+  "ui/folder-user": {
+    "source": "ui/folder-user.svg",
+    "status": "same",
+    "name": "folder-user"
+  },
+  "ui/folder-user-2": {
+    "source": "ui/folder-user-2.svg",
+    "status": "same",
+    "name": "folder-user-corner"
+  },
+  "ui/folder-visible": {
+    "source": "ui/folder-visible.svg",
+    "status": "same",
+    "name": "folder-eye"
+  },
+  "ui/folder-visible-2": {
+    "source": "ui/folder-visible-2.svg",
+    "status": "same",
+    "name": "folder-eye-corner"
+  },
+  "ui/followed-by": {
+    "source": "ui/followed-by.svg",
+    "status": "same",
+    "name": "follower"
+  },
+  "ui/followed-by-add": {
+    "source": "ui/followed-by-add.svg",
+    "status": "same",
+    "name": "follower-incoming"
+  },
+  "ui/followed-by-arrow": {
+    "source": "ui/followed-by-arrow.svg",
+    "status": "same",
+    "name": "follower-add"
+  },
+  "ui/following": {
+    "source": "ui/following.svg",
+    "status": "same",
+    "name": "following"
+  },
+  "ui/following-add": {
+    "source": "ui/following-add.svg",
+    "status": "same",
+    "name": "following-add"
+  },
+  "ui/following-arrow": {
+    "source": "ui/following-arrow.svg",
+    "status": "same",
+    "name": "following-outgoing"
+  },
+  "ui/girl": {
+    "source": "ui/girl.svg",
+    "status": "same",
+    "name": "girl"
+  },
+  "ui/git-branch": {
+    "source": "ui/git-branch.svg",
+    "status": "same",
+    "name": "git-branch"
+  },
+  "ui/git-compare": {
+    "source": "ui/git-compare.svg",
+    "status": "same",
+    "name": "git-compare"
+  },
+  "ui/git-merge": {
+    "source": "ui/git-merge.svg",
+    "status": "same",
+    "name": "git-merge"
+  },
+  "ui/git-merge-queue": {
+    "source": "ui/git-merge-queue.svg",
+    "status": "same",
+    "name": "git-merge-queue"
+  },
+  "ui/git-pull-request": {
+    "source": "ui/git-pull-request.svg",
+    "status": "same",
+    "name": "git-pull-request"
+  },
+  "ui/git-pull-request-closed": {
+    "source": "ui/git-pull-request-closed.svg",
+    "status": "same",
+    "name": "git-pull-request-closed"
+  },
+  "ui/git-pull-request-draft": {
+    "source": "ui/git-pull-request-draft.svg",
+    "status": "same",
+    "name": "git-pull-request-draft"
+  },
+  "ui/git-repo-fork": {
+    "source": "ui/git-repo-fork.svg",
+    "status": "same",
+    "name": "git-fork"
+  },
+  "ui/globe": {
+    "source": "ui/globe.svg",
+    "status": "same",
+    "name": "globe"
+  },
+  "ui/globe-2": {
+    "source": "ui/globe-2.svg",
+    "status": "same",
+    "name": "globe-grid"
+  },
+  "ui/globe-3": {
+    "source": "ui/globe-3.svg",
+    "status": "same",
+    "name": "globe-stand"
+  },
+  "ui/globe-4": {
+    "source": "ui/icon_globe.svg",
+    "status": "same",
+    "name": "globe-accent"
+  },
+  "ui/grid": {
+    "source": "ui/grid.svg",
+    "status": "same",
+    "name": "grid"
+  },
+  "ui/heart-broken-small": {
+    "source": "ui/heart-broken-small.svg",
+    "status": "similar",
+    "name": "heart-broken",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/heart-fat": {
+    "source": "ui/heart-fat.svg",
+    "status": "similar",
+    "name": "heart",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/heart-l": {
+    "source": "ui/heart-l.svg",
+    "status": "similar",
+    "name": "heart",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/heart-m": {
+    "source": "ui/heart-m.svg",
+    "status": "same",
+    "name": "heart"
+  },
+  "ui/heart-small": {
+    "source": "ui/heart-small.svg",
+    "status": "similar",
+    "name": "heart",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/home-location": {
+    "source": "ui/home-location.svg",
+    "status": "same",
+    "name": "home-location"
+  },
+  "ui/info-fat": {
+    "source": "ui/info-fat.svg",
+    "status": "similar",
+    "name": "info",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/info-l": {
+    "source": "ui/info-l.svg",
+    "status": "similar",
+    "name": "info",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/info-m": {
+    "source": "ui/info-m.svg",
+    "status": "same",
+    "name": "info"
+  },
+  "ui/info-s": {
+    "source": "ui/info-s.svg",
+    "status": "similar",
+    "name": "info",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/invisible-fat": {
+    "source": "ui/invisible-fat.svg",
+    "status": "similar",
+    "name": "eye-off",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/invisible-l": {
+    "source": "ui/invisible-l.svg",
+    "status": "similar",
+    "name": "eye-off",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/invisible-m": {
+    "source": "ui/invisible-m.svg",
+    "status": "same",
+    "name": "eye-off"
+  },
+  "ui/invisible-s": {
+    "source": "ui/invisible-s.svg",
+    "status": "similar",
+    "name": "eye-off",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/join-bevel": {
+    "source": "ui/join-bevel.svg",
+    "status": "same",
+    "name": "join-bevel"
+  },
+  "ui/join-miter": {
+    "source": "ui/join-miter.svg",
+    "status": "same",
+    "name": "join-miter"
+  },
+  "ui/join-round": {
+    "source": "ui/join-round.svg",
+    "status": "same",
+    "name": "join-round"
+  },
+  "ui/key": {
+    "source": "ui/key.svg",
+    "status": "same",
+    "name": "key"
+  },
+  "ui/key-backspace": {
+    "source": "ui/key-backspace.svg",
+    "status": "same",
+    "name": "backspace"
+  },
+  "ui/key-delete": {
+    "source": "ui/key-delete.svg",
+    "status": "same",
+    "name": "delete-box"
+  },
+  "ui/key-down": {
+    "source": "ui/key-down.svg",
+    "status": "same",
+    "name": "arrow-down-small"
+  },
+  "ui/key-eject": {
+    "source": "ui/key-eject.svg",
+    "status": "same",
+    "name": "eject"
+  },
+  "ui/key-enter": {
+    "source": "ui/key-enter.svg",
+    "status": "same",
+    "name": "enter"
+  },
+  "ui/key-function": {
+    "source": "ui/key-function.svg",
+    "status": "same",
+    "name": "function-key"
+  },
+  "ui/key-mac-command": {
+    "source": "ui/key-mac-command.svg",
+    "status": "same",
+    "name": "command-key"
+  },
+  "ui/key-option": {
+    "source": "ui/key-option.svg",
+    "status": "same",
+    "name": "option-key"
+  },
+  "ui/key-page-down": {
+    "source": "ui/key-page-down.svg",
+    "status": "same",
+    "name": "arrow-down-to-line",
+    "note": "Had the same drawing as another 1.x icon."
+  },
+  "ui/key-page-next": {
+    "source": "ui/key-page-next.svg",
+    "status": "same",
+    "name": "arrow-right-to-line",
+    "note": "Had the same drawing as another 1.x icon."
+  },
+  "ui/key-page-up": {
+    "source": "ui/key-page-up.svg",
+    "status": "same",
+    "name": "arrow-up-to-line",
+    "note": "Had the same drawing as another 1.x icon."
+  },
+  "ui/key-previous-up": {
+    "source": "ui/key-previous-up.svg",
+    "status": "same",
+    "name": "chevron-up-to-line"
+  },
+  "ui/key-rotated": {
+    "source": "ui/key-rotated.svg",
+    "status": "same",
+    "name": "key-diagonal"
+  },
+  "ui/key-shift": {
+    "source": "ui/key-shift.svg",
+    "status": "same",
+    "name": "shift-key"
+  },
+  "ui/key-tab": {
+    "source": "ui/key-tab.svg",
+    "status": "same",
+    "name": "caps-lock"
+  },
+  "ui/key-up": {
+    "source": "ui/key-up.svg",
+    "status": "same",
+    "name": "arrow-up-small"
+  },
+  "ui/layers-2": {
+    "source": "ui/layers-2.svg",
+    "status": "same",
+    "name": "layers-two"
+  },
+  "ui/layers-2-dotted": {
+    "source": "ui/layers-2-dotted.svg",
+    "status": "same",
+    "name": "layers-two-dashed"
+  },
+  "ui/layers-3": {
+    "source": "ui/layers-3.svg",
+    "status": "same",
+    "name": "layers"
+  },
+  "ui/layers-3-dotted": {
+    "source": "ui/layers-3-dotted.svg",
+    "status": "same",
+    "name": "layers-three-dashed"
+  },
+  "ui/like": {
+    "source": "ui/like.svg",
+    "status": "same",
+    "name": "thumbs-up"
+  },
+  "ui/link": {
+    "source": "ui/link.svg",
+    "status": "same",
+    "name": "link"
+  },
+  "ui/list-checklist": {
+    "source": "ui/list-checklist.svg",
+    "status": "same",
+    "name": "list-checks"
+  },
+  "ui/list-dots": {
+    "source": "ui/list-dots.svg",
+    "status": "same",
+    "name": "list"
+  },
+  "ui/list-numbered": {
+    "source": "ui/list-numbered.svg",
+    "status": "same",
+    "name": "list-numbered"
+  },
+  "ui/loader-dots": {
+    "source": "ui/loader-dots.svg",
+    "status": "same",
+    "name": "spinner-dots"
+  },
+  "ui/loader-dots-2": {
+    "source": "ui/loader-dots-2.svg",
+    "status": "same",
+    "name": "spinner-dots-trail"
+  },
+  "ui/lock": {
+    "source": "ui/lock.svg",
+    "status": "same",
+    "name": "lock"
+  },
+  "ui/male-simplified": {
+    "source": "ui/male-simplified.svg",
+    "status": "same",
+    "name": "person-male"
+  },
+  "ui/moving-block": {
+    "source": "ui/moving-block.svg",
+    "status": "same",
+    "name": "block-moving"
+  },
+  "ui/multiply-fat": {
+    "source": "ui/multiply-fat.svg",
+    "status": "similar",
+    "name": "close",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/multiply-l": {
+    "source": "ui/multiply-l.svg",
+    "status": "similar",
+    "name": "close",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/multiply-m": {
+    "source": "ui/multiply-m.svg",
+    "status": "same",
+    "name": "close"
+  },
+  "ui/multiply-s": {
+    "source": "ui/multiply-s.svg",
+    "status": "similar",
+    "name": "close",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/note": {
+    "source": "ui/note.svg",
+    "status": "same",
+    "name": "note"
+  },
+  "ui/note-add": {
+    "source": "ui/note-add.svg",
+    "status": "same",
+    "name": "note-add"
+  },
+  "ui/note-add-2": {
+    "source": "ui/note-add-2.svg",
+    "status": "same",
+    "name": "note-add-corner"
+  },
+  "ui/note-broken-heart": {
+    "source": "ui/note-broken-heart.svg",
+    "status": "same",
+    "name": "note-heart-broken"
+  },
+  "ui/note-broken-heart-2": {
+    "source": "ui/note-broken-heart-2.svg",
+    "status": "same",
+    "name": "note-heart-broken-corner"
+  },
+  "ui/note-check": {
+    "source": "ui/note-check.svg",
+    "status": "same",
+    "name": "note-check"
+  },
+  "ui/note-check-2": {
+    "source": "ui/note-check-2.svg",
+    "status": "same",
+    "name": "note-check-corner"
+  },
+  "ui/note-edit": {
+    "source": "ui/note-edit.svg",
+    "status": "same",
+    "name": "note-edit"
+  },
+  "ui/note-edit-2": {
+    "source": "ui/note-edit-2.svg",
+    "status": "same",
+    "name": "note-edit-corner"
+  },
+  "ui/note-exclamation-mark": {
+    "source": "ui/note-exclamation-mark.svg",
+    "status": "same",
+    "name": "note-exclamation"
+  },
+  "ui/note-exclamation-mark-2": {
+    "source": "ui/note-exclamation-mark-2.svg",
+    "status": "same",
+    "name": "note-exclamation-corner"
+  },
+  "ui/note-heart": {
+    "source": "ui/note-heart.svg",
+    "status": "same",
+    "name": "note-heart"
+  },
+  "ui/note-heart-2": {
+    "source": "ui/note-heart-2.svg",
+    "status": "same",
+    "name": "note-heart-corner"
+  },
+  "ui/note-info": {
+    "source": "ui/note-info.svg",
+    "status": "same",
+    "name": "note-info"
+  },
+  "ui/note-info-2": {
+    "source": "ui/note-info-2.svg",
+    "status": "same",
+    "name": "note-info-corner"
+  },
+  "ui/note-invisible": {
+    "source": "ui/note-invisible.svg",
+    "status": "same",
+    "name": "note-eye-off"
+  },
+  "ui/note-invisible-2": {
+    "source": "ui/note-invisible-2.svg",
+    "status": "same",
+    "name": "note-eye-off-corner"
+  },
+  "ui/note-multiply": {
+    "source": "ui/note-multiply.svg",
+    "status": "same",
+    "name": "note-x"
+  },
+  "ui/note-multiply-2": {
+    "source": "ui/note-multiply-2.svg",
+    "status": "same",
+    "name": "note-x-corner"
+  },
+  "ui/note-question-mark": {
+    "source": "ui/note-question-mark.svg",
+    "status": "same",
+    "name": "note-help"
+  },
+  "ui/note-question-mark-2": {
+    "source": "ui/note-question-mark-2.svg",
+    "status": "same",
+    "name": "note-help-corner"
+  },
+  "ui/note-search": {
+    "source": "ui/note-search.svg",
+    "status": "same",
+    "name": "note-search"
+  },
+  "ui/note-search-2": {
+    "source": "ui/note-search-2.svg",
+    "status": "same",
+    "name": "note-search-corner"
+  },
+  "ui/note-star": {
+    "source": "ui/note-star.svg",
+    "status": "same",
+    "name": "note-star"
+  },
+  "ui/note-star-2": {
+    "source": "ui/note-star-2.svg",
+    "status": "same",
+    "name": "note-star-corner"
+  },
+  "ui/note-subtract": {
+    "source": "ui/note-subtract.svg",
+    "status": "same",
+    "name": "note-minus"
+  },
+  "ui/note-subtract-2": {
+    "source": "ui/note-subtract-2.svg",
+    "status": "same",
+    "name": "note-minus-corner"
+  },
+  "ui/note-user": {
+    "source": "ui/note-user.svg",
+    "status": "same",
+    "name": "note-user"
+  },
+  "ui/note-user-2": {
+    "source": "ui/note-user-2.svg",
+    "status": "same",
+    "name": "note-user-corner"
+  },
+  "ui/note-visible": {
+    "source": "ui/note-visible.svg",
+    "status": "same",
+    "name": "note-eye"
+  },
+  "ui/note-visible-2": {
+    "source": "ui/note-visible-2.svg",
+    "status": "same",
+    "name": "note-eye-corner"
+  },
+  "ui/on-target": {
+    "source": "ui/on-target.svg",
+    "status": "same",
+    "name": "target-arrow"
+  },
+  "ui/paint-brush": {
+    "source": "ui/paint-brush.svg",
+    "status": "same",
+    "name": "paint-brush"
+  },
+  "ui/paint-brush-tilted": {
+    "source": "ui/paint-brush-tilted.svg",
+    "status": "same",
+    "name": "brush-tilted"
+  },
+  "ui/paragraph": {
+    "source": "ui/paragraph.svg",
+    "status": "same",
+    "name": "paragraph"
+  },
+  "ui/pathfinder-crop": {
+    "source": "ui/pathfinder-crop.svg",
+    "status": "same",
+    "name": "pathfinder-crop"
+  },
+  "ui/pathfinder-divide": {
+    "source": "ui/pathfinder-divide.svg",
+    "status": "same",
+    "name": "pathfinder-divide"
+  },
+  "ui/pathfinder-exclude": {
+    "source": "ui/pathfinder-exclude.svg",
+    "status": "same",
+    "name": "pathfinder-exclude"
+  },
+  "ui/pathfinder-intersect": {
+    "source": "ui/pathfinder-intersect.svg",
+    "status": "same",
+    "name": "pathfinder-intersect"
+  },
+  "ui/pathfinder-merge": {
+    "source": "ui/pathfinder-merge.svg",
+    "status": "same",
+    "name": "pathfinder-merge"
+  },
+  "ui/pathfinder-minus-front": {
+    "source": "ui/pathfinder-minus-front.svg",
+    "status": "same",
+    "name": "pathfinder-minus-front"
+  },
+  "ui/pathfinder-outline": {
+    "source": "ui/pathfinder-outline.svg",
+    "status": "same",
+    "name": "pathfinder-outline"
+  },
+  "ui/pathfinder-trim": {
+    "source": "ui/pathfinder-trim.svg",
+    "status": "same",
+    "name": "pathfinder-trim"
+  },
+  "ui/pathfinder-unite": {
+    "source": "ui/pathfinder-unite.svg",
+    "status": "same",
+    "name": "pathfinder-unite"
+  },
+  "ui/performance": {
+    "source": "ui/performance.svg",
+    "status": "same",
+    "name": "meter"
+  },
+  "ui/performance-2": {
+    "source": "ui/performance-2.svg",
+    "status": "same",
+    "name": "speedometer"
+  },
+  "ui/pin": {
+    "source": "ui/pin.svg",
+    "status": "same",
+    "name": "pin"
+  },
+  "ui/pin-tilted": {
+    "source": "ui/pin-tilted.svg",
+    "status": "same",
+    "name": "pin-tilted"
+  },
+  "ui/planner": {
+    "source": "ui/planner.svg",
+    "status": "same",
+    "name": "planner"
+  },
+  "ui/plug-type-a": {
+    "source": "ui/plug-type-a.svg",
+    "status": "same",
+    "name": "plug-type-a"
+  },
+  "ui/plug-type-b": {
+    "source": "ui/plug-type-b.svg",
+    "status": "same",
+    "name": "plug-type-b"
+  },
+  "ui/plug-type-c": {
+    "source": "ui/plug-type-c.svg",
+    "status": "same",
+    "name": "plug-type-c"
+  },
+  "ui/plug-type-d": {
+    "source": "ui/plug-type-d.svg",
+    "status": "same",
+    "name": "plug-type-d"
+  },
+  "ui/plug-type-g": {
+    "source": "ui/plug-type-g.svg",
+    "status": "same",
+    "name": "plug-type-g"
+  },
+  "ui/plug-type-i": {
+    "source": "ui/plug-type-I.svg",
+    "status": "same",
+    "name": "plug-type-i"
+  },
+  "ui/plug-type-j": {
+    "source": "ui/plug-type-j.svg",
+    "status": "same",
+    "name": "plug-type-j"
+  },
+  "ui/plug-type-k": {
+    "source": "ui/plug-type-k.svg",
+    "status": "same",
+    "name": "plug-type-k"
+  },
+  "ui/plug-type-l": {
+    "source": "ui/plug-type-l.svg",
+    "status": "same",
+    "name": "plug-type-l-italian"
+  },
+  "ui/pointer-arrow": {
+    "source": "ui/pointer-arrow.svg",
+    "status": "same",
+    "name": "cursor-arrow"
+  },
+  "ui/pointer-arrow-line": {
+    "source": "ui/pointer-arrow-line.svg",
+    "status": "same",
+    "name": "cursor-arrow-split"
+  },
+  "ui/pointer-cross": {
+    "source": "ui/pointer-cross.svg",
+    "status": "same",
+    "name": "crosshair-open"
+  },
+  "ui/pointer-hand": {
+    "source": "ui/pointer-hand.svg",
+    "status": "same",
+    "name": "cursor-hand"
+  },
+  "ui/pointer-left": {
+    "source": "ui/pointer-left.svg",
+    "status": "same",
+    "name": "cursor"
+  },
+  "ui/pointer-mouse": {
+    "source": "ui/pointer-mouse.svg",
+    "status": "same",
+    "name": "mouse"
+  },
+  "ui/pointer-pen": {
+    "source": "ui/pointer-pen.svg",
+    "status": "same",
+    "name": "pen-nib"
+  },
+  "ui/pointer-text": {
+    "source": "ui/pointer-text.svg",
+    "status": "same",
+    "name": "cursor-text"
+  },
+  "ui/question-mark-fat": {
+    "source": "ui/question-mark-fat.svg",
+    "status": "similar",
+    "name": "help",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/question-mark-l": {
+    "source": "ui/question-mark-l.svg",
+    "status": "similar",
+    "name": "help",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/question-mark-m": {
+    "source": "ui/question-mark-m.svg",
+    "status": "same",
+    "name": "help"
+  },
+  "ui/question-mark-s": {
+    "source": "ui/question-mark-s.svg",
+    "status": "similar",
+    "name": "help",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/radar": {
+    "source": "ui/radar.svg",
+    "status": "same",
+    "name": "gear"
+  },
+  "ui/radar2": {
+    "source": "ui/radar2.svg",
+    "status": "similar",
+    "name": "gear-slim",
+    "note": "Drawn with the normal line width instead of a heavy one."
+  },
+  "ui/radar3": {
+    "source": "ui/radar3.svg",
+    "status": "similar",
+    "name": "asterisk",
+    "note": "Drawn with the normal line width instead of a heavy one."
+  },
+  "ui/radar4": {
+    "source": "ui/radar4.svg",
+    "status": "similar",
+    "name": "starburst",
+    "note": "Drawn with the normal line width instead of a heavy one."
+  },
+  "ui/radar5": {
+    "source": "ui/radar5.svg",
+    "status": "similar",
+    "name": "gear-fine",
+    "note": "Drawn with the normal line width instead of a heavy one."
+  },
+  "ui/radar6": {
+    "source": "ui/radar6.svg",
+    "status": "similar",
+    "name": "gear-ring",
+    "note": "Drawn with the normal line width instead of a heavy one."
+  },
+  "ui/remove-lines": {
+    "source": "ui/remove-lines.svg",
+    "status": "same",
+    "name": "list-remove"
+  },
+  "ui/rounded-square": {
+    "source": "ui/icon-rounded-square.svg",
+    "status": "same",
+    "name": "squircle"
+  },
+  "ui/rounded-square-double": {
+    "source": "ui/rounded-square-double.svg",
+    "status": "same",
+    "name": "squircle-double"
+  },
+  "ui/rounded-square-grid": {
+    "source": "ui/rounded-square-grid.svg",
+    "status": "same",
+    "name": "squircle-grid"
+  },
+  "ui/rounded-square-inner": {
+    "source": "ui/rounded-square-inner.svg",
+    "status": "same",
+    "name": "squircle-inset"
+  },
+  "ui/rounded-square-selection": {
+    "source": "ui/rounded-square-selection.svg",
+    "status": "same",
+    "name": "squircle-selection"
+  },
+  "ui/search-fat": {
+    "source": "ui/search-fat.svg",
+    "status": "similar",
+    "name": "search",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/search-l": {
+    "source": "ui/search-l.svg",
+    "status": "similar",
+    "name": "search",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/search-m": {
+    "source": "ui/search-m.svg",
+    "status": "same",
+    "name": "search"
+  },
+  "ui/search-small": {
+    "source": "ui/search-small.svg",
+    "status": "similar",
+    "name": "search",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/section": {
+    "source": "ui/section.svg",
+    "status": "same",
+    "name": "section"
+  },
+  "ui/settings": {
+    "source": "ui/settings.svg",
+    "status": "same",
+    "name": "sliders"
+  },
+  "ui/settings-aligned-random": {
+    "source": "ui/settings-aligned-random.svg",
+    "status": "same",
+    "name": "sliders-spaced"
+  },
+  "ui/settings-aligned-right": {
+    "source": "ui/settings-aligned-right.svg",
+    "status": "same",
+    "name": "sliders-end"
+  },
+  "ui/settings-dual": {
+    "source": "ui/settings-dual.svg",
+    "status": "same",
+    "name": "sliders-two-spaced"
+  },
+  "ui/settings-dual-random": {
+    "source": "ui/settings-dual-random.svg",
+    "status": "same",
+    "name": "sliders-two"
+  },
+  "ui/shovel": {
+    "source": "ui/shovel.svg",
+    "status": "same",
+    "name": "shovel"
+  },
+  "ui/sim": {
+    "source": "ui/sim.svg",
+    "status": "same",
+    "name": "sim-card"
+  },
+  "ui/simple-note": {
+    "source": "ui/simple-note.svg",
+    "status": "same",
+    "name": "page-text"
+  },
+  "ui/simple-note-center": {
+    "source": "ui/simple-note-center.svg",
+    "status": "same",
+    "name": "text-block-center"
+  },
+  "ui/simple-note-justify": {
+    "source": "ui/simple-note-justify.svg",
+    "status": "same",
+    "name": "text-block-justify"
+  },
+  "ui/simple-note-left": {
+    "source": "ui/simple-note-left.svg",
+    "status": "same",
+    "name": "text-block-left"
+  },
+  "ui/simple-note-multi": {
+    "source": "ui/simple-note-multi.svg",
+    "status": "same",
+    "name": "pages-text"
+  },
+  "ui/simple-note-multi-empty": {
+    "source": "ui/simple-note-multi-empty.svg",
+    "status": "same",
+    "name": "pages"
+  },
+  "ui/simple-note-right": {
+    "source": "ui/simple-note-right.svg",
+    "status": "same",
+    "name": "text-block-right"
+  },
+  "ui/socket-type-a": {
+    "source": "ui/socket-type-a.svg",
+    "status": "same",
+    "name": "socket-type-a"
+  },
+  "ui/socket-type-b": {
+    "source": "ui/socket-type-b.svg",
+    "status": "same",
+    "name": "socket-type-b"
+  },
+  "ui/socket-type-c": {
+    "source": "ui/socket-type-c.svg",
+    "status": "same",
+    "name": "socket-type-c"
+  },
+  "ui/socket-type-d": {
+    "source": "ui/socket-type-d.svg",
+    "status": "same",
+    "name": "socket-type-d"
+  },
+  "ui/socket-type-e": {
+    "source": "ui/socket-type-e.svg",
+    "status": "same",
+    "name": "socket-type-e"
+  },
+  "ui/socket-type-f": {
+    "source": "ui/socket-type-f.svg",
+    "status": "same",
+    "name": "socket-type-f"
+  },
+  "ui/socket-type-g": {
+    "source": "ui/socket-type-g.svg",
+    "status": "same",
+    "name": "socket-type-g"
+  },
+  "ui/socket-type-i": {
+    "source": "ui/socket-type-i.svg",
+    "status": "same",
+    "name": "socket-type-i"
+  },
+  "ui/socket-type-j": {
+    "source": "ui/socket-type-j.svg",
+    "status": "same",
+    "name": "socket-type-j"
+  },
+  "ui/socket-type-k": {
+    "source": "ui/socket-type-k.svg",
+    "status": "same",
+    "name": "socket-type-k"
+  },
+  "ui/socket-type-l-circle": {
+    "source": "ui/socket-type-l-circle.svg",
+    "status": "same",
+    "name": "socket-type-l-italian"
+  },
+  "ui/socket-type-l-rectangle": {
+    "source": "ui/socket-type-l-rectangle.svg",
+    "status": "same",
+    "name": "socket-type-l-italian-strip"
+  },
+  "ui/speech-balloon": {
+    "source": "ui/speech-balloon.svg",
+    "status": "same",
+    "name": "speech-bubble-oval"
+  },
+  "ui/speech-balloon-right": {
+    "source": "ui/speech-balloon-right.svg",
+    "status": "same",
+    "name": "speech-bubble-oval-right"
+  },
+  "ui/speech-balloon-square": {
+    "source": "ui/speech-balloon-square.svg",
+    "status": "same",
+    "name": "speech-bubble"
+  },
+  "ui/speech-balloon-square-2": {
+    "source": "ui/speech-balloon-square-2.svg",
+    "status": "same",
+    "name": "speech-bubble-right"
+  },
+  "ui/speech-balloon-square-copy": {
+    "source": "ui/speech-balloon-square copy.svg",
+    "status": "same",
+    "name": "speech-bubbles-square"
+  },
+  "ui/speech-balloon-square-text": {
+    "source": "ui/speech-balloon-square-text.svg",
+    "status": "same",
+    "name": "speech-bubble-text"
+  },
+  "ui/speech-balloons": {
+    "source": "ui/speech-balloons.svg",
+    "status": "same",
+    "name": "speech-bubbles"
+  },
+  "ui/square-user": {
+    "source": "ui/square-user.svg",
+    "status": "same",
+    "name": "square-user"
+  },
+  "ui/squared": {
+    "source": "ui/squared.svg",
+    "status": "same",
+    "name": "square-rounded"
+  },
+  "ui/squared-add": {
+    "source": "ui/squared-add.svg",
+    "status": "same",
+    "name": "square-add"
+  },
+  "ui/squared-broken-heart": {
+    "source": "ui/squared-broken-heart.svg",
+    "status": "same",
+    "name": "square-heart-broken"
+  },
+  "ui/squared-check": {
+    "source": "ui/squared-check.svg",
+    "status": "same",
+    "name": "square-check"
+  },
+  "ui/squared-edit": {
+    "source": "ui/squared-edit.svg",
+    "status": "same",
+    "name": "square-edit"
+  },
+  "ui/squared-exclamation-mark": {
+    "source": "ui/squared-exclamation-mark.svg",
+    "status": "same",
+    "name": "square-exclamation"
+  },
+  "ui/squared-heart": {
+    "source": "ui/squared-heart.svg",
+    "status": "same",
+    "name": "square-heart"
+  },
+  "ui/squared-info": {
+    "source": "ui/squared-info.svg",
+    "status": "same",
+    "name": "square-info"
+  },
+  "ui/squared-invisible": {
+    "source": "ui/squared-invisible.svg",
+    "status": "same",
+    "name": "square-eye-off"
+  },
+  "ui/squared-multiply": {
+    "source": "ui/squared-multiply.svg",
+    "status": "same",
+    "name": "square-x"
+  },
+  "ui/squared-question-mark": {
+    "source": "ui/squared-question-mark.svg",
+    "status": "same",
+    "name": "square-help"
+  },
+  "ui/squared-search": {
+    "source": "ui/squared-search.svg",
+    "status": "same",
+    "name": "square-search"
+  },
+  "ui/squared-star": {
+    "source": "ui/squared-star.svg",
+    "status": "same",
+    "name": "square-star"
+  },
+  "ui/squared-subtract": {
+    "source": "ui/squared-subtract.svg",
+    "status": "same",
+    "name": "square-minus"
+  },
+  "ui/squared-visible": {
+    "source": "ui/squared-visible.svg",
+    "status": "same",
+    "name": "square-eye"
+  },
+  "ui/stamp": {
+    "source": "ui/stamp.svg",
+    "status": "same",
+    "name": "stamp"
+  },
+  "ui/star-fat": {
+    "source": "ui/star-fat.svg",
+    "status": "similar",
+    "name": "star",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/star-l": {
+    "source": "ui/star-l.svg",
+    "status": "similar",
+    "name": "star",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/star-m": {
+    "source": "ui/star-m.svg",
+    "status": "same",
+    "name": "star"
+  },
+  "ui/star-small": {
+    "source": "ui/star-small.svg",
+    "status": "similar",
+    "name": "star",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/sticker": {
+    "source": "ui/sticker.svg",
+    "status": "same",
+    "name": "sticker"
+  },
+  "ui/sticker-check": {
+    "source": "ui/sticker-check.svg",
+    "status": "same",
+    "name": "seal-eight-check"
+  },
+  "ui/sticker-pointed": {
+    "source": "ui/sticker-pointed.svg",
+    "status": "same",
+    "name": "seal-spiked"
+  },
+  "ui/sticker-rounded": {
+    "source": "ui/sticker-rounded.svg",
+    "status": "same",
+    "name": "seal-rounded"
+  },
+  "ui/sticker-rounded-check": {
+    "source": "ui/sticker-rounded-check.svg",
+    "status": "same",
+    "name": "seal-rounded-check"
+  },
+  "ui/sticker-small-rounded": {
+    "source": "ui/sticker-small-rounded.svg",
+    "status": "same",
+    "name": "seal-scalloped"
+  },
+  "ui/sticker-starred": {
+    "source": "ui/sticker-starred.svg",
+    "status": "same",
+    "name": "seal-eight"
+  },
+  "ui/stopwatch": {
+    "source": "ui/stopwatch.svg",
+    "status": "gone",
+    "note": "Draws its hand in brown (#96563c), a colour with no role in 2.0."
+  },
+  "ui/subtract-fat": {
+    "source": "ui/subtract-fat.svg",
+    "status": "similar",
+    "name": "minus",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/subtract-l": {
+    "source": "ui/subtract-l.svg",
+    "status": "similar",
+    "name": "minus",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/subtract-m": {
+    "source": "ui/subtract-m.svg",
+    "status": "same",
+    "name": "minus"
+  },
+  "ui/subtract-s": {
+    "source": "ui/subtract-s.svg",
+    "status": "similar",
+    "name": "minus",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/swatches": {
+    "source": "ui/swatches.svg",
+    "status": "same",
+    "name": "swatches"
+  },
+  "ui/tables": {
+    "source": "ui/tables.svg",
+    "status": "same",
+    "name": "table"
+  },
+  "ui/talk": {
+    "source": "ui/talk.svg",
+    "status": "same",
+    "name": "speech-bubble",
+    "note": "Had the same drawing as another 1.x icon."
+  },
+  "ui/talk-add": {
+    "source": "ui/talk-add.svg",
+    "status": "same",
+    "name": "message-add"
+  },
+  "ui/talk-check": {
+    "source": "ui/talk-check.svg",
+    "status": "same",
+    "name": "message-check"
+  },
+  "ui/talk-delete": {
+    "source": "ui/talk-delete.svg",
+    "status": "same",
+    "name": "message-x"
+  },
+  "ui/talk-edit": {
+    "source": "ui/talk-edit.svg",
+    "status": "same",
+    "name": "message-edit"
+  },
+  "ui/talk-exclamation-mark": {
+    "source": "ui/talk-exclamation-mark.svg",
+    "status": "same",
+    "name": "message-exclamation"
+  },
+  "ui/talk-heart": {
+    "source": "ui/talk-heart.svg",
+    "status": "same",
+    "name": "message-heart"
+  },
+  "ui/talk-heart-broken": {
+    "source": "ui/talk-heart-broken.svg",
+    "status": "same",
+    "name": "message-heart-broken"
+  },
+  "ui/talk-info": {
+    "source": "ui/talk-info.svg",
+    "status": "same",
+    "name": "message-info"
+  },
+  "ui/talk-invisible": {
+    "source": "ui/talk-invisible.svg",
+    "status": "same",
+    "name": "message-eye-off"
+  },
+  "ui/talk-question-mark": {
+    "source": "ui/talk-question-mark.svg",
+    "status": "same",
+    "name": "message-help"
+  },
+  "ui/talk-search": {
+    "source": "ui/talk-search.svg",
+    "status": "same",
+    "name": "message-search"
+  },
+  "ui/talk-star": {
+    "source": "ui/talk-star.svg",
+    "status": "same",
+    "name": "message-star"
+  },
+  "ui/talk-subtract": {
+    "source": "ui/talk-subtract.svg",
+    "status": "same",
+    "name": "message-minus"
+  },
+  "ui/talk-user": {
+    "source": "ui/talk-user.svg",
+    "status": "same",
+    "name": "message-user"
+  },
+  "ui/talk-visible": {
+    "source": "ui/talk-visible.svg",
+    "status": "same",
+    "name": "message-eye"
+  },
+  "ui/target": {
+    "source": "ui/target.svg",
+    "status": "same",
+    "name": "target"
+  },
+  "ui/target-base": {
+    "source": "ui/target-base.svg",
+    "status": "same",
+    "name": "target-dot"
+  },
+  "ui/text-align-center": {
+    "source": "ui/text-align-center.svg",
+    "status": "same",
+    "name": "text-align-center"
+  },
+  "ui/text-align-justify": {
+    "source": "ui/text-align-justify.svg",
+    "status": "same",
+    "name": "text-justify"
+  },
+  "ui/text-align-justify-centered": {
+    "source": "ui/text-align-justify-centered.svg",
+    "status": "same",
+    "name": "text-justify-center"
+  },
+  "ui/text-align-justify-left": {
+    "source": "ui/text-align-justify-left.svg",
+    "status": "same",
+    "name": "text-justify-left"
+  },
+  "ui/text-align-justify-right": {
+    "source": "ui/text-align-justify-right.svg",
+    "status": "same",
+    "name": "text-justify-right"
+  },
+  "ui/text-align-left": {
+    "source": "ui/text-align-left.svg",
+    "status": "same",
+    "name": "text-align-left"
+  },
+  "ui/text-align-left-ordered": {
+    "source": "ui/text-align-left-ordered.svg",
+    "status": "same",
+    "name": "text-lines-descending-left"
+  },
+  "ui/text-align-right": {
+    "source": "ui/text-align-right.svg",
+    "status": "same",
+    "name": "text-align-right"
+  },
+  "ui/text-align-right-order-desc": {
+    "source": "ui/text-align-right-order-desc.svg",
+    "status": "same",
+    "name": "text-lines-descending-right"
+  },
+  "ui/text-bold": {
+    "source": "ui/text-bold.svg",
+    "status": "same",
+    "name": "text-bold"
+  },
+  "ui/text-detail-list": {
+    "source": "ui/text-detail-list.svg",
+    "status": "same",
+    "name": "text-detail-list"
+  },
+  "ui/text-indent": {
+    "source": "ui/text-indent.svg",
+    "status": "same",
+    "name": "text-indent"
+  },
+  "ui/text-italic": {
+    "source": "ui/text-italic.svg",
+    "status": "same",
+    "name": "text-italic"
+  },
+  "ui/text-line-through": {
+    "source": "ui/text-line-through.svg",
+    "status": "same",
+    "name": "text-strikethrough"
+  },
+  "ui/text-order-asc": {
+    "source": "ui/text-order-asc.svg",
+    "status": "same",
+    "name": "sort-longest-first"
+  },
+  "ui/text-order-desc": {
+    "source": "ui/text-order-desc.svg",
+    "status": "same",
+    "name": "sort-shortest-first"
+  },
+  "ui/text-outdent": {
+    "source": "ui/text-outdent.svg",
+    "status": "same",
+    "name": "text-outdent"
+  },
+  "ui/text-underline": {
+    "source": "ui/text-underline.svg",
+    "status": "same",
+    "name": "text-underline"
+  },
+  "ui/timer": {
+    "source": "ui/timer.svg",
+    "status": "gone",
+    "note": "Draws its hand in brown (#96563c), a colour with no role in 2.0."
+  },
+  "ui/trash": {
+    "source": "ui/trash.svg",
+    "status": "same",
+    "name": "trash"
+  },
+  "ui/trash-2": {
+    "source": "ui/trash-2.svg",
+    "status": "same",
+    "name": "trash-plain"
+  },
+  "ui/triangle-user": {
+    "source": "ui/triangle-user.svg",
+    "status": "same",
+    "name": "triangle-user"
+  },
+  "ui/triangled": {
+    "source": "ui/triangled.svg",
+    "status": "same",
+    "name": "triangle"
+  },
+  "ui/triangled-exclamation-mark": {
+    "source": "ui/triangled-exclamation-mark.svg",
+    "status": "same",
+    "name": "warning"
+  },
+  "ui/triangled-info": {
+    "source": "ui/triangled-info.svg",
+    "status": "same",
+    "name": "triangle-info"
+  },
+  "ui/triangled-question-mark": {
+    "source": "ui/triangled-question-mark.svg",
+    "status": "same",
+    "name": "triangle-help"
+  },
+  "ui/unlock": {
+    "source": "ui/unlock.svg",
+    "status": "same",
+    "name": "unlock"
+  },
+  "ui/user": {
+    "source": "ui/user.svg",
+    "status": "similar",
+    "name": "user",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/user-add": {
+    "source": "ui/user-add.svg",
+    "status": "same",
+    "name": "user-add"
+  },
+  "ui/user-add-2": {
+    "source": "ui/user-add-2.svg",
+    "status": "same",
+    "name": "user-add-corner"
+  },
+  "ui/user-add-3": {
+    "source": "ui/user-add 3.svg",
+    "status": "same",
+    "name": "user-add-badge"
+  },
+  "ui/user-delete": {
+    "source": "ui/user-delete.svg",
+    "status": "same",
+    "name": "user-x"
+  },
+  "ui/user-delete-2": {
+    "source": "ui/user-delete-2.svg",
+    "status": "same",
+    "name": "user-x-corner"
+  },
+  "ui/user-delete-3": {
+    "source": "ui/user-delete 3.svg",
+    "status": "same",
+    "name": "user-x-badge"
+  },
+  "ui/user-fat": {
+    "source": "ui/user-fat.svg",
+    "status": "similar",
+    "name": "user",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/user-group": {
+    "source": "ui/user-group.svg",
+    "status": "same",
+    "name": "user-group"
+  },
+  "ui/user-heart": {
+    "source": "ui/user-heart.svg",
+    "status": "same",
+    "name": "user-heart"
+  },
+  "ui/user-heart-2": {
+    "source": "ui/user-heart-2.svg",
+    "status": "same",
+    "name": "user-heart-corner"
+  },
+  "ui/user-l": {
+    "source": "ui/user-l.svg",
+    "status": "similar",
+    "name": "user",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/user-m": {
+    "source": "ui/user-m.svg",
+    "status": "same",
+    "name": "user"
+  },
+  "ui/user-s": {
+    "source": "ui/user-s.svg",
+    "status": "similar",
+    "name": "user",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/user-shield": {
+    "source": "ui/user-shield.svg",
+    "status": "same",
+    "name": "user-shield"
+  },
+  "ui/user-shield-2": {
+    "source": "ui/user-shield-2.svg",
+    "status": "same",
+    "name": "user-shield-corner"
+  },
+  "ui/users": {
+    "source": "ui/users.svg",
+    "status": "same",
+    "name": "users"
+  },
+  "ui/vector-curve": {
+    "source": "ui/vector-curve.svg",
+    "status": "same",
+    "name": "vector-curve"
+  },
+  "ui/vector-shape": {
+    "source": "ui/vector-shape.svg",
+    "status": "same",
+    "name": "vector-shape"
+  },
+  "ui/vector-square": {
+    "source": "ui/vector-square.svg",
+    "status": "same",
+    "name": "vector-square"
+  },
+  "ui/vector-trapezoid": {
+    "source": "ui/vector-trapezoid.svg",
+    "status": "same",
+    "name": "vector-trapezoid"
+  },
+  "ui/vector-triangle": {
+    "source": "ui/vector-triangle.svg",
+    "status": "same",
+    "name": "vector-triangle"
+  },
+  "ui/visible-fat": {
+    "source": "ui/visible-fat.svg",
+    "status": "similar",
+    "name": "eye",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/visible-l": {
+    "source": "ui/visible-l.svg",
+    "status": "similar",
+    "name": "eye",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/visible-m": {
+    "source": "ui/visible-m.svg",
+    "status": "same",
+    "name": "eye"
+  },
+  "ui/visible-s": {
+    "source": "ui/visible-s.svg",
+    "status": "similar",
+    "name": "eye",
+    "note": "A fixed size or weight. Use the one icon and set size and width."
+  },
+  "ui/watch": {
+    "source": "ui/watch.svg",
+    "status": "same",
+    "name": "watch"
+  },
+  "ui/wheelchair": {
+    "source": "ui/wheelchair.svg",
+    "status": "same",
+    "name": "wheelchair"
+  },
+  "ui/wheelchair-action": {
+    "source": "ui/wheelchair-action.svg",
+    "status": "same",
+    "name": "wheelchair-active"
+  },
+  "ui/window": {
+    "source": "ui/window.svg",
+    "status": "same",
+    "name": "window"
+  },
+  "ui/window-browser": {
+    "source": "ui/window-browser.svg",
+    "status": "same",
+    "name": "window-browser"
+  },
+  "ui/window-code": {
+    "source": "ui/window-code.svg",
+    "status": "same",
+    "name": "window-code"
+  },
+  "ui/window-multi": {
+    "source": "ui/window-multi.svg",
+    "status": "same",
+    "name": "windows"
+  },
+  "ui/window-sidebar-left": {
+    "source": "ui/window-sidebar-left.svg",
+    "status": "same",
+    "name": "sidebar-left"
+  },
+  "ui/window-sidebar-right": {
+    "source": "ui/window-sidebar-right.svg",
+    "status": "same",
+    "name": "sidebar-right"
+  },
+  "ui/world": {
+    "source": "ui/world.svg",
+    "status": "same",
+    "name": "world-map"
+  },
+  "wayfinding/airplane": {
+    "source": "wayfinding/icon_airplane.svg",
+    "status": "same",
+    "name": "airplane"
+  },
+  "wayfinding/airplane-arrivals": {
+    "source": "wayfinding/icon_airplane-arrivals.svg",
+    "status": "same",
+    "name": "airplane-arrival"
+  },
+  "wayfinding/airplane-departures": {
+    "source": "wayfinding/icon_airplane-departures.svg",
+    "status": "same",
+    "name": "airplane-departure"
+  },
+  "wayfinding/airport-connect-flights": {
+    "source": "wayfinding/icon_airport-connect-flights.svg",
+    "status": "same",
+    "name": "flight-connection"
+  },
+  "wayfinding/airport-transfer": {
+    "source": "wayfinding/icon_airport-transfer.svg",
+    "status": "same",
+    "name": "flight-transfer"
+  },
+  "wayfinding/airport-transfer-2": {
+    "source": "wayfinding/icon_airport-transfer-2.svg",
+    "status": "same",
+    "name": "flight-transfer-return"
+  },
+  "wayfinding/anchor": {
+    "source": "wayfinding/icon_anchor.svg",
+    "status": "same",
+    "name": "anchor"
+  },
+  "wayfinding/bicycle": {
+    "source": "wayfinding/icon_bicycle.svg",
+    "status": "same",
+    "name": "bicycle"
+  },
+  "wayfinding/bicycle-surfboard": {
+    "source": "wayfinding/icon_bicycle-surfboard.svg",
+    "status": "same",
+    "name": "bicycle-surfboard"
+  },
+  "wayfinding/briefcase-cross": {
+    "source": "wayfinding/icon_briefcase-cross.svg",
+    "status": "same",
+    "name": "first-aid-kit"
+  },
+  "wayfinding/car": {
+    "source": "wayfinding/icon_car.svg",
+    "status": "same",
+    "name": "car"
+  },
+  "wayfinding/car-parking": {
+    "source": "wayfinding/icon_car-parking.svg",
+    "status": "same",
+    "name": "car-parking"
+  },
+  "wayfinding/car-parking-indoor": {
+    "source": "wayfinding/icon_car-parking-indoor.svg",
+    "status": "same",
+    "name": "car-parking-indoor"
+  },
+  "wayfinding/car-parking-outside": {
+    "source": "wayfinding/icon_car-parking-outside.svg",
+    "status": "same",
+    "name": "car-parking-outdoor"
+  },
+  "wayfinding/changing-area": {
+    "source": "wayfinding/icon_changing-area.svg",
+    "status": "same",
+    "name": "changing-table"
+  },
+  "wayfinding/check-in": {
+    "source": "wayfinding/icon_check in.svg",
+    "status": "same",
+    "name": "check-in"
+  },
+  "wayfinding/city-bus": {
+    "source": "wayfinding/icon_city-bus.svg",
+    "status": "same",
+    "name": "bus"
+  },
+  "wayfinding/cross": {
+    "source": "wayfinding/icon_cross.svg",
+    "status": "same",
+    "name": "medical-cross"
+  },
+  "wayfinding/cross-circled": {
+    "source": "wayfinding/icon_cross-circled.svg",
+    "status": "same",
+    "name": "medical-cross-circle"
+  },
+  "wayfinding/cruiseship": {
+    "source": "wayfinding/icon_cruiseship.svg",
+    "status": "same",
+    "name": "cruise-ship"
+  },
+  "wayfinding/elevator-1": {
+    "source": "wayfinding/icon_elevator-1.svg",
+    "status": "same",
+    "name": "elevator-doors"
+  },
+  "wayfinding/elevator-2": {
+    "source": "wayfinding/icon_elevator-2.svg",
+    "status": "same",
+    "name": "elevator-person"
+  },
+  "wayfinding/elevator-3": {
+    "source": "wayfinding/icon_elevator-3.svg",
+    "status": "same",
+    "name": "elevator-call"
+  },
+  "wayfinding/elevator-4": {
+    "source": "wayfinding/icon_elevator-4.svg",
+    "status": "same",
+    "name": "elevator"
+  },
+  "wayfinding/escalator": {
+    "source": "wayfinding/icon_escalator.svg",
+    "status": "same",
+    "name": "escalator"
+  },
+  "wayfinding/escalator-down": {
+    "source": "wayfinding/icon_escalator-down.svg",
+    "status": "same",
+    "name": "escalator-down"
+  },
+  "wayfinding/escalator-up": {
+    "source": "wayfinding/icon_escalator-up.svg",
+    "status": "same",
+    "name": "escalator-up"
+  },
+  "wayfinding/family": {
+    "source": "wayfinding/icon_family.svg",
+    "status": "same",
+    "name": "family"
+  },
+  "wayfinding/ferry": {
+    "source": "wayfinding/icon_ferry.svg",
+    "status": "same",
+    "name": "ferry"
+  },
+  "wayfinding/fire-extinguisher": {
+    "source": "wayfinding/icon_fire-extinguisher.svg",
+    "status": "same",
+    "name": "fire-extinguisher"
+  },
+  "wayfinding/fire-flame": {
+    "source": "wayfinding/icon_fire-flame.svg",
+    "status": "same",
+    "name": "flame"
+  },
+  "wayfinding/fire-hose": {
+    "source": "wayfinding/icon_fire-hose.svg",
+    "status": "same",
+    "name": "radiator"
+  },
+  "wayfinding/gravestone": {
+    "source": "wayfinding/icon_gravestone.svg",
+    "status": "same",
+    "name": "gravestone"
+  },
+  "wayfinding/gravestone-2": {
+    "source": "wayfinding/icon_gravestone-2.svg",
+    "status": "same",
+    "name": "gravestone-cross"
+  },
+  "wayfinding/gravestone-3": {
+    "source": "wayfinding/icon_gravestone-3.svg",
+    "status": "same",
+    "name": "grave-cross"
+  },
+  "wayfinding/hello-goodbye": {
+    "source": "wayfinding/icon_hello-goodbye.svg",
+    "status": "same",
+    "name": "baggage-greeting"
+  },
+  "wayfinding/location-marker": {
+    "source": "wayfinding/icon_location-marker.svg",
+    "status": "same",
+    "name": "map-marker"
+  },
+  "wayfinding/location-path": {
+    "source": "wayfinding/icon_location-path.svg",
+    "status": "same",
+    "name": "route-winding"
+  },
+  "wayfinding/location-path-2": {
+    "source": "wayfinding/icon_location-path-2.svg",
+    "status": "same",
+    "name": "route"
+  },
+  "wayfinding/location-pin": {
+    "source": "wayfinding/icon_location-pin.svg",
+    "status": "same",
+    "name": "location-pin"
+  },
+  "wayfinding/lounge": {
+    "source": "wayfinding/icon_lounge.svg",
+    "status": "same",
+    "name": "lounge"
+  },
+  "wayfinding/luggage": {
+    "source": "wayfinding/icon_luggage.svg",
+    "status": "same",
+    "name": "luggage"
+  },
+  "wayfinding/luggage-belt": {
+    "source": "wayfinding/icon_luggage-belt.svg",
+    "status": "same",
+    "name": "baggage-belt"
+  },
+  "wayfinding/luggage-locker": {
+    "source": "wayfinding/icon_luggage-locker.svg",
+    "status": "same",
+    "name": "luggage-locker"
+  },
+  "wayfinding/luggage-trolley": {
+    "source": "wayfinding/icon_luggage-trolley.svg",
+    "status": "same",
+    "name": "luggage-trolley"
+  },
+  "wayfinding/map": {
+    "source": "wayfinding/icon_map.svg",
+    "status": "same",
+    "name": "map"
+  },
+  "wayfinding/map2": {
+    "source": "wayfinding/icon_map2.svg",
+    "status": "same",
+    "name": "map-streets-marker"
+  },
+  "wayfinding/map3": {
+    "source": "wayfinding/icon_map3.svg",
+    "status": "same",
+    "name": "map-flat-marker"
+  },
+  "wayfinding/metro": {
+    "source": "wayfinding/icon_metro.svg",
+    "status": "same",
+    "name": "metro"
+  },
+  "wayfinding/metro-2": {
+    "source": "wayfinding/icon_metro-2.svg",
+    "status": "same",
+    "name": "metro-tunnel"
+  },
+  "wayfinding/no-smoking": {
+    "source": "wayfinding/icon_no-smoking.svg",
+    "status": "same",
+    "name": "no-smoking"
+  },
+  "wayfinding/no-smoking-circled": {
+    "source": "wayfinding/icon_no-smoking-circled.svg",
+    "status": "same",
+    "name": "no-smoking-circle"
+  },
+  "wayfinding/office-space": {
+    "source": "wayfinding/icon_office-space.svg",
+    "status": "same",
+    "name": "workspace"
+  },
+  "wayfinding/palmtree": {
+    "source": "wayfinding/icon_palmtree.svg",
+    "status": "same",
+    "name": "palm-tree"
+  },
+  "wayfinding/palmtree-island": {
+    "source": "wayfinding/icon_palmtree-island.svg",
+    "status": "same",
+    "name": "island-palm"
+  },
+  "wayfinding/palmtree-island-wave": {
+    "source": "wayfinding/icon_palmtree-island-wave.svg",
+    "status": "same",
+    "name": "island-palm-waves"
+  },
+  "wayfinding/parasol": {
+    "source": "wayfinding/icon_parasol.svg",
+    "status": "same",
+    "name": "parasol"
+  },
+  "wayfinding/parasol-island": {
+    "source": "wayfinding/icon_parasol-island.svg",
+    "status": "same",
+    "name": "island-parasol"
+  },
+  "wayfinding/parasol-island-wave": {
+    "source": "wayfinding/icon_parasol-island-wave.svg",
+    "status": "same",
+    "name": "island-parasol-waves"
+  },
+  "wayfinding/plaster": {
+    "source": "wayfinding/icon_plaster.svg",
+    "status": "same",
+    "name": "plaster"
+  },
+  "wayfinding/plasters": {
+    "source": "wayfinding/icon_plasters.svg",
+    "status": "same",
+    "name": "plasters-crossed"
+  },
+  "wayfinding/pointer-target": {
+    "source": "wayfinding/icon_pointer-target.svg",
+    "status": "same",
+    "name": "crosshair"
+  },
+  "wayfinding/rental-car": {
+    "source": "wayfinding/icon_rental-car.svg",
+    "status": "same",
+    "name": "car-rental"
+  },
+  "wayfinding/restroom": {
+    "source": "wayfinding/icon_restroom.svg",
+    "status": "same",
+    "name": "restroom"
+  },
+  "wayfinding/security-camera": {
+    "source": "wayfinding/icon_security-camera.svg",
+    "status": "same",
+    "name": "security-camera"
+  },
+  "wayfinding/security-camera-2": {
+    "source": "wayfinding/icon_security-camera-2.svg",
+    "status": "same",
+    "name": "security-camera-wall"
+  },
+  "wayfinding/security-camera-3": {
+    "source": "wayfinding/icon_security-camera-3.svg",
+    "status": "same",
+    "name": "security-camera-dome"
+  },
+  "wayfinding/security-check": {
+    "source": "wayfinding/icon_security-check.svg",
+    "status": "same",
+    "name": "security-check"
+  },
+  "wayfinding/ship": {
+    "source": "wayfinding/icon_ship.svg",
+    "status": "same",
+    "name": "ship"
+  },
+  "wayfinding/signpost": {
+    "source": "wayfinding/icon_signpost.svg",
+    "status": "same",
+    "name": "signpost"
+  },
+  "wayfinding/signpost-2": {
+    "source": "wayfinding/icon_signpost-2.svg",
+    "status": "same",
+    "name": "signpost-two-way"
+  },
+  "wayfinding/smoking": {
+    "source": "wayfinding/icon_smoking.svg",
+    "status": "same",
+    "name": "smoking"
+  },
+  "wayfinding/stairs": {
+    "source": "wayfinding/icon_stairs.svg",
+    "status": "same",
+    "name": "stairs"
+  },
+  "wayfinding/stairs-down": {
+    "source": "wayfinding/icon_stairs-down.svg",
+    "status": "same",
+    "name": "stairs-down"
+  },
+  "wayfinding/stairs-up": {
+    "source": "wayfinding/icon_stairs-up.svg",
+    "status": "same",
+    "name": "stairs-up"
+  },
+  "wayfinding/taxi": {
+    "source": "wayfinding/icon_taxi.svg",
+    "status": "same",
+    "name": "taxi"
+  },
+  "wayfinding/taxi-stop": {
+    "source": "wayfinding/icon_taxi-stop.svg",
+    "status": "same",
+    "name": "taxi-stand"
+  },
+  "wayfinding/train": {
+    "source": "wayfinding/icon_train.svg",
+    "status": "same",
+    "name": "tram"
+  },
+  "wayfinding/train-track": {
+    "source": "wayfinding/icon_train-track.svg",
+    "status": "same",
+    "name": "train-track"
+  },
+  "wayfinding/walking": {
+    "source": "wayfinding/icon_walking.svg",
+    "status": "same",
+    "name": "walking"
+  },
+  "wayfinding/walking-2": {
+    "source": "wayfinding/icon_walking-2.svg",
+    "status": "same",
+    "name": "traveler-walking"
+  },
+  "weather/cloud": {
+    "source": "weather/icon_cloud.svg",
+    "status": "same",
+    "name": "cloud"
+  },
+  "weather/cloud-lightning": {
+    "source": "weather/icon_cloud-lightning.svg",
+    "status": "same",
+    "name": "cloud-lightning"
+  },
+  "weather/cloud-rain": {
+    "source": "weather/icon_cloud-rain.svg",
+    "status": "same",
+    "name": "cloud-rain"
+  },
+  "weather/cloud-small-rain": {
+    "source": "weather/icon_cloud-small-rain.svg",
+    "status": "same",
+    "name": "cloud-drizzle"
+  },
+  "weather/cloud-sun": {
+    "source": "weather/icon_cloud-sun.svg",
+    "status": "same",
+    "name": "cloud-sun"
+  },
+  "weather/cloud-thermometer": {
+    "source": "weather/icon_cloud-thermometer.svg",
+    "status": "same",
+    "name": "cloud-thermometer"
+  },
+  "weather/light-dark-mode-2": {
+    "source": "weather/icon_light-dark-mode-2.svg",
+    "status": "same",
+    "name": "theme-auto"
+  },
+  "weather/light-dark-mode-3": {
+    "source": "weather/icon_light-dark-mode-3.svg",
+    "status": "same",
+    "name": "theme-toggle"
+  },
+  "weather/lightning-flash": {
+    "source": "weather/icon_lightning-flash.svg",
+    "status": "same",
+    "name": "lightning-bolt-square"
+  },
+  "weather/lightning-flash-2": {
+    "source": "weather/icon_lightning-flash-2.svg",
+    "status": "same",
+    "name": "lightning-bolt"
+  },
+  "weather/moon": {
+    "source": "weather/icon_moon.svg",
+    "status": "same",
+    "name": "moon"
+  },
+  "weather/moon-dark-mode": {
+    "source": "weather/icon_moon-dark-mode.svg",
+    "status": "same",
+    "name": "moon-small"
+  },
+  "weather/moon-thin": {
+    "source": "weather/icon_moon-thin.svg",
+    "status": "same",
+    "name": "moon-thin"
+  },
+  "weather/simple-sun": {
+    "source": "weather/icon_simple-sun.svg",
+    "status": "same",
+    "name": "sun-rays"
+  },
+  "weather/sun": {
+    "source": "weather/icon_sun.svg",
+    "status": "same",
+    "name": "sun"
+  },
+  "weather/sun-light-mode": {
+    "source": "weather/icon_sun-light-mode.svg",
+    "status": "same",
+    "name": "sun-dim"
+  },
+  "weather/sun-small": {
+    "source": "weather/icon_sun-small.svg",
+    "status": "same",
+    "name": "sun-small"
+  },
+  "weather/thermometer": {
+    "source": "weather/icon_thermometer.svg",
+    "status": "same",
+    "name": "thermometer"
+  },
+  "weather/thermometer-cold": {
+    "source": "weather/icon_thermometer-cold.svg",
+    "status": "same",
+    "name": "thermometer-low"
+  },
+  "weather/thermometer-hot": {
+    "source": "weather/icon_thermometer-hot.svg",
+    "status": "same",
+    "name": "thermometer-high"
+  }
+}

@@ -1,0 +1,667 @@
+[
+  {
+    "id": "fingerprint",
+    "name": "fingerprint",
+    "label": "Fingerprint",
+    "description": "A fingerprint.",
+    "source": "misc/fingerprint.svg",
+    "category": "security",
+    "tags": [
+      "biometric",
+      "identity",
+      "touch"
+    ],
+    "aliases": [
+      "touch-id"
+    ],
+    "family": "fingerprint",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "key",
+    "name": "key",
+    "label": "Key",
+    "description": "A key standing upright with its round bow at the bottom.",
+    "source": "ui/key.svg",
+    "category": "security",
+    "tags": [
+      "password",
+      "access",
+      "authentication"
+    ],
+    "aliases": [
+      "password"
+    ],
+    "family": "key",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "key-diagonal",
+    "name": "key-diagonal",
+    "label": "Key diagonal",
+    "description": "A key with a jagged blade set at an angle.",
+    "source": "ui/key-rotated.svg",
+    "category": "security",
+    "tags": [
+      "password",
+      "access",
+      "unlock"
+    ],
+    "aliases": [],
+    "family": "key",
+    "state": "diagonal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "key-horizontal",
+    "name": "key-horizontal",
+    "label": "Key horizontal",
+    "description": "A key with a round bow lying flat.",
+    "source": "misc/key.svg",
+    "category": "security",
+    "tags": [
+      "password",
+      "access",
+      "unlock"
+    ],
+    "aliases": [],
+    "family": "key",
+    "state": "horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "key-jagged",
+    "name": "key-jagged",
+    "label": "Key jagged",
+    "description": "A horizontal key with a jagged blade.",
+    "source": "misc/key2.svg",
+    "category": "security",
+    "tags": [
+      "password",
+      "access",
+      "unlock"
+    ],
+    "aliases": [],
+    "family": "key",
+    "state": "jagged",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "key-ornate",
+    "name": "key-ornate",
+    "label": "Key ornate",
+    "description": "A key with a three-loop bow.",
+    "source": "misc/key3.svg",
+    "category": "security",
+    "tags": [
+      "antique",
+      "access",
+      "password"
+    ],
+    "aliases": [],
+    "family": "key",
+    "state": "ornate",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "key-square",
+    "name": "key-square",
+    "label": "Key square",
+    "description": "A key with a square bow.",
+    "source": "misc/key4.svg",
+    "category": "security",
+    "tags": [
+      "password",
+      "access",
+      "unlock"
+    ],
+    "aliases": [],
+    "family": "key",
+    "state": "square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "leak-proof",
+    "name": "leak-proof",
+    "label": "Leak proof",
+    "description": "A crossed-out drop inside a shield.",
+    "source": "product/no-leaks.svg",
+    "category": "security",
+    "tags": [
+      "water",
+      "seal",
+      "protection"
+    ],
+    "aliases": [
+      "no-leaks"
+    ],
+    "family": "leak",
+    "state": "proof",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lock",
+    "name": "lock",
+    "label": "Lock",
+    "description": "Indicate a locked or protected item with a closed padlock.",
+    "source": "ui/lock.svg",
+    "category": "security",
+    "tags": [
+      "secure",
+      "privacy",
+      "padlock"
+    ],
+    "aliases": [
+      "locked"
+    ],
+    "family": "lock",
+    "state": "locked",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "padlock",
+    "name": "padlock",
+    "label": "Padlock",
+    "description": "A closed padlock with a square body.",
+    "source": "misc/lock.svg",
+    "category": "security",
+    "tags": [
+      "closed",
+      "secure",
+      "private"
+    ],
+    "aliases": [],
+    "family": "padlock",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "padlock-open",
+    "name": "padlock-open",
+    "label": "Padlock open",
+    "description": "An open padlock with a square body.",
+    "source": "misc/unlock.svg",
+    "category": "security",
+    "tags": [
+      "unlocked",
+      "open",
+      "access"
+    ],
+    "aliases": [],
+    "family": "padlock",
+    "state": "open",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "padlock-open-rounded",
+    "name": "padlock-open-rounded",
+    "label": "Padlock open rounded",
+    "description": "An open padlock with a rounded body.",
+    "source": "misc/unlock-2.svg",
+    "category": "security",
+    "tags": [
+      "unlocked",
+      "open",
+      "access"
+    ],
+    "aliases": [],
+    "family": "padlock",
+    "state": "open-rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "padlock-rounded",
+    "name": "padlock-rounded",
+    "label": "Padlock rounded",
+    "description": "A closed padlock with a rounded body.",
+    "source": "misc/lock-2.svg",
+    "category": "security",
+    "tags": [
+      "closed",
+      "secure",
+      "private"
+    ],
+    "aliases": [],
+    "family": "padlock",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "security-camera",
+    "name": "security-camera",
+    "label": "Security camera",
+    "description": "A camera hanging from a mount.",
+    "source": "wayfinding/icon_security-camera.svg",
+    "category": "security",
+    "tags": [
+      "surveillance",
+      "cctv",
+      "monitor"
+    ],
+    "aliases": [
+      "cctv"
+    ],
+    "family": "security",
+    "state": "camera",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "security-camera-dome",
+    "name": "security-camera-dome",
+    "label": "Security camera dome",
+    "description": "A dome camera on a ceiling mount.",
+    "source": "wayfinding/icon_security-camera-3.svg",
+    "category": "security",
+    "tags": [
+      "surveillance",
+      "cctv",
+      "ceiling"
+    ],
+    "aliases": [
+      "dome-camera"
+    ],
+    "family": "security",
+    "state": "camera-dome",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "security-camera-wall",
+    "name": "security-camera-wall",
+    "label": "Security camera wall",
+    "description": "A camera on a wall bracket.",
+    "source": "wayfinding/icon_security-camera-2.svg",
+    "category": "security",
+    "tags": [
+      "surveillance",
+      "cctv",
+      "monitor"
+    ],
+    "aliases": [],
+    "family": "security",
+    "state": "camera-wall",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield",
+    "name": "shield",
+    "label": "Shield",
+    "description": "A plain shield.",
+    "source": "misc/shield.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "security",
+      "defence"
+    ],
+    "aliases": [
+      "protect"
+    ],
+    "family": "shield",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-badge",
+    "name": "shield-badge",
+    "label": "Shield badge",
+    "description": "A badge-shaped shield with clipped corners.",
+    "source": "misc/shield-3.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "police",
+      "emblem"
+    ],
+    "aliases": [
+      "badge"
+    ],
+    "family": "shield",
+    "state": "badge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-badge-banded",
+    "name": "shield-badge-banded",
+    "label": "Shield badge banded",
+    "description": "A badge-shaped shield with a horizontal band.",
+    "source": "misc/shield-3-line.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "police",
+      "emblem"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "badge-banded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-check",
+    "name": "shield-check",
+    "label": "Shield check",
+    "description": "Indicate a successful security check with a marked shield.",
+    "source": "misc/shield-check.svg",
+    "category": "security",
+    "tags": [
+      "verified",
+      "secure",
+      "approved"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "verified",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-crest",
+    "name": "shield-crest",
+    "label": "Shield crest",
+    "description": "A crest shield with a scalloped top.",
+    "source": "misc/shield-4.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "heraldry",
+      "emblem"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "crest",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-crest-banded",
+    "name": "shield-crest-banded",
+    "label": "Shield crest banded",
+    "description": "A scalloped crest shield with a horizontal band.",
+    "source": "misc/shield-4-line.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "heraldry",
+      "emblem"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "crest-banded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-divided",
+    "name": "shield-divided",
+    "label": "Shield divided",
+    "description": "A shield split down the middle.",
+    "source": "misc/shield-line.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "split",
+      "admin"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-key",
+    "name": "shield-key",
+    "label": "Shield key",
+    "description": "A shield with a key on it.",
+    "source": "misc/shield-key.svg",
+    "category": "security",
+    "tags": [
+      "encryption",
+      "access",
+      "protected"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "key",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-rounded",
+    "name": "shield-rounded",
+    "label": "Shield rounded",
+    "description": "A shield with rounded sides and pointed base.",
+    "source": "misc/shield-2.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "defence",
+      "security"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shield-rounded-divided",
+    "name": "shield-rounded-divided",
+    "label": "Shield rounded divided",
+    "description": "A rounded shield divided down the middle.",
+    "source": "misc/shield-2-line.svg",
+    "category": "security",
+    "tags": [
+      "protection",
+      "split",
+      "defence"
+    ],
+    "aliases": [],
+    "family": "shield",
+    "state": "rounded-divided",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "unlock",
+    "name": "unlock",
+    "label": "Unlock",
+    "description": "Indicate an unlocked item with an open padlock.",
+    "source": "ui/unlock.svg",
+    "category": "security",
+    "tags": [
+      "access",
+      "padlock"
+    ],
+    "aliases": [
+      "unlocked"
+    ],
+    "family": "lock",
+    "state": "unlocked",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

@@ -10,8 +10,7 @@ The reference sheet is [`baselines/v1.html`](baselines/v1.html), captured at
 
 ## Grid
 
-- The viewBox is `0 0 72 72`. Five wheelchair, accessibility and dashboard icons differ and can't be a base
-  or a modifier until they are corrected.
+- The viewBox is `0 0 72 72`.
 - Pilot coordinates mostly sit on multiples of 4.5 units. That is exactly 1 CSS px at 16 px and
   1.5 px at 24 px, so keep new anchors and straight edges on it. At 20 px it is 1.25 px and edges
   soften; that is accepted.
@@ -58,6 +57,13 @@ the shopping cart on 2027-01-01.
 The limits follow the chosen weight, in plain CSS, so they also work when it changes on the page. They
 follow `--icon-stroke-width`; `data-max` on an accent line follows the accent weight. Until 1.x output is
 gone, don't use `data-from` in `icons-src`: 1.x ignores it and would draw both versions.
+
+### Dashed and dotted lines
+
+A source can use `stroke-dasharray`, as pairs of a dash and a gap. Flat (butt) dashes look the same
+at every width. Round and square caps grow into the gaps, so such a line needs a `data-max` that is
+smaller than the smallest gap, for example dots 5.92 apart with `data-max="4"`. A dashed line keeps
+its own cap, and fades in instead of being drawn in by the `draw` motion.
 
 ## Padding
 

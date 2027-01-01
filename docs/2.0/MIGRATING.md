@@ -13,7 +13,8 @@ whole library has moved.
 
 ### One component per icon
 
-The first 52 icons are available as components for Vue and React, and as data for plain SVG.
+The whole library, 1068 icons, is available as components for Vue and React, and as data for plain
+SVG. [`catalog/renamed.json`](../../catalog/renamed.json) gives the new name for every 1.x name.
 
 ```ts
 // 1.x
@@ -47,6 +48,21 @@ const icon = await loadIcon('notification'); // the bell
 await loadIcon('calender'); // Error: There is no icon called "calender". Did you mean "calendar"?
 ```
 
+**Motion** is new and opt-in. Import the stylesheet once, then say what moves and when:
+
+```ts
+import 'open-icon/motion.css';
+// <IconBell motion="own" motionOn="hover" />
+```
+
+- `motion`: `draw`, `pulse`, `spin`, `bounce` and `shake` work on every icon. `own` is made for one icon:
+  the bell rings, the bin opens, the lock lifts and the clock runs. Other icons stay still with `own`.
+- `motionOn`: `load` (default), `hover` or `loop`. `hover` also works when the button or link around the icon
+  is hovered or focused with the keyboard.
+- `--icon-motion-duration` and `--icon-motion-count` adjust it. People who ask for less motion see a still icon.
+- Web component: pass `motionCss` from `open-icon/motion` as `motion` to `defineIconElement`, and use
+  `motion-on`. There, `hover` means the icon itself, not the button around it.
+
 **Web component:** `defineIconElement({ icons: [IconBell], load: loadIcon })` from
 `wc-open-icon/element` registers `<open-icon name="bell" size="24" width="6" label="Notifications">`.
 Leave out `load` to allow only the icons you list.
@@ -73,6 +89,11 @@ These move up, with exact old and new names, when they are built.
 
 ## Name list
 
-The full list of old and new names is generated from the icon records, with for each name whether the
-new icon is the same, similar or gone. A command will apply the exact ones to your code and report the
-rest. Both come with step 7 of [the plan](PLAN.md); until then no new name is final.
+[`catalog/renamed.json`](../../catalog/renamed.json) lists every 1.x name, such as `ui/folder`, with
+its 2.0 name and whether the new icon is the same, similar or gone. A command that applies the exact
+ones to your code and reports the rest comes with step 7 of [the plan](PLAN.md). New names are not
+final until the icons are approved.
+
+Five icons have no 2.0 version yet, because they use a colour that has no role: `media/volume-i`,
+`media/volume-ii`, `media/volume-off`, `ui/stopwatch` and `ui/timer`. There is a new `volume-off`, a
+crossed speaker, which was `media/volume-mute`.

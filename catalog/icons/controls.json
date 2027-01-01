@@ -1,0 +1,1875 @@
+[
+  {
+    "id": "button",
+    "name": "button",
+    "label": "Button",
+    "description": "A blank raised button.",
+    "source": "ui/button.svg",
+    "category": "controls",
+    "tags": [
+      "press",
+      "key",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-add",
+    "name": "button-add",
+    "label": "Button add",
+    "description": "A button with a plus sign on it.",
+    "source": "ui/button-add.svg",
+    "category": "controls",
+    "tags": [
+      "create",
+      "new",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-add-corner",
+    "name": "button-add-corner",
+    "label": "Button add corner",
+    "description": "A button with a plus sign breaking out of its corner.",
+    "source": "ui/board-add.svg",
+    "category": "controls",
+    "tags": [
+      "create",
+      "new",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "add-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-check",
+    "name": "button-check",
+    "label": "Button check",
+    "description": "A button showing a check mark.",
+    "source": "ui/button-check.svg",
+    "category": "controls",
+    "tags": [
+      "confirm",
+      "done",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-check-corner",
+    "name": "button-check-corner",
+    "label": "Button check corner",
+    "description": "A button with a check mark on its corner.",
+    "source": "ui/button-check-2.svg",
+    "category": "controls",
+    "tags": [
+      "done",
+      "selected",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "check-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-edit",
+    "name": "button-edit",
+    "label": "Button edit",
+    "description": "A button showing a pencil.",
+    "source": "ui/button-edit.svg",
+    "category": "controls",
+    "tags": [
+      "modify",
+      "write",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "edit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-edit-corner",
+    "name": "button-edit-corner",
+    "label": "Button edit corner",
+    "description": "A button with a pencil on its corner.",
+    "source": "ui/button-edit-2.svg",
+    "category": "controls",
+    "tags": [
+      "modify",
+      "pencil",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "edit-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-exclamation",
+    "name": "button-exclamation",
+    "label": "Button exclamation",
+    "description": "A button showing an exclamation mark.",
+    "source": "ui/button-exclamation-mark.svg",
+    "category": "controls",
+    "tags": [
+      "alert",
+      "important",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "exclamation",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-exclamation-corner",
+    "name": "button-exclamation-corner",
+    "label": "Button exclamation corner",
+    "description": "A button with an exclamation mark on its corner.",
+    "source": "ui/button-exclamation-mark-2.svg",
+    "category": "controls",
+    "tags": [
+      "alert",
+      "important",
+      "notify"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "exclamation-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-eye",
+    "name": "button-eye",
+    "label": "Button eye",
+    "description": "A button showing an eye.",
+    "source": "ui/button-visible.svg",
+    "category": "controls",
+    "tags": [
+      "view",
+      "preview",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "eye",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-eye-corner",
+    "name": "button-eye-corner",
+    "label": "Button eye corner",
+    "description": "A button with an eye on its corner.",
+    "source": "ui/button-visible-2.svg",
+    "category": "controls",
+    "tags": [
+      "view",
+      "visible",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "eye-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-eye-off",
+    "name": "button-eye-off",
+    "label": "Button eye off",
+    "description": "A button showing a crossed-out eye.",
+    "source": "ui/button-invisible.svg",
+    "category": "controls",
+    "tags": [
+      "hide",
+      "private",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "eye-off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-eye-off-corner",
+    "name": "button-eye-off-corner",
+    "label": "Button eye off corner",
+    "description": "A button with a crossed-out eye on its corner.",
+    "source": "ui/button-invisible-2.svg",
+    "category": "controls",
+    "tags": [
+      "hidden",
+      "private",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "eye-off-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-heart",
+    "name": "button-heart",
+    "label": "Button heart",
+    "description": "A button showing a heart.",
+    "source": "ui/button-heart.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "like",
+      "love"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-heart-broken",
+    "name": "button-heart-broken",
+    "label": "Button heart broken",
+    "description": "A button showing a broken heart.",
+    "source": "ui/button-broken-heart.svg",
+    "category": "controls",
+    "tags": [
+      "unlike",
+      "control",
+      "dislike"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "heart-broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-heart-broken-corner",
+    "name": "button-heart-broken-corner",
+    "label": "Button heart broken corner",
+    "description": "A button with a broken heart on its corner.",
+    "source": "ui/button-broken-heart-2.svg",
+    "category": "controls",
+    "tags": [
+      "unlike",
+      "control",
+      "remove"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "heart-broken-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-heart-corner",
+    "name": "button-heart-corner",
+    "label": "Button heart corner",
+    "description": "A button with a heart on its corner.",
+    "source": "ui/button-heart-2.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "like",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "heart-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-help",
+    "name": "button-help",
+    "label": "Button help",
+    "description": "A button showing a question mark.",
+    "source": "ui/button-question-mark.svg",
+    "category": "controls",
+    "tags": [
+      "question",
+      "support",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-help-corner",
+    "name": "button-help-corner",
+    "label": "Button help corner",
+    "description": "A button with a question mark on its corner.",
+    "source": "ui/button-question-mark-2.svg",
+    "category": "controls",
+    "tags": [
+      "question",
+      "support",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "help-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-info",
+    "name": "button-info",
+    "label": "Button info",
+    "description": "A button showing a letter i.",
+    "source": "ui/button-info.svg",
+    "category": "controls",
+    "tags": [
+      "details",
+      "about",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-info-corner",
+    "name": "button-info-corner",
+    "label": "Button info corner",
+    "description": "A button with a letter i on its corner.",
+    "source": "ui/button-info-2.svg",
+    "category": "controls",
+    "tags": [
+      "details",
+      "about",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "info-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-minus",
+    "name": "button-minus",
+    "label": "Button minus",
+    "description": "A button showing a minus sign.",
+    "source": "ui/button-subtract.svg",
+    "category": "controls",
+    "tags": [
+      "remove",
+      "subtract",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "minus",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-minus-corner",
+    "name": "button-minus-corner",
+    "label": "Button minus corner",
+    "description": "A button with a minus sign breaking out of its corner.",
+    "source": "ui/board-subtract-2.svg",
+    "category": "controls",
+    "tags": [
+      "remove",
+      "subtract",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "minus-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-search",
+    "name": "button-search",
+    "label": "Button search",
+    "description": "A button showing a magnifying glass.",
+    "source": "ui/button-search.svg",
+    "category": "controls",
+    "tags": [
+      "find",
+      "magnifier",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "search",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-search-corner",
+    "name": "button-search-corner",
+    "label": "Button search corner",
+    "description": "A button with a magnifying glass on its corner.",
+    "source": "ui/button-search-2.svg",
+    "category": "controls",
+    "tags": [
+      "find",
+      "magnifier",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "search-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-star",
+    "name": "button-star",
+    "label": "Button star",
+    "description": "A button showing a star.",
+    "source": "ui/button-star.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "rating",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "star",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-star-corner",
+    "name": "button-star-corner",
+    "label": "Button star corner",
+    "description": "A button with a star on its corner.",
+    "source": "ui/button-star-2.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "featured",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "star-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-user",
+    "name": "button-user",
+    "label": "Button user",
+    "description": "A button showing a person.",
+    "source": "ui/button-user.svg",
+    "category": "controls",
+    "tags": [
+      "account",
+      "profile",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-user-corner",
+    "name": "button-user-corner",
+    "label": "Button user corner",
+    "description": "A button with a person on its corner.",
+    "source": "ui/button-user-2.svg",
+    "category": "controls",
+    "tags": [
+      "account",
+      "profile",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "user-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-x",
+    "name": "button-x",
+    "label": "Button x",
+    "description": "A button showing a cross.",
+    "source": "ui/button-multiply.svg",
+    "category": "controls",
+    "tags": [
+      "close",
+      "cancel",
+      "control"
+    ],
+    "aliases": [
+      "button-close"
+    ],
+    "family": "button",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "button-x-corner",
+    "name": "button-x-corner",
+    "label": "Button x corner",
+    "description": "A button with a cross breaking out of its corner.",
+    "source": "ui/board-multiply-2.svg",
+    "category": "controls",
+    "tags": [
+      "close",
+      "remove",
+      "control"
+    ],
+    "aliases": [],
+    "family": "button",
+    "state": "x-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle",
+    "name": "circle",
+    "label": "Circle",
+    "description": "A plain filled circle.",
+    "source": "ui/circled.svg",
+    "category": "controls",
+    "tags": [
+      "round",
+      "shape",
+      "dot"
+    ],
+    "aliases": [
+      "ellipse"
+    ],
+    "family": "circle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-add",
+    "name": "circle-add",
+    "label": "Circle add",
+    "description": "A plus sign inside a circle.",
+    "source": "ui/circled-add.svg",
+    "category": "controls",
+    "tags": [
+      "create",
+      "new",
+      "badge"
+    ],
+    "aliases": [
+      "plus-circle"
+    ],
+    "family": "circle",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-check",
+    "name": "circle-check",
+    "label": "Circle check",
+    "description": "A check mark inside a circle.",
+    "source": "ui/circled-check.svg",
+    "category": "controls",
+    "tags": [
+      "success",
+      "done",
+      "badge"
+    ],
+    "aliases": [
+      "success"
+    ],
+    "family": "circle",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-edit",
+    "name": "circle-edit",
+    "label": "Circle edit",
+    "description": "A pencil inside a circle.",
+    "source": "ui/circled-edit.svg",
+    "category": "controls",
+    "tags": [
+      "modify",
+      "pencil",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "edit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-exclamation",
+    "name": "circle-exclamation",
+    "label": "Circle exclamation",
+    "description": "An exclamation mark inside a circle.",
+    "source": "ui/circled-exclamation-mark.svg",
+    "category": "controls",
+    "tags": [
+      "error",
+      "alert",
+      "important"
+    ],
+    "aliases": [
+      "error"
+    ],
+    "family": "circle",
+    "state": "exclamation",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-eye",
+    "name": "circle-eye",
+    "label": "Circle eye",
+    "description": "An eye inside a circle.",
+    "source": "ui/circled-visible.svg",
+    "category": "controls",
+    "tags": [
+      "view",
+      "visible",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "eye",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-eye-off",
+    "name": "circle-eye-off",
+    "label": "Circle eye off",
+    "description": "A crossed-out eye inside a circle.",
+    "source": "ui/circle-invisible.svg",
+    "category": "controls",
+    "tags": [
+      "hidden",
+      "badge",
+      "private"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "eye-off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-heart",
+    "name": "circle-heart",
+    "label": "Circle heart",
+    "description": "A heart inside a circle.",
+    "source": "ui/circled-heart.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "like",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-heart-broken",
+    "name": "circle-heart-broken",
+    "label": "Circle heart broken",
+    "description": "A broken heart inside a circle.",
+    "source": "ui/circled-broken-heart.svg",
+    "category": "controls",
+    "tags": [
+      "unlike",
+      "badge",
+      "dislike"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "heart-broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-help",
+    "name": "circle-help",
+    "label": "Circle help",
+    "description": "A question mark inside a circle.",
+    "source": "ui/circled-question-mark.svg",
+    "category": "controls",
+    "tags": [
+      "question",
+      "support",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-info",
+    "name": "circle-info",
+    "label": "Circle info",
+    "description": "A letter i inside a circle.",
+    "source": "ui/circled-info.svg",
+    "category": "controls",
+    "tags": [
+      "details",
+      "about",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-minus",
+    "name": "circle-minus",
+    "label": "Circle minus",
+    "description": "A minus sign inside a circle.",
+    "source": "ui/circle-subtract.svg",
+    "category": "controls",
+    "tags": [
+      "remove",
+      "subtract",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "minus",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-search",
+    "name": "circle-search",
+    "label": "Circle search",
+    "description": "A magnifying glass inside a circle.",
+    "source": "ui/circled-search.svg",
+    "category": "controls",
+    "tags": [
+      "find",
+      "magnifier",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "search",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-star",
+    "name": "circle-star",
+    "label": "Circle star",
+    "description": "A star inside a circle.",
+    "source": "ui/circled-star.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "featured",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "circle",
+    "state": "star",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-user",
+    "name": "circle-user",
+    "label": "Circle user",
+    "description": "A person inside a circle.",
+    "source": "ui/circle-user.svg",
+    "category": "controls",
+    "tags": [
+      "account",
+      "avatar",
+      "profile"
+    ],
+    "aliases": [
+      "avatar"
+    ],
+    "family": "circle",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "circle-x",
+    "name": "circle-x",
+    "label": "Circle x",
+    "description": "A cross inside a circle.",
+    "source": "ui/circled-multiply.svg",
+    "category": "controls",
+    "tags": [
+      "cancel",
+      "close",
+      "error"
+    ],
+    "aliases": [
+      "cancel"
+    ],
+    "family": "circle",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "radio-button",
+    "name": "radio-button",
+    "label": "Radio button",
+    "description": "A ring with a filled centre, like a chosen option.",
+    "source": "ui/circular-loader.svg",
+    "category": "controls",
+    "tags": [
+      "selected",
+      "option",
+      "choice"
+    ],
+    "aliases": [
+      "radio"
+    ],
+    "family": "radio",
+    "state": "button",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-eight",
+    "name": "seal-eight",
+    "label": "Seal eight",
+    "description": "An eight-pointed star seal.",
+    "source": "ui/sticker-starred.svg",
+    "category": "controls",
+    "tags": [
+      "badge",
+      "sticker",
+      "star"
+    ],
+    "aliases": [],
+    "family": "seal",
+    "state": "eight",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-eight-check",
+    "name": "seal-eight-check",
+    "label": "Seal eight check",
+    "description": "An eight-pointed seal with a check mark.",
+    "source": "ui/sticker-check.svg",
+    "category": "controls",
+    "tags": [
+      "verified",
+      "certified",
+      "sticker"
+    ],
+    "aliases": [],
+    "family": "seal",
+    "state": "eight-check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-rounded",
+    "name": "seal-rounded",
+    "label": "Seal rounded",
+    "description": "A seal with eight rounded scallops.",
+    "source": "ui/sticker-rounded.svg",
+    "category": "controls",
+    "tags": [
+      "badge",
+      "sticker",
+      "scalloped"
+    ],
+    "aliases": [],
+    "family": "seal",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-rounded-check",
+    "name": "seal-rounded-check",
+    "label": "Seal rounded check",
+    "description": "A scalloped seal with a check mark.",
+    "source": "ui/sticker-rounded-check.svg",
+    "category": "controls",
+    "tags": [
+      "verified",
+      "certified",
+      "approved"
+    ],
+    "aliases": [
+      "verified"
+    ],
+    "family": "seal",
+    "state": "rounded-check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-scalloped",
+    "name": "seal-scalloped",
+    "label": "Seal scalloped",
+    "description": "A seal with many small rounded scallops.",
+    "source": "ui/sticker-small-rounded.svg",
+    "category": "controls",
+    "tags": [
+      "badge",
+      "sticker",
+      "many-points"
+    ],
+    "aliases": [],
+    "family": "seal",
+    "state": "scalloped",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "seal-spiked",
+    "name": "seal-spiked",
+    "label": "Seal spiked",
+    "description": "A seal with many sharp points.",
+    "source": "ui/sticker-pointed.svg",
+    "category": "controls",
+    "tags": [
+      "badge",
+      "sticker",
+      "burst"
+    ],
+    "aliases": [],
+    "family": "seal",
+    "state": "spiked",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "spinner-dots",
+    "name": "spinner-dots",
+    "label": "Spinner dots",
+    "description": "A ring of dots, largest at the top.",
+    "source": "ui/loader-dots.svg",
+    "category": "controls",
+    "tags": [
+      "loading",
+      "progress",
+      "waiting"
+    ],
+    "aliases": [
+      "loading",
+      "spinner"
+    ],
+    "family": "spinner",
+    "state": "dots",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "spinner-dots-trail",
+    "name": "spinner-dots-trail",
+    "label": "Spinner dots trail",
+    "description": "A ring of dots that shrink around the circle.",
+    "source": "ui/loader-dots-2.svg",
+    "category": "controls",
+    "tags": [
+      "loading",
+      "progress",
+      "waiting"
+    ],
+    "aliases": [],
+    "family": "spinner",
+    "state": "dots-trail",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-add",
+    "name": "square-add",
+    "label": "Square add",
+    "description": "A plus sign inside a square.",
+    "source": "ui/squared-add.svg",
+    "category": "controls",
+    "tags": [
+      "create",
+      "new",
+      "badge"
+    ],
+    "aliases": [
+      "plus-square"
+    ],
+    "family": "square",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-check",
+    "name": "square-check",
+    "label": "Square check",
+    "description": "A check mark inside a square.",
+    "source": "ui/squared-check.svg",
+    "category": "controls",
+    "tags": [
+      "checkbox",
+      "done",
+      "selected"
+    ],
+    "aliases": [
+      "checkbox"
+    ],
+    "family": "square",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-edit",
+    "name": "square-edit",
+    "label": "Square edit",
+    "description": "A pencil inside a square.",
+    "source": "ui/squared-edit.svg",
+    "category": "controls",
+    "tags": [
+      "modify",
+      "pencil",
+      "compose"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "edit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-exclamation",
+    "name": "square-exclamation",
+    "label": "Square exclamation",
+    "description": "An exclamation mark inside a square.",
+    "source": "ui/squared-exclamation-mark.svg",
+    "category": "controls",
+    "tags": [
+      "alert",
+      "important",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "exclamation",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-eye",
+    "name": "square-eye",
+    "label": "Square eye",
+    "description": "An eye inside a square.",
+    "source": "ui/squared-visible.svg",
+    "category": "controls",
+    "tags": [
+      "view",
+      "visible",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "eye",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-eye-off",
+    "name": "square-eye-off",
+    "label": "Square eye off",
+    "description": "A crossed-out eye inside a square.",
+    "source": "ui/squared-invisible.svg",
+    "category": "controls",
+    "tags": [
+      "hidden",
+      "private",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "eye-off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-heart",
+    "name": "square-heart",
+    "label": "Square heart",
+    "description": "A heart inside a square.",
+    "source": "ui/squared-heart.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "like",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-heart-broken",
+    "name": "square-heart-broken",
+    "label": "Square heart broken",
+    "description": "A broken heart inside a square.",
+    "source": "ui/squared-broken-heart.svg",
+    "category": "controls",
+    "tags": [
+      "unlike",
+      "badge",
+      "dislike"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "heart-broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-help",
+    "name": "square-help",
+    "label": "Square help",
+    "description": "A question mark inside a square.",
+    "source": "ui/squared-question-mark.svg",
+    "category": "controls",
+    "tags": [
+      "question",
+      "support",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-info",
+    "name": "square-info",
+    "label": "Square info",
+    "description": "A letter i inside a square.",
+    "source": "ui/squared-info.svg",
+    "category": "controls",
+    "tags": [
+      "details",
+      "about",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-minus",
+    "name": "square-minus",
+    "label": "Square minus",
+    "description": "A minus sign inside a square.",
+    "source": "ui/squared-subtract.svg",
+    "category": "controls",
+    "tags": [
+      "remove",
+      "indeterminate",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "minus",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-rounded",
+    "name": "square-rounded",
+    "label": "Square rounded",
+    "description": "An empty square with rounded corners.",
+    "source": "ui/squared.svg",
+    "category": "controls",
+    "tags": [
+      "shape",
+      "box",
+      "unchecked"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-search",
+    "name": "square-search",
+    "label": "Square search",
+    "description": "A magnifying glass inside a square.",
+    "source": "ui/squared-search.svg",
+    "category": "controls",
+    "tags": [
+      "find",
+      "magnifier",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "search",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-star",
+    "name": "square-star",
+    "label": "Square star",
+    "description": "A star inside a square.",
+    "source": "ui/squared-star.svg",
+    "category": "controls",
+    "tags": [
+      "favorite",
+      "featured",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "star",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-user",
+    "name": "square-user",
+    "label": "Square user",
+    "description": "A person inside a square.",
+    "source": "ui/square-user.svg",
+    "category": "controls",
+    "tags": [
+      "account",
+      "profile",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "square-x",
+    "name": "square-x",
+    "label": "Square x",
+    "description": "A cross inside a square.",
+    "source": "ui/squared-multiply.svg",
+    "category": "controls",
+    "tags": [
+      "cancel",
+      "close",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "square",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sticker",
+    "name": "sticker",
+    "label": "Sticker",
+    "description": "A square sheet with a peeled corner.",
+    "source": "ui/sticker.svg",
+    "category": "controls",
+    "tags": [
+      "peel",
+      "note",
+      "corner"
+    ],
+    "aliases": [],
+    "family": "sticker",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "triangle",
+    "name": "triangle",
+    "label": "Triangle",
+    "description": "A plain filled triangle.",
+    "source": "ui/triangled.svg",
+    "category": "controls",
+    "tags": [
+      "shape",
+      "delta",
+      "warning"
+    ],
+    "aliases": [],
+    "family": "triangle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "triangle-help",
+    "name": "triangle-help",
+    "label": "Triangle help",
+    "description": "A question mark inside a triangle.",
+    "source": "ui/triangled-question-mark.svg",
+    "category": "controls",
+    "tags": [
+      "question",
+      "warning",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "triangle",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "triangle-info",
+    "name": "triangle-info",
+    "label": "Triangle info",
+    "description": "A letter i inside a triangle.",
+    "source": "ui/triangled-info.svg",
+    "category": "controls",
+    "tags": [
+      "notice",
+      "details",
+      "warning"
+    ],
+    "aliases": [],
+    "family": "triangle",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "triangle-user",
+    "name": "triangle-user",
+    "label": "Triangle user",
+    "description": "A person inside a triangle.",
+    "source": "ui/triangle-user.svg",
+    "category": "controls",
+    "tags": [
+      "account",
+      "warning",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "triangle",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

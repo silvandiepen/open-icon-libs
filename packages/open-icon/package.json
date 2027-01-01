@@ -43,6 +43,11 @@
       "types": "./dist/v2/lookup.d.ts",
       "import": "./dist/v2/lookup.js"
     },
+    "./motion": {
+      "types": "./dist/v2/generated/motion.d.ts",
+      "import": "./dist/v2/generated/motion.js"
+    },
+    "./motion.css": "./dist/v2/motion.css",
     "./package.json": "./package.json"
   },
   "files": [
@@ -53,7 +58,7 @@
   "scripts": {
     "clean": "rm -rf dist src/generated src/icons.ts",
     "generate": "node ./scripts/generate-open-icon-package.mjs && node ../../scripts/records/generate.mjs",
-    "build": "npm run clean && npm run generate && tsc -p tsconfig.json",
+    "build": "npm run clean && npm run generate && tsc -p tsconfig.json && cp src/v2/motion.css dist/v2/motion.css",
     "typecheck": "npm run generate && tsc -p tsconfig.json --noEmit",
     "test": "npm run build && node --test ./test/*.test.js"
   },
@@ -72,5 +77,7 @@
     "url": "git+https://github.com/silvandiepen/open-icon-libs.git",
     "directory": "packages/open-icon"
   },
-  "sideEffects": false
+  "sideEffects": [
+    "*.css"
+  ]
 }

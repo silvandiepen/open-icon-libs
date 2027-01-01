@@ -40,7 +40,9 @@ export const suggestIcons = (value: string, limit = 3): IconName[] => {
 	const consider = (candidate: string, icon: IconName): void => {
 		const typos = distance(name, candidate);
 		const shared = candidate.split('-').some((word) => words.includes(word));
-		const score = typos <= allowed ? typos : shared ? 10 + typos : undefined;
+		// A name that only lacks its ending comes before others with as many mistakes, and a typed word
+		// that is an icon itself ("folder" in "folder-new") comes before the other icons sharing it.
+		const score = typos <= allowed ? typos - (candidate.startsWith(name) ? 0.5 : 0) : shared ? 10 + (words.includes(candidate) ? 0 : typos) : undefined;
 		if (score !== undefined && score < (best.get(icon) ?? Infinity)) best.set(icon, score);
 	};
 	for (const icon of ICON_NAMES) consider(icon, icon);
