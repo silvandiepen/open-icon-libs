@@ -1287,6 +1287,60 @@
         ]
       },
       "animations": []
+    },
+    {
+      "id": "sim-card",
+      "name": "sim-card",
+      "label": "SIM card",
+      "description": "Represent a mobile subscription using a SIM card with its chip.",
+      "source": "ui/sim.svg",
+      "category": "connectivity",
+      "tags": [
+        "mobile",
+        "phone",
+        "carrier",
+        "cellular"
+      ],
+      "aliases": [
+        "sim"
+      ],
+      "family": "sim-card",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
+      "id": "shopping-cart",
+      "name": "shopping-cart",
+      "label": "Shopping cart",
+      "description": "Hold products a customer intends to buy.",
+      "source": "product/cart.svg",
+      "category": "commerce",
+      "tags": [
+        "shop",
+        "buy",
+        "checkout",
+        "store"
+      ],
+      "aliases": [
+        "cart"
+      ],
+      "family": "shopping-cart",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
     }
   ]
 }
