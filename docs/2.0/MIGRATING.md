@@ -85,6 +85,39 @@ Leave out `load` to allow only the icons you list.
 **Angular:** `OpenIcon` from `ng-open-icon/component` takes the icon itself, so a wrong one is a type
 error: `<open-icon [icon]="bell" [size]="24" label="Notifications" />`.
 
+**A sign on a base.** `combineIcons` from `open-icon/combine` puts a sign on a corner of any icon and cuts
+the base around it. The result is a normal icon, named after both, such as `folder-add` or `bell-off`, and
+it follows the chosen width, colours and size like any other.
+
+```ts
+import { combineIcons, IconOff } from 'open-icon/combine';
+import { IconAdd } from 'open-icon/icons/add';
+import { IconBell } from 'open-icon/icons/bell';
+import { IconFolder } from 'open-icon/icons/folder';
+
+const folderAdd = combineIcons(IconFolder, IconAdd);
+const bellOff = combineIcons(IconBell, IconOff);
+combineIcons(IconFolder, IconAdd, { at: 'top-left' });
+```
+
+| Where | How |
+| --- | --- |
+| Vue and React | `const FolderAdd = createIcon(folderAdd)`, with `createIcon` from `vue-open-icon/create` or `react-open-icon/create` |
+| Angular | `<open-icon [icon]="folderAdd" />` |
+| Plain SVG | `toSvg(folderAdd, { size: 24 })` |
+| Web component | `defineIconElement({ icons: [IconFolder, IconAdd], combine: combineIcons })`, then `<open-icon name="folder" sign="add">`. `sign-at` picks the corner |
+
+- Signs: `add`, `minus`, `close`, `check`, `heart`, `star`, `lock`, `search`, `arrow-up`, `arrow-down`, `edit`,
+  `help` (the question mark), `exclamation` (`IconExclamation`) and `off` (`IconOff`, a slash). Any other
+  icon is an error: it would not stay readable that small.
+- Call `combineIcons` once, outside your component's render.
+- The base is cut with CSS `clip-path`. Browsers draw it; design tools and other SVG readers that skip CSS
+  show the base uncut.
+- `motion="own"` leaves a combined icon still, because a moving part would take its cut with it. The other
+  movements work.
+- A line cap of `round` or `square` does not round the ends at the cut.
+- Bases are not checked. Line icons such as arrows and chevrons make poor ones.
+
 Your own drawing becomes a component with `createIcon` from `vue-open-icon/create` or
 `react-open-icon/create`. Without a framework, use `toSvg` from `open-icon/render` with an icon from
 `open-icon/icons/bell`.

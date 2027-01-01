@@ -23,6 +23,8 @@ export interface IconNode {
 	state?: 'off' | 'on';
 	/** CSS transform while `on` is on, around the middle of the icon. */
 	turn?: string;
+	/** CSS `clip-path` that keeps this shape clear of a sign, set by `open-icon/combine`. */
+	cut?: string;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }
