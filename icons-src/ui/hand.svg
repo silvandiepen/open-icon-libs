@@ -4,5 +4,5 @@
   <line data-max="5" x1="30" y1="18" x2="30" y2="34.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-max="5" x1="39" y1="18" x2="39" y2="34.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-max="5" x1="48" y1="24" x2="48" y2="34.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M21,40v-22c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v-4.5c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v4.5c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v6c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v21c0,10.5-7.5,18-18,18h-1.5c-6.5,0-11-2.8-14-7.5l-7.5-12c-1.4-2.2-.9-4.8,1-6.2s4.6-1,6,1l2.5,3.7" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M21,40v-22c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5M30,18v-4.5c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v4.5M39,18c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v6M48,24c0-2.49,2.01-4.5,4.5-4.5s4.5,2.01,4.5,4.5v21c0,10.5-7.5,18-18,18h-1.5c-6.5,0-11-2.8-14-7.5l-7.5-12c-1.4-2.2-.9-4.8,1-6.2s4.6-1,6,1l2.5,3.7" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

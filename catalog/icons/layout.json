@@ -1148,7 +1148,7 @@
     "id": "kanban",
     "name": "kanban",
     "label": "Kanban board",
-    "description": "Three columns of cards of different heights.",
+    "description": "A board with three columns of different depth.",
     "source": "ui/kanban.svg",
     "category": "layout",
     "tags": [

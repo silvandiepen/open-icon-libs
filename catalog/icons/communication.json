@@ -803,7 +803,7 @@
     "id": "handshake",
     "name": "handshake",
     "label": "Handshake",
-    "description": "Two hands clasped between two cuffs.",
+    "description": "Two hands clasped between two sleeves.",
     "source": "ui/handshake.svg",
     "category": "communication",
     "tags": [
