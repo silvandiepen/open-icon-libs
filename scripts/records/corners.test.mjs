@@ -27,6 +27,11 @@ test('turns a polygon with mixed corners into a path', () => {
 	assert.deepEqual(Object.keys(node.geometry), ['d']);
 });
 
+test('keeps a dot that shares a path with a corner it turns', () => {
+	const node = parse('M18,18h36l-36,18ZM45,45h0', 'stroke-linecap: round;');
+	assert.deepEqual(subpaths(node.geometry.d).at(-1), { segments: [], closed: false, dot: [45, 45] });
+});
+
 test('leaves other corners, fills and shapes that ask for their points alone', () => {
 	assert.equal(parse('M18,18h36v36h-36Z').join, undefined);
 	assert.equal(parse('M18,18l36,9-36,9', 'stroke-linejoin: miter;').join, undefined);
