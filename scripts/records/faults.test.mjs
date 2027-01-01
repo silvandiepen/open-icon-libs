@@ -56,6 +56,16 @@ test('finds paint outside the canvas at width 8, miter tips and caps included', 
 	assert.deepEqual(kinds(path(tip, 'stroke-linejoin: round;')), []);
 });
 
+test('finds a dot outside the canvas, as a line or inside a path', () => {
+	const round = 'stroke-linecap: round;';
+	const line = (x) => `<line x1="${x}" y1="36" x2="${x}" y2="36" style="${STROKE}${round}"/>`;
+	assert.deepEqual(findFaults(icon(line(1))), [{ kind: 'canvas', at: [-3, 36] }]);
+	assert.deepEqual(kinds(line(4)), []);
+	assert.deepEqual(kinds(path('M1,36h0', round)), ['canvas']);
+	assert.deepEqual(kinds(path('M36,36h9M71,36h0', 'stroke-linecap: square;')), ['canvas']);
+	assert.deepEqual(kinds(path('M36,36h9M71,36h0')), [], 'a flat cap on a dot shows nothing');
+});
+
 test('names the icon and the place, allows an exception with a reason and drops a stale one', () => {
 	const bad = icon(path('M3,18v36'), 'edge');
 	assert.match(checkDrawings([bad])[0], /^edge: canvas at -1,(18|54): paint leaves/);

@@ -88,7 +88,10 @@ const arc = (start, [radiusX, radiusY, rotation, large, sweep], end) => {
 	});
 };
 
-/** The subpaths of path data. A segment is a straight line (2 points) or a cubic curve (4 points). */
+/**
+ * The subpaths of path data. A segment is a straight line (2 points) or a cubic curve (4 points). A subpath
+ * that goes nowhere has no segments, only the place of its dot.
+ */
 export const subpaths = (d) => {
 	const result = [];
 	let current;
@@ -98,6 +101,7 @@ export const subpaths = (d) => {
 	let quadratic = null;
 	const push = (segment) => {
 		if (segment.some((other) => length(sub(other, segment[0])) > 1e-6)) current.segments.push(segment);
+		else current.dot = segment[0];
 	};
 	const open = () => {
 		current = { segments: [], closed: false };
@@ -137,13 +141,14 @@ export const subpaths = (d) => {
 			} else {
 				end = at(5);
 				if (length(sub(end, point)) > 1e-6) arc(point, values, end).forEach(push);
+				else push([point, end]);
 			}
 			point = end;
 		}
 		cubic = nextCubic;
 		quadratic = nextQuadratic;
 	}
-	return result.filter(({ segments }) => segments.length);
+	return result.filter(({ segments, dot: place }) => segments.length || place);
 };
 
 const number = (geometry, key) => Number(geometry[key] ?? 0);
@@ -222,8 +227,9 @@ const prepare = (node) => {
 	const move = transform(node.geometry.transform);
 	return {
 		node,
-		paths: subpaths(pathData(node)).map(({ segments, closed }) => ({
+		paths: subpaths(pathData(node)).map(({ segments, closed, dot: place }) => ({
 			closed,
+			...(segments.length ? {} : { dot: move(place) }),
 			segments: segments.map((segment) => {
 				const moved = segment.map(move);
 				const points = samples(moved);
@@ -295,7 +301,7 @@ const covers = ({ node, paths }, point, width, colour) =>
 /** Two flat ends that meet at an angle leave a bite out of the outer corner, unless a third line fills it. */
 const looseEnds = (shapes, report) => {
 	const ends = shapes.flatMap(({ node, paths }) =>
-		node.cap || node.dash ? [] : paths.filter(({ closed }) => !closed).flatMap(({ segments }) => [
+		node.cap || node.dash ? [] : paths.filter(({ closed, segments }) => !closed && segments.length).flatMap(({ segments }) => [
 			{ node, at: segments[0].control[0], out: scale(tangent(segments[0].control, false), -1) },
 			{ node, at: segments.at(-1).control.at(-1), out: tangent(segments.at(-1).control, true) },
 		])
@@ -321,8 +327,10 @@ const paintPoints = ({ node, paths }, width) => {
 	const result = [];
 	const disc = (centre) => result.push(...[[half, 0], [-half, 0], [0, half], [0, -half]].map((offset) => add(centre, offset)));
 	for (const path of paths) {
-		if (node.dot) {
-			disc(path.segments[0]?.control[0]);
+		// A subpath that goes nowhere shows only its cap, and a flat cap shows nothing.
+		if (path.dot) {
+			if (node.cap === 'round') disc(path.dot);
+			if (node.cap === 'square') result.push(...[[half, half], [half, -half], [-half, half], [-half, -half]].map((offset) => add(path.dot, offset)));
 			continue;
 		}
 		for (const { control, points } of path.segments) {

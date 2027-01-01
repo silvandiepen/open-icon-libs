@@ -57,7 +57,8 @@ const text = (numbers) => numbers
 /** Relative path commands, counted from rounded positions so the rounding does not add up. */
 const write = (paths) => {
 	const round = (point) => point.map((value) => Math.round(value * 100) / 100);
-	return paths.map(({ pieces, closed }) => {
+	return paths.map(({ pieces, closed, dot }) => {
+		if (!pieces.length) return `M${text(round(dot))}h0`;
 		let at = round(pieces[0][0]);
 		let result = `M${text(at)}`;
 		pieces.forEach((piece, index) => {
@@ -77,7 +78,7 @@ const write = (paths) => {
 };
 
 /** Rounds only the corners in `sharp`, by turning off just before each one and back on just after it. */
-const soften = ({ segments, closed }, sharp) => {
+const soften = ({ segments, closed, dot }, sharp) => {
 	const pieces = segments.map((segment) => [...segment]);
 	const turns = new Map();
 	for (const index of sharp) {
@@ -90,6 +91,7 @@ const soften = ({ segments, closed }, sharp) => {
 	}
 	return {
 		closed,
+		dot,
 		pieces: pieces.flatMap((piece, index) => {
 			const next = pieces[(index + 1) % pieces.length];
 			return turns.has(index) ? [piece, [piece.at(-1), turns.get(index), next[0]]] : [piece];
