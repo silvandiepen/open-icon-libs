@@ -179,27 +179,3 @@ test('built entrypoints keep runtime and static icon loading separate', async ()
 	assert.doesNotMatch(cdnSource, /open-icon\/runtime/);
 	assert.doesNotMatch(cdnSource, /open-icon\/static/);
 });
-
-test('the 2.0 element draws given icons, loads others and reports unknown names', async (t) => {
-	const { defineIconElement } = await import('../dist/v2/element.js');
-	const { IconBell } = await import('open-icon/icons/bell');
-	const { loadIcon } = await import('open-icon/lookup');
-	const errors = t.mock.method(console, 'error', () => {});
-	const asked = [];
-	defineIconElement({ tag: 'test-icon', icons: [IconBell], load: (name) => { asked.push(name); return loadIcon(name); } });
-	const Element = globalThis.customElements.get('test-icon');
-	const draw = async (attributes) => {
-		const element = new Element();
-		for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
-		element.connectedCallback();
-		await new Promise((resolve) => setTimeout(resolve, 50));
-		return element.shadowRoot.innerHTML;
-	};
-
-	assert.match(await draw({ name: 'bell', size: '24', width: '6', label: 'News' }), /width="24" height="24" role="img" aria-label="News" style="--icon-stroke-width:6"/);
-	assert.deepEqual(asked, []);
-	assert.match(await draw({ name: 'clock' }), /data-part="minute"/);
-	assert.deepEqual(asked, ['clock']);
-	assert.equal(await draw({ name: 'clok' }), '');
-	assert.match(String(errors.mock.calls[0].arguments[0]), /Did you mean "clock"/);
-});

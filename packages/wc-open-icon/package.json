@@ -61,5 +61,8 @@
     "type": "git",
     "url": "git+https://github.com/silvandiepen/open-icon-libs.git",
     "directory": "packages/wc-open-icon"
+  },
+  "devDependencies": {
+    "jsdom": "^16.7.0"
   }
 }

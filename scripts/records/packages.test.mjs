@@ -91,7 +91,7 @@ test('Vue and React render the same icon on the server', async () => {
 const { ICON_NAMES, loadIcon, resolveIcon, suggestIcons } = await import('open-icon/lookup');
 
 test('a name or alias finds its icon, however it is written', async () => {
-	assert.equal(ICON_NAMES.length, 52);
+	assert.equal(ICON_NAMES.length, 53);
 	for (const name of ICON_NAMES) assert.equal((await loadIcon(name)).name, name);
 	for (const written of ['notification', 'Notification', ' bell ']) assert.equal(resolveIcon(written), 'bell');
 	for (const written of ['EyeOff', 'eye_off', 'Eye off']) assert.equal(resolveIcon(written), 'eye-off');
@@ -123,4 +123,34 @@ test('motion is opt-in and the same in every renderer', async () => {
 	assert.deepEqual(facts(fromReact), facts(moving));
 	const code = await bundle(`export { IconBell } from 'vue-open-icon/icons/bell';`, ['vue']);
 	assert.doesNotMatch(code, /@keyframes/);
+});
+
+test('a pair shows one icon at a time, the same in every renderer', async () => {
+	const { IconPlayPause, IconEyeEyeOff, IconMenuClose, pairIcons } = await import('open-icon/pairs');
+	const { createIcon: vueIcon } = await import('vue-open-icon/create');
+	const { createIcon: reactIcon } = await import('react-open-icon/create');
+	const vueRequire = createRequire(new URL('../../packages/vue-open-icon/package.json', import.meta.url));
+	const reactRequire = createRequire(new URL('../../packages/react-open-icon/package.json', import.meta.url));
+	const { createSSRApp, h } = vueRequire('vue');
+	const hidden = (html) => [...html.matchAll(/<(?:path|line|rect|circle)[^>]*>/g)].map(([shape]) => shape.includes('data-hidden'));
+	for (const icon of [IconPlayPause, IconEyeEyeOff, IconMenuClose]) {
+		for (const on of [false, true]) {
+			const plain = toSvg(icon, { on });
+			assert.deepEqual(hidden(plain), icon.nodes.map(({ state }) => state !== undefined && (state === 'on') !== on), icon.name);
+			// Without the stylesheet the hidden icon is still invisible.
+			assert.equal(plain.match(/data-hidden/g)?.length ?? 0, plain.match(/opacity:0(?=[;"])/g)?.length ?? 0);
+			assert.deepEqual(hidden(await vueRequire('@vue/server-renderer').renderToString(createSSRApp({ render: () => h(vueIcon(icon), { on }) }))), hidden(plain));
+			assert.deepEqual(hidden(reactRequire('react-dom/server').renderToStaticMarkup(reactRequire('react').createElement(reactIcon(icon), { on }))), hidden(plain));
+		}
+	}
+	assert.equal(pairIcons(IconBell, IconBell).nodes.some(({ state }) => state), false);
+	// Each icon keeps its own drawing order, also when a shared shape covers another one.
+	const [circle, cover, line] = ['circle', 'rect', 'line'].map((tag) => ({ tag, geometry: {}, fill: 'line' }));
+	const [off, on] = [[cover, line], [circle, cover]];
+	const { nodes } = pairIcons({ name: 'a', nodes: off }, { name: 'b', nodes: on });
+	const tags = (list) => list.map(({ tag }) => tag);
+	assert.deepEqual(tags(nodes.filter(({ state }) => state !== 'on')), tags(off));
+	assert.deepEqual(tags(nodes.filter(({ state }) => state !== 'off')), tags(on));
+	assert.match(await vueRequire('@vue/server-renderer').renderToString(createSSRApp({ render: () => h(vueIcon(IconPlayPause), { on: '' }) })), /data-on="true"/);
+	assert.doesNotMatch(toSvg(IconBell), /data-on|data-hidden/);
 });

@@ -143,3 +143,24 @@ test('the 2.0 component renders icon data inside a real Angular SSR app', async 
 	assert.match(html, /<svg [^>]*width="24"[^>]*aria-label="Notifications"[^>]*--icon-stroke-width:\s*6/);
 	assert.match(html, /<path d="M36,13.5/);
 });
+
+test('the 2.0 component renders the right icon of a pair on the server', async () => {
+	const { OpenIcon } = await import('../dist/v2/open-icon.component.js');
+	const { IconPlayPause } = await import('open-icon/pairs');
+	class TestPairAppComponent {
+		constructor() {
+			this.pair = IconPlayPause;
+		}
+	}
+	Component({
+		selector: 'test-pair-app',
+		standalone: true,
+		imports: [OpenIcon],
+		template: `<open-icon [icon]="pair" [on]="true" />`,
+	})(TestPairAppComponent);
+
+	const html = await renderAngularApplication(TestPairAppComponent, 'test-pair-app');
+
+	assert.match(html, /data-on="true"/);
+	assert.equal(html.match(/data-hidden/g).length, IconPlayPause.nodes.filter(({ state }) => state === 'off').length);
+});
