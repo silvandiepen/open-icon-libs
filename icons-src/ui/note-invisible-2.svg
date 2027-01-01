@@ -11,6 +11,6 @@
   <line x1="31.5" y1="6.5" x2="31.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="40.5" y1="6.5" x2="40" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="49.5" y1="6.5" x2="49.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M67,54s-6.04,9-13.5,9-13.5-9-13.5-9c0,0,6.04-9,13.5-9s13.5,9,13.5,9Z" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line x1="67" y1="45" x2="40" y2="63" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M67,54s-6.04,9-13.5,9-13.5-9-13.5-9c0,0,6.04-9,13.5-9s13.5,9,13.5,9Z" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="67" y1="45" x2="40" y2="63" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

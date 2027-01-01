@@ -9,7 +9,7 @@
   <line x1="40.5" y1="6.5" x2="40.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="49.5" y1="6.5" x2="49.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <g>
-    <circle cx="36" cy="30.05" r="5.95" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
-    <path d="M46.2,46.2c0,4.08-10.2,4.08-10.2,4.08,0,0-10.2,0-10.2-4.08,0-5.63,4.57-10.2,10.2-10.2s10.2,4.57,10.2,10.2Z" style="fill: none; stroke: #010101; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
+    <circle data-max="5" cx="36" cy="30.05" r="5.95" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
+    <path data-max="5" d="M46.2,46.2c0,4.08-10.2,4.08-10.2,4.08,0,0-10.2,0-10.2-4.08,0-5.63,4.57-10.2,10.2-10.2s10.2,4.57,10.2,10.2Z" style="fill: none; stroke: #010101; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
   </g>
 </svg>
