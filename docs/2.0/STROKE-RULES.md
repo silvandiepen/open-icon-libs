@@ -63,6 +63,10 @@ adapts, on the shape itself or on a group:
 | `data-until="7"` | Shown below weight 7 |
 | `data-from="7"` | Shown from weight 7. With `data-until`, a simpler drawing takes over |
 
+Try `data-max` first. Small details inside an outline (a sign in a file or a circle, lines of text, rows of
+dots) get `data-max="5"` and then look as at the default weight while the outline gets heavier. A drawing
+that is fine detail all over, such as `bicycle` or `cutlery`, gets `data-max="6"` on every line.
+
 A complete simpler drawing goes in `catalog/heavy/<icon name>.svg`, as a normal source SVG. It takes over
 from weight 7, or from the `data-from` on its `svg` element, and shapes that are the same in both are drawn once. Sil chose this for the SIM card and
 the shopping cart on 2027-01-01.
