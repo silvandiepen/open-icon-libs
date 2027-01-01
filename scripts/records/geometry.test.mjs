@@ -55,12 +55,12 @@ test('anything outside the drawing rules is refused with a reason', () => {
 	assert.throws(() => parseSource(`<svg viewBox="0 0 72 72">${shape}`, 'bad'), /bad: /);
 });
 
-test('the 52 records all parse, and generation is repeatable', async () => {
+test('the 53 records all parse, and generation is repeatable', async () => {
 	const records = await loadRecords();
-	assert.equal(records.length, 52);
-	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 52);
+	assert.equal(records.length, 53);
+	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 53);
 	const files = renderPackages(records);
-	assert.equal(Object.keys(files).length, 160);
+	assert.equal(Object.keys(files).length, 163);
 	assert.deepEqual(files, renderPackages(await loadRecords()));
 });
 

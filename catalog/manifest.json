@@ -133,6 +133,31 @@
       "animations": []
     },
     {
+      "id": "menu",
+      "name": "menu",
+      "label": "Menu",
+      "description": "Open the navigation with three lines.",
+      "source": "ui/menu.svg",
+      "category": "actions",
+      "tags": [
+        "navigation",
+        "lines"
+      ],
+      "aliases": [
+        "hamburger-menu"
+      ],
+      "family": "menu",
+      "state": "default",
+      "direction": "none",
+      "quality": {
+        "status": "pending",
+        "notes": [
+          "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+        ]
+      },
+      "animations": []
+    },
+    {
       "id": "minus",
       "name": "minus",
       "label": "Minus",

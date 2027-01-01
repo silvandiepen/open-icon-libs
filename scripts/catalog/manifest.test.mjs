@@ -12,14 +12,14 @@ const manifest = JSON.parse(await readFile(path.join(root, 'catalog/manifest.jso
 const edit = (change) => { const copy = structuredClone(manifest); change(copy); return copy; };
 const errors = (change) => validateManifest(edit(change)).join('\n');
 
-test('52 real source-backed records form the initial beta slice', async () => {
+test('53 real source-backed records form the initial beta slice', async () => {
 	const result = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'));
-	assert.equal(result.icons.length, 52);
+	assert.equal(result.icons.length, 53);
 	assert.deepEqual(validateManifest(result), []);
 });
 
 test('pending visual reviews explicitly block release', () => {
-	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 52);
+	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 53);
 });
 
 test('approved metadata passes the editorial release check', () => {
