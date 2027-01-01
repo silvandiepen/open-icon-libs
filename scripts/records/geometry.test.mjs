@@ -82,5 +82,9 @@ test('every record parses, and generation is repeatable', async () => {
 test('a heavy drawing takes over at width 7 and shares what stays the same', () => {
 	const [outline, detail, simple] = ['a', 'b', 'c'].map((d) => ({ tag: 'path', geometry: { d }, stroke: 'line' }));
 	assert.deepEqual(addHeavy([outline, detail], [outline, simple], 'a'), [outline, { ...detail, until: 7 }, { ...simple, from: 7 }]);
-	assert.throws(() => addHeavy([{ ...outline, from: 3 }], [simple], 'bad'), /bad: data-from/);
+	// What the heavy drawing puts under a shared shape stays under it.
+	assert.deepEqual(addHeavy([detail, outline], [simple, outline], 'a'), [{ ...detail, until: 7 }, { ...simple, from: 7 }, outline]);
+	assert.deepEqual(addHeavy([detail], [{ ...simple, from: 6 }], 'a'), [{ ...detail, until: 6 }, { ...simple, from: 6 }]);
+	assert.throws(() => addHeavy([{ ...outline, from: 3 }], [simple], 'bad'), /bad: with a heavy drawing/);
+	assert.throws(() => addHeavy([outline], [{ ...simple, from: 6 }, detail], 'bad'), /bad: with a heavy drawing/);
 });
