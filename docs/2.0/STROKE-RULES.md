@@ -123,7 +123,8 @@ The pilot tests the proposed values. Sil approves them there.
 - Closed signs and arrows stop growing at weight 6, as `data-max` does in a source, so their openings stay.
 - A sign's size is written into its coordinates, so a CSS `transform` on a shape can't move it.
 - Where the standard place leaves a spike or a stub on a base, `combine.ts` says what differs: another corner
-  or place, a smaller sign, a shape left whole, a level line the cut stops at, or the house without its door.
+  or place, a smaller sign, a shape left whole, a level line the cut stops at, or a detail that goes, in the
+  light and the heavy drawing (the house's door, a bar of the trash, a SIM card's chip).
 - The slash runs like the one in `eye-off`, from the top right. On `file` it runs the other way, to keep the
   folded corner whole.
 

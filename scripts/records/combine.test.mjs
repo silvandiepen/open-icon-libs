@@ -91,6 +91,15 @@ test('a sign has its size in its own numbers, so no stylesheet transform can mov
 	assert.ok(x > 40 && x < 66 && y > 40 && y < 66, heart);
 });
 
+test('details that would be left in pieces go, in the light and the heavy drawing', () => {
+	const bars = (icon) => icon.nodes.filter(({ stroke, tag, cut, from }) => cut && tag === 'line' && stroke === 'accent' && from !== undefined).length;
+	assert.equal(bars(combineIcons(all.IconTrash, IconAdd)), bars(combineIcons(all.IconTrash, IconAdd, { at: 'top-left' })) - 1);
+	assert.equal(bars(combineIcons(all.IconTrash, IconOff)), 0);
+	assert.ok(combineIcons(all.IconSimCard, IconAdd).nodes.filter(({ cut }) => cut).every(({ tag }) => tag === 'path'));
+	assert.ok(!combineIcons(all.IconCamera, IconOff).nodes.some(({ tag, from }) => tag === 'circle' && from !== undefined));
+	assert.ok(!combineIcons(IconCalendar, IconOff).nodes.some(({ dot }) => dot));
+});
+
 test('no sign has an arc, which the scaling of paths does not read', () => {
 	for (const sign of signs) for (const { geometry } of sign.nodes) assert.doesNotMatch(geometry.d ?? '', /a/i, sign.name);
 });
@@ -191,7 +200,7 @@ test('combining adds the two icons and a small function, and nothing for other i
 	const code = await bundle(`${parts} import { combineIcons } from 'open-icon/combine'; console.log(combineIcons(IconFolder, IconAdd));`);
 	assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",nodes/g)].map(([, name]) => name).sort(), ['add', 'folder', 'off']);
 	console.log(`combine bytes: ${code.length - without.length}`);
-	assert.ok(code.length - without.length < 5500, `combine adds ${code.length - without.length} bytes`);
+	assert.ok(code.length - without.length < 6000, `combine adds ${code.length - without.length} bytes`);
 	const single = await bundle("export { IconBell } from 'vue-open-icon/icons/bell';", ['vue']);
 	assert.doesNotMatch(single, /polygon|view-box/);
 });
