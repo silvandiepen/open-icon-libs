@@ -23,8 +23,8 @@ export const nodeStyle = ({ fill, stroke, width = 1, cap, join, dot }: IconNode)
 		fill: 'none',
 		stroke: stroke === 'accent' ? `var(--icon-stroke-color-secondary, ${LINE_COLOR})` : LINE_COLOR,
 		strokeWidth: width === 1 ? strokeWidth : `calc(${strokeWidth} * ${width})`,
-		...(cap ? { strokeLinecap: dot ? cap : `var(--icon-stroke-linecap, ${cap})` } : {}),
-		strokeLinejoin: join ? `var(--icon-stroke-linejoin, ${join})` : 'miter',
+		strokeLinecap: dot && cap ? cap : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,
+		strokeLinejoin: `var(--icon-stroke-linejoin, ${join ?? 'miter'})`,
 		strokeMiterlimit: '10',
 	};
 };

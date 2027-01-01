@@ -36,7 +36,7 @@ for (const [framework, external] of [['vue', ['vue']], ['react', ['react']]]) {
 	});
 }
 
-const { toSvg } = await import('open-icon/render');
+const { nodeStyle, toSvg } = await import('open-icon/render');
 const { IconBell, IconClock } = await import('open-icon/icons/all');
 
 test('plain SVG: labels are escaped and unlabelled icons are hidden', () => {
@@ -44,6 +44,14 @@ test('plain SVG: labels are escaped and unlabelled icons are hidden', () => {
 	const svg = toSvg(IconBell, { size: 24, width: 6, label: '"><script>' });
 	assert.match(svg, /width="24" height="24" role="img" aria-label="&quot;&gt;&lt;script&gt;" style="--icon-stroke-width:6"/);
 	assert.match(toSvg(IconClock), /data-part="minute"/);
+});
+
+test('cap and join settings reach every line except dots', () => {
+	const line = { tag: 'line', geometry: {}, stroke: 'line' };
+	assert.equal(nodeStyle(line).strokeLinecap, 'var(--icon-stroke-linecap, butt)');
+	assert.equal(nodeStyle(line).strokeLinejoin, 'var(--icon-stroke-linejoin, miter)');
+	assert.equal(nodeStyle({ ...line, cap: 'round' }).strokeLinecap, 'var(--icon-stroke-linecap, round)');
+	assert.equal(nodeStyle({ ...line, cap: 'round', dot: true }).strokeLinecap, 'round');
 });
 
 test('Vue and React render the same icon on the server', async () => {
