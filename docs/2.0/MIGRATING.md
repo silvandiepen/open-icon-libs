@@ -13,7 +13,7 @@ whole library has moved.
 
 ### One component per icon
 
-The first 50 icons are available as components for Vue and React, and as data for plain SVG.
+The first 52 icons are available as components for Vue and React, and as data for plain SVG.
 
 ```ts
 // 1.x
