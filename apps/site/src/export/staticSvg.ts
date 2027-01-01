@@ -66,8 +66,8 @@ export const staticSvg = (icon: IconData, { size, variables }: StaticSvgOptions)
       shape.removeAttribute("data-part");
       const paint = Object.fromEntries(styles[index]);
       const stroked = paint.stroke !== "none";
-      // A fill area without a fill colour draws nothing, so it stays out of the file.
-      if (!stroked && paint.fill === "none") {
+      // Left out: a fill area without a fill colour, and detail that is hidden at this line width.
+      if (paint.opacity === "0" || (!stroked && paint.fill === "none")) {
         shape.remove();
         return;
       }
