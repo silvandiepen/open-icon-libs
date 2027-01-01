@@ -48,8 +48,9 @@ stays as drawn. The records do this; the sources and 1.x don't change.
 - A shape whose corners are all that sharp gets a round join.
 - A shape that also has wider corners keeps its miter join. Only the sharp corners are turned, in a
   curve that starts 1 unit before the corner.
-- Where the point is what the icon means, as on the `angle-*` icons, write
-  `stroke-linejoin: miter` on the shape. It then stays as drawn.
+- Where the point is what the icon means, as on the `angle-*` icons, or a small solid shape would turn
+  into a blob, as the arrows of `text-indent` and `text-outdent`, write `stroke-linejoin: miter` on the
+  shape. It then stays as drawn.
 
 ### Heavy lines
 
