@@ -198,7 +198,7 @@ test('combining adds the two icons and a small function, and nothing for other i
 	const parts = "import { IconFolder } from 'open-icon/icons/folder'; import { IconAdd } from 'open-icon/icons/add';";
 	const without = await bundle(`${parts} console.log(IconFolder, IconAdd);`);
 	const code = await bundle(`${parts} import { combineIcons } from 'open-icon/combine'; console.log(combineIcons(IconFolder, IconAdd));`);
-	assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",nodes/g)].map(([, name]) => name).sort(), ['add', 'folder', 'off']);
+	assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",(?:own:"[a-z-]+",)?nodes/g)].map(([, name]) => name).sort(), ['add', 'folder', 'off']);
 	console.log(`combine bytes: ${code.length - without.length}`);
 	assert.ok(code.length - without.length < 6000, `combine adds ${code.length - without.length} bytes`);
 	const single = await bundle("export { IconBell } from 'vue-open-icon/icons/bell';", ['vue']);

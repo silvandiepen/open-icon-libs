@@ -3,7 +3,7 @@
   <g style="opacity: .5;">
     <path style="fill: red;" d="M63,36.1c0-14.9-12.1-27-27-27s-27,12.1-27,27,2.6,13.2,6.9,18h40.2c4.3-4.8,6.9-11.1,6.9-18Z"/>
   </g>
-  <line style="fill: none; stroke-miterlimit: 10; stroke-width: 4px; stroke: red;" x1="36" y1="22.6" x2="36" y2="45.1"/>
+  <line data-part="dial-needle" style="fill: none; stroke-miterlimit: 10; stroke-width: 4px; stroke: red;" x1="36" y1="22.6" x2="36" y2="45.1"/>
   <circle style="fill: none; stroke-miterlimit: 10; stroke-width: 4px; stroke: red;" cx="36" cy="49.6" r="4.5"/>
   <line style="fill: none; stroke-miterlimit: 10; stroke-width: 4px; stroke: red;" x1="36" y1="9.1" x2="36" y2="18.1"/>
   <line style="fill: none; stroke-miterlimit: 10; stroke-width: 4px; stroke: red;" x1="9" y1="36.1" x2="18" y2="36.1"/>

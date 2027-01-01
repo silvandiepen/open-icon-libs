@@ -73,8 +73,9 @@ export function validateManifest(manifest, { release = false } = {}) {
 			strings(icon.quality.notes, `${at}.quality.notes`);
 			if (release && icon.quality.status !== 'approved') errors.push(`${at}: visual approval required for release`);
 		}
-		// No motion implementation has passed review yet. Never advertise proposed presets as working.
-		if (!Array.isArray(icon.animations) || icon.animations.length) errors.push(`${at}.animations: must be empty until tested motion support is implemented`);
+		// The movement for motion="own", when the rules in motion.json give something that doesn't fit.
+		// Building the packages checks that it exists.
+		if (strings(icon.animations, `${at}.animations`, { slugs: true }).length > 1) errors.push(`${at}.animations: names at most one movement`);
 	}
 	const icons = Array.isArray(manifest.icons) ? manifest.icons : [];
 	for (const category of categories) {

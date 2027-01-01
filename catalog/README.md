@@ -25,7 +25,7 @@ width) or `gone`, with the reason. A new or removed source in `icons-src/` needs
 | `state` | Meaningful state or variant such as `closed`, `hidden`, or `paused` |
 | `direction` | `none`, `up`, `right`, `down`, or `left`; not an automatic RTL policy |
 | `quality` | `pending` or `approved`, with notes; pending prevents editorial release approval |
-| `animations` | Empty until an implemented, tested motion contract is introduced |
+| `animations` | Empty, or the one movement `motion="own"` gives this icon instead of what `motion.json` says |
 
 All object fields are strict: misspellings produce errors. Two entries cannot claim the
 same source file. Aliases never silently win by ordering. Source file existence and
@@ -34,6 +34,17 @@ or proof of visual quality.
 
 Historical `icon_` filenames remain source references for now, not new public naming rules.
 There are no compatibility aliases for the old API. A clean 2.0 break is intentional.
+
+## Movements
+
+With `motion="own"` an icon with named parts (`data-part` in its source) moves those. Every other icon
+moves as a whole, and `motion.json` says how: the first rule whose `name`, `family`, `category` and
+`direction` patterns all match wins, and `default` covers the rest. Where a rule gives something that
+does not fit one icon, put the movement in that record's `animations`.
+
+The build writes the result into the icon's data as `own`, only where it is not `default`, so the
+stylesheet holds movements and no list of icons. `own` can't be `draw`: name the lines to draw with
+`data-part="trace"`.
 
 ## Names and categories
 

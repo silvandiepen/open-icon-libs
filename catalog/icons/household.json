@@ -625,7 +625,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "fade"
+    ]
   },
   {
     "id": "shovel",
@@ -956,6 +958,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-down"
+    ]
   }
 ]

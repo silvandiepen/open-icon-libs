@@ -28,6 +28,7 @@ jobs:
     env:
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
       SHARED_VERSION_WORKSPACES: vue-open-icon react-open-icon wc-open-icon ng-open-icon open-icon-transform open-icon-svg vite-plugin-open-icon
+      # open-icon depends on it, so it is published before open-icon.
 
     steps:
       - name: Checkout
@@ -115,6 +116,7 @@ jobs:
             echo
             echo "| Package | Version |"
             echo "| --- | --- |"
+            echo "| open-icon-motion | $SHARED_VERSION |"
             echo "| open-icon | $OPEN_ICON_VERSION |"
             for workspace in $SHARED_VERSION_WORKSPACES; do
               echo "| $workspace | $SHARED_VERSION |"
@@ -130,12 +132,14 @@ jobs:
           npm pkg set "version=${{ steps.version.outputs.next }}" --workspace ng-open-icon
           npm pkg set "version=${{ steps.version.outputs.next }}" --workspace open-icon-transform
           npm pkg set "version=${{ steps.version.outputs.next }}" --workspace open-icon-svg
+          npm pkg set "version=${{ steps.version.outputs.next }}" --workspace open-icon-motion
           npm pkg set "version=${{ steps.version.outputs.next }}" --workspace vite-plugin-open-icon
           npm pkg set "dependencies.open-icon=${{ steps.open_icon_version.outputs.next }}" --workspace vue-open-icon
           npm pkg set "dependencies.open-icon=${{ steps.open_icon_version.outputs.next }}" --workspace react-open-icon
           npm pkg set "dependencies.open-icon=${{ steps.open_icon_version.outputs.next }}" --workspace wc-open-icon
           npm pkg set "dependencies.open-icon=${{ steps.open_icon_version.outputs.next }}" --workspace ng-open-icon
           npm pkg set "dependencies.open-icon-svg=${{ steps.version.outputs.next }}" --workspace open-icon
+          npm pkg set "dependencies.open-icon-motion=${{ steps.version.outputs.next }}" --workspace open-icon
           npm pkg set "dependencies.open-icon-transform=${{ steps.version.outputs.next }}" --workspace vite-plugin-open-icon
           npm install --package-lock-only --ignore-scripts
 
@@ -173,6 +177,7 @@ jobs:
             npm --workspace "$workspace" publish --access public --provenance
           }
 
+          publish_package open-icon-motion "$SHARED_VERSION"
           publish_package open-icon "$OPEN_ICON_VERSION"
 
           for workspace in $SHARED_VERSION_WORKSPACES; do
@@ -196,6 +201,7 @@ jobs:
             npm pack --dry-run --workspace "$workspace"
           }
 
+          dry_run_pack open-icon-motion "$SHARED_VERSION"
           dry_run_pack open-icon "$OPEN_ICON_VERSION"
 
           for workspace in $SHARED_VERSION_WORKSPACES; do
@@ -232,6 +238,7 @@ jobs:
             done
           }
 
+          verify_package open-icon-motion "$SHARED_VERSION"
           verify_package open-icon "$OPEN_ICON_VERSION"
 
           for workspace in $SHARED_VERSION_WORKSPACES; do
@@ -241,7 +248,7 @@ jobs:
       - name: Commit version updates
         if: env.DRY_RUN != 'true'
         run: |
-          git add package-lock.json packages/open-icon/package.json packages/vue-open-icon/package.json packages/react-open-icon/package.json packages/wc-open-icon/package.json packages/ng-open-icon/package.json packages/open-icon-transform/package.json packages/open-icon-svg/package.json packages/vite-plugin-open-icon/package.json apps/open-icon-org/release-notes
+          git add package-lock.json packages/open-icon-motion/package.json packages/open-icon/package.json packages/vue-open-icon/package.json packages/react-open-icon/package.json packages/wc-open-icon/package.json packages/ng-open-icon/package.json packages/open-icon-transform/package.json packages/open-icon-svg/package.json packages/vite-plugin-open-icon/package.json apps/open-icon-org/release-notes
           if git diff --cached --quiet; then
             echo "No version changes to commit."
             exit 0

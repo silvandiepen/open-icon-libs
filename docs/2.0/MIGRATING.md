@@ -55,16 +55,32 @@ import 'open-icon/motion.css';
 // <IconBell motion="own" motionOn="hover" />
 ```
 
-- `motion`: `draw`, `pulse`, `spin`, `bounce` and `shake` work on every icon. `own` is made for one icon:
-  the bell rings, the bin opens, the lock lifts and the clock runs. Other icons stay still with `own`.
+- `motion="own"` fits the icon: the bell rings, the bin opens, the eye blinks, an arrow nudges the way it
+  points, the gear spins and the heart beats. Every icon has one. The catalogue says which.
+- Or choose a general movement, for any icon: `draw`, `pulse`, `pop`, `shrink`, `beat`, `bounce`,
+  `float`, `shake`, `wiggle`, `swing`, `sway`, `spin`, `spin-back`, `flip`, `fade`, `blink` and
+  `nudge-up`, `-right`, `-down`, `-left`, `-up-right`, `-down-right`, `-down-left` and `-up-left`.
 - `motionOn`: `load` (default), `hover`, `loop` (for instance while busy) or `click`. `hover` also works when the button or link around the icon
   is hovered or focused with the keyboard.
-- `--icon-motion-duration` and `--icon-motion-count` adjust it. People who ask for less motion see a still icon.
+- `--motion-duration` and `--motion-count` adjust it (`--icon-motion-duration` and `--icon-motion-count`
+  work too). People who ask for less motion see a still icon.
 - Web component: pass `motionCss` from `open-icon/motion` as `motion` to `defineIconElement`, and use
   `motion-on`. There, `hover` means the icon itself, not the button around it.
 
 For `click`, call `playMotion` with the button or the icon: `onClick={(event) => playMotion(event.currentTarget)}`,
 from `open-icon/motion`.
+
+**Movements without icons.** The general movements are a package of their own, `open-icon-motion`, for
+any element. It has no dependencies and its stylesheet is about 1 kB compressed:
+
+```ts
+import 'open-icon-motion/motion.css';
+// <button data-motion="pulse" data-motion-on="hover">Save</button>
+```
+
+`open-icon/motion.css` holds these too, plus the moving parts of icons (9.7 kB minified, 2.3 kB
+compressed). With `motion="own"` an icon without moving parts renders its general movement
+(`data-motion="nudge-right"` on an arrow), so the small stylesheet is enough for it.
 
 **Two icons in one** switch with `on`:
 

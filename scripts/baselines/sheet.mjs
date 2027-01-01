@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { withoutParts } from '../../packages/open-icon-svg/scripts/generate-package-icons.mjs';
 import { transformOpenIconSvg } from '../../packages/open-icon-transform/dist/index.js';
 
 export const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -35,7 +36,7 @@ export const loadReferences = async () => {
 			return {
 				...reference,
 				name: path.basename(reference.source, '.svg').replace(/^icon_/, ''),
-				svg: transformOpenIconSvg(source, reference.source),
+				svg: transformOpenIconSvg(withoutParts(source), reference.source),
 				...describeSource(source),
 			};
 		})

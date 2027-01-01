@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="camera" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <rect x="9" y="21" width="54" height="36" rx="6" ry="6" style="fill: #ed2024; opacity: .5;"/>
-  <circle cx="36" cy="39" r="7" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-part="shutter" cx="36" cy="39" r="7" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M27,21v-8c0-2.21,1.79-4,4-4h10c2.21,0,4,1.79,4,4v8" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px; stroke-linejoin: round;"/>
   <rect x="9" y="21" width="54" height="36" rx="6" ry="6" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

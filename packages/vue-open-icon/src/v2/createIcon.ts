@@ -9,7 +9,7 @@ export const createIcon = (icon: IconData): IconComponent => {
 	const component: IconComponent = ({ width, ...settings }) =>
 		h(
 			'svg',
-			{ ...rootAttributes(settings), style: rootStyle({ width }) },
+			{ ...rootAttributes(settings, icon), style: rootStyle({ width }) },
 			icon.nodes.map((node) => h(node.tag, { ...nodeAttributes(node, settings), style: nodeStyle(node, settings) }))
 		);
 	// `default: undefined` keeps a missing `on` apart from `false`; Boolean makes a bare `on` count as true.

@@ -9,7 +9,7 @@
     <path d="M49.78,37.13l-9.28-1.13-9.24,1.18-8.19-1.11c-.29-.04-.67.08-.77.25l-10.47,17.45c-.22.37-.14.7.22.79l14.95,3.93,17.18-4.09,17.4,3.78c.72.16,1.05-.31.67-.94l-11.91-19.85c-.08-.13-.31-.24-.56-.27Z" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   </g>
   <g>
-    <path d="M42.75,20.89c0,6.75-6.75,10.61-6.75,10.61,0,0-6.75-3.86-6.75-10.61,0-3.73,3.02-6.75,6.75-6.75s6.75,3.02,6.75,6.75Z" style="fill: none; stroke: #000; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-    <line x1="36" y1="20.84" x2="36" y2="20.84" style="fill: none; stroke: #000; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <path data-part="hop" d="M42.75,20.89c0,6.75-6.75,10.61-6.75,10.61,0,0-6.75-3.86-6.75-10.61,0-3.73,3.02-6.75,6.75-6.75s6.75,3.02,6.75,6.75Z" style="fill: none; stroke: #000; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <line data-part="hop" x1="36" y1="20.84" x2="36" y2="20.84" style="fill: none; stroke: #000; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   </g>
 </svg>

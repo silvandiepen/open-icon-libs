@@ -5,6 +5,6 @@
   </g>
   <path d="M60.32,58.5c.25,0,.46-.17.49-.42.36-2.48,2.19-15.41,2.19-24.33s-1.83-21.85-2.19-24.33c-.04-.25-.25-.42-.49-.42H11.68c-.25,0-.46.17-.49.42-.36,2.48-2.19,15.41-2.19,24.33s1.83,21.85,2.19,24.33c.04.25.25.42.49.42h48.64Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="36" cy="36" r="13.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M22.5,40.5c12,0,12-9,27-9" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="drum" d="M22.5,40.5c12,0,12-9,27-9" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="22.5" y1="18" x2="22.5" y2="18" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
 </svg>

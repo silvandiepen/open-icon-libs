@@ -43,7 +43,7 @@ for (const [name, mutate, expected] of [
 	['empty description', (m) => { m.icons[0].description = ''; }, /description/],
 	['empty tags', (m) => { m.icons[0].tags = []; }, /must not be empty/],
 	['unknown metadata field', (m) => { m.icons[0].alaises = []; }, /unknown field/],
-	['unimplemented motion', (m) => { m.icons[0].animations = ['bounce']; }, /tested motion/],
+	['two movements', (m) => { m.icons[0].animations = ['bounce', 'spin']; }, /at most one movement/],
 	['unknown quality', (m) => { m.icons[0].quality.status = 'maybe'; }, /unknown status/],
 	['unknown direction', (m) => { m.icons[0].direction = 'sideways'; }, /unknown direction/],
 	['invalid aliases', (m) => { m.icons[0].aliases = ['Search Icon']; }, /invalid value/],

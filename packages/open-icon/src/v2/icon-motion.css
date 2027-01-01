@@ -1,0 +1,132 @@
+/*
+ * Movements of one icon's named parts, for motion="own". open-icon/motion.css holds the general movements
+ * and this file; an icon without moving parts says in its own data which general movement it gets.
+ * A part is named after what it does; coordinates are on the 72-unit grid. A few keyframes serve most
+ * parts, with their numbers in custom properties.
+ * Parts fade with stroke-opacity and fill-opacity: a heavy or hidden shape uses opacity, which stays as it is.
+ */
+@media (prefers-reduced-motion: no-preference) {
+	svg[data-motion='own']:is(
+		[data-motion-on='load'],
+		[data-motion-on='loop'],
+		[data-motion-playing],
+		[data-motion-on='hover']:is(:hover, :focus-visible),
+		:host(:hover) [data-motion-on='hover'],
+		:is(a, button, summary, label, [role='button']):is(:hover, :focus-visible) [data-motion-on='hover']
+	) {
+		overflow: visible;
+
+		& > [data-part] {
+			transform-box: view-box;
+			transform-origin: var(--_o, 36px 36px);
+			animation: var(--_m, none) var(--motion-duration, var(--icon-motion-duration, var(--_t, 0.9s))) var(--_e, ease-in-out) var(--_d, 0s)
+				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
+		}
+
+		/* Moves, scales or leans, and comes back. */
+		& > :is([data-part^='knob-'], [data-part^='start-'], [data-part^='end-'], [data-part^='go-'], [data-part='blink'], [data-part='mercury'],
+			[data-part='flap'], [data-part='lid'], [data-part='shackle'], [data-part='paper'], [data-part='lift']) { --_m: p-to; }
+		& > [data-part='knob-right'] { --_x: 4.5px; }
+		& > [data-part='knob-left'] { --_x: -4.5px; }
+		/* The track on both sides of a knob follows it: start- grows from the left end, end- from the right. */
+		& > [data-part^='start-'] { --_o: 9px 0; }
+		& > [data-part^='end-'] { --_o: 63px 0; }
+		& > [data-part$='-x200'] { --_sx: 2; }
+		& > [data-part$='-x150'] { --_sx: 1.5; }
+		& > [data-part$='-x125'] { --_sx: 1.25; }
+		& > [data-part$='-x87'] { --_sx: 0.875; }
+		& > [data-part$='-x86'] { --_sx: 0.857; }
+		& > [data-part$='-x80'] { --_sx: 0.8; }
+		& > [data-part='go-up'] { --_y: -7px; }
+		& > [data-part='go-down'] { --_y: 6px; }
+		& > [data-part='go-left'] { --_x: -6px; }
+		& > [data-part='go-right'] { --_x: 6px; }
+		& > [data-part='blink'] { --_t: 0.6s; --_sy: 0.15; }
+		& > [data-part='mercury'] { --_o: 36px 47.25px; --_sy: 0.35; }
+		& > [data-part='flap'] { --_o: 36px 19.2px; --_t: 1.4s; --_sy: -1; }
+		& > [data-part='lid'] { --_o: 56px 18px; --_a: 11deg; }
+		& > [data-part='shackle'] { --_y: -6px; }
+		& > [data-part='paper'] { --_y: 5px; }
+		& > [data-part='lift'] { --_y: -6px; }
+
+		/* Swings to one side and settles. */
+		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle']) { --_m: p-turn; }
+		& > [data-part='bell'] { --_o: 36px 12px; --_a: 14deg; }
+		& > [data-part='clapper'] { --_o: 36px 12px; --_a: 22deg; --_d: 0.05s; }
+		& > [data-part='thumb-up'] { --_o: 16px 52px; --_a: -16deg; }
+		& > [data-part='thumb-down'] { --_o: 56px 20px; --_a: -16deg; }
+		& > [data-part='needle'] { --_o: 36px 40.5px; --_a: 32deg; }
+		& > [data-part='dial-needle'] { --_o: 36px 49.5px; --_a: 32deg; }
+		/* A compass turns whole: its ring looks the same, and the needle's hole in the fill goes with it. */
+		& > [data-part='compass-needle'] { --_a: 18deg; }
+		& > [data-part='pocket-needle'] { --_o: 36px 40.5px; --_a: 18deg; }
+
+		/* Turns. */
+		& > :is([data-part='minute'], [data-part='drum']) { --_m: motion-spin; }
+		& > [data-part='rewind'] { --_m: motion-spin-back; --_t: 1s; }
+		& > :is([data-part='hour'], [data-part='rays']) { --_m: p-by; }
+		& > [data-part='hour'] { --_a: 30deg; }
+		& > [data-part='rays'] { --_a: 45deg; }
+
+		/* Lights up one after another. */
+		& > [data-part^='wave-'] { --_m: p-wave; }
+		& > [data-part='wave-2'] { --_d: 0.15s; }
+		& > [data-part='wave-3'] { --_d: 0.3s; }
+
+		/* Leaves one way and comes back from the other. */
+		& > :is([data-part^='drop-'], [data-part^='steam-'], [data-part='fly']) { --_m: p-leave; }
+		& > [data-part^='drop-'] { --_x: -3px; --_y: 6px; }
+		& > [data-part='drop-2'] { --_d: 0.25s; }
+		& > [data-part^='steam-'] { --_x: 0px; --_y: -5px; }
+		& > [data-part='steam-2'] { --_d: 0.2s; }
+		& > [data-part='fly'] { --_x: 16px; --_y: -16px; }
+
+		/* Draws back to a quarter of the line and out again, so it is never blank. */
+		& > [data-part='trace'][pathLength] { --_m: p-trace; --_t: 1.2s; }
+		& > [data-part='trace-end'] { --_m: p-trace-end; --_t: 1.2s; }
+
+		& > [data-part^='twinkle-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-twinkle; }
+		& > [data-part='twinkle-2'] { --_d: 0.2s; }
+		& > [data-part='twinkle-3'] { --_d: 0.4s; }
+		& > [data-part^='bar-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
+		& > [data-part='bar-2'] { --_a: 1.15; --_b: 0.5; --_c: 1.1; }
+
+		& > [data-part='shine'] { --_o: 45px 25px; --_m: motion-pulse; }
+		& > [data-part='canopy'] { --_o: 36px 33px; --_m: motion-sway; }
+		& > [data-part='hop'] { --_m: motion-bounce; }
+		& > [data-part='shutter'] { --_m: p-shutter; }
+		& > [data-part='look'] { --_m: p-look; }
+		& > [data-part='flash'] { --_m: p-flash; }
+		& > [data-part='liftoff'] { --_m: p-liftoff; }
+		& > [data-part='flame'] { --_o: 20px 52px; --_m: p-flame; }
+		& > [data-part='cloth'] { --_o: 18px 29px; --_m: p-cloth; }
+		& > [data-part='golf-cloth'] { --_o: 36.66px 24px; --_m: p-cloth; }
+	}
+
+	/* Switching between the two icons of a pair. */
+	svg[data-on] > * {
+		transform-origin: 36px 36px;
+		transition: opacity var(--icon-switch-duration, 0.25s) ease, transform var(--icon-switch-duration, 0.25s) ease;
+	}
+	svg[data-on] > [data-hidden] { transform: scale(0.6); }
+}
+
+@keyframes p-to { 35%, 65% { translate: var(--_x, 0px) var(--_y, 0px); scale: var(--_sx, 1) var(--_sy, 1); rotate: var(--_a, 0deg); } }
+@keyframes p-turn { 20% { rotate: var(--_a); } 45% { rotate: calc(var(--_a) * -0.7); } 68% { rotate: calc(var(--_a) * 0.45); } 85% { rotate: calc(var(--_a) * -0.2); } }
+@keyframes p-by { to { rotate: var(--_a); } }
+@keyframes p-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
+@keyframes p-leave {
+	45% { translate: var(--_x) var(--_y); fill-opacity: 0; stroke-opacity: 0; }
+	46% { translate: calc(var(--_x) * -0.6) calc(var(--_y) * -0.6); fill-opacity: 0; stroke-opacity: 0; }
+}
+@keyframes p-trace { 0%, 100% { stroke-dasharray: 1; stroke-dashoffset: 0; } 30% { stroke-dasharray: 1; stroke-dashoffset: 0.75; } }
+@keyframes p-trace-end { 20%, 70% { stroke-opacity: 0.25; } }
+@keyframes p-twinkle { 40% { scale: 0.45; } 70% { scale: 1.15; } }
+@keyframes p-bar { 25% { scale: 1 var(--_a); } 50% { scale: 1 var(--_b); } 75% { scale: 1 var(--_c); } }
+/* Stays within what the ring covers of the hole in the camera's fill. */
+@keyframes p-shutter { 30% { scale: 0.86; } 65% { scale: 1.18; } }
+@keyframes p-look { 25% { translate: -4px -3px; } 50% { translate: 3px -4px; } 75% { translate: 3px 2px; } }
+@keyframes p-flash { 20%, 50% { stroke-opacity: 0.1; } 35%, 65% { stroke-opacity: 1; } }
+@keyframes p-liftoff { 15% { translate: -2px 2px; } 55% { translate: 7px -7px; } }
+@keyframes p-flame { 15% { translate: -2px 2px; } 35% { scale: 1.3; } 45% { scale: 0.9; } 55% { translate: 7px -7px; scale: 1.35; } 75% { scale: 0.95; } }
+@keyframes p-cloth { 25% { transform: skewY(5deg); } 60% { transform: skewY(-4deg); } 80% { transform: skewY(2deg); } }
