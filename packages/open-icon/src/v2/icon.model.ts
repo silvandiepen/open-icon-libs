@@ -19,6 +19,10 @@ export interface IconNode {
 	from?: number;
 	/** Shown below this chosen width. */
 	until?: number;
+	/** In a pair of icons: only shown while `on` is off, or only while it is on. */
+	state?: 'off' | 'on';
+	/** CSS transform while `on` is on, around the middle of the icon. */
+	turn?: string;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }
@@ -37,8 +41,10 @@ export interface IconSettings {
 	width?: number | string;
 	/** Needs `open-icon/motion.css`. `own` is the movement made for this icon, if it has one. */
 	motion?: 'draw' | 'pulse' | 'spin' | 'bounce' | 'shake' | 'own';
-	/** When it moves. Defaults to `load`. `hover` also works on the button or link around the icon. */
-	motionOn?: 'load' | 'hover' | 'loop';
+	/** When it moves. Defaults to `load`. `hover` also works on the button or link around the icon. `click` needs `playMotion`. */
+	motionOn?: 'load' | 'hover' | 'loop' | 'click';
+	/** Shows the second icon of a pair, such as `IconPlayPause`. */
+	on?: boolean;
 	/** What the icon means, for people who can't see it. Leave it out when nearby text says it. */
 	label?: string;
 }

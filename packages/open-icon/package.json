@@ -44,10 +44,18 @@
       "import": "./dist/v2/lookup.js"
     },
     "./motion": {
-      "types": "./dist/v2/generated/motion.d.ts",
-      "import": "./dist/v2/generated/motion.js"
+      "types": "./dist/v2/motion.d.ts",
+      "import": "./dist/v2/motion.js"
     },
     "./motion.css": "./dist/v2/motion.css",
+    "./pairs": {
+      "types": "./dist/v2/pairs.d.ts",
+      "import": "./dist/v2/pairs.js"
+    },
+    "./switch": {
+      "types": "./dist/v2/switch.d.ts",
+      "import": "./dist/v2/switch.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [

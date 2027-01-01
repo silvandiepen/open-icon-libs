@@ -13,7 +13,7 @@ whole library has moved.
 
 ### One component per icon
 
-The first 52 icons are available as components for Vue and React, and as data for plain SVG.
+The first 53 icons are available as components for Vue and React, and as data for plain SVG.
 
 ```ts
 // 1.x
@@ -56,11 +56,27 @@ import 'open-icon/motion.css';
 
 - `motion`: `draw`, `pulse`, `spin`, `bounce` and `shake` work on every icon. `own` is made for one icon:
   the bell rings, the bin opens, the lock lifts and the clock runs. Other icons stay still with `own`.
-- `motionOn`: `load` (default), `hover` or `loop`. `hover` also works when the button or link around the icon
+- `motionOn`: `load` (default), `hover`, `loop` (for instance while busy) or `click`. `hover` also works when the button or link around the icon
   is hovered or focused with the keyboard.
 - `--icon-motion-duration` and `--icon-motion-count` adjust it. People who ask for less motion see a still icon.
 - Web component: pass `motionCss` from `open-icon/motion` as `motion` to `defineIconElement`, and use
   `motion-on`. There, `hover` means the icon itself, not the button around it.
+
+For `click`, call `playMotion` with the button or the icon: `onClick={(event) => playMotion(event.currentTarget)}`,
+from `open-icon/motion`.
+
+**Two icons in one** switch with `on`:
+
+```ts
+import { createIcon } from 'vue-open-icon/create'; // or react-open-icon/create
+import { IconPlayPause } from 'open-icon/pairs';
+const PlayPause = createIcon(IconPlayPause);
+// <PlayPause :on="playing" />
+```
+
+`IconPlayPause`, `IconMenuClose` and `IconEyeEyeOff` are ready. `pairIcons(IconLock, IconUnlock)` makes a pair
+from any two icons, your own included. Without `open-icon/motion.css` a pair switches at once.
+`--icon-switch-duration` sets the speed.
 
 **Web component:** `defineIconElement({ icons: [IconBell], load: loadIcon })` from
 `wc-open-icon/element` registers `<open-icon name="bell" size="24" width="6" label="Notifications">`.
