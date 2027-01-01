@@ -33,6 +33,7 @@ import { IconBell } from 'vue-open-icon/icons';
 | Width set with `--icon-stroke-width` | `width`, or the same variable |
 | `--icon-stroke-width-xs`, `-s`, `-m`, `-l`, `-fat`, `-xl` and their `-secondary-` versions | Gone. Lines scale with `--icon-stroke-width`, accent lines with `--icon-stroke-width-secondary` |
 | `--icon-stroke-linecap` and `--icon-stroke-linejoin` change only some lines | They change every line, except dots |
+| `--icon-stroke-width: 6px` works | Give the number only: `--icon-stroke-width: 6`. With a unit, lines with a calculated width break |
 | `--icon-line-color` | Gone. Use `--icon-stroke-color` |
 | Loaded after the page shows | In your bundle, and only the icons you import |
 | `--hours-handle` and `--minutes-handle` on `ui/clock` | Gone. The clock has normal hands |

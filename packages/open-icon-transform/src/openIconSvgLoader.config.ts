@@ -38,27 +38,27 @@ export const openIconSvgLoaderDefaults: OpenIconSvgLoaderSettings = {
 		[['stroke: teal;', 'stroke:teal;'], 'stroke: var(--icon-stroke-invisible, transparent);'],
 		[
 			['stroke-width:1;', 'stroke-width: 1px;'],
-			'stroke-width:var(--icon-stroke-width-xs, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 0.25));'
+			'stroke-width:var(--icon-stroke-width-xs, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 0.25px));'
 		],
 		[
 			['stroke-width:2;', 'stroke-width: 2px;'],
-			'stroke-width:var(--icon-stroke-width-s, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 0.5));'
+			'stroke-width:var(--icon-stroke-width-s, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 0.5px));'
 		],
 		[
 			['stroke-width:4;', 'stroke-width: 4px;', 'stroke-width: 5px;'],
-			'stroke-width:var(--icon-stroke-width-m, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 1));'
+			'stroke-width:var(--icon-stroke-width-m, var(--icon-stroke-width, {{default.iconStrokeWidth}}));'
 		],
 		[
 			['stroke-width:6;', 'stroke-width: 6px;'],
-			'stroke-width:var(--icon-stroke-width-l,  calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 1.5));'
+			'stroke-width:var(--icon-stroke-width-l,  calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 1.5px));'
 		],
 		[
 			['stroke-width:8;', 'stroke-width: 8px;'],
-			'stroke-width:var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 1.6));'
+			'stroke-width:var(--icon-stroke-width-fat, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 1.6px));'
 		],
 		[
 			['stroke-width:12;', 'stroke-width: 12px;'],
-			'stroke-width:var(--icon-stroke-width-xl, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 3));'
+			'stroke-width:var(--icon-stroke-width-xl, calc(var(--icon-stroke-width, {{default.iconStrokeWidth}}) * 3px));'
 		],
 		[
 			'stroke: purple;',

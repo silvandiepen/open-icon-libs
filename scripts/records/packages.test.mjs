@@ -54,6 +54,14 @@ test('cap and join settings reach every line except dots', () => {
 	assert.equal(nodeStyle({ ...line, cap: 'round', dot: true }).strokeLinecap, 'round');
 });
 
+test('a width limit works in plain CSS, next to the other settings', () => {
+	const line = { tag: 'line', geometry: {}, stroke: 'line' };
+	assert.equal(nodeStyle({ ...line, max: 4, width: 1.6 }).strokeWidth, 'calc(min(var(--icon-stroke-width, 5), 4) * 1.6px)');
+	assert.equal(nodeStyle(line).opacity, undefined);
+	assert.match(nodeStyle({ ...line, from: 7 }).opacity, /^clamp\(0, .*, 1\)$/);
+	assert.match(nodeStyle({ tag: 'path', geometry: {}, fill: 'area', until: 7 }).opacity, /--icon-fill-opacity.*clamp/);
+});
+
 test('Vue and React render the same icon on the server', async () => {
 	const vueRequire = createRequire(new URL('../../packages/vue-open-icon/package.json', import.meta.url));
 	const reactRequire = createRequire(new URL('../../packages/react-open-icon/package.json', import.meta.url));

@@ -40,6 +40,21 @@ control goes up to 8.
 Cap and join matter in composition: a butt-capped line ends exactly at its endpoint, a round or
 square cap adds half the stroke width.
 
+### Heavy lines
+
+At weight 8, 406 of the 1,125 icons lose an opening or get very tight. A source can say how a shape
+adapts, on the shape itself or on a group:
+
+| Attribute | Effect |
+| --- | --- |
+| `data-max="4"` | The line stops growing at weight 4. For small details inside a heavier outline |
+| `data-until="7"` | Shown below weight 7 |
+| `data-from="7"` | Shown from weight 7. With `data-until`, a simpler drawing takes over |
+
+The limits follow the chosen weight, in plain CSS, so they also work when it changes on the page. They
+follow `--icon-stroke-width`; `data-max` on an accent line follows the accent weight. Until 1.x output is
+gone, don't use `data-from` in `icons-src`: 1.x ignores it and would draw both versions.
+
 ## Padding
 
 Space between the painted edge and the viewBox at weight 5, in units. Going to weight 6 takes half

@@ -129,7 +129,7 @@ test('cli applies first-class flags for common transform settings', () => {
 	assert.doesNotMatch(transformedSvg, /<title>/);
 	assert.doesNotMatch(transformedSvg, /data-note=/);
 	assert.match(transformedSvg, /var\(--icon-fill, #654321\)/);
-	assert.match(transformedSvg, /var\(--icon-stroke-width-m, calc\(var\(--icon-stroke-width, 9\) \* 1\)\)/);
+	assert.match(transformedSvg, /var\(--icon-stroke-width-m, var\(--icon-stroke-width, 9\)\)/);
 });
 
 test('cli lets first-class flags override config and inline settings', () => {
