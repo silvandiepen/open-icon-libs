@@ -1,0 +1,605 @@
+[
+  {
+    "id": "bag-round",
+    "name": "bag-round",
+    "label": "Bag round",
+    "description": "A rounded bag with a loop handle.",
+    "source": "product/bag-3.svg",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "tote",
+      "purse"
+    ],
+    "aliases": [],
+    "family": "bag",
+    "state": "round",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bag-square",
+    "name": "bag-square",
+    "label": "Bag square",
+    "description": "A square bag with a loop handle.",
+    "source": "product/bag-2.svg",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "tote",
+      "purse"
+    ],
+    "aliases": [],
+    "family": "bag",
+    "state": "square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "banknote",
+    "name": "banknote",
+    "label": "Banknote",
+    "description": "A banknote with a circle in the middle.",
+    "source": "misc/money.svg",
+    "category": "commerce",
+    "tags": [
+      "money",
+      "cash",
+      "bill"
+    ],
+    "aliases": [
+      "money"
+    ],
+    "family": "banknote",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "basket",
+    "name": "basket",
+    "label": "Basket",
+    "description": "A shopping basket with slats.",
+    "source": "product/basket-rounded.svg",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "buy",
+      "store"
+    ],
+    "aliases": [],
+    "family": "basket",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "basket-grid",
+    "name": "basket-grid",
+    "label": "Basket grid",
+    "description": "A shopping basket with a woven grid.",
+    "source": "product/basket.svg",
+    "category": "commerce",
+    "tags": [
+      "shopping",
+      "woven",
+      "store"
+    ],
+    "aliases": [],
+    "family": "basket",
+    "state": "grid",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "box",
+    "name": "box",
+    "label": "Box",
+    "description": "A closed box seen at an angle.",
+    "source": "ui/box.svg",
+    "category": "commerce",
+    "tags": [
+      "package",
+      "cube",
+      "product"
+    ],
+    "aliases": [
+      "product"
+    ],
+    "family": "box",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "box-open",
+    "name": "box-open",
+    "label": "Box open",
+    "description": "An opened cardboard box.",
+    "source": "ui/box-open.svg",
+    "category": "commerce",
+    "tags": [
+      "unbox",
+      "package",
+      "empty"
+    ],
+    "aliases": [
+      "unbox"
+    ],
+    "family": "box",
+    "state": "open",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "briefcase",
+    "name": "briefcase",
+    "label": "Briefcase",
+    "description": "A briefcase with a strap and clasp.",
+    "source": "product/suitcase-jobs.svg",
+    "category": "commerce",
+    "tags": [
+      "work",
+      "job",
+      "business"
+    ],
+    "aliases": [
+      "job",
+      "work"
+    ],
+    "family": "briefcase",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "coins",
+    "name": "coins",
+    "label": "Coins",
+    "description": "Two stacks of coins.",
+    "source": "misc/coins.svg",
+    "category": "commerce",
+    "tags": [
+      "money",
+      "savings",
+      "stack"
+    ],
+    "aliases": [],
+    "family": "coins",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "credit-card",
+    "name": "credit-card",
+    "label": "Credit card",
+    "description": "Represent card payments using a payment-card outline.",
+    "source": "misc/credit-card.svg",
+    "category": "commerce",
+    "tags": [
+      "billing",
+      "payment",
+      "bank"
+    ],
+    "aliases": [
+      "payment-card"
+    ],
+    "family": "credit-card",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "money-bag",
+    "name": "money-bag",
+    "label": "Money bag",
+    "description": "A tied sack of money.",
+    "source": "misc/moneybag.svg",
+    "category": "commerce",
+    "tags": [
+      "cash",
+      "savings",
+      "loot"
+    ],
+    "aliases": [],
+    "family": "money",
+    "state": "bag",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "package",
+    "name": "package",
+    "label": "Package",
+    "description": "A sealed parcel with tape.",
+    "source": "ui/box-closed.svg",
+    "category": "commerce",
+    "tags": [
+      "parcel",
+      "box",
+      "delivery"
+    ],
+    "aliases": [
+      "parcel"
+    ],
+    "family": "package",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "package-in",
+    "name": "package-in",
+    "label": "Package in",
+    "description": "A box with an arrow going in.",
+    "source": "ui/box-in.svg",
+    "category": "commerce",
+    "tags": [
+      "delivery",
+      "receive",
+      "import"
+    ],
+    "aliases": [],
+    "family": "package",
+    "state": "in",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "package-out",
+    "name": "package-out",
+    "label": "Package out",
+    "description": "A box with an arrow going out.",
+    "source": "ui/box-out.svg",
+    "category": "commerce",
+    "tags": [
+      "delivery",
+      "ship",
+      "export"
+    ],
+    "aliases": [],
+    "family": "package",
+    "state": "out",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "package-stacking",
+    "name": "package-stacking",
+    "label": "Package stacking",
+    "description": "An open box above stacked blocks.",
+    "source": "ui/box-line.svg",
+    "category": "commerce",
+    "tags": [
+      "warehouse",
+      "logistics",
+      "delivery"
+    ],
+    "aliases": [],
+    "family": "package",
+    "state": "stacking",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shopping-bag",
+    "name": "shopping-bag",
+    "label": "Shopping bag",
+    "description": "A shopping bag with a handle.",
+    "source": "product/shopping-bag.svg",
+    "category": "commerce",
+    "tags": [
+      "shop",
+      "purchase",
+      "store"
+    ],
+    "aliases": [],
+    "family": "shopping",
+    "state": "bag",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shopping-bag-discount",
+    "name": "shopping-bag-discount",
+    "label": "Shopping bag discount",
+    "description": "A shopping bag with a percent sign.",
+    "source": "product/shopping-bag-discount.svg",
+    "category": "commerce",
+    "tags": [
+      "sale",
+      "offer",
+      "percent"
+    ],
+    "aliases": [
+      "sale"
+    ],
+    "family": "shopping",
+    "state": "bag-discount",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shopping-cart",
+    "name": "shopping-cart",
+    "label": "Shopping cart",
+    "description": "Hold products a customer intends to buy.",
+    "source": "product/cart.svg",
+    "category": "commerce",
+    "tags": [
+      "shop",
+      "buy",
+      "checkout",
+      "store"
+    ],
+    "aliases": [
+      "cart"
+    ],
+    "family": "shopping-cart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shopping-cart-fast",
+    "name": "shopping-cart-fast",
+    "label": "Shopping cart fast",
+    "description": "A shopping cart with speed lines.",
+    "source": "product/cart-fast.svg",
+    "category": "commerce",
+    "tags": [
+      "express",
+      "delivery",
+      "checkout"
+    ],
+    "aliases": [
+      "express-checkout"
+    ],
+    "family": "shopping",
+    "state": "cart-fast",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "t-shirt",
+    "name": "t-shirt",
+    "label": "T shirt",
+    "description": "A short-sleeved T-shirt.",
+    "source": "product/clothing-tshirt.svg",
+    "category": "commerce",
+    "tags": [
+      "clothing",
+      "apparel",
+      "fashion"
+    ],
+    "aliases": [
+      "shirt",
+      "clothing"
+    ],
+    "family": "t",
+    "state": "shirt",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tag",
+    "name": "tag",
+    "label": "Tag",
+    "description": "A price tag with a hole.",
+    "source": "product/label.svg",
+    "category": "commerce",
+    "tags": [
+      "price",
+      "label",
+      "category"
+    ],
+    "aliases": [
+      "label"
+    ],
+    "family": "tag",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tags",
+    "name": "tags",
+    "label": "Tags",
+    "description": "Two overlapping tags.",
+    "source": "product/labels.svg",
+    "category": "commerce",
+    "tags": [
+      "prices",
+      "labels",
+      "categories"
+    ],
+    "aliases": [
+      "labels"
+    ],
+    "family": "tags",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wallet",
+    "name": "wallet",
+    "label": "Wallet",
+    "description": "Represent stored money using a wallet containing notes.",
+    "source": "misc/wallet.svg",
+    "category": "commerce",
+    "tags": [
+      "money",
+      "cash",
+      "payment"
+    ],
+    "aliases": [],
+    "family": "wallet",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wallet-flat",
+    "name": "wallet-flat",
+    "label": "Wallet flat",
+    "description": "A closed wallet with a clasp.",
+    "source": "misc/wallet-115.svg",
+    "category": "commerce",
+    "tags": [
+      "money",
+      "cash",
+      "card"
+    ],
+    "aliases": [],
+    "family": "wallet",
+    "state": "flat",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

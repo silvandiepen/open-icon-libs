@@ -1,0 +1,584 @@
+[
+  {
+    "id": "audio-waveform",
+    "name": "audio-waveform",
+    "label": "Audio waveform",
+    "description": "Vertical bars of varying height showing a sound wave.",
+    "source": "media/icon_audio-waves.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "voice",
+      "recording"
+    ],
+    "aliases": [
+      "waveform"
+    ],
+    "family": "audio",
+    "state": "waveform",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "camera",
+    "name": "camera",
+    "label": "Camera",
+    "description": "Capture a photograph using a still camera.",
+    "source": "media/icon_camera.svg",
+    "category": "media",
+    "tags": [
+      "photo",
+      "capture"
+    ],
+    "aliases": [],
+    "family": "camera",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "clapperboard-play",
+    "name": "clapperboard-play",
+    "label": "Clapperboard play",
+    "description": "A clapperboard with a play triangle.",
+    "source": "media/icon_reels.svg",
+    "category": "media",
+    "tags": [
+      "reels",
+      "movie",
+      "clip"
+    ],
+    "aliases": [
+      "reels"
+    ],
+    "family": "clapperboard",
+    "state": "play",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fast-forward",
+    "name": "fast-forward",
+    "label": "Fast forward",
+    "description": "Two triangles pointing right.",
+    "source": "media/icon_playback-forward.svg",
+    "category": "media",
+    "tags": [
+      "playback",
+      "seek",
+      "speed"
+    ],
+    "aliases": [
+      "forward-fast"
+    ],
+    "family": "fast",
+    "state": "forward",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "film-strip",
+    "name": "film-strip",
+    "label": "Film strip",
+    "description": "A strip of film with sprocket holes.",
+    "source": "media/icon_filmroll.svg",
+    "category": "media",
+    "tags": [
+      "movie",
+      "cinema",
+      "frames"
+    ],
+    "aliases": [
+      "filmstrip"
+    ],
+    "family": "film",
+    "state": "strip",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "image",
+    "name": "image",
+    "label": "Image",
+    "description": "A framed picture of a mountain and sun.",
+    "source": "media/icon_image.svg",
+    "category": "media",
+    "tags": [
+      "picture",
+      "photo",
+      "gallery"
+    ],
+    "aliases": [
+      "picture"
+    ],
+    "family": "image",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "media",
+    "name": "media",
+    "label": "Media",
+    "description": "A photo and a video stacked together.",
+    "source": "media/icon_media.svg",
+    "category": "media",
+    "tags": [
+      "gallery",
+      "photos",
+      "videos"
+    ],
+    "aliases": [],
+    "family": "media",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "microphone",
+    "name": "microphone",
+    "label": "Microphone",
+    "description": "Capture voice or audio using a microphone.",
+    "source": "media/icon_microphone.svg",
+    "category": "media",
+    "tags": [
+      "record",
+      "voice",
+      "audio"
+    ],
+    "aliases": [
+      "mic"
+    ],
+    "family": "microphone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "music-note",
+    "name": "music-note",
+    "label": "Music note",
+    "description": "A single musical note.",
+    "source": "media/icon_music-note-single.svg",
+    "category": "media",
+    "tags": [
+      "song",
+      "audio",
+      "sound"
+    ],
+    "aliases": [],
+    "family": "music",
+    "state": "note",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "music-notes",
+    "name": "music-notes",
+    "label": "Music notes",
+    "description": "Two joined musical notes.",
+    "source": "media/icon_music-note.svg",
+    "category": "media",
+    "tags": [
+      "song",
+      "audio",
+      "playlist"
+    ],
+    "aliases": [
+      "music"
+    ],
+    "family": "music",
+    "state": "notes",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pause",
+    "name": "pause",
+    "label": "Pause",
+    "description": "Pause media playback using two vertical bars.",
+    "source": "media/icon_playback-pause.svg",
+    "category": "media",
+    "tags": [
+      "stop",
+      "video",
+      "audio"
+    ],
+    "aliases": [],
+    "family": "playback",
+    "state": "paused",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "play",
+    "name": "play",
+    "label": "Play",
+    "description": "Start media playback using a right-pointing triangle.",
+    "source": "media/icon_playback-play.svg",
+    "category": "media",
+    "tags": [
+      "start",
+      "video",
+      "audio"
+    ],
+    "aliases": [],
+    "family": "playback",
+    "state": "playing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "record-circle",
+    "name": "record-circle",
+    "label": "Record circle",
+    "description": "A ring around a filled dot for recording.",
+    "source": "media/icon_record.svg",
+    "category": "media",
+    "tags": [
+      "recording",
+      "capture",
+      "live"
+    ],
+    "aliases": [
+      "recording"
+    ],
+    "family": "record",
+    "state": "circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rewind",
+    "name": "rewind",
+    "label": "Rewind",
+    "description": "Two triangles pointing left.",
+    "source": "media/icon_playback-backward.svg",
+    "category": "media",
+    "tags": [
+      "backward",
+      "playback",
+      "seek"
+    ],
+    "aliases": [
+      "backward"
+    ],
+    "family": "rewind",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "skip-next",
+    "name": "skip-next",
+    "label": "Skip next",
+    "description": "A triangle against a bar pointing right.",
+    "source": "media/icon_playback-next.svg",
+    "category": "media",
+    "tags": [
+      "track",
+      "playback",
+      "next"
+    ],
+    "aliases": [
+      "next-track"
+    ],
+    "family": "skip",
+    "state": "next",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "skip-previous",
+    "name": "skip-previous",
+    "label": "Skip previous",
+    "description": "A triangle against a bar pointing left.",
+    "source": "media/icon_playback-previous.svg",
+    "category": "media",
+    "tags": [
+      "track",
+      "playback",
+      "back"
+    ],
+    "aliases": [
+      "previous-track"
+    ],
+    "family": "skip",
+    "state": "previous",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "skip-to-end",
+    "name": "skip-to-end",
+    "label": "Skip to end",
+    "description": "Two triangles and a bar pointing right.",
+    "source": "media/icon_playback-end.svg",
+    "category": "media",
+    "tags": [
+      "last",
+      "playback",
+      "fast-forward"
+    ],
+    "aliases": [],
+    "family": "skip",
+    "state": "to-end",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "skip-to-start",
+    "name": "skip-to-start",
+    "label": "Skip to start",
+    "description": "Two triangles and a bar pointing left.",
+    "source": "media/icon_playback-start.svg",
+    "category": "media",
+    "tags": [
+      "first",
+      "playback",
+      "rewind"
+    ],
+    "aliases": [],
+    "family": "skip",
+    "state": "to-start",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stop",
+    "name": "stop",
+    "label": "Stop",
+    "description": "A solid square for stopping playback.",
+    "source": "media/icon_playback-stop.svg",
+    "category": "media",
+    "tags": [
+      "playback",
+      "halt",
+      "square"
+    ],
+    "aliases": [],
+    "family": "stop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "video-camera",
+    "name": "video-camera",
+    "label": "Video camera",
+    "description": "A video camera with two reels and a lens.",
+    "source": "media/icon_video-camera.svg",
+    "category": "media",
+    "tags": [
+      "film",
+      "movie",
+      "record"
+    ],
+    "aliases": [
+      "camcorder"
+    ],
+    "family": "video",
+    "state": "camera",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "videos",
+    "name": "videos",
+    "label": "Videos",
+    "description": "Stacked video thumbnails with a play triangle.",
+    "source": "media/icon_videos.svg",
+    "category": "media",
+    "tags": [
+      "playlist",
+      "library",
+      "clips"
+    ],
+    "aliases": [
+      "video-library"
+    ],
+    "family": "videos",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "volume-high",
+    "name": "volume-high",
+    "label": "Volume high",
+    "description": "A speaker sending out three sound waves.",
+    "source": "media/icon_volume-III.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "speaker",
+      "loud"
+    ],
+    "aliases": [
+      "volume",
+      "speaker"
+    ],
+    "family": "volume",
+    "state": "high",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "volume-off",
+    "name": "volume-off",
+    "label": "Volume off",
+    "description": "A speaker crossed by a diagonal line.",
+    "source": "media/icon_volume-mute.svg",
+    "category": "media",
+    "tags": [
+      "mute",
+      "silent",
+      "speaker"
+    ],
+    "aliases": [
+      "mute"
+    ],
+    "family": "volume",
+    "state": "off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

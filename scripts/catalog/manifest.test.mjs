@@ -1,25 +1,26 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, mkdtemp, mkdir, writeFile, symlink, rm } from 'node:fs/promises';
+import { readdir, readFile, mkdtemp, mkdir, writeFile, symlink, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadManifest, validateManifest } from './manifest.mjs';
+import { loadManifest, readManifest, validateManifest } from './manifest.mjs';
 import { createLookup, createSearchIndex, searchIcons } from './search.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const manifest = JSON.parse(await readFile(path.join(root, 'catalog/manifest.json'), 'utf8'));
+const manifest = await readManifest(path.join(root, 'catalog/manifest.json'));
+const renamed = JSON.parse(await readFile(path.join(root, 'catalog/renamed.json'), 'utf8'));
 const edit = (change) => { const copy = structuredClone(manifest); change(copy); return copy; };
 const errors = (change) => validateManifest(edit(change)).join('\n');
 
-test('52 real source-backed records form the initial beta slice', async () => {
+test('the whole library is real source-backed records', async () => {
 	const result = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'));
-	assert.equal(result.icons.length, 52);
+	assert.equal(result.icons.length, 1068);
 	assert.deepEqual(validateManifest(result), []);
 });
 
 test('pending visual reviews explicitly block release', () => {
-	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 52);
+	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1068);
 });
 
 test('approved metadata passes the editorial release check', () => {
@@ -34,6 +35,11 @@ for (const [name, mutate, expected] of [
 	['ambiguous aliases', (m) => { m.icons[1].aliases.push(m.icons[0].aliases[0]); }, /lookup collision/],
 	['duplicate source', (m) => { m.icons[1].source = m.icons[0].source; }, /duplicate source/],
 	['unknown category', (m) => { m.icons[0].category = 'typo'; }, /unknown category/],
+	['a numbered name', (m) => { m.icons[0].name = 'tree-2'; }, /ends in a number/],
+	['a numbered alias', (m) => { m.icons[0].aliases.push('tree-2'); }, /ends in a number/],
+	['a size suffix', (m) => { m.icons[0].name = 'search-m'; }, /size suffix/],
+	['a weight suffix', (m) => { m.icons[0].name = 'search-fat'; }, /size suffix/],
+	['an oversized category', (m) => { m.icons.forEach((icon) => { icon.category = 'actions'; }); }, /split it/],
 	['empty description', (m) => { m.icons[0].description = ''; }, /description/],
 	['empty tags', (m) => { m.icons[0].tags = []; }, /must not be empty/],
 	['unknown metadata field', (m) => { m.icons[0].alaises = []; }, /unknown field/],
@@ -109,4 +115,25 @@ test('recategorizing an icon leaves its ID, name and lookup unchanged', () => {
 
 test('lookup generation independently refuses collisions', () => {
 	assert.throws(() => createLookup(edit((m) => { m.icons[1].aliases.push('search'); })), /collision/);
+});
+
+test('every source is in the catalogue or has a reason, and every 1.x name says what became of it', async () => {
+	const sources = (await readdir(path.join(root, 'icons-src'), { recursive: true }))
+		.filter((file) => file.endsWith('.svg')).map((file) => file.split(path.sep).join('/'));
+	const entries = Object.values(renamed);
+	assert.deepEqual(entries.map(({ source }) => source).sort(), sources.sort());
+	const bySource = new Map(manifest.icons.map((icon) => [icon.source, icon.name]));
+	const names = new Set(bySource.values());
+	for (const { source, status, name, note } of entries) {
+		assert.ok(['same', 'similar', 'gone'].includes(status), source);
+		if (status === 'gone') assert.ok(note && !name && !bySource.has(source), source);
+		else assert.ok(names.has(name), `${source}: no icon called ${name}`);
+		if (bySource.has(source)) assert.equal(name, bySource.get(source), source);
+	}
+});
+
+test('every description is a sentence of its own', () => {
+	const descriptions = manifest.icons.map(({ description }) => description);
+	assert.equal(new Set(descriptions).size, descriptions.length);
+	for (const description of descriptions) assert.match(description, /^[A-Z].*\.$/);
 });

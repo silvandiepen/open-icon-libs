@@ -1,0 +1,1505 @@
+[
+  {
+    "id": "add",
+    "name": "add",
+    "label": "Add",
+    "description": "Create an item with a plus sign.",
+    "source": "ui/add-m.svg",
+    "category": "actions",
+    "tags": [
+      "new",
+      "insert"
+    ],
+    "aliases": [
+      "plus",
+      "create"
+    ],
+    "family": "add",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "block-moving",
+    "name": "block-moving",
+    "label": "Block moving",
+    "description": "A tilted block with speed lines.",
+    "source": "ui/moving-block.svg",
+    "category": "actions",
+    "tags": [
+      "speed",
+      "transfer",
+      "motion"
+    ],
+    "aliases": [],
+    "family": "block",
+    "state": "moving",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "check",
+    "name": "check",
+    "label": "Check",
+    "description": "Mark an item as complete with a checkmark.",
+    "source": "ui/check-m.svg",
+    "category": "actions",
+    "tags": [
+      "done",
+      "success",
+      "complete"
+    ],
+    "aliases": [
+      "tick"
+    ],
+    "family": "check",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "check-squares",
+    "name": "check-squares",
+    "label": "Check squares",
+    "description": "A ticked box overlapping an empty box.",
+    "source": "ui/check-list.svg",
+    "category": "actions",
+    "tags": [
+      "checklist",
+      "tasks",
+      "todo"
+    ],
+    "aliases": [],
+    "family": "check",
+    "state": "squares",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "close",
+    "name": "close",
+    "label": "Close",
+    "description": "Dismiss a view with a diagonal cross.",
+    "source": "ui/multiply-m.svg",
+    "category": "actions",
+    "tags": [
+      "cancel",
+      "dialog"
+    ],
+    "aliases": [
+      "dismiss",
+      "x"
+    ],
+    "family": "close",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crosshair",
+    "name": "crosshair",
+    "label": "Crosshair",
+    "description": "A circle crossed by sight lines.",
+    "source": "wayfinding/icon_pointer-target.svg",
+    "category": "actions",
+    "tags": [
+      "target",
+      "aim",
+      "locate"
+    ],
+    "aliases": [
+      "locate"
+    ],
+    "family": "crosshair",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crosshair-open",
+    "name": "crosshair-open",
+    "label": "Crosshair open",
+    "description": "Four short lines around an open centre.",
+    "source": "ui/pointer-cross.svg",
+    "category": "actions",
+    "tags": [
+      "precision",
+      "select",
+      "aim"
+    ],
+    "aliases": [],
+    "family": "crosshair",
+    "state": "open",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crown",
+    "name": "crown",
+    "label": "Crown",
+    "description": "A crown with pointed tips.",
+    "source": "ui/crown.svg",
+    "category": "actions",
+    "tags": [
+      "royal",
+      "premium",
+      "winner"
+    ],
+    "aliases": [
+      "premium"
+    ],
+    "family": "crown",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crown-rounded",
+    "name": "crown-rounded",
+    "label": "Crown rounded",
+    "description": "A crown with three rounded arches.",
+    "source": "ui/crown-2.svg",
+    "category": "actions",
+    "tags": [
+      "royal",
+      "premium",
+      "leader"
+    ],
+    "aliases": [],
+    "family": "crown",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cursor",
+    "name": "cursor",
+    "label": "Cursor",
+    "description": "The classic mouse pointer.",
+    "source": "ui/pointer-left.svg",
+    "category": "actions",
+    "tags": [
+      "pointer",
+      "mouse",
+      "click"
+    ],
+    "aliases": [
+      "mouse-pointer"
+    ],
+    "family": "cursor",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cursor-arrow",
+    "name": "cursor-arrow",
+    "label": "Cursor arrow",
+    "description": "A wide pointer arrowhead.",
+    "source": "ui/pointer-arrow.svg",
+    "category": "actions",
+    "tags": [
+      "pointer",
+      "mouse",
+      "select"
+    ],
+    "aliases": [
+      "navigation-arrow"
+    ],
+    "family": "cursor",
+    "state": "arrow",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cursor-arrow-split",
+    "name": "cursor-arrow-split",
+    "label": "Cursor arrow split",
+    "description": "A pointer arrow with a centre line.",
+    "source": "ui/pointer-arrow-line.svg",
+    "category": "actions",
+    "tags": [
+      "pointer",
+      "mouse",
+      "select"
+    ],
+    "aliases": [],
+    "family": "cursor",
+    "state": "arrow-split",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cursor-hand",
+    "name": "cursor-hand",
+    "label": "Cursor hand",
+    "description": "A hand pointing with the index finger.",
+    "source": "ui/pointer-hand.svg",
+    "category": "actions",
+    "tags": [
+      "pointer",
+      "click",
+      "tap"
+    ],
+    "aliases": [
+      "hand-pointer"
+    ],
+    "family": "cursor",
+    "state": "hand",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "download",
+    "name": "download",
+    "label": "Download",
+    "description": "Move content from a remote destination to this device.",
+    "source": "arrows/icon_arrow-download.svg",
+    "category": "actions",
+    "tags": [
+      "file",
+      "receive"
+    ],
+    "aliases": [],
+    "family": "transfer",
+    "state": "download",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "edit",
+    "name": "edit",
+    "label": "Edit",
+    "description": "Change existing content using a pencil.",
+    "source": "ui/edit-m.svg",
+    "category": "actions",
+    "tags": [
+      "modify",
+      "write"
+    ],
+    "aliases": [
+      "pencil"
+    ],
+    "family": "edit",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "edit-scribble",
+    "name": "edit-scribble",
+    "label": "Edit scribble",
+    "description": "A pencil over a looping scribble.",
+    "source": "ui/edit-line-swirl.svg",
+    "category": "actions",
+    "tags": [
+      "draw",
+      "annotate",
+      "pencil"
+    ],
+    "aliases": [
+      "scribble"
+    ],
+    "family": "edit",
+    "state": "scribble",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "edit-underline",
+    "name": "edit-underline",
+    "label": "Edit underline",
+    "description": "A pencil above a straight line.",
+    "source": "ui/edit-line.svg",
+    "category": "actions",
+    "tags": [
+      "rename",
+      "write",
+      "pencil"
+    ],
+    "aliases": [
+      "rename"
+    ],
+    "family": "edit",
+    "state": "underline",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "exclamation",
+    "name": "exclamation",
+    "label": "Exclamation",
+    "description": "An exclamation mark.",
+    "source": "ui/exclamation-mark-m.svg",
+    "category": "actions",
+    "tags": [
+      "important",
+      "alert",
+      "attention"
+    ],
+    "aliases": [
+      "exclamation-mark"
+    ],
+    "family": "exclamation",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eye",
+    "name": "eye",
+    "label": "Eye",
+    "description": "Show content or indicate that it is visible.",
+    "source": "ui/visible-m.svg",
+    "category": "actions",
+    "tags": [
+      "visibility",
+      "preview"
+    ],
+    "aliases": [
+      "visible",
+      "show"
+    ],
+    "family": "visibility",
+    "state": "visible",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eye-off",
+    "name": "eye-off",
+    "label": "Eye off",
+    "description": "Hide content or indicate that it is not visible.",
+    "source": "ui/invisible-m.svg",
+    "category": "actions",
+    "tags": [
+      "visibility",
+      "private"
+    ],
+    "aliases": [
+      "invisible",
+      "hide"
+    ],
+    "family": "visibility",
+    "state": "hidden",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flag",
+    "name": "flag",
+    "label": "Flag",
+    "description": "A rippling rectangular flag on a pole.",
+    "source": "ui/flag-1.svg",
+    "category": "actions",
+    "tags": [
+      "marker",
+      "report",
+      "milestone"
+    ],
+    "aliases": [],
+    "family": "flag",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flag-pennant",
+    "name": "flag-pennant",
+    "label": "Flag pennant",
+    "description": "A waving flag that tapers to a point.",
+    "source": "ui/flag-3.svg",
+    "category": "actions",
+    "tags": [
+      "marker",
+      "waving",
+      "report"
+    ],
+    "aliases": [],
+    "family": "flag",
+    "state": "pennant",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flag-swallowtail",
+    "name": "flag-swallowtail",
+    "label": "Flag swallowtail",
+    "description": "A flag with a notched end.",
+    "source": "ui/flag-2.svg",
+    "category": "actions",
+    "tags": [
+      "marker",
+      "pennant",
+      "report"
+    ],
+    "aliases": [],
+    "family": "flag",
+    "state": "swallowtail",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gear",
+    "name": "gear",
+    "label": "Gear",
+    "description": "Represent settings or configuration using a toothed gear.",
+    "source": "ui/radar.svg",
+    "category": "actions",
+    "tags": [
+      "configuration",
+      "preferences"
+    ],
+    "aliases": [
+      "cog",
+      "settings"
+    ],
+    "family": "gear",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Source is currently named radar; confirm small-size weight before approval."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gear-fine",
+    "name": "gear-fine",
+    "label": "Gear fine",
+    "description": "A wheel with many thin teeth and a small hub.",
+    "source": "ui/radar5.svg",
+    "category": "actions",
+    "tags": [
+      "settings",
+      "sprocket",
+      "cog"
+    ],
+    "aliases": [
+      "sprocket"
+    ],
+    "family": "gear",
+    "state": "fine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gear-ring",
+    "name": "gear-ring",
+    "label": "Gear ring",
+    "description": "A ring with many short teeth around a wide opening.",
+    "source": "ui/radar6.svg",
+    "category": "actions",
+    "tags": [
+      "settings",
+      "wheel",
+      "cog"
+    ],
+    "aliases": [],
+    "family": "gear",
+    "state": "ring",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gear-slim",
+    "name": "gear-slim",
+    "label": "Gear slim",
+    "description": "A gear with shallow teeth and a red hub.",
+    "source": "ui/radar2.svg",
+    "category": "actions",
+    "tags": [
+      "settings",
+      "configuration",
+      "cog"
+    ],
+    "aliases": [],
+    "family": "gear",
+    "state": "slim",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "heart",
+    "name": "heart",
+    "label": "Heart",
+    "description": "Express a like or favorite with a heart outline.",
+    "source": "ui/heart-m.svg",
+    "category": "actions",
+    "tags": [
+      "like",
+      "favorite",
+      "love"
+    ],
+    "aliases": [],
+    "family": "heart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "heart-broken",
+    "name": "heart-broken",
+    "label": "Heart broken",
+    "description": "A heart split by a jagged crack.",
+    "source": "ui/broken-heart-m.svg",
+    "category": "actions",
+    "tags": [
+      "breakup",
+      "dislike",
+      "unlike"
+    ],
+    "aliases": [
+      "broken-heart"
+    ],
+    "family": "heart",
+    "state": "broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "help",
+    "name": "help",
+    "label": "Help",
+    "description": "Ask a question or open contextual help.",
+    "source": "ui/question-mark-m.svg",
+    "category": "actions",
+    "tags": [
+      "support",
+      "unknown"
+    ],
+    "aliases": [
+      "question"
+    ],
+    "family": "help",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "info",
+    "name": "info",
+    "label": "Information",
+    "description": "Provide contextual information using a lowercase i.",
+    "source": "ui/info-m.svg",
+    "category": "actions",
+    "tags": [
+      "help",
+      "details"
+    ],
+    "aliases": [
+      "information"
+    ],
+    "family": "information",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "link",
+    "name": "link",
+    "label": "Link",
+    "description": "Connect content to another destination using chain links.",
+    "source": "ui/link.svg",
+    "category": "actions",
+    "tags": [
+      "url",
+      "connection"
+    ],
+    "aliases": [
+      "hyperlink"
+    ],
+    "family": "link",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "minus",
+    "name": "minus",
+    "label": "Minus",
+    "description": "Subtract a value or collapse an item.",
+    "source": "ui/subtract-m.svg",
+    "category": "actions",
+    "tags": [
+      "reduce",
+      "collapse"
+    ],
+    "aliases": [
+      "subtract"
+    ],
+    "family": "minus",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pin",
+    "name": "pin",
+    "label": "Pin",
+    "description": "An upright push pin.",
+    "source": "ui/pin.svg",
+    "category": "actions",
+    "tags": [
+      "pushpin",
+      "attach",
+      "keep"
+    ],
+    "aliases": [
+      "pushpin"
+    ],
+    "family": "pin",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pin-tilted",
+    "name": "pin-tilted",
+    "label": "Pin tilted",
+    "description": "A push pin stuck in at an angle.",
+    "source": "ui/pin-tilted.svg",
+    "category": "actions",
+    "tags": [
+      "pushpin",
+      "attach",
+      "keep"
+    ],
+    "aliases": [],
+    "family": "pin",
+    "state": "tilted",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "search",
+    "name": "search",
+    "label": "Search",
+    "description": "Find content using a magnifying glass.",
+    "source": "ui/search-m.svg",
+    "category": "actions",
+    "tags": [
+      "magnifier",
+      "query",
+      "discover"
+    ],
+    "aliases": [
+      "find",
+      "lookup"
+    ],
+    "family": "search",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sliders",
+    "name": "sliders",
+    "label": "Sliders",
+    "description": "Adjust options using three horizontal slider controls.",
+    "source": "ui/settings.svg",
+    "category": "actions",
+    "tags": [
+      "settings",
+      "preferences",
+      "controls"
+    ],
+    "aliases": [
+      "adjustments"
+    ],
+    "family": "sliders",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sliders-end",
+    "name": "sliders-end",
+    "label": "Sliders end",
+    "description": "Three sliders with every knob at the right end.",
+    "source": "ui/settings-aligned-right.svg",
+    "category": "actions",
+    "tags": [
+      "adjust",
+      "maximum",
+      "settings"
+    ],
+    "aliases": [],
+    "family": "sliders",
+    "state": "end",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sliders-spaced",
+    "name": "sliders-spaced",
+    "label": "Sliders spaced",
+    "description": "Three sliders whose tracks stop short of their knobs.",
+    "source": "ui/settings-aligned-random.svg",
+    "category": "actions",
+    "tags": [
+      "adjust",
+      "filters",
+      "settings"
+    ],
+    "aliases": [],
+    "family": "sliders",
+    "state": "spaced",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sliders-two",
+    "name": "sliders-two",
+    "label": "Sliders two",
+    "description": "Two horizontal sliders.",
+    "source": "ui/settings-dual-random.svg",
+    "category": "actions",
+    "tags": [
+      "adjust",
+      "equalizer",
+      "settings"
+    ],
+    "aliases": [],
+    "family": "sliders",
+    "state": "two",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sliders-two-spaced",
+    "name": "sliders-two-spaced",
+    "label": "Sliders two spaced",
+    "description": "Two sliders whose tracks stop short of their knobs.",
+    "source": "ui/settings-dual.svg",
+    "category": "actions",
+    "tags": [
+      "adjust",
+      "equalizer",
+      "settings"
+    ],
+    "aliases": [],
+    "family": "sliders",
+    "state": "two-spaced",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sparkles",
+    "name": "sparkles",
+    "label": "Sparkles",
+    "description": "One large and two small four-pointed sparkles.",
+    "source": "misc/ai-stars.svg",
+    "category": "actions",
+    "tags": [
+      "ai",
+      "magic",
+      "generate",
+      "new"
+    ],
+    "aliases": [
+      "magic"
+    ],
+    "family": "sparkles",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sparkles-cluster",
+    "name": "sparkles-cluster",
+    "label": "Sparkles cluster",
+    "description": "Two large and two small four-pointed sparkles.",
+    "source": "misc/ai-stars-3.svg",
+    "category": "actions",
+    "tags": [
+      "ai",
+      "magic",
+      "generate"
+    ],
+    "aliases": [],
+    "family": "sparkles",
+    "state": "cluster",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sparkles-pair",
+    "name": "sparkles-pair",
+    "label": "Sparkles pair",
+    "description": "Two four-pointed sparkles.",
+    "source": "misc/ai-stars-2.svg",
+    "category": "actions",
+    "tags": [
+      "ai",
+      "magic",
+      "generate"
+    ],
+    "aliases": [],
+    "family": "sparkles",
+    "state": "pair",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stamp",
+    "name": "stamp",
+    "label": "Stamp",
+    "description": "A rubber stamp above a line.",
+    "source": "ui/stamp.svg",
+    "category": "actions",
+    "tags": [
+      "approve",
+      "seal",
+      "official"
+    ],
+    "aliases": [],
+    "family": "stamp",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "star",
+    "name": "star",
+    "label": "Star",
+    "description": "Mark a favorite or rating with a five-pointed star.",
+    "source": "ui/star-m.svg",
+    "category": "actions",
+    "tags": [
+      "rating",
+      "favorite"
+    ],
+    "aliases": [],
+    "family": "star",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "starburst",
+    "name": "starburst",
+    "label": "Starburst",
+    "description": "Many lines radiating from a dense centre.",
+    "source": "ui/radar4.svg",
+    "category": "actions",
+    "tags": [
+      "burst",
+      "shine",
+      "highlight"
+    ],
+    "aliases": [
+      "burst"
+    ],
+    "family": "starburst",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sun-dim",
+    "name": "sun-dim",
+    "label": "Sun dim",
+    "description": "A large sun with short separate rays.",
+    "source": "weather/icon_sun-light-mode.svg",
+    "category": "actions",
+    "tags": [
+      "brightness",
+      "light-mode",
+      "appearance"
+    ],
+    "aliases": [
+      "light-mode"
+    ],
+    "family": "sun",
+    "state": "dim",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "target",
+    "name": "target",
+    "label": "Target",
+    "description": "Concentric rings of a target.",
+    "source": "ui/target.svg",
+    "category": "actions",
+    "tags": [
+      "goal",
+      "aim",
+      "objective"
+    ],
+    "aliases": [
+      "goal"
+    ],
+    "family": "target",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "target-arrow",
+    "name": "target-arrow",
+    "label": "Target arrow",
+    "description": "An arrow hitting the centre of a target.",
+    "source": "ui/on-target.svg",
+    "category": "actions",
+    "tags": [
+      "goal",
+      "aim",
+      "focus"
+    ],
+    "aliases": [
+      "on-target"
+    ],
+    "family": "target",
+    "state": "arrow",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "target-dot",
+    "name": "target-dot",
+    "label": "Target dot",
+    "description": "A circle with a dot in the middle.",
+    "source": "ui/target-base.svg",
+    "category": "actions",
+    "tags": [
+      "center",
+      "focus",
+      "point"
+    ],
+    "aliases": [],
+    "family": "target",
+    "state": "dot",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "theme-auto",
+    "name": "theme-auto",
+    "label": "Theme auto",
+    "description": "A moon inside a half sun.",
+    "source": "weather/icon_light-dark-mode-2.svg",
+    "category": "actions",
+    "tags": [
+      "light-mode",
+      "dark-mode",
+      "appearance"
+    ],
+    "aliases": [],
+    "family": "theme",
+    "state": "auto",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "theme-toggle",
+    "name": "theme-toggle",
+    "label": "Theme toggle",
+    "description": "A crescent moon with sun rays.",
+    "source": "weather/icon_light-dark-mode-3.svg",
+    "category": "actions",
+    "tags": [
+      "light-mode",
+      "dark-mode",
+      "appearance"
+    ],
+    "aliases": [
+      "light-dark"
+    ],
+    "family": "theme",
+    "state": "toggle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "thumbs-down",
+    "name": "thumbs-down",
+    "label": "Thumbs down",
+    "description": "A hand with the thumb pointing down.",
+    "source": "ui/dislike.svg",
+    "category": "actions",
+    "tags": [
+      "dislike",
+      "reject",
+      "vote"
+    ],
+    "aliases": [
+      "dislike"
+    ],
+    "family": "thumbs",
+    "state": "down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "thumbs-up",
+    "name": "thumbs-up",
+    "label": "Thumbs up",
+    "description": "A hand with the thumb pointing up.",
+    "source": "ui/like.svg",
+    "category": "actions",
+    "tags": [
+      "like",
+      "approve",
+      "vote"
+    ],
+    "aliases": [
+      "like"
+    ],
+    "family": "thumbs",
+    "state": "up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trash",
+    "name": "trash",
+    "label": "Trash",
+    "description": "Discard an item using a waste-bin symbol.",
+    "source": "ui/trash.svg",
+    "category": "actions",
+    "tags": [
+      "remove",
+      "discard"
+    ],
+    "aliases": [
+      "delete",
+      "bin"
+    ],
+    "family": "trash",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trash-plain",
+    "name": "trash-plain",
+    "label": "Trash plain",
+    "description": "A waste bin without stripes.",
+    "source": "ui/trash-2.svg",
+    "category": "actions",
+    "tags": [
+      "bin",
+      "remove",
+      "discard"
+    ],
+    "aliases": [],
+    "family": "trash",
+    "state": "plain",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "upload",
+    "name": "upload",
+    "label": "Upload",
+    "description": "Send content from this device to a destination.",
+    "source": "arrows/icon_arrow-upload.svg",
+    "category": "actions",
+    "tags": [
+      "file",
+      "send"
+    ],
+    "aliases": [],
+    "family": "transfer",
+    "state": "upload",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vote",
+    "name": "vote",
+    "label": "Vote",
+    "description": "A hand putting a ballot into a box.",
+    "source": "misc/vote.svg",
+    "category": "actions",
+    "tags": [
+      "election",
+      "ballot",
+      "poll"
+    ],
+    "aliases": [
+      "ballot"
+    ],
+    "family": "vote",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "warning",
+    "name": "warning",
+    "label": "Warning",
+    "description": "Draw attention to a warning inside a triangle.",
+    "source": "ui/triangled-exclamation-mark.svg",
+    "category": "actions",
+    "tags": [
+      "caution",
+      "error"
+    ],
+    "aliases": [
+      "alert"
+    ],
+    "family": "warning",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

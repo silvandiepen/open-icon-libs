@@ -70,12 +70,12 @@ test('a dashed line keeps its pattern, and a dotted one must stay dotted at ever
 	]) assert.throws(() => dashed(...args), reason);
 });
 
-test('the 52 records all parse, and generation is repeatable', async () => {
+test('every record parses, and generation is repeatable', async () => {
 	const records = await loadRecords();
-	assert.equal(records.length, 52);
-	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 52);
+	assert.equal(records.length, 1068);
+	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 1068);
 	const files = renderPackages(records);
-	assert.equal(Object.keys(files).length, 160);
+	assert.equal(Object.keys(files).length, 1068 * 3 + 4);
 	assert.deepEqual(files, renderPackages(await loadRecords()));
 });
 

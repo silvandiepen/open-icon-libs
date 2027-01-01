@@ -1,0 +1,1461 @@
+[
+  {
+    "id": "beetle",
+    "name": "beetle",
+    "label": "Beetle",
+    "description": "A beetle with a split back and six legs.",
+    "source": "ui/bug-2.svg",
+    "category": "nature",
+    "tags": [
+      "insect",
+      "bug",
+      "animal"
+    ],
+    "aliases": [],
+    "family": "beetle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "branch-bare",
+    "name": "branch-bare",
+    "label": "Branch bare",
+    "description": "A branch with a small bare shoot.",
+    "source": "misc/branch.svg",
+    "category": "nature",
+    "tags": [
+      "twig",
+      "plant",
+      "stick"
+    ],
+    "aliases": [
+      "branch"
+    ],
+    "family": "branch",
+    "state": "bare",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "branch-blossoming",
+    "name": "branch-blossoming",
+    "label": "Branch blossoming",
+    "description": "A stem crossed by shoots with many leaves.",
+    "source": "misc/branch-3.svg",
+    "category": "nature",
+    "tags": [
+      "twig",
+      "plant",
+      "leaves"
+    ],
+    "aliases": [],
+    "family": "branch",
+    "state": "blossoming",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "branch-leaves",
+    "name": "branch-leaves",
+    "label": "Branch leaves",
+    "description": "A branch with a leafy shoot.",
+    "source": "misc/branch-2.svg",
+    "category": "nature",
+    "tags": [
+      "twig",
+      "plant",
+      "growth"
+    ],
+    "aliases": [],
+    "family": "branch",
+    "state": "leaves",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "butterfly",
+    "name": "butterfly",
+    "label": "Butterfly",
+    "description": "A butterfly with open wings and two antennae.",
+    "source": "animals/icon_butterfly.svg",
+    "category": "nature",
+    "tags": [
+      "insect",
+      "wings",
+      "spring"
+    ],
+    "aliases": [],
+    "family": "butterfly",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cactus",
+    "name": "cactus",
+    "label": "Cactus",
+    "description": "A cactus with two arms.",
+    "source": "misc/cactus.svg",
+    "category": "nature",
+    "tags": [
+      "desert",
+      "plant",
+      "succulent"
+    ],
+    "aliases": [],
+    "family": "cactus",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cat",
+    "name": "cat",
+    "label": "Cat",
+    "description": "A cat sitting upright with its tail curling up.",
+    "source": "animals/icon_cat2.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal",
+      "tail"
+    ],
+    "aliases": [
+      "kitten"
+    ],
+    "family": "cat",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cat-face",
+    "name": "cat-face",
+    "label": "Cat face",
+    "description": "The outline of a cat's head with two pointed ears.",
+    "source": "animals/icon_cat-head.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal",
+      "head"
+    ],
+    "aliases": [
+      "cat-head"
+    ],
+    "family": "cat",
+    "state": "face",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cat-face-ears",
+    "name": "cat-face-ears",
+    "label": "Cat face ears",
+    "description": "A cat's head with an oval face and separate inner ears.",
+    "source": "animals/icon_cat-head2.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal",
+      "head"
+    ],
+    "aliases": [],
+    "family": "cat",
+    "state": "face-ears",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cat-sitting-side",
+    "name": "cat-sitting-side",
+    "label": "Cat sitting side",
+    "description": "A cat sitting side-on with its head raised.",
+    "source": "animals/icon_cat.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal"
+    ],
+    "aliases": [],
+    "family": "cat",
+    "state": "sitting-side",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cat-sitting-wavy-tail",
+    "name": "cat-sitting-wavy-tail",
+    "label": "Cat sitting wavy tail",
+    "description": "A cat sitting upright with a wavy tail on the floor.",
+    "source": "animals/icon_cat3.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal",
+      "tail"
+    ],
+    "aliases": [],
+    "family": "cat",
+    "state": "sitting-wavy-tail",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud",
+    "name": "cloud",
+    "label": "Cloud",
+    "description": "A single cloud.",
+    "source": "weather/icon_cloud.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "sky",
+      "overcast"
+    ],
+    "aliases": [
+      "cloudy"
+    ],
+    "family": "cloud",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud-drizzle",
+    "name": "cloud-drizzle",
+    "label": "Cloud drizzle",
+    "description": "A cloud with a few small drops.",
+    "source": "weather/icon_cloud-small-rain.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "snow",
+      "light-rain"
+    ],
+    "aliases": [
+      "drizzle"
+    ],
+    "family": "cloud",
+    "state": "drizzle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud-lightning",
+    "name": "cloud-lightning",
+    "label": "Cloud lightning",
+    "description": "A cloud with a lightning bolt.",
+    "source": "weather/icon_cloud-lightning.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "storm",
+      "thunder"
+    ],
+    "aliases": [
+      "thunderstorm"
+    ],
+    "family": "cloud",
+    "state": "lightning",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud-rain",
+    "name": "cloud-rain",
+    "label": "Cloud rain",
+    "description": "A cloud with falling rain.",
+    "source": "weather/icon_cloud-rain.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "rain",
+      "shower"
+    ],
+    "aliases": [
+      "rain"
+    ],
+    "family": "cloud",
+    "state": "rain",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud-sun",
+    "name": "cloud-sun",
+    "label": "Cloud sun",
+    "description": "A sun behind a cloud.",
+    "source": "weather/icon_cloud-sun.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "partly-cloudy",
+      "forecast"
+    ],
+    "aliases": [
+      "partly-cloudy"
+    ],
+    "family": "cloud",
+    "state": "sun",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud-thermometer",
+    "name": "cloud-thermometer",
+    "label": "Cloud thermometer",
+    "description": "A cloud with a thermometer.",
+    "source": "weather/icon_cloud-thermometer.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "temperature",
+      "forecast"
+    ],
+    "aliases": [],
+    "family": "cloud",
+    "state": "thermometer",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cockroach",
+    "name": "cockroach",
+    "label": "Cockroach",
+    "description": "A narrow insect with six legs.",
+    "source": "ui/bug-3.svg",
+    "category": "nature",
+    "tags": [
+      "insect",
+      "bug",
+      "pest"
+    ],
+    "aliases": [
+      "roach"
+    ],
+    "family": "cockroach",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cotton",
+    "name": "cotton",
+    "label": "Cotton",
+    "description": "A cotton flower on its stem.",
+    "source": "product/cotton.svg",
+    "category": "nature",
+    "tags": [
+      "fabric",
+      "plant",
+      "material"
+    ],
+    "aliases": [],
+    "family": "cotton",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fire",
+    "name": "fire",
+    "label": "Fire",
+    "description": "A burning flame with an inner tongue.",
+    "source": "misc/fire.svg",
+    "category": "nature",
+    "tags": [
+      "flame",
+      "burn",
+      "hot"
+    ],
+    "aliases": [],
+    "family": "fire",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fish",
+    "name": "fish",
+    "label": "Fish",
+    "description": "A fish with a forked tail and fins.",
+    "source": "animals/icon_fish.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "food"
+    ],
+    "aliases": [],
+    "family": "fish",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fish-clownfish",
+    "name": "fish-clownfish",
+    "label": "Fish clownfish",
+    "description": "A clownfish with red stripes across its body.",
+    "source": "animals/icon_fish2.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "striped",
+      "reef"
+    ],
+    "aliases": [
+      "clownfish"
+    ],
+    "family": "fish",
+    "state": "clownfish",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flame",
+    "name": "flame",
+    "label": "Flame",
+    "description": "A flame with a dark core.",
+    "source": "wayfinding/icon_fire-flame.svg",
+    "category": "nature",
+    "tags": [
+      "fire",
+      "hot",
+      "trending"
+    ],
+    "aliases": [
+      "trending"
+    ],
+    "family": "flame",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "forest",
+    "name": "forest",
+    "label": "Forest",
+    "description": "Three trees in a row.",
+    "source": "misc/trees 2.svg",
+    "category": "nature",
+    "tags": [
+      "trees",
+      "woodland",
+      "park"
+    ],
+    "aliases": [
+      "woods"
+    ],
+    "family": "forest",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "island-palm",
+    "name": "island-palm",
+    "label": "Island palm",
+    "description": "A palm tree on a small island.",
+    "source": "wayfinding/icon_palmtree-island.svg",
+    "category": "nature",
+    "tags": [
+      "tropical",
+      "beach",
+      "holiday"
+    ],
+    "aliases": [
+      "island"
+    ],
+    "family": "island",
+    "state": "palm",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "island-palm-waves",
+    "name": "island-palm-waves",
+    "label": "Island palm waves",
+    "description": "A palm tree on an island with a wave.",
+    "source": "wayfinding/icon_palmtree-island-wave.svg",
+    "category": "nature",
+    "tags": [
+      "tropical",
+      "beach",
+      "sea"
+    ],
+    "aliases": [],
+    "family": "island",
+    "state": "palm-waves",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "jellyfish",
+    "name": "jellyfish",
+    "label": "Jellyfish",
+    "description": "A jellyfish with a round bell and hanging tentacles.",
+    "source": "animals/icon_jellyfish.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "tentacles"
+    ],
+    "aliases": [],
+    "family": "jellyfish",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "leaf",
+    "name": "leaf",
+    "label": "Leaf",
+    "description": "An upright leaf with a central stem.",
+    "source": "misc/leaf.svg",
+    "category": "nature",
+    "tags": [
+      "plant",
+      "eco",
+      "nature"
+    ],
+    "aliases": [
+      "eco"
+    ],
+    "family": "leaf",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "leaf-curved",
+    "name": "leaf-curved",
+    "label": "Leaf curved",
+    "description": "A pointed leaf with a curved stem.",
+    "source": "misc/leaf 3.svg",
+    "category": "nature",
+    "tags": [
+      "plant",
+      "eco",
+      "green"
+    ],
+    "aliases": [],
+    "family": "leaf",
+    "state": "curved",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "leaf-round",
+    "name": "leaf-round",
+    "label": "Leaf round",
+    "description": "A broad rounded leaf with a straight midrib.",
+    "source": "misc/leaf 2.svg",
+    "category": "nature",
+    "tags": [
+      "plant",
+      "eco",
+      "green"
+    ],
+    "aliases": [],
+    "family": "leaf",
+    "state": "round",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "leaves",
+    "name": "leaves",
+    "label": "Leaves",
+    "description": "Two leaves on a small stem.",
+    "source": "misc/leafs.svg",
+    "category": "nature",
+    "tags": [
+      "plant",
+      "sprout",
+      "foliage"
+    ],
+    "aliases": [],
+    "family": "leaves",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lightning-bolt",
+    "name": "lightning-bolt",
+    "label": "Lightning bolt",
+    "description": "A tall lightning bolt.",
+    "source": "weather/icon_lightning-flash-2.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "energy",
+      "flash"
+    ],
+    "aliases": [
+      "lightning",
+      "bolt"
+    ],
+    "family": "lightning",
+    "state": "bolt",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lightning-bolt-square",
+    "name": "lightning-bolt-square",
+    "label": "Lightning bolt square",
+    "description": "A lightning bolt with a flat, wide top.",
+    "source": "weather/icon_lightning-flash.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "energy",
+      "flash"
+    ],
+    "aliases": [],
+    "family": "lightning",
+    "state": "bolt-square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lobster",
+    "name": "lobster",
+    "label": "Lobster",
+    "description": "A lobster seen from above with raised claws.",
+    "source": "animals/icon_lobster.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "seafood",
+      "claws"
+    ],
+    "aliases": [
+      "crayfish"
+    ],
+    "family": "lobster",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "log",
+    "name": "log",
+    "label": "Log",
+    "description": "A cut log with bark lines.",
+    "source": "misc/trunk-2.svg",
+    "category": "nature",
+    "tags": [
+      "wood",
+      "trunk",
+      "timber"
+    ],
+    "aliases": [
+      "wood"
+    ],
+    "family": "log",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "moon",
+    "name": "moon",
+    "label": "Moon",
+    "description": "A crescent moon.",
+    "source": "weather/icon_moon.svg",
+    "category": "nature",
+    "tags": [
+      "night",
+      "crescent",
+      "sleep"
+    ],
+    "aliases": [
+      "night"
+    ],
+    "family": "moon",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "moon-small",
+    "name": "moon-small",
+    "label": "Moon small",
+    "description": "A small crescent moon.",
+    "source": "weather/icon_moon-dark-mode.svg",
+    "category": "nature",
+    "tags": [
+      "night",
+      "dark-mode",
+      "crescent"
+    ],
+    "aliases": [
+      "dark-mode"
+    ],
+    "family": "moon",
+    "state": "small",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "moon-thin",
+    "name": "moon-thin",
+    "label": "Moon thin",
+    "description": "A slim crescent moon.",
+    "source": "weather/icon_moon-thin.svg",
+    "category": "nature",
+    "tags": [
+      "night",
+      "crescent",
+      "sleep"
+    ],
+    "aliases": [],
+    "family": "moon",
+    "state": "thin",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "palm-tree",
+    "name": "palm-tree",
+    "label": "Palm tree",
+    "description": "A palm tree on level ground.",
+    "source": "wayfinding/icon_palmtree.svg",
+    "category": "nature",
+    "tags": [
+      "tropical",
+      "beach",
+      "summer"
+    ],
+    "aliases": [
+      "palm"
+    ],
+    "family": "palm",
+    "state": "tree",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "paw-print",
+    "name": "paw-print",
+    "label": "Paw print",
+    "description": "A paw print with four toes.",
+    "source": "animals/icon_animal-step.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "pet",
+      "track"
+    ],
+    "aliases": [
+      "paw"
+    ],
+    "family": "paw",
+    "state": "print",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "potted-plant",
+    "name": "potted-plant",
+    "label": "Potted plant",
+    "description": "A young plant in a pot.",
+    "source": "misc/plant.svg",
+    "category": "nature",
+    "tags": [
+      "houseplant",
+      "grow",
+      "pot"
+    ],
+    "aliases": [
+      "plant"
+    ],
+    "family": "potted",
+    "state": "plant",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pufferfish",
+    "name": "pufferfish",
+    "label": "Pufferfish",
+    "description": "A puffed-up pufferfish covered in spikes.",
+    "source": "animals/icon_pufferfish.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "spikes"
+    ],
+    "aliases": [
+      "blowfish"
+    ],
+    "family": "pufferfish",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "squid",
+    "name": "squid",
+    "label": "Squid",
+    "description": "A squid with a pointed mantle and tentacles.",
+    "source": "animals/icon_squid.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "tentacles"
+    ],
+    "aliases": [
+      "calamari"
+    ],
+    "family": "squid",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "starfish",
+    "name": "starfish",
+    "label": "Starfish",
+    "description": "A five-armed starfish with a dotted pattern.",
+    "source": "animals/icon_sea-star.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "beach"
+    ],
+    "aliases": [
+      "sea-star"
+    ],
+    "family": "starfish",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stingray",
+    "name": "stingray",
+    "label": "Stingray",
+    "description": "A stingray with wide wings and a curled tail.",
+    "source": "animals/icon_stingray.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "ray"
+    ],
+    "aliases": [
+      "manta-ray"
+    ],
+    "family": "stingray",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sun",
+    "name": "sun",
+    "label": "Sun",
+    "description": "A sun with short rays.",
+    "source": "weather/icon_sun.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "day",
+      "brightness"
+    ],
+    "aliases": [
+      "sunny"
+    ],
+    "family": "sun",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sun-rays",
+    "name": "sun-rays",
+    "label": "Sun rays",
+    "description": "Eight rays around an empty centre.",
+    "source": "weather/icon_simple-sun.svg",
+    "category": "nature",
+    "tags": [
+      "brightness",
+      "shine",
+      "light"
+    ],
+    "aliases": [],
+    "family": "sun",
+    "state": "rays",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sun-small",
+    "name": "sun-small",
+    "label": "Sun small",
+    "description": "A small sun with long rays.",
+    "source": "weather/icon_sun-small.svg",
+    "category": "nature",
+    "tags": [
+      "brightness",
+      "weather",
+      "light"
+    ],
+    "aliases": [],
+    "family": "sun",
+    "state": "small",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "thermometer",
+    "name": "thermometer",
+    "label": "Thermometer",
+    "description": "A thermometer.",
+    "source": "weather/icon_thermometer.svg",
+    "category": "nature",
+    "tags": [
+      "temperature",
+      "weather",
+      "fever"
+    ],
+    "aliases": [
+      "temperature"
+    ],
+    "family": "thermometer",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "thermometer-high",
+    "name": "thermometer-high",
+    "label": "Thermometer high",
+    "description": "A thermometer with a high reading.",
+    "source": "weather/icon_thermometer-hot.svg",
+    "category": "nature",
+    "tags": [
+      "temperature",
+      "hot",
+      "weather"
+    ],
+    "aliases": [
+      "hot"
+    ],
+    "family": "thermometer",
+    "state": "high",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "thermometer-low",
+    "name": "thermometer-low",
+    "label": "Thermometer low",
+    "description": "A thermometer with a low reading.",
+    "source": "weather/icon_thermometer-cold.svg",
+    "category": "nature",
+    "tags": [
+      "temperature",
+      "cold",
+      "weather"
+    ],
+    "aliases": [
+      "cold"
+    ],
+    "family": "thermometer",
+    "state": "low",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tree",
+    "name": "tree",
+    "label": "Tree",
+    "description": "A tree with a pointed oval crown.",
+    "source": "misc/tree 2.svg",
+    "category": "nature",
+    "tags": [
+      "plant",
+      "forest",
+      "nature"
+    ],
+    "aliases": [],
+    "family": "tree",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tree-pine",
+    "name": "tree-pine",
+    "label": "Tree pine",
+    "description": "A pine tree with tiered branches.",
+    "source": "misc/tree 3.svg",
+    "category": "nature",
+    "tags": [
+      "fir",
+      "forest",
+      "christmas"
+    ],
+    "aliases": [
+      "pine",
+      "fir"
+    ],
+    "family": "tree",
+    "state": "pine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tree-round",
+    "name": "tree-round",
+    "label": "Tree round",
+    "description": "A tree with a crown of three round clumps.",
+    "source": "misc/tree.svg",
+    "category": "nature",
+    "tags": [
+      "plant",
+      "oak",
+      "nature"
+    ],
+    "aliases": [],
+    "family": "tree",
+    "state": "round",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tree-stump-branch",
+    "name": "tree-stump-branch",
+    "label": "Tree stump branch",
+    "description": "A trunk section with a side branch.",
+    "source": "misc/trunk-1.svg",
+    "category": "nature",
+    "tags": [
+      "log",
+      "wood",
+      "trunk"
+    ],
+    "aliases": [],
+    "family": "tree",
+    "state": "stump-branch",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trees",
+    "name": "trees",
+    "label": "Trees",
+    "description": "Two trees side by side.",
+    "source": "misc/trees.svg",
+    "category": "nature",
+    "tags": [
+      "park",
+      "woodland",
+      "nature"
+    ],
+    "aliases": [],
+    "family": "trees",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "turtle",
+    "name": "turtle",
+    "label": "Turtle",
+    "description": "A turtle seen from above with a patterned shell.",
+    "source": "animals/icon_turtle.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "shell"
+    ],
+    "aliases": [
+      "sea-turtle"
+    ],
+    "family": "turtle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "whale",
+    "name": "whale",
+    "label": "Whale",
+    "description": "A whale with a raised tail fluke.",
+    "source": "animals/icon_whale.svg",
+    "category": "nature",
+    "tags": [
+      "sea",
+      "animal",
+      "mammal"
+    ],
+    "aliases": [],
+    "family": "whale",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

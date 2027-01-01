@@ -1,0 +1,2037 @@
+[
+  {
+    "id": "arrow-corner-down-right-triangle",
+    "name": "arrow-corner-down-right-triangle",
+    "label": "Arrow corner down right triangle",
+    "description": "An arrow with a triangle head that runs down and turns right.",
+    "source": "arrows/icon_arrow-headed-corner-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-down-right-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-corner-left-down-triangle",
+    "name": "arrow-corner-left-down-triangle",
+    "label": "Arrow corner left down triangle",
+    "description": "An arrow with a triangle head that runs left and turns down.",
+    "source": "arrows/icon_arrow-headed-corner-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-left-down-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-corner-right-up-triangle",
+    "name": "arrow-corner-right-up-triangle",
+    "label": "Arrow corner right up triangle",
+    "description": "An arrow with a triangle head that runs right and turns up.",
+    "source": "arrows/icon_arrow-headed-corner-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-right-up-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-corner-up-left-triangle",
+    "name": "arrow-corner-up-left-triangle",
+    "label": "Arrow corner up left triangle",
+    "description": "An arrow with a triangle head that runs up and turns left.",
+    "source": "arrows/icon_arrow-headed-corner-left-.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "elbow",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "corner-up-left-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-down-right-triangle",
+    "name": "arrow-curve-down-right-triangle",
+    "label": "Arrow curve down right triangle",
+    "description": "A curved double arrow with triangle heads pointing down and right.",
+    "source": "arrows/icon_arrow-headed-rounded-right-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "bend",
+      "both-ways",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-down-right-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-left-down-triangle",
+    "name": "arrow-curve-left-down-triangle",
+    "label": "Arrow curve left down triangle",
+    "description": "A curved double arrow with triangle heads pointing left and down.",
+    "source": "arrows/icon_arrow-headed-rouned-left-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "bend",
+      "both-ways",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-left-down-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-left-up-triangle",
+    "name": "arrow-curve-left-up-triangle",
+    "label": "Arrow curve left up triangle",
+    "description": "A curved double arrow with triangle heads pointing left and up.",
+    "source": "arrows/icon_arrow-headed-rounded-left-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "bend",
+      "both-ways",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-left-up-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-curve-up-right-triangle",
+    "name": "arrow-curve-up-right-triangle",
+    "label": "Arrow curve up right triangle",
+    "description": "A curved double arrow with triangle heads pointing up and right.",
+    "source": "arrows/icon_arrow-headed-rounded-right-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "bend",
+      "both-ways",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "curve-up-right-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-diagonal-falling-triangle",
+    "name": "arrow-diagonal-falling-triangle",
+    "label": "Arrow diagonal falling triangle",
+    "description": "A diagonal double arrow with triangle heads from top left to bottom right.",
+    "source": "arrows/icon_arrow-headed-diagonal-tl-br.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "resize",
+      "both-ways"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "diagonal-falling-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-diagonal-rising-triangle",
+    "name": "arrow-diagonal-rising-triangle",
+    "label": "Arrow diagonal rising triangle",
+    "description": "A diagonal double arrow with triangle heads from bottom left to top right.",
+    "source": "arrows/icon_arrow-headed-diagonal-tr-bl.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "resize",
+      "both-ways"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "diagonal-rising-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-block",
+    "name": "arrow-down-block",
+    "label": "Arrow down block",
+    "description": "A thick block arrow pointing down.",
+    "source": "arrows/icon_arrow-thick-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "direction",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-block",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-block-long",
+    "name": "arrow-down-block-long",
+    "label": "Arrow down block long",
+    "description": "A block arrow with a long head pointing down.",
+    "source": "arrows/icon_arrow-thick-tall-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "pointed",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-block-long",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-block-wide",
+    "name": "arrow-down-block-wide",
+    "label": "Arrow down block wide",
+    "description": "A block arrow with a broad head pointing down.",
+    "source": "arrows/icon_arrow-thick-wide-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "broad",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-block-wide",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-left-block",
+    "name": "arrow-down-left-block",
+    "label": "Arrow down left block",
+    "description": "A thick block arrow pointing down and left.",
+    "source": "arrows/icon_arrow-thick-bottom-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-left-block",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-left-block-long",
+    "name": "arrow-down-left-block-long",
+    "label": "Arrow down left block long",
+    "description": "A block arrow with a long head pointing down and left.",
+    "source": "arrows/icon_arrow-thick-tall-bottom-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "pointed"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-left-block-long",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-left-block-wide",
+    "name": "arrow-down-left-block-wide",
+    "label": "Arrow down left block wide",
+    "description": "A block arrow with a broad head pointing down and left.",
+    "source": "arrows/icon_arrow-thick-wide-bottom-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "broad"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-left-block-wide",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-left-triangle",
+    "name": "arrow-down-left-triangle",
+    "label": "Arrow down left triangle",
+    "description": "A triangle-headed arrow pointing down and left.",
+    "source": "arrows/icon_arrow-headed-down-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "diagonal",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-left-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-right-block",
+    "name": "arrow-down-right-block",
+    "label": "Arrow down right block",
+    "description": "A thick block arrow pointing down and right.",
+    "source": "arrows/icon_arrow-thick-right-bottom.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-right-block",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-right-block-long",
+    "name": "arrow-down-right-block-long",
+    "label": "Arrow down right block long",
+    "description": "A block arrow with a long head pointing down and right.",
+    "source": "arrows/icon_arrow-thick-tall-right-bottom.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "pointed"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-right-block-long",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-right-block-wide",
+    "name": "arrow-down-right-block-wide",
+    "label": "Arrow down right block wide",
+    "description": "A block arrow with a broad head pointing down and right.",
+    "source": "arrows/icon_arrow-thick-wide-right-bottom.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "broad"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-right-block-wide",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-right-triangle",
+    "name": "arrow-down-right-triangle",
+    "label": "Arrow down right triangle",
+    "description": "A triangle-headed arrow pointing down and right.",
+    "source": "arrows/icon_arrow-headed-down-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "diagonal",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-right-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-to-line-triangle",
+    "name": "arrow-down-to-line-triangle",
+    "label": "Arrow down to line triangle",
+    "description": "A triangle-headed arrow pointing down at a straight line.",
+    "source": "arrows/icon_arrow-headed-down-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "bottom",
+      "end",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-to-line-triangle",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-down-triangle",
+    "name": "arrow-down-triangle",
+    "label": "Arrow down triangle",
+    "description": "An arrow with a triangle head pointing down.",
+    "source": "arrows/icon_arrow-headed-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "direction",
+      "below",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "down-triangle",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-block",
+    "name": "arrow-left-block",
+    "label": "Arrow left block",
+    "description": "A thick block arrow pointing left.",
+    "source": "arrows/icon_arrow-thick-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "direction",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-block",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-block-long",
+    "name": "arrow-left-block-long",
+    "label": "Arrow left block long",
+    "description": "A block arrow with a long head pointing left.",
+    "source": "arrows/icon_arrow-thick-tall-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "pointed",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-block-long",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-block-wide",
+    "name": "arrow-left-block-wide",
+    "label": "Arrow left block wide",
+    "description": "A block arrow with a broad head pointing left.",
+    "source": "arrows/icon_arrow-thick-wide-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "broad",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-block-wide",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-right-triangle",
+    "name": "arrow-left-right-triangle",
+    "label": "Arrow left right triangle",
+    "description": "A horizontal double arrow with triangle heads.",
+    "source": "arrows/icon_arrow-headed-left-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "width",
+      "both-ways",
+      "horizontal"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-right-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-to-line-triangle",
+    "name": "arrow-left-to-line-triangle",
+    "label": "Arrow left to line triangle",
+    "description": "A triangle-headed arrow pointing left at a straight line.",
+    "source": "arrows/icon_arrow-headed-left-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "start",
+      "first",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-to-line-triangle",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-left-triangle",
+    "name": "arrow-left-triangle",
+    "label": "Arrow left triangle",
+    "description": "An arrow with a triangle head pointing left.",
+    "source": "arrows/icon_arrow-headed-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "back",
+      "previous",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "left-triangle",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right-block",
+    "name": "arrow-right-block",
+    "label": "Arrow right block",
+    "description": "A thick block arrow pointing right.",
+    "source": "arrows/icon_arrow-thick-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "direction",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "right-block",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right-block-long",
+    "name": "arrow-right-block-long",
+    "label": "Arrow right block long",
+    "description": "A block arrow with a long head pointing right.",
+    "source": "arrows/icon_arrow-thick-tall-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "pointed",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "right-block-long",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right-block-wide",
+    "name": "arrow-right-block-wide",
+    "label": "Arrow right block wide",
+    "description": "A block arrow with a broad head pointing right.",
+    "source": "arrows/icon_arrow-thick-wide-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "broad",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "right-block-wide",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right-to-line-triangle",
+    "name": "arrow-right-to-line-triangle",
+    "label": "Arrow right to line triangle",
+    "description": "A triangle-headed arrow pointing right at a straight line.",
+    "source": "arrows/icon_arrow-headed-up-stop-76.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "end",
+      "last",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "right-to-line-triangle",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-right-triangle",
+    "name": "arrow-right-triangle",
+    "label": "Arrow right triangle",
+    "description": "An arrow with a triangle head pointing right.",
+    "source": "arrows/icon_arrow-headed-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "forward",
+      "next",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "right-triangle",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-down-triangle",
+    "name": "arrow-u-turn-down-triangle",
+    "label": "Arrow u turn down triangle",
+    "description": "A U-shaped arrow with a triangle head ending downward.",
+    "source": "arrows/icon_arrow-headed-return-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn-back",
+      "reverse",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-down-triangle",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-left-triangle",
+    "name": "arrow-u-turn-left-triangle",
+    "label": "Arrow u turn left triangle",
+    "description": "A U-shaped arrow with a triangle head ending toward the left.",
+    "source": "arrows/icon_arrow-headed-return-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn-back",
+      "return",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-left-triangle",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-right-triangle",
+    "name": "arrow-u-turn-right-triangle",
+    "label": "Arrow u turn right triangle",
+    "description": "A U-shaped arrow with a triangle head ending toward the right.",
+    "source": "arrows/icon_arrow-headed-return-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn-back",
+      "redo",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-right-triangle",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-u-turn-up-triangle",
+    "name": "arrow-u-turn-up-triangle",
+    "label": "Arrow u turn up triangle",
+    "description": "A U-shaped arrow with a triangle head ending upward.",
+    "source": "arrows/icon_arrow-headed-return-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn-back",
+      "reverse",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "u-turn-up-triangle",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-block",
+    "name": "arrow-up-block",
+    "label": "Arrow up block",
+    "description": "A thick block arrow pointing up.",
+    "source": "arrows/icon_arrow-thick-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "direction",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-block",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-block-long",
+    "name": "arrow-up-block-long",
+    "label": "Arrow up block long",
+    "description": "A block arrow with a long head pointing up.",
+    "source": "arrows/icon_arrow-thick-tall-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "pointed",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-block-long",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-block-wide",
+    "name": "arrow-up-block-wide",
+    "label": "Arrow up block wide",
+    "description": "A block arrow with a broad head pointing up.",
+    "source": "arrows/icon_arrow-thick-wide-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "broad",
+      "direction"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-block-wide",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-down-triangle",
+    "name": "arrow-up-down-triangle",
+    "label": "Arrow up down triangle",
+    "description": "A vertical double arrow with triangle heads.",
+    "source": "arrows/icon_arrow-headed-up-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "height",
+      "both-ways",
+      "vertical"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-down-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-left-block",
+    "name": "arrow-up-left-block",
+    "label": "Arrow up left block",
+    "description": "A thick block arrow pointing up and left.",
+    "source": "arrows/icon_arrow-thick-left-top.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-left-block",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-left-block-long",
+    "name": "arrow-up-left-block-long",
+    "label": "Arrow up left block long",
+    "description": "A block arrow with a long head pointing up and left.",
+    "source": "arrows/icon_arrow-thick-tall-left -top.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "pointed"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-left-block-long",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-left-block-wide",
+    "name": "arrow-up-left-block-wide",
+    "label": "Arrow up left block wide",
+    "description": "A block arrow with a broad head pointing up and left.",
+    "source": "arrows/icon_arrow-thick-wide-left-top.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "broad"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-left-block-wide",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-left-triangle",
+    "name": "arrow-up-left-triangle",
+    "label": "Arrow up left triangle",
+    "description": "A triangle-headed arrow pointing up and left.",
+    "source": "arrows/icon_arrow-headed-up-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "diagonal",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-left-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-right-block",
+    "name": "arrow-up-right-block",
+    "label": "Arrow up right block",
+    "description": "A thick block arrow pointing up and right.",
+    "source": "arrows/icon_arrow-thick-top-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "outline"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-right-block",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-right-block-long",
+    "name": "arrow-up-right-block-long",
+    "label": "Arrow up right block long",
+    "description": "A block arrow with a long head pointing up and right.",
+    "source": "arrows/icon_arrow-thick-tall-top-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "pointed"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-right-block-long",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-right-block-wide",
+    "name": "arrow-up-right-block-wide",
+    "label": "Arrow up right block wide",
+    "description": "A block arrow with a broad head pointing up and right.",
+    "source": "arrows/icon_arrow-thick-wide-top-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "thick",
+      "diagonal",
+      "broad"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-right-block-wide",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-right-triangle",
+    "name": "arrow-up-right-triangle",
+    "label": "Arrow up right triangle",
+    "description": "A triangle-headed arrow pointing up and right.",
+    "source": "arrows/icon_arrow-headed-up-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "diagonal",
+      "external",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-right-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-to-line-triangle",
+    "name": "arrow-up-to-line-triangle",
+    "label": "Arrow up to line triangle",
+    "description": "A triangle-headed arrow pointing up at a straight line.",
+    "source": "arrows/icon_arrow-headed-up-stop-78.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "top",
+      "start",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-to-line-triangle",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrow-up-triangle",
+    "name": "arrow-up-triangle",
+    "label": "Arrow up triangle",
+    "description": "An arrow with a triangle head pointing up.",
+    "source": "arrows/icon_arrow-headed-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "direction",
+      "above",
+      "solid-head"
+    ],
+    "aliases": [],
+    "family": "arrow",
+    "state": "up-triangle",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-horizontal-divided-triangle",
+    "name": "arrows-apart-horizontal-divided-triangle",
+    "label": "Arrows apart horizontal divided triangle",
+    "description": "Two triangle-headed arrows pointing left and right from a vertical line.",
+    "source": "arrows/icon_arrow-headed-left-right-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "column-width",
+      "split",
+      "resize"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-horizontal-divided-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-horizontal-triangle",
+    "name": "arrows-apart-horizontal-triangle",
+    "label": "Arrows apart horizontal triangle",
+    "description": "Two triangle-headed arrows pointing away from each other, left and right.",
+    "source": "arrows/icon_arrow-headed-left-right-split.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "separate",
+      "spread",
+      "width"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-horizontal-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-vertical-divided-triangle",
+    "name": "arrows-apart-vertical-divided-triangle",
+    "label": "Arrows apart vertical divided triangle",
+    "description": "Two triangle-headed arrows pointing up and down from a horizontal line.",
+    "source": "arrows/icon_arrow-headed-up-down-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "row-height",
+      "split",
+      "resize"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-vertical-divided-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-apart-vertical-triangle",
+    "name": "arrows-apart-vertical-triangle",
+    "label": "Arrows apart vertical triangle",
+    "description": "Two triangle-headed arrows pointing away from each other, up and down.",
+    "source": "arrows/icon_arrow-headed-up-down-split.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "separate",
+      "spread",
+      "height"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "apart-vertical-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-diagonal-cross-triangle",
+    "name": "arrows-diagonal-cross-triangle",
+    "label": "Arrows diagonal cross triangle",
+    "description": "Two crossing diagonal lines with a triangle head at each end.",
+    "source": "arrows/icon_arrow-headed-spread.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "move",
+      "fullscreen",
+      "spread"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "diagonal-cross-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-in-triangle",
+    "name": "arrows-in-triangle",
+    "label": "Arrows in triangle",
+    "description": "Four triangle-headed arrows pointing to the centre from above, below and both sides.",
+    "source": "arrows/icon_arrow-headed-in.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "converge",
+      "center",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "in-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-diagonal-falling-triangle",
+    "name": "arrows-swap-diagonal-falling-triangle",
+    "label": "Arrows swap diagonal falling triangle",
+    "description": "Two opposite triangle-headed arrows running diagonally from top left to bottom right.",
+    "source": "arrows/icon_arrow-headed-twoway-diagonal-lr.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "exchange",
+      "transfer",
+      "opposite"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-diagonal-falling-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-diagonal-rising-triangle",
+    "name": "arrows-swap-diagonal-rising-triangle",
+    "label": "Arrows swap diagonal rising triangle",
+    "description": "Two opposite triangle-headed arrows running diagonally from bottom left to top right.",
+    "source": "arrows/icon_arrow-headed-twoway-diagonal-rl.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "exchange",
+      "transfer",
+      "opposite"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-diagonal-rising-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-horizontal-triangle",
+    "name": "arrows-swap-horizontal-triangle",
+    "label": "Arrows swap horizontal triangle",
+    "description": "Two triangle-headed arrows pointing in opposite horizontal directions.",
+    "source": "arrows/icon_arrow-headed-twoway-horizontal.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "exchange",
+      "transfer",
+      "switch"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-horizontal-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arrows-swap-vertical-triangle",
+    "name": "arrows-swap-vertical-triangle",
+    "label": "Arrows swap vertical triangle",
+    "description": "Two triangle-headed arrows pointing in opposite vertical directions.",
+    "source": "arrows/icon_arrow-headed-twoway-vertical.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "exchange",
+      "sort",
+      "switch"
+    ],
+    "aliases": [],
+    "family": "arrows",
+    "state": "swap-vertical-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-center-triangle",
+    "name": "collapse-center-triangle",
+    "label": "Collapse center triangle",
+    "description": "Four triangle-headed arrows pointing diagonally toward a central dot.",
+    "source": "arrows/icon_arrow-headed-in-center.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "focus",
+      "inward",
+      "minimize"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "center-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-falling-divided-triangle",
+    "name": "collapse-diagonal-falling-divided-triangle",
+    "label": "Collapse diagonal falling divided triangle",
+    "description": "Two triangle-headed arrows meeting at a dividing line from top left and bottom right.",
+    "source": "arrows/icon_arrow-headed-diagonal-br-tl-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "minimize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-falling-divided-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-falling-triangle",
+    "name": "collapse-diagonal-falling-triangle",
+    "label": "Collapse diagonal falling triangle",
+    "description": "Two triangle-headed arrows pointing inward from top left and bottom right.",
+    "source": "arrows/icon_arrow-headed-diagonal-in-lt-br.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "minimize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-falling-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-rising-divided-triangle",
+    "name": "collapse-diagonal-rising-divided-triangle",
+    "label": "Collapse diagonal rising divided triangle",
+    "description": "Two triangle-headed arrows meeting at a dividing line from bottom left and top right.",
+    "source": "arrows/icon_arrow-headed-diagonal-bl-tr-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "minimize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-rising-divided-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-diagonal-rising-triangle",
+    "name": "collapse-diagonal-rising-triangle",
+    "label": "Collapse diagonal rising triangle",
+    "description": "Two triangle-headed arrows pointing inward from top right and bottom left.",
+    "source": "arrows/icon_arrow-headed-diagonal-in-tr-bl.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "minimize",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "diagonal-rising-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "collapse-triangle",
+    "name": "collapse-triangle",
+    "label": "Collapse triangle",
+    "description": "Four triangle-headed arrows pointing diagonally inward.",
+    "source": "arrows/icon_arrow-headed-in-diagonal.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "exit-fullscreen",
+      "shrink",
+      "inward"
+    ],
+    "aliases": [],
+    "family": "collapse",
+    "state": "triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "download-triangle",
+    "name": "download-triangle",
+    "label": "Download triangle",
+    "description": "A triangle-headed arrow pointing down into an open tray.",
+    "source": "arrows/icon_arrow-headed-download.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "save",
+      "receive",
+      "tray"
+    ],
+    "aliases": [],
+    "family": "download",
+    "state": "triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-center-triangle",
+    "name": "expand-center-triangle",
+    "label": "Expand center triangle",
+    "description": "Four triangle-headed arrows pointing diagonally away from a central dot.",
+    "source": "arrows/icon_arrow-headed-out-center.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "spread",
+      "outward",
+      "maximize"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "center-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-falling-divided-triangle",
+    "name": "expand-diagonal-falling-divided-triangle",
+    "label": "Expand diagonal falling divided triangle",
+    "description": "Two triangle-headed arrows pointing away from a line to the top left and bottom right.",
+    "source": "arrows/icon_arrow-headed-diagonal-tl-br-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "maximize",
+      "split",
+      "outward"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-falling-divided-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-falling-triangle",
+    "name": "expand-diagonal-falling-triangle",
+    "label": "Expand diagonal falling triangle",
+    "description": "Two triangle-headed arrows pointing out to the top left and bottom right.",
+    "source": "arrows/icon_arrow-headed-diagonal-tl-br-split.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "maximize",
+      "fullscreen",
+      "outward"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-falling-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-rising-divided-triangle",
+    "name": "expand-diagonal-rising-divided-triangle",
+    "label": "Expand diagonal rising divided triangle",
+    "description": "Two triangle-headed arrows pointing away from a line to the top right and bottom left.",
+    "source": "arrows/icon_arrow-headed-diagonal-tr-bl-stop.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "maximize",
+      "split",
+      "outward"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-rising-divided-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-diagonal-rising-triangle",
+    "name": "expand-diagonal-rising-triangle",
+    "label": "Expand diagonal rising triangle",
+    "description": "Two triangle-headed arrows pointing out to the top right and bottom left.",
+    "source": "arrows/icon_arrow-headed-diagonal-tr-bl-split.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "maximize",
+      "fullscreen",
+      "outward"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "diagonal-rising-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "expand-triangle",
+    "name": "expand-triangle",
+    "label": "Expand triangle",
+    "description": "Four triangle-headed arrows pointing diagonally outward.",
+    "source": "arrows/icon_arrow-headed-spread-split.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "fullscreen",
+      "maximize",
+      "outward"
+    ],
+    "aliases": [],
+    "family": "expand",
+    "state": "triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-reverse-triangle",
+    "name": "repeat-reverse-triangle",
+    "label": "Repeat reverse triangle",
+    "description": "Two curved arrows with triangle heads cycling anticlockwise, above and below.",
+    "source": "arrows/icon_arrow-headed-reload-left-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "refresh"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "reverse-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-triangle",
+    "name": "repeat-triangle",
+    "label": "Repeat triangle",
+    "description": "Two curved arrows with triangle heads cycling clockwise, above and below.",
+    "source": "arrows/icon_arrow-headed-reload-right-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "loop"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-vertical-reverse-triangle",
+    "name": "repeat-vertical-reverse-triangle",
+    "label": "Repeat vertical reverse triangle",
+    "description": "Two curved arrows with triangle heads cycling anticlockwise, one on each side.",
+    "source": "arrows/icon_arrow-headed-reload-down-up.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "refresh"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "vertical-reverse-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "repeat-vertical-triangle",
+    "name": "repeat-vertical-triangle",
+    "label": "Repeat vertical triangle",
+    "description": "Two curved arrows with triangle heads cycling clockwise, one on each side.",
+    "source": "arrows/icon_arrow-headed-reload-up-down.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "sync",
+      "cycle",
+      "loop"
+    ],
+    "aliases": [],
+    "family": "repeat",
+    "state": "vertical-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-clockwise-bottom-triangle",
+    "name": "rotate-clockwise-bottom-triangle",
+    "label": "Rotate clockwise bottom triangle",
+    "description": "A circular arrow with a triangle head moving clockwise along the bottom.",
+    "source": "arrows/icon_arrow-headed-rotate-bottom-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "circular",
+      "spin"
+    ],
+    "aliases": [],
+    "family": "rotate",
+    "state": "clockwise-bottom-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-clockwise-triangle",
+    "name": "rotate-clockwise-triangle",
+    "label": "Rotate clockwise triangle",
+    "description": "A circular arrow with a triangle head turning clockwise.",
+    "source": "arrows/icon_arrow-headed-rotate-top-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "reload",
+      "spin"
+    ],
+    "aliases": [],
+    "family": "rotate",
+    "state": "clockwise-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-counterclockwise-bottom-triangle",
+    "name": "rotate-counterclockwise-bottom-triangle",
+    "label": "Rotate counterclockwise bottom triangle",
+    "description": "A circular arrow with a triangle head moving anticlockwise along the bottom.",
+    "source": "arrows/icon_arrow-headed-rotate-bottom-right.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "circular",
+      "spin"
+    ],
+    "aliases": [],
+    "family": "rotate",
+    "state": "counterclockwise-bottom-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rotate-counterclockwise-triangle",
+    "name": "rotate-counterclockwise-triangle",
+    "label": "Rotate counterclockwise triangle",
+    "description": "A circular arrow with a triangle head turning anticlockwise.",
+    "source": "arrows/icon_arrow-headed-rotate-top-left.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "turn",
+      "undo",
+      "spin"
+    ],
+    "aliases": [],
+    "family": "rotate",
+    "state": "counterclockwise-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "share-tray-triangle",
+    "name": "share-tray-triangle",
+    "label": "Share tray triangle",
+    "description": "A curved triangle-headed arrow leaving an open tray toward the left.",
+    "source": "arrows/icon_arrow-headed-share.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "send",
+      "export",
+      "forward"
+    ],
+    "aliases": [],
+    "family": "share",
+    "state": "tray-triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "upload-triangle",
+    "name": "upload-triangle",
+    "label": "Upload triangle",
+    "description": "A triangle-headed arrow pointing up out of an open tray.",
+    "source": "arrows/icon_arrow-headed-upload.svg",
+    "category": "solid-arrows",
+    "tags": [
+      "send",
+      "publish",
+      "tray"
+    ],
+    "aliases": [],
+    "family": "upload",
+    "state": "triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

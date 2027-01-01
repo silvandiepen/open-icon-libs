@@ -1,0 +1,722 @@
+[
+  {
+    "id": "at-sign",
+    "name": "at-sign",
+    "label": "At sign",
+    "description": "The at sign.",
+    "source": "ui/at-sign.svg",
+    "category": "communication",
+    "tags": [
+      "mention",
+      "email",
+      "address"
+    ],
+    "aliases": [
+      "at",
+      "mention"
+    ],
+    "family": "at",
+    "state": "sign",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bell",
+    "name": "bell",
+    "label": "Bell",
+    "description": "Indicate notifications using a bell.",
+    "source": "media/icon_alarm-bell.svg",
+    "category": "communication",
+    "tags": [
+      "alert",
+      "reminder"
+    ],
+    "aliases": [
+      "notification"
+    ],
+    "family": "bell",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bell-ringing",
+    "name": "bell-ringing",
+    "label": "Bell ringing",
+    "description": "A bell with sound lines on both sides.",
+    "source": "media/icon_alarm-bell-3.svg",
+    "category": "communication",
+    "tags": [
+      "alarm",
+      "notification",
+      "alert"
+    ],
+    "aliases": [
+      "alarm"
+    ],
+    "family": "bell",
+    "state": "ringing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bell-ringing-tilted",
+    "name": "bell-ringing-tilted",
+    "label": "Bell ringing tilted",
+    "description": "A bell swinging to one side with sound lines.",
+    "source": "media/icon_alarm-bell-2.svg",
+    "category": "communication",
+    "tags": [
+      "alarm",
+      "notification",
+      "alert"
+    ],
+    "aliases": [],
+    "family": "bell",
+    "state": "ringing-tilted",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "mail",
+    "name": "mail",
+    "label": "Mail",
+    "description": "Represent a message with a closed envelope.",
+    "source": "media/icon_mail.svg",
+    "category": "communication",
+    "tags": [
+      "message",
+      "inbox"
+    ],
+    "aliases": [
+      "email",
+      "envelope"
+    ],
+    "family": "mail",
+    "state": "closed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "mail-open",
+    "name": "mail-open",
+    "label": "Mail open",
+    "description": "An opened envelope with a letter coming out.",
+    "source": "media/icon_mail-open.svg",
+    "category": "communication",
+    "tags": [
+      "read",
+      "letter",
+      "envelope"
+    ],
+    "aliases": [
+      "email-open"
+    ],
+    "family": "mail",
+    "state": "open",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-add",
+    "name": "message-add",
+    "label": "Message add",
+    "description": "A speech bubble with a plus sign.",
+    "source": "ui/talk-add.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "new-chat",
+      "compose"
+    ],
+    "aliases": [
+      "new-message"
+    ],
+    "family": "message",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-check",
+    "name": "message-check",
+    "label": "Message check",
+    "description": "A speech bubble with a check mark.",
+    "source": "ui/talk-check.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "sent",
+      "read"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-edit",
+    "name": "message-edit",
+    "label": "Message edit",
+    "description": "A speech bubble with a pencil.",
+    "source": "ui/talk-edit.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "modify",
+      "compose"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "edit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-exclamation",
+    "name": "message-exclamation",
+    "label": "Message exclamation",
+    "description": "A speech bubble with an exclamation mark.",
+    "source": "ui/talk-exclamation-mark.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "important",
+      "report"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "exclamation",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-eye",
+    "name": "message-eye",
+    "label": "Message eye",
+    "description": "A speech bubble with an eye.",
+    "source": "ui/talk-visible.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "preview",
+      "view"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "eye",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-eye-off",
+    "name": "message-eye-off",
+    "label": "Message eye off",
+    "description": "A speech bubble with a crossed-out eye.",
+    "source": "ui/talk-invisible.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "hidden",
+      "private"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "eye-off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-heart",
+    "name": "message-heart",
+    "label": "Message heart",
+    "description": "A speech bubble with a heart.",
+    "source": "ui/talk-heart.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "like",
+      "love"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-heart-broken",
+    "name": "message-heart-broken",
+    "label": "Message heart broken",
+    "description": "A speech bubble with a broken heart.",
+    "source": "ui/talk-heart-broken.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "unlike",
+      "dislike"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "heart-broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-help",
+    "name": "message-help",
+    "label": "Message help",
+    "description": "A speech bubble with a question mark.",
+    "source": "ui/talk-question-mark.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "question",
+      "faq"
+    ],
+    "aliases": [
+      "faq"
+    ],
+    "family": "message",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-info",
+    "name": "message-info",
+    "label": "Message info",
+    "description": "A speech bubble with a letter i.",
+    "source": "ui/talk-info.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "details",
+      "about"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-minus",
+    "name": "message-minus",
+    "label": "Message minus",
+    "description": "A speech bubble with a minus sign.",
+    "source": "ui/talk-subtract.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "remove",
+      "subtract"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "minus",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-search",
+    "name": "message-search",
+    "label": "Message search",
+    "description": "A speech bubble with a magnifying glass.",
+    "source": "ui/talk-search.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "find",
+      "history"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "search",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-star",
+    "name": "message-star",
+    "label": "Message star",
+    "description": "A speech bubble with a star.",
+    "source": "ui/talk-star.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "favorite",
+      "review"
+    ],
+    "aliases": [
+      "review"
+    ],
+    "family": "message",
+    "state": "star",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-user",
+    "name": "message-user",
+    "label": "Message user",
+    "description": "A speech bubble with a person.",
+    "source": "ui/talk-user.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "contact",
+      "direct"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "message-x",
+    "name": "message-x",
+    "label": "Message x",
+    "description": "A speech bubble with a cross.",
+    "source": "ui/talk-delete.svg",
+    "category": "communication",
+    "tags": [
+      "speech",
+      "delete",
+      "remove"
+    ],
+    "aliases": [],
+    "family": "message",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "send",
+    "name": "send",
+    "label": "Send",
+    "description": "Send a message using a paper-plane symbol.",
+    "source": "media/icon_paperplane.svg",
+    "category": "communication",
+    "tags": [
+      "message",
+      "outgoing"
+    ],
+    "aliases": [
+      "paper-plane"
+    ],
+    "family": "send",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubble",
+    "name": "speech-bubble",
+    "label": "Speech bubble",
+    "description": "A square speech bubble with its tail on the left.",
+    "source": "ui/speech-balloon-square.svg",
+    "category": "communication",
+    "tags": [
+      "message",
+      "chat",
+      "comment"
+    ],
+    "aliases": [
+      "message",
+      "chat"
+    ],
+    "family": "speech",
+    "state": "bubble",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubble-oval",
+    "name": "speech-bubble-oval",
+    "label": "Speech bubble oval",
+    "description": "An oval speech bubble.",
+    "source": "ui/speech-balloon.svg",
+    "category": "communication",
+    "tags": [
+      "comment",
+      "say",
+      "chat"
+    ],
+    "aliases": [
+      "comment"
+    ],
+    "family": "speech",
+    "state": "bubble-oval",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubble-oval-right",
+    "name": "speech-bubble-oval-right",
+    "label": "Speech bubble oval right",
+    "description": "An oval speech bubble with its tail on the right.",
+    "source": "ui/speech-balloon-right.svg",
+    "category": "communication",
+    "tags": [
+      "comment",
+      "chat",
+      "reply"
+    ],
+    "aliases": [],
+    "family": "speech",
+    "state": "bubble-oval-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubble-right",
+    "name": "speech-bubble-right",
+    "label": "Speech bubble right",
+    "description": "A square speech bubble with its tail on the right.",
+    "source": "ui/speech-balloon-square-2.svg",
+    "category": "communication",
+    "tags": [
+      "comment",
+      "reply",
+      "chat"
+    ],
+    "aliases": [],
+    "family": "speech",
+    "state": "bubble-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubble-text",
+    "name": "speech-bubble-text",
+    "label": "Speech bubble text",
+    "description": "A speech bubble with lines of text.",
+    "source": "ui/speech-balloon-square-text.svg",
+    "category": "communication",
+    "tags": [
+      "message",
+      "comment",
+      "transcript"
+    ],
+    "aliases": [],
+    "family": "speech",
+    "state": "bubble-text",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubbles",
+    "name": "speech-bubbles",
+    "label": "Speech bubbles",
+    "description": "Two overlapping oval speech bubbles.",
+    "source": "ui/speech-balloons.svg",
+    "category": "communication",
+    "tags": [
+      "conversation",
+      "chat",
+      "discussion"
+    ],
+    "aliases": [
+      "conversation"
+    ],
+    "family": "speech",
+    "state": "bubbles",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubbles-square",
+    "name": "speech-bubbles-square",
+    "label": "Speech bubbles square",
+    "description": "Two overlapping square speech bubbles.",
+    "source": "ui/speech-balloon-square copy.svg",
+    "category": "communication",
+    "tags": [
+      "conversation",
+      "chat",
+      "discussion"
+    ],
+    "aliases": [],
+    "family": "speech",
+    "state": "bubbles-square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

@@ -100,7 +100,7 @@ test('Vue and React render the same icon on the server', async () => {
 const { ICON_NAMES, loadIcon, resolveIcon, suggestIcons } = await import('open-icon/lookup');
 
 test('a name or alias finds its icon, however it is written', async () => {
-	assert.equal(ICON_NAMES.length, 52);
+	assert.equal(ICON_NAMES.length, 1068);
 	for (const name of ICON_NAMES) assert.equal((await loadIcon(name)).name, name);
 	for (const written of ['notification', 'Notification', ' bell ']) assert.equal(resolveIcon(written), 'bell');
 	for (const written of ['EyeOff', 'eye_off', 'Eye off']) assert.equal(resolveIcon(written), 'eye-off');
@@ -112,7 +112,7 @@ test('a wrong name gets a suggestion, and nonsense gets none', async () => {
 	assert.equal(suggestIcons('serach')[0], 'search');
 	assert.ok(suggestIcons('folder-new').includes('folder'));
 	assert.deepEqual(suggestIcons('qqqqqqqq'), []);
-	await assert.rejects(loadIcon('calender'), /no icon called "calender"\. Did you mean "calendar"\?/);
+	await assert.rejects(loadIcon('calender'), /no icon called "calender"\. Did you mean "calendar", "blender"\?/);
 });
 
 test('motion is opt-in and the same in every renderer', async () => {
