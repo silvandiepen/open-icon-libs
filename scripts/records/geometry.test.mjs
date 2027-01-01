@@ -48,6 +48,6 @@ test('the 50 records all parse, and generation is repeatable', async () => {
 	assert.equal(records.length, 50);
 	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 50);
 	const files = renderPackages(records);
-	assert.equal(Object.keys(files).length, 153);
+	assert.equal(Object.keys(files).length, 154);
 	assert.deepEqual(files, renderPackages(await loadRecords()));
 });

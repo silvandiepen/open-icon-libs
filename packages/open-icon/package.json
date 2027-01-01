@@ -39,6 +39,10 @@
       "types": "./dist/v2/icons/*.d.ts",
       "import": "./dist/v2/icons/*.js"
     },
+    "./lookup": {
+      "types": "./dist/v2/lookup.d.ts",
+      "import": "./dist/v2/lookup.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [

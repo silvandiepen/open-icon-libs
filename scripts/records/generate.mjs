@@ -31,6 +31,11 @@ export const renderPackages = (icons) => {
 				`${HEADER}import { ${component} as icon } from 'open-icon/icons/${name}';\nimport { createIcon } from '../createIcon.js';\n\nexport const ${component} = /*#__PURE__*/ createIcon(icon);\n`;
 		}
 	}
+	const names = icons.map(({ name }) => name).sort();
+	const aliases = Object.fromEntries(icons.flatMap(({ name, aliases }) => aliases.map((alias) => [alias, name])).sort());
+	const loaders = names.map((name) => `\t'${name}': async () => (await import('../icons/${name}.js')).${exportName(name)},`).join('\n');
+	files['packages/open-icon/src/v2/generated/names.ts'] =
+		`${HEADER}import type { IconData } from '../icon.model.js';\n\nexport const ICON_NAMES = ${JSON.stringify(names)} as const;\n\nexport type IconName = (typeof ICON_NAMES)[number];\n\nexport const ICON_ALIASES: Record<string, IconName> = ${JSON.stringify(aliases)};\n\nexport const ICON_LOADERS: Record<IconName, () => Promise<IconData>> = {\n${loaders}\n};\n`;
 	for (const name of ['open-icon', 'vue-open-icon', 'react-open-icon']) files[`packages/${name}/src/v2/icons/index.ts`] = `${HEADER}${index}\n`;
 	return files;
 };

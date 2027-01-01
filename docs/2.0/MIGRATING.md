@@ -37,6 +37,22 @@ import { IconBell } from 'vue-open-icon/icons';
 | Loaded after the page shows | In your bundle, and only the icons you import |
 | `--hours-handle` and `--minutes-handle` on `ui/clock` | Gone. The clock has normal hands |
 
+A name that is only known while the app runs goes through `open-icon/lookup`:
+
+```ts
+import { loadIcon } from 'open-icon/lookup';
+
+const icon = await loadIcon('notification'); // the bell
+await loadIcon('calender'); // Error: There is no icon called "calender". Did you mean "calendar"?
+```
+
+**Web component:** `defineIconElement({ icons: [IconBell], load: loadIcon })` from
+`wc-open-icon/element` registers `<open-icon name="bell" size="24" width="6" label="Notifications">`.
+Leave out `load` to allow only the icons you list.
+
+**Angular:** `OpenIcon` from `ng-open-icon/component` takes the icon itself, so a wrong one is a type
+error: `<open-icon [icon]="bell" [size]="24" label="Notifications" />`.
+
 Your own drawing becomes a component with `createIcon` from `vue-open-icon/create` or
 `react-open-icon/create`. Without a framework, use `toSvg` from `open-icon/render` with an icon from
 `open-icon/icons/bell`.
