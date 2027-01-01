@@ -13,6 +13,12 @@ export interface IconNode {
 	join?: 'round' | 'bevel';
 	/** A zero-length line. Only its cap shows, so the cap setting leaves it alone. */
 	dot?: boolean;
+	/** Chosen width at which this line stops growing, so small openings stay open. */
+	max?: number;
+	/** Shown from this chosen width. */
+	from?: number;
+	/** Shown below this chosen width. */
+	until?: number;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }
