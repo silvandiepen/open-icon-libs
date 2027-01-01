@@ -13,7 +13,7 @@ whole library has moved.
 
 ### One component per icon
 
-The whole library, 1069 icons, is available as components for Vue and React, and as data for plain
+The whole library, 1073 icons, is available as components for Vue and React, and as data for plain
 SVG. [`catalog/renamed.json`](../../catalog/renamed.json) gives the new name for every 1.x name.
 
 ```ts
@@ -110,6 +110,7 @@ its 2.0 name and whether the new icon is the same, similar or gone. A command th
 ones to your code and reports the rest comes with step 7 of [the plan](PLAN.md). New names are not
 final until the icons are approved.
 
-Five icons have no 2.0 version yet, because they use a colour that has no role: `media/volume-i`,
-`media/volume-ii`, `media/volume-off`, `ui/stopwatch` and `ui/timer`. There is a new `volume-off`, a
-crossed speaker, which was `media/volume-mute`.
+The volume icons with blue waves now draw the waves that are off in red: `media/volume-i`,
+`media/volume-ii` and `media/volume-off` are `volume-level-low`, `volume-level-medium` and
+`volume-level-none`. The hand of `ui/timer` is black instead of brown. There is a new `volume-off`, a
+crossed speaker, which was `media/volume-mute`. `ui/stopwatch` has no 2.0 version yet.
