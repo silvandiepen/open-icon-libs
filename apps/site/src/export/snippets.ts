@@ -8,6 +8,13 @@ export interface SnippetIcon {
   label: string;
 }
 
+/** A sign on the icon: what to import, and from where. */
+export interface SnippetSign {
+  name: string;
+  exportName: string;
+  from: string;
+}
+
 export const FRAMEWORKS = [
   { id: "vue", label: "Vue" },
   { id: "react", label: "React" },
@@ -25,16 +32,29 @@ const css = (variables: Record<string, string>): string =>
 
 const join = (attributes: (string | false | undefined)[]): string => attributes.filter(Boolean).join(" ");
 
-export const snippet = (framework: Framework, icon: SnippetIcon, settings: IconDisplaySettings): string => {
+/** Imports for a combined icon. The sign can come from the same module as `combineIcons`. */
+const combineImports = (icon: SnippetIcon, sign: SnippetSign): string => {
+  const own = sign.from === "open-icon/combine";
+  return [
+    `import { combineIcons${own ? `, ${sign.exportName}` : ""} } from "open-icon/combine";`,
+    `import { ${icon.exportName} } from "open-icon/icons/${icon.name}";`,
+    ...(own ? [] : [`import { ${sign.exportName} } from "${sign.from}";`]),
+  ].join("\n");
+};
+
+const pascal = (name: string): string => name.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join("");
+
+export const snippet = (framework: Framework, icon: SnippetIcon, settings: IconDisplaySettings, sign?: SnippetSign): string => {
   const { size } = settings;
   const width = settings.width === DEFAULTS.width ? undefined : settings.width;
   const variables = styleVariables(settings);
   const styled = Object.keys(variables).length > 0;
-  const name = icon.exportName;
+  const name = sign ? `${pascal(icon.name)}${pascal(sign.name)}` : icon.exportName;
+  const combine = sign && `combineIcons(${icon.exportName}, ${sign.exportName})`;
 
   if (framework === "vue") {
     return `<script setup lang="ts">
-import { ${name} } from "vue-open-icon/icons";
+${sign ? `import { createIcon } from "vue-open-icon/create";\n${combineImports(icon, sign)}\n\nconst ${name} = createIcon(${combine});` : `import { ${name} } from "vue-open-icon/icons";`}
 </script>
 
 <template>
@@ -47,7 +67,7 @@ import { ${name} } from "vue-open-icon/icons";
       .map(([key, value]) => `"${key}": "${value}"`)
       .join(", ");
     const attributes = join([`size={${size}}`, width !== undefined && `width={${width}}`, styled && `style={{ ${style} } as CSSProperties}`, `label="${icon.label}"`]);
-    return `${styled ? 'import type { CSSProperties } from "react";\n' : ""}import { ${name} } from "react-open-icon/icons";
+    return `${styled ? 'import type { CSSProperties } from "react";\n' : ""}${sign ? `import { createIcon } from "react-open-icon/create";\n${combineImports(icon, sign)}\n\nconst ${name} = createIcon(${combine});` : `import { ${name} } from "react-open-icon/icons";`}
 
 export const Example = () => (
   <${name} ${attributes} />
@@ -58,7 +78,7 @@ export const Example = () => (
     const attributes = join([`[icon]="icon"`, `[size]="${size}"`, width !== undefined && `[width]="${width}"`, styled && `style="${css(variables)}"`, `label="${icon.label}"`]);
     return `import { Component } from "@angular/core";
 import { OpenIcon } from "ng-open-icon/component";
-import { ${name} } from "open-icon/icons/${icon.name}";
+${sign ? combineImports(icon, sign) : `import { ${name} } from "open-icon/icons/${icon.name}";`}
 
 @Component({
   selector: "app-example",
@@ -67,16 +87,16 @@ import { ${name} } from "open-icon/icons/${icon.name}";
   template: \`<open-icon ${attributes} />\`,
 })
 export class ExampleComponent {
-  readonly icon = ${name};
+  readonly icon = ${combine ?? name};
 }`;
   }
 
-  const attributes = join([`name="${icon.name}"`, `size="${size}"`, width !== undefined && `width="${width}"`, styled && `style="${css(variables)}"`, `label="${icon.label}"`]);
+  const attributes = join([`name="${icon.name}"`, sign && `sign="${sign.name}"`, `size="${size}"`, width !== undefined && `width="${width}"`, styled && `style="${css(variables)}"`, `label="${icon.label}"`]);
   return `<script type="module">
   import { defineIconElement } from "wc-open-icon/element";
-  import { ${name} } from "open-icon/icons/${icon.name}";
+  ${sign ? combineImports(icon, sign).replace(/\n/g, "\n  ") : `import { ${name} } from "open-icon/icons/${icon.name}";`}
 
-  defineIconElement({ icons: [${name}] });
+  defineIconElement({ icons: [${sign ? `${icon.exportName}, ${sign.exportName}` : name}]${sign ? ", combine: combineIcons" : ""} });
 </script>
 
 <open-icon ${attributes}></open-icon>`;

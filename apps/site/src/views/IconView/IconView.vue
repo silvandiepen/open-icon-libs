@@ -5,6 +5,7 @@ import { computed, ref, watch } from "vue";
 import CodeBlock from "@/components/CodeBlock";
 import IconGrid from "@/components/IconGrid";
 import LegacyDrawing from "@/components/LegacyDrawing";
+import SignPicker from "@/components/SignPicker";
 import StylePanel from "@/components/StylePanel";
 import { styleVariables, useIconSettings } from "@/composables/useIconSettings/useIconSettings";
 import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
@@ -12,6 +13,7 @@ import { downloadBlob, svgToPng } from "@/export/download";
 import { FRAMEWORKS, snippet } from "@/export/snippets";
 import { staticSvg } from "@/export/staticSvg";
 import { categories, findIcon, related } from "@/library/library";
+import { combined, signs } from "@/library/signs";
 import NotFoundView from "@/views/NotFoundView";
 
 const props = defineProps<{ name: string }>();
@@ -25,20 +27,26 @@ const SIZES = [16, 20, 24, 32];
 const grid = ref(false);
 const framework = ref<(typeof FRAMEWORKS)[number]["id"]>("vue");
 
+const signName = ref("");
+const sign = computed(() => signs.find((entry) => entry.name === signName.value));
+/** The icon as shown: with the chosen sign, or as it is. */
+const shown = computed(() => (icon && sign.value ? combined(icon, sign.value) : icon));
+const fileName = computed(() => (sign.value ? `${props.name}-${sign.value.name}` : props.name));
+
 const svg = ref("");
 watch(
-  settings,
+  [settings, shown],
   () => {
-    if (!icon) return;
+    if (!shown.value) return;
     const variables = { "--icon-stroke-width": String(settings.width), ...styleVariables(settings) };
-    svg.value = staticSvg(icon.data, { size: settings.size, variables });
+    svg.value = staticSvg(shown.value.data, { size: settings.size, variables });
   },
   { immediate: true },
 );
 
 const code = computed(() => {
   if (!icon) return "";
-  return framework.value === "svg" ? svg.value : snippet(framework.value, icon, settings);
+  return framework.value === "svg" ? svg.value : snippet(framework.value, icon, settings, sign.value);
 });
 
 const PNG_SIZES = [64, 128, 256, 512, 1024];
@@ -46,13 +54,13 @@ const pngSize = ref(512);
 const downloadError = ref("");
 
 const downloadSvg = (): void => {
-  downloadBlob(new Blob([svg.value], { type: "image/svg+xml" }), `${props.name}.svg`);
+  downloadBlob(new Blob([svg.value], { type: "image/svg+xml" }), `${fileName.value}.svg`);
 };
 
 const downloadPng = async (): Promise<void> => {
   downloadError.value = "";
   try {
-    downloadBlob(await svgToPng(svg.value, pngSize.value, settings.line || "#000000"), `${props.name}-${pngSize.value}.png`);
+    downloadBlob(await svgToPng(svg.value, pngSize.value, settings.line || "#000000"), `${fileName.value}-${pngSize.value}.png`);
   } catch (error) {
     console.error(error);
     downloadError.value = "The PNG could not be made in this browser. Download the SVG instead.";
@@ -69,7 +77,7 @@ if (icon) {
   <div v-else :class="bemm()">
     <div :class="bemm('top')">
       <div :class="bemm('stage', ['', grid ? 'grid' : ''])">
-        <component :is="icon.component" size="100%" :class="bemm('large')" :label="`${icon.label} icon, large`" />
+        <component :is="shown!.component" size="100%" :class="bemm('large')" :label="`${icon.label} icon, large`" />
         <label :class="bemm('grid-toggle')"><input v-model="grid" type="checkbox" /> Drawing grid</label>
       </div>
 
@@ -79,6 +87,11 @@ if (icon) {
           <h1 :class="bemm('title')">{{ icon.label }}</h1>
           <p :class="bemm('description')">{{ icon.description }}</p>
         </header>
+
+        <section :class="bemm('copy')" aria-labelledby="icon-sign">
+          <h2 id="icon-sign" :class="bemm('label')">Add a sign</h2>
+          <SignPicker v-model="signName" />
+        </section>
 
         <section :class="bemm('copy')" aria-label="Use this icon">
           <div :class="bemm('row')" role="group" aria-label="Framework">
@@ -115,7 +128,7 @@ if (icon) {
     <section :class="bemm('sizes')" aria-label="Small sizes">
       <div v-for="mode in ['light', 'dark']" :key="mode" :class="bemm('mode', mode)" role="group" :aria-label="`On a ${mode} background`">
         <figure v-for="size in SIZES" :key="size" :class="bemm('sample')">
-          <component :is="icon.component" :size="size" />
+          <component :is="shown!.component" :size="size" />
           <figcaption>{{ size }}</figcaption>
         </figure>
       </div>
@@ -218,6 +231,10 @@ if (icon) {
   &__description {
     max-width: 40ch;
     font-size: 1.25rem;
+  }
+
+  &__label {
+    font-size: 1.125rem;
   }
 
   &__quiet {

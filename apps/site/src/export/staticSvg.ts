@@ -41,6 +41,31 @@ const plain = (property: string, value: string): string => {
   return value;
 };
 
+/** The corners of a computed `polygon()`, as SVG points. */
+export const polygonPoints = (clipPath: string): string | undefined =>
+  /^polygon\((.*?)\)( view-box)?$/.exec(clipPath)?.[1].replace(/px/g, "").split(", ").map((pair) => pair.replace(" ", ",")).join(" ");
+
+const SVG_NAMESPACE = "http://www.w3.org/2000/svg";
+
+/** Design tools ignore the CSS `clip-path` that cuts a base around its sign, so a file gets real `<clipPath>` elements. */
+const addCuts = (svg: SVGSVGElement, cuts: Map<SVGElement, string>): void => {
+  const ids = new Map<string, string>();
+  for (const [shape, points] of cuts) {
+    let id = ids.get(points);
+    if (!id) {
+      id = `cut-${ids.size + 1}`;
+      ids.set(points, id);
+      const clip = document.createElementNS(SVG_NAMESPACE, "clipPath");
+      const polygon = document.createElementNS(SVG_NAMESPACE, "polygon");
+      clip.id = id;
+      polygon.setAttribute("points", points);
+      clip.append(polygon);
+      svg.prepend(clip);
+    }
+    shape.setAttribute("clip-path", `url(#${id})`);
+  }
+};
+
 export const staticSvg = (icon: IconData, { size, variables }: StaticSvgOptions): string => {
   const host = document.createElement("div");
   host.className = "visually-hidden";
@@ -61,6 +86,11 @@ export const staticSvg = (icon: IconData, { size, variables }: StaticSvgOptions)
       const computed = getComputedStyle(shape);
       return PROPERTIES.map((property) => [property, plain(property, computed.getPropertyValue(property))] as const);
     });
+    const cuts = new Map<SVGElement, string>();
+    for (const shape of shapes) {
+      const points = polygonPoints(getComputedStyle(shape).clipPath);
+      if (points) cuts.set(shape, points);
+    }
     shapes.forEach((shape, index) => {
       shape.removeAttribute("style");
       shape.removeAttribute("data-part");
@@ -69,6 +99,7 @@ export const staticSvg = (icon: IconData, { size, variables }: StaticSvgOptions)
       // Left out: a fill area without a fill colour, and detail that is hidden at this line width.
       if (paint.opacity === "0" || (!stroked && paint.fill === "none")) {
         shape.remove();
+        cuts.delete(shape);
         return;
       }
       for (const [property, value] of styles[index]) {
@@ -77,6 +108,7 @@ export const staticSvg = (icon: IconData, { size, variables }: StaticSvgOptions)
         shape.setAttribute(property, value);
       }
     });
+    addCuts(svg, cuts);
     svg.removeAttribute("style");
     svg.removeAttribute("aria-hidden");
     return new XMLSerializer().serializeToString(svg);

@@ -8,11 +8,13 @@ import { createIcon } from "vue-open-icon/create";
 
 import BrandLogo from "@/components/BrandLogo";
 import CodeBlock from "@/components/CodeBlock";
+import SignPicker from "@/components/SignPicker";
 import WidthSlider from "@/components/WidthSlider";
 import { useIconSettings } from "@/composables/useIconSettings/useIconSettings";
 import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
 import { FRAMEWORKS, snippet } from "@/export/snippets";
 import { categories, icons, requireIcon } from "@/library/library";
+import { combined, signs } from "@/library/signs";
 
 const bemm = useBemm("home-view", { includeBaseClass: true });
 const router = useRouter();
@@ -51,6 +53,14 @@ const switches = reactive([
   { component: createIcon(IconMenuClose), on: false, off: "Menu", label: "Close" },
   { component: createIcon(IconEyeEyeOff), on: false, off: "Show", label: "Hide" },
 ]);
+
+const BASES = ["folder", "file", "bell", "user", "home", "camera", "mail", "shopping-cart"].map(requireIcon);
+const base = ref(BASES[0]);
+const signName = ref("add");
+const withSign = computed(() => {
+  const sign = signs.find((entry) => entry.name === signName.value);
+  return sign ? combined(base.value, sign).component : base.value.component;
+});
 
 const COLORS = [
   { name: "Drawing", style: { "--icon-stroke-color-secondary": "#ed2024", "--icon-fill": "#ed2024", "--icon-fill-opacity": "0.5" } },
@@ -129,6 +139,33 @@ usePageMeta({
             <component :is="entry.component" size="100%" :on="entry.on" />
             <span>{{ entry.on ? entry.label : entry.off }}</span>
           </button>
+        </div>
+      </div>
+    </section>
+
+    <section :class="bemm('band', 'yellow')">
+      <div :class="bemm('inner')">
+        <div :class="bemm('result')">
+          <component :is="withSign" size="100%" :label="`${base.label}${signName ? ` with ${signName}` : ''}`" />
+        </div>
+        <div :class="bemm('copy')">
+          <h2 :class="bemm('title')">Put a sign on it</h2>
+          <p :class="bemm('lead')">Combine an icon with a sign. The gap follows the line width, and the result is a normal icon.</p>
+          <div :class="bemm('bases')" role="group" aria-label="Icon">
+            <button
+              v-for="entry in BASES"
+              :key="entry.name"
+              type="button"
+              :class="bemm('base')"
+              :aria-pressed="base === entry"
+              :aria-label="entry.label"
+              :title="entry.label"
+              @click="base = entry"
+            >
+              <component :is="entry.component" :size="40" />
+            </button>
+          </div>
+          <SignPicker v-model="signName" />
         </div>
       </div>
     </section>
@@ -293,6 +330,15 @@ usePageMeta({
       color: #fff;
     }
 
+    &--yellow {
+      --color-foreground: var(--color-ink);
+      --sign-picker-face: rgb(35 31 32 / 8%);
+      --sign-picker-chosen: var(--color-ink);
+      --sign-picker-chosen-text: #fff;
+      background: var(--color-yellow);
+      color: var(--color-ink);
+    }
+
     &--categories {
       display: flex;
       flex-direction: column;
@@ -352,6 +398,36 @@ usePageMeta({
 
   &__move:focus-visible {
     outline-color: var(--color-yellow);
+  }
+
+  &__result {
+    width: min(100%, 30rem);
+    margin: 0 auto;
+    line-height: 0;
+  }
+
+  &__bases {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem;
+  }
+
+  &__base {
+    display: grid;
+    place-items: center;
+    width: 3.75rem;
+    height: 3.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--border-radius);
+    background: rgb(35 31 32 / 8%);
+    color: inherit;
+    cursor: pointer;
+
+    &[aria-pressed="true"] {
+      background: var(--color-ink);
+      color: #fff;
+    }
   }
 
   &__switches {

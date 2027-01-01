@@ -27,4 +27,15 @@ describe("snippet", () => {
     expect(snippet("vue", bell, DEFAULTS)).toContain('import { IconBell } from "vue-open-icon/icons";');
     expect(snippet("angular", bell, DEFAULTS)).toContain('from "open-icon/icons/bell";');
   });
+
+  it.each(FRAMEWORKS)("combines the icon with a sign in the %s code", (framework) => {
+    const add = { name: "add", exportName: "IconAdd", from: "open-icon/icons/add" };
+    const code = snippet(framework, bell, DEFAULTS, add);
+    expect(code).toContain('import { combineIcons } from "open-icon/combine";');
+    expect(code).toContain('import { IconBell } from "open-icon/icons/bell";');
+    expect(code).toContain('import { IconAdd } from "open-icon/icons/add";');
+    expect(code).toContain(framework === "wc" ? 'sign="add"' : "combineIcons(IconBell, IconAdd)");
+    const off = snippet(framework, bell, DEFAULTS, { name: "off", exportName: "IconOff", from: "open-icon/combine" });
+    expect(off).toContain('import { combineIcons, IconOff } from "open-icon/combine";');
+  });
 });
