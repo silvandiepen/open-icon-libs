@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="car-parking-outside" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <rect x="8.47" y="46.42" width="37.3" height="11.19" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M8.47,46.42l6.5-13.08c.56-1.13,1.71-1.84,2.97-1.84h18.36c1.26,0,2.41.71,2.97,1.84l6.5,13.08v11.19H8.47v-11.19Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="8.47" y1="46.42" x2="45.77" y2="46.42" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-max="5" d="M8.47,57.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-max="5" d="M40.8,57.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M8.47,57.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: #010101; stroke-width: 0px;"/>
-  <path d="M40.8,57.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: #010101; stroke-width: 0px;"/>
-  <line data-max="5" x1="12.2" y1="52.22" x2="19.66" y2="52.22" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="34.58" y1="52.22" x2="42.04" y2="52.22" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="4.74" y1="42.69" x2="10.32" y2="42.69" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="43.91" y1="42.69" x2="49.5" y2="42.69" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle cx="54" cy="18" r="6" style="fill: #ed2024; opacity: .5;"/>
-  <circle data-max="5" cx="54" cy="18" r="6" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="54" y1="2.5" x2="54" y2="4.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="54" y1="31.5" x2="54" y2="33.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="38.5" y1="18" x2="40.5" y2="18" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="67.5" y1="18" x2="69.5" y2="18" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="43.04" y1="7.04" x2="44.45" y2="8.45" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="63.55" y1="27.55" x2="64.96" y2="28.96" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="43.04" y1="28.96" x2="44.45" y2="27.55" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="63.55" y1="8.45" x2="64.96" y2="7.04" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect x="5.47" y="50.42" width="37.3" height="11.19" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M5.47,50.42l6.5-13.08c.56-1.13,1.71-1.84,2.97-1.84h18.36c1.26,0,2.41.71,2.97,1.84l6.5,13.08v11.19H5.47v-11.19Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="5.47" y1="50.42" x2="42.77" y2="50.42" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M5.47,61.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M37.8,61.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M5.47,61.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: #010101; stroke-width: 0px;"/>
+  <path d="M37.8,61.61h4.97v3.39c0,1.1-.9,2-2,2h-.97c-1.1,0-2-.9-2-2v-3.39h0Z" style="fill: #010101; stroke-width: 0px;"/>
+  <line data-max="5" x1="9.2" y1="56.22" x2="16.66" y2="56.22" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="31.58" y1="56.22" x2="39.04" y2="56.22" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="1.74" y1="46.69" x2="7.32" y2="46.69" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="40.91" y1="46.69" x2="46.5" y2="46.69" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="53" cy="19" r="7" style="fill: #ed2024; opacity: .5;"/>
+  <circle data-max="5" cx="53" cy="19" r="7" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="53" y1="4.25" x2="53" y2="2.75" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="53" y1="33.75" x2="53" y2="35.25" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="38.25" y1="19" x2="36.75" y2="19" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="67.75" y1="19" x2="69.25" y2="19" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="42.57" y1="8.57" x2="41.51" y2="7.51" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="63.43" y1="29.43" x2="64.49" y2="30.49" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="42.57" y1="29.43" x2="41.51" y2="30.49" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="63.43" y1="8.57" x2="64.49" y2="7.51" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
