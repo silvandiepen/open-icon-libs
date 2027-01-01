@@ -1,0 +1,34 @@
+/** One drawn shape. The colour and width come from the settings; the node only says which role it has. */
+export interface IconNode {
+	tag: 'path' | 'line' | 'polyline' | 'polygon' | 'circle' | 'ellipse' | 'rect';
+	geometry: Record<string, string>;
+	/** `line` is the main colour, `area` the accent fill, `second` the alternate fill. */
+	fill?: 'line' | 'area' | 'second';
+	stroke?: 'line' | 'accent';
+	/** Factor of the chosen width. Absent means 1. */
+	width?: number;
+	/** Absent means `butt`. */
+	cap?: 'round' | 'square';
+	/** Absent means `miter`. */
+	join?: 'round' | 'bevel';
+	/** A zero-length line. Only its cap shows, so the cap setting leaves it alone. */
+	dot?: boolean;
+	/** Name of the moving or replaceable part this shape belongs to. */
+	part?: string;
+}
+
+/** Everything needed to draw one icon. */
+export interface IconData {
+	name: string;
+	nodes: IconNode[];
+}
+
+/** Settings every framework component accepts. */
+export interface IconSettings {
+	/** CSS length, or a number of pixels. Defaults to `1em`. */
+	size?: number | string;
+	/** Line width on the 72-unit grid. Defaults to 5. */
+	width?: number | string;
+	/** What the icon means, for people who can't see it. Leave it out when nearby text says it. */
+	label?: string;
+}

@@ -1,0 +1,111 @@
+// Reads an Open Icon source SVG into plain nodes: what to draw, and which role each shape has.
+import saxes from 'saxes';
+
+const SHAPES = {
+	path: ['d'],
+	line: ['x1', 'y1', 'x2', 'y2'],
+	polyline: ['points'],
+	polygon: ['points'],
+	circle: ['cx', 'cy', 'r'],
+	ellipse: ['cx', 'cy', 'rx', 'ry'],
+	rect: ['x', 'y', 'width', 'height', 'rx', 'ry'],
+};
+const MAIN = new Set(['#000', '#000000', '#010101', '#231f20', 'black']);
+const ACCENT = new Set(['#ed2024', '#ed1c24', '#ed1f24', '#ee1c4e', '#ed1e2b', '#ed1e27', '#ff0013', 'red']);
+const SECOND = new Set(['#fff', '#ffffff', 'white']);
+// Source width to a factor of the chosen width. 8 and 5 keep their 1.x size at the default of 5.
+const WIDTHS = { 2: 0.5, 4: 1, 5: 1, 6: 1.5, 8: 1.6, 12: 3 };
+const STYLE = new Set(['fill', 'stroke', 'opacity', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit']);
+const SLUG = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
+
+const parseStyle = (value, fail) => {
+	const style = {};
+	for (const declaration of value.split(';')) {
+		if (!declaration.trim()) continue;
+		const [property, ...rest] = declaration.split(':');
+		const name = property.trim();
+		if (!STYLE.has(name) || !rest.length) fail(`style "${declaration.trim()}" is not supported`);
+		style[name] = rest.join(':').trim();
+	}
+	return style;
+};
+
+/** Returns the nodes of one shape: a fill, a stroke, or both in drawing order. */
+const paint = (tag, geometry, style, part, fail) => {
+	const nodes = [];
+	const add = (roles) => nodes.push({ tag, geometry, ...roles, ...(part ? { part } : {}) });
+	const fill = style.fill ?? 'black';
+	const stroke = style.stroke ?? 'none';
+
+	if (fill !== 'none' && tag !== 'line') {
+		if (ACCENT.has(fill)) add({ fill: 'area' });
+		else if (SECOND.has(fill)) add({ fill: 'second' });
+		else if (MAIN.has(fill)) add({ fill: 'line' });
+		else fail(`fill ${fill} has no role; use black, red or white`);
+	}
+	if (stroke !== 'none') {
+		const role = MAIN.has(stroke) ? 'line' : ACCENT.has(stroke) ? 'accent' : fail(`stroke ${stroke} has no role; use black or red`);
+		const width = WIDTHS[Number.parseFloat(style['stroke-width'] ?? '1')] ?? fail(`stroke width ${style['stroke-width'] ?? '(unset)'} is not supported`);
+		const cap = style['stroke-linecap'] ?? 'butt';
+		const join = style['stroke-linejoin'] ?? 'miter';
+		if (!['butt', 'round', 'square'].includes(cap)) fail(`line cap ${cap} is not supported`);
+		if (!['miter', 'round', 'bevel'].includes(join)) fail(`line join ${join} is not supported`);
+		const dot = tag === 'line' && geometry.x1 === geometry.x2 && geometry.y1 === geometry.y2;
+		if (dot && cap === 'butt') fail('a zero-length line with a butt cap is invisible');
+		add({
+			stroke: role,
+			...(width === 1 ? {} : { width }),
+			...(cap === 'butt' ? {} : { cap }),
+			...(join === 'miter' ? {} : { join }),
+			...(dot ? { dot } : {}),
+		});
+	}
+	return nodes;
+};
+
+/** Parses a source SVG. Anything outside the drawing rules is an error that says what to change. */
+export const parseSource = (svg, name) => {
+	const fail = (message) => {
+		throw new Error(`${name}: ${message}`);
+	};
+	const nodes = [];
+	const stack = [];
+	const parser = new saxes.SaxesParser();
+	parser.on('error', (error) => fail(error.message));
+	parser.on('doctype', () => fail('a doctype is not allowed'));
+	parser.on('text', (text) => text.trim() && fail('text is not allowed'));
+	parser.on('opentag', ({ name: tag, attributes }) => {
+		const parent = stack.at(-1) ?? { style: {} };
+		const { id, style = '', 'data-part': part = parent.part, ...rest } = attributes;
+		if (part !== undefined && !SLUG.test(part)) fail(`part "${part}" must be lowercase words with dashes`);
+		const merged = { ...parent.style, ...parseStyle(style, fail) };
+		stack.push({ style: merged, part });
+
+		if (tag === 'svg') {
+			if (stack.length > 1) fail('a nested svg is not allowed');
+			if (rest.viewBox !== '0 0 72 72') fail(`viewBox must be "0 0 72 72", found "${rest.viewBox}"`);
+			const extra = Object.keys(rest).filter((key) => !['viewBox', 'xmlns', 'data-name'].includes(key));
+			if (extra.length) fail(`attribute ${extra[0]} on svg is not supported`);
+			return;
+		}
+		if (!stack.length || stack.length === 1) fail('the root element must be svg');
+		if (tag === 'g') {
+			if (Object.keys(rest).length) fail(`attribute ${Object.keys(rest)[0]} on a group is not supported`);
+			return;
+		}
+		const allowed = SHAPES[tag] ?? fail(`<${tag}> is not supported`);
+		const geometry = {};
+		for (const [key, value] of Object.entries(rest)) {
+			if (key === 'transform') {
+				if (!/^(?:(?:translate|rotate|scale)\([-\d.,\s]+\)\s*)+$/.test(value)) fail(`transform "${value}" is not supported`);
+			} else if (!allowed.includes(key)) fail(`attribute ${key} on <${tag}> is not supported`);
+			else if (key === 'd' ? !/^[MmLlHhVvCcSsQqTtAaZz\d\s.,eE+-]+$/.test(value) : !/^[\d\s.,eE+-]+$/.test(value)) fail(`${key}="${value}" is not valid`);
+			geometry[key] = value.replace(/\s+/g, ' ').trim();
+		}
+		nodes.push(...paint(tag, geometry, merged, part, fail));
+	});
+	parser.on('closetag', () => stack.pop());
+	parser.write(svg).close();
+	if (!nodes.length) fail('the icon draws nothing');
+	return nodes;
+};
