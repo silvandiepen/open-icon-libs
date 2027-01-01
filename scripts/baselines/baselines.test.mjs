@@ -13,7 +13,7 @@ test('covers about 12 icons across simple, dense and asymmetric shapes', () => {
 
 test('covers 16, 20 and 24 px at the default and a heavier weight', () => {
 	assert.deepEqual(manifest.sizes, [16, 20, 24]);
-	assert.deepEqual(manifest.weights.map(({ value }) => value), [5, 7]);
+	assert.deepEqual(manifest.weights.map(({ value }) => value), [5, 6]);
 });
 
 test('every reference uses the 72 grid and a 4px primary stroke', () => {
