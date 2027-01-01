@@ -86,7 +86,7 @@ Secondary strokes get one extra step after replacement: their width tokens are r
 So a secondary line with `stroke:red; stroke-width:4;` becomes a width based on:
 
 ```css
-var(--icon-stroke-width-secondary-m, var(--icon-stroke-width-m, calc(var(--icon-stroke-width, 5) * 1)))
+var(--icon-stroke-width-secondary-m, var(--icon-stroke-width-m, var(--icon-stroke-width, 5)))
 ```
 
 That means the source icon should still use `stroke-width:4`, while the final rendered width can be controlled separately for primary and secondary lines.
@@ -119,8 +119,8 @@ Typical transformed output shape:
 ```svg
 <svg id="MyIcon" data-name="MyIcon" viewBox="0 0 24 24">
   <path style="fill: var(--icon-fill, rgba(0, 0, 0, 0)); opacity: var(--icon-fill-opacity, 1);" d="..." />
-  <path style="fill:none;stroke: var(--icon-stroke-color, currentColor);stroke-width:var(--icon-stroke-width-m, calc(var(--icon-stroke-width, 5) * 1));stroke-linecap: var(--icon-stroke-linecap, round);stroke-linejoin: var(--icon-stroke-linejoin, round);" d="..." />
-  <path style="fill:none;stroke: var(--icon-stroke-color-secondary, var(--icon-stroke-color, currentColor));stroke-width:var(--icon-stroke-width-secondary-m, var(--icon-stroke-width-m, calc(var(--icon-stroke-width, 5) * 1)));" d="..." />
+  <path style="fill:none;stroke: var(--icon-stroke-color, currentColor);stroke-width:var(--icon-stroke-width-m, var(--icon-stroke-width, 5));stroke-linecap: var(--icon-stroke-linecap, round);stroke-linejoin: var(--icon-stroke-linejoin, round);" d="..." />
+  <path style="fill:none;stroke: var(--icon-stroke-color-secondary, var(--icon-stroke-color, currentColor));stroke-width:var(--icon-stroke-width-secondary-m, var(--icon-stroke-width-m, var(--icon-stroke-width, 5)));" d="..." />
 </svg>
 ```
 
