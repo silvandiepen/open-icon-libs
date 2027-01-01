@@ -118,7 +118,7 @@ const applySecondaryStrokeWidthVariables = (content: string): string =>
 /** Keeps the authored cap on zero-length lines: they are dots, and only their cap is visible. */
 const keepDotLinecaps = (content: string): string =>
 	content.replace(/<line\b[^>]*>/g, (line) => {
-		const coordinate = (name: string) => line.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1] ?? '0';
+		const coordinate = (name: string) => line.match(new RegExp(`\\s${name}\\s*=\\s*(["'])(.*?)\\1`))?.[2] ?? '0';
 		const isDot =
 			coordinate('x1') === coordinate('x2') && coordinate('y1') === coordinate('y2');
 

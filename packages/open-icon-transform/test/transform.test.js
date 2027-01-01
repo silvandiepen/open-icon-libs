@@ -214,3 +214,12 @@ test('zero-length lines keep their own cap so dots stay dots', () => {
 	assert.match(dot, /stroke-linecap: round;/);
 	assert.match(line, /stroke-linecap: var\(--icon-stroke-linecap, round\);/);
 });
+
+test('dots are recognised with single-quoted coordinates too', () => {
+	const style = 'style="stroke: black; stroke-linecap: round;"';
+	const input = `<svg><line x1='9' y1='9' x2='9' y2='9' ${style}/><line x1='9' y1='9' x2='18' y2='9' ${style}/></svg>`;
+	const [, dot, line] = transformOpenIconSvg(input, '/tmp/icon_quotes.svg').split('<line');
+
+	assert.match(dot, /stroke-linecap: round;/);
+	assert.match(line, /stroke-linecap: var\(--icon-stroke-linecap, round\);/);
+});
