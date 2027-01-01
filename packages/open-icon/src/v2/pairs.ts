@@ -5,17 +5,25 @@ import { IconMenu } from './icons/menu.js';
 import { IconPause } from './icons/pause.js';
 import { IconPlay } from './icons/play.js';
 
-/** Makes one icon from two: the first shows normally, the second with the `on` setting. Shared shapes stay put. */
+/**
+ * Makes one icon from two: the first shows normally, the second with the `on` setting.
+ * Shapes both have stay put, as long as that keeps the drawing order of each icon.
+ */
 export const pairIcons = (off: IconData, on: IconData): IconData => {
-	const keys = (nodes: IconNode[]): Set<string> => new Set(nodes.map((node) => JSON.stringify(node)));
-	const [first, second] = [keys(off.nodes), keys(on.nodes)];
-	return {
-		name: `${off.name}-${on.name}`,
-		nodes: [
-			...off.nodes.map((node): IconNode => (second.has(JSON.stringify(node)) ? node : { ...node, state: 'off' })),
-			...on.nodes.filter((node) => !first.has(JSON.stringify(node))).map((node): IconNode => ({ ...node, state: 'on' })),
-		],
-	};
+	const keys = on.nodes.map((node) => JSON.stringify(node));
+	const second = (from: number, to?: number): IconNode[] => on.nodes.slice(from, to).map((node) => ({ ...node, state: 'on' }));
+	const nodes: IconNode[] = [];
+	let next = 0;
+	for (const node of off.nodes) {
+		const shared = keys.indexOf(JSON.stringify(node), next);
+		if (shared === -1) {
+			nodes.push({ ...node, state: 'off' });
+		} else {
+			nodes.push(...second(next, shared), node);
+			next = shared + 1;
+		}
+	}
+	return { name: `${off.name}-${on.name}`, nodes: [...nodes, ...second(next)] };
 };
 
 export const IconPlayPause = /*#__PURE__*/ pairIcons(IconPlay, IconPause);

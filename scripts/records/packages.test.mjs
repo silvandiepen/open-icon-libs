@@ -144,6 +144,13 @@ test('a pair shows one icon at a time, the same in every renderer', async () => 
 		}
 	}
 	assert.equal(pairIcons(IconBell, IconBell).nodes.some(({ state }) => state), false);
+	// Each icon keeps its own drawing order, also when a shared shape covers another one.
+	const [circle, cover, line] = ['circle', 'rect', 'line'].map((tag) => ({ tag, geometry: {}, fill: 'line' }));
+	const [off, on] = [[cover, line], [circle, cover]];
+	const { nodes } = pairIcons({ name: 'a', nodes: off }, { name: 'b', nodes: on });
+	const tags = (list) => list.map(({ tag }) => tag);
+	assert.deepEqual(tags(nodes.filter(({ state }) => state !== 'on')), tags(off));
+	assert.deepEqual(tags(nodes.filter(({ state }) => state !== 'off')), tags(on));
 	assert.match(await vueRequire('@vue/server-renderer').renderToString(createSSRApp({ render: () => h(vueIcon(IconPlayPause), { on: '' }) })), /data-on="true"/);
 	assert.doesNotMatch(toSvg(IconBell), /data-on|data-hidden/);
 });
