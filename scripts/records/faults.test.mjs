@@ -24,9 +24,12 @@ test('a plain drawing has no faults', () => {
 });
 
 test('finds a sliver left by a path that closes next to its start', () => {
-	const [fault] = findFaults(icon(path('M36,18l18,36h-36l17.99,-36Z')));
-	assert.deepEqual(fault, { kind: 'sliver', at: [36, 18] });
-	assert.deepEqual(kinds(path('M36,18l18,36h-36l17.99,-36Z', 'stroke-linejoin: round;')), []);
+	// Too far from the start to be rounding, so closeOutline leaves the closing line in.
+	const [fault] = findFaults(icon(path('M36,18l18,36h-36l17.9,-36Z')));
+	assert.deepEqual(fault, { kind: 'sliver', at: [35.9, 18] });
+	assert.deepEqual(kinds(path('M36,18l18,36h-36l17.9,-36Z', 'stroke-linejoin: round;')), []);
+	// A rounding error never reaches the check: closeOutline joins the ends first.
+	assert.deepEqual(kinds(path('M36,18l18,36h-36l17.99,-36Z')), []);
 });
 
 test('finds spikes and chopped tips, not a line that returns along itself', () => {
