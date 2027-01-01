@@ -44,7 +44,7 @@ const combineImports = (icon: SnippetIcon, sign: SnippetSign): string => {
 
 const pascal = (name: string): string => name.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join("");
 
-export const snippet = (framework: Framework, icon: SnippetIcon, settings: IconDisplaySettings, sign?: SnippetSign): string => {
+export const snippet = (framework: Framework, icon: SnippetIcon, settings: IconDisplaySettings, sign?: SnippetSign, motion?: string): string => {
   const { size } = settings;
   const width = settings.width === DEFAULTS.width ? undefined : settings.width;
   const variables = styleVariables(settings);
@@ -52,13 +52,16 @@ export const snippet = (framework: Framework, icon: SnippetIcon, settings: IconD
   const name = sign ? `${pascal(icon.name)}${pascal(sign.name)}` : icon.exportName;
   const combine = sign && `combineIcons(${icon.exportName}, ${sign.exportName})`;
 
+  const styles = motion ? 'import "open-icon/motion.css";\n' : "";
+  const moves = motion && `motion="${motion}"`;
+
   if (framework === "vue") {
     return `<script setup lang="ts">
-${sign ? `import { createIcon } from "vue-open-icon/create";\n${combineImports(icon, sign)}\n\nconst ${name} = createIcon(${combine});` : `import { ${name} } from "vue-open-icon/icons";`}
+${styles}${sign ? `import { createIcon } from "vue-open-icon/create";\n${combineImports(icon, sign)}\n\nconst ${name} = createIcon(${combine});` : `import { ${name} } from "vue-open-icon/icons";`}
 </script>
 
 <template>
-  <${name} ${join([`:size="${size}"`, width !== undefined && `:width="${width}"`, styled && `style="${css(variables)}"`, `label="${icon.label}"`])} />
+  <${name} ${join([`:size="${size}"`, width !== undefined && `:width="${width}"`, styled && `style="${css(variables)}"`, moves, moves && 'motion-on="hover"', `label="${icon.label}"`])} />
 </template>`;
   }
 
@@ -66,8 +69,8 @@ ${sign ? `import { createIcon } from "vue-open-icon/create";\n${combineImports(i
     const style = Object.entries(variables)
       .map(([key, value]) => `"${key}": "${value}"`)
       .join(", ");
-    const attributes = join([`size={${size}}`, width !== undefined && `width={${width}}`, styled && `style={{ ${style} } as CSSProperties}`, `label="${icon.label}"`]);
-    return `${styled ? 'import type { CSSProperties } from "react";\n' : ""}${sign ? `import { createIcon } from "react-open-icon/create";\n${combineImports(icon, sign)}\n\nconst ${name} = createIcon(${combine});` : `import { ${name} } from "react-open-icon/icons";`}
+    const attributes = join([`size={${size}}`, width !== undefined && `width={${width}}`, styled && `style={{ ${style} } as CSSProperties}`, moves, moves && 'motionOn="hover"', `label="${icon.label}"`]);
+    return `${styled ? 'import type { CSSProperties } from "react";\n' : ""}${styles}${sign ? `import { createIcon } from "react-open-icon/create";\n${combineImports(icon, sign)}\n\nconst ${name} = createIcon(${combine});` : `import { ${name} } from "react-open-icon/icons";`}
 
 export const Example = () => (
   <${name} ${attributes} />
@@ -75,8 +78,8 @@ export const Example = () => (
   }
 
   if (framework === "angular") {
-    const attributes = join([`[icon]="icon"`, `[size]="${size}"`, width !== undefined && `[width]="${width}"`, styled && `style="${css(variables)}"`, `label="${icon.label}"`]);
-    return `import { Component } from "@angular/core";
+    const attributes = join([`[icon]="icon"`, `[size]="${size}"`, width !== undefined && `[width]="${width}"`, styled && `style="${css(variables)}"`, moves, moves && 'motionOn="hover"', `label="${icon.label}"`]);
+    return `${motion ? "// Add open-icon/motion.css to the styles in angular.json.\n" : ""}import { Component } from "@angular/core";
 import { OpenIcon } from "ng-open-icon/component";
 ${sign ? combineImports(icon, sign) : `import { ${name} } from "open-icon/icons/${icon.name}";`}
 
@@ -91,12 +94,12 @@ export class ExampleComponent {
 }`;
   }
 
-  const attributes = join([`name="${icon.name}"`, sign && `sign="${sign.name}"`, `size="${size}"`, width !== undefined && `width="${width}"`, styled && `style="${css(variables)}"`, `label="${icon.label}"`]);
+  const attributes = join([`name="${icon.name}"`, sign && `sign="${sign.name}"`, `size="${size}"`, width !== undefined && `width="${width}"`, styled && `style="${css(variables)}"`, moves, moves && 'motion-on="hover"', `label="${icon.label}"`]);
   return `<script type="module">
-  import { defineIconElement } from "wc-open-icon/element";
+  import { defineIconElement } from "wc-open-icon/element";${motion ? '\n  import { motionCss } from "open-icon/motion";' : ""}
   ${sign ? combineImports(icon, sign).replace(/\n/g, "\n  ") : `import { ${name} } from "open-icon/icons/${icon.name}";`}
 
-  defineIconElement({ icons: [${sign ? `${icon.exportName}, ${sign.exportName}` : name}]${sign ? ", combine: combineIcons" : ""} });
+  defineIconElement({ icons: [${sign ? `${icon.exportName}, ${sign.exportName}` : name}]${sign ? ", combine: combineIcons" : ""}${motion ? ", motion: motionCss" : ""} });
 </script>
 
 <open-icon ${attributes}></open-icon>`;

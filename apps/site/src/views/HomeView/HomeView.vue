@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
-import { playMotion } from "open-icon/motion";
+import { playMotion, type Motion } from "open-icon/motion";
 import { IconEyeEyeOff, IconMenuClose, IconPlayPause } from "open-icon/pairs";
 import { computed, reactive, ref } from "vue";
 import { useRouter } from "vue-router";
@@ -39,16 +39,16 @@ const submit = (): void => {
 
 const MOVES = [
   { icon: "bell", motion: "own", label: "Ring" },
-  { icon: "trash", motion: "own", label: "Open" },
-  { icon: "lock", motion: "own", label: "Lift" },
-  { icon: "clock", motion: "own", label: "Run" },
-  { icon: "heart", motion: "draw", label: "Draw" },
+  { icon: "mail", motion: "own", label: "Open" },
+  { icon: "rocket", motion: "own", label: "Lift off" },
+  { icon: "eye", motion: "own", label: "Blink" },
+  { icon: "sliders", motion: "own", label: "Slide" },
+  { icon: "cloud-rain", motion: "own", label: "Rain" },
+  { icon: "heart", motion: "beat", label: "Beat" },
   { icon: "gear", motion: "spin", label: "Spin" },
-  { icon: "download", motion: "bounce", label: "Bounce" },
-  { icon: "warning", motion: "shake", label: "Shake" },
 ].map((move) => ({ ...move, component: requireIcon(move.icon).component })) as {
   icon: string;
-  motion: "own" | "draw" | "spin" | "bounce" | "shake";
+  motion: "own" | Motion;
   label: string;
   component: ReturnType<typeof createIcon>;
 }[];
@@ -81,9 +81,9 @@ const code = computed(() => snippet(framework.value, requireIcon("bell"), { ...s
 
 // Measured with esbuild on the icons of the wall above, minified, without Vue itself.
 const SIZES = [
-  { icons: "1 icon", size: "2.7 kB" },
-  { icons: "10 icons", size: "9.6 kB" },
-  { icons: "50 icons", size: "44 kB" },
+  { icons: "1 icon", size: "2.8 kB" },
+  { icons: "10 icons", size: "11 kB" },
+  { icons: "50 icons", size: "48 kB" },
 ];
 
 usePageMeta({
@@ -123,7 +123,7 @@ usePageMeta({
       <div :class="bemm('inner')">
         <div :class="bemm('copy')">
           <h2 :class="bemm('title')">They move</h2>
-          <p :class="bemm('lead')">One setting makes any icon draw itself, spin, bounce or shake. Some have a movement of their own.</p>
+          <p :class="bemm('lead')">Every icon has a movement that fits it, and can use 24 general ones. Most of those work on your buttons and pictures too.</p>
         </div>
         <div :class="bemm('moves')">
           <button v-for="move in MOVES" :key="move.icon" type="button" :class="bemm('move')" @click="play" @pointerenter="play">

@@ -38,4 +38,11 @@ describe("snippet", () => {
     const off = snippet(framework, bell, DEFAULTS, { name: "off", exportName: "IconOff", from: "open-icon/combine" });
     expect(off).toContain('import { combineIcons, IconOff } from "open-icon/combine";');
   });
+
+  it.each(FRAMEWORKS)("adds the movement and its styles to the %s code", (framework) => {
+    const code = snippet(framework, bell, DEFAULTS, undefined, "own");
+    expect(code).toContain('motion="own"');
+    expect(code).toContain(framework === "wc" ? "motion: motionCss" : "open-icon/motion.css");
+    expect(snippet(framework, bell, DEFAULTS)).not.toContain("motion");
+  });
 });

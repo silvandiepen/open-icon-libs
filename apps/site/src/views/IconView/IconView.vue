@@ -1,9 +1,11 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
-import { computed, ref, watch } from "vue";
+import { playMotion, type Motion } from "open-icon/motion";
+import { computed, ref, useTemplateRef, watch } from "vue";
 
 import CodeBlock from "@/components/CodeBlock";
 import IconGrid from "@/components/IconGrid";
+import MotionPicker from "@/components/MotionPicker";
 import SignPicker from "@/components/SignPicker";
 import StylePanel from "@/components/StylePanel";
 import { styleVariables, useIconSettings } from "@/composables/useIconSettings/useIconSettings";
@@ -32,6 +34,12 @@ const sign = computed(() => signs.find((entry) => entry.name === signName.value)
 const shown = computed(() => (icon && sign.value ? combined(icon, sign.value) : icon));
 const fileName = computed(() => (sign.value ? `${props.name}-${sign.value.name}` : props.name));
 
+const motion = ref<"" | "own" | Motion>("");
+const stage = useTemplateRef<HTMLElement>("stage");
+const play = (): void => {
+  if (stage.value) void playMotion(stage.value);
+};
+
 const svg = ref("");
 watch(
   [settings, shown],
@@ -45,7 +53,7 @@ watch(
 
 const code = computed(() => {
   if (!icon) return "";
-  return framework.value === "svg" ? svg.value : snippet(framework.value, icon, settings, sign.value);
+  return framework.value === "svg" ? svg.value : snippet(framework.value, icon, settings, sign.value, motion.value || undefined);
 });
 
 const PNG_SIZES = [64, 128, 256, 512, 1024];
@@ -75,8 +83,8 @@ if (icon) {
   <NotFoundView v-if="!icon" />
   <div v-else :class="bemm()">
     <div :class="bemm('top')">
-      <div :class="bemm('stage', ['', grid ? 'grid' : ''])">
-        <component :is="shown!.component" size="100%" :class="bemm('large')" :label="`${icon.label} icon, large`" />
+      <div ref="stage" :class="bemm('stage', ['', grid ? 'grid' : ''])">
+        <component :is="shown!.component" size="100%" :class="bemm('large')" :motion="motion || undefined" motion-on="click" :label="`${icon.label} icon, large`" />
         <label :class="bemm('grid-toggle')"><input v-model="grid" type="checkbox" /> Drawing grid</label>
       </div>
 
@@ -90,6 +98,11 @@ if (icon) {
         <section :class="bemm('copy')" aria-labelledby="icon-sign">
           <h2 id="icon-sign" :class="bemm('label')">Add a sign</h2>
           <SignPicker v-model="signName" />
+        </section>
+
+        <section :class="bemm('copy')" aria-labelledby="icon-motion">
+          <h2 id="icon-motion" :class="bemm('label')">Make it move</h2>
+          <MotionPicker v-model="motion" :icon="shown!.component" @play="play" />
         </section>
 
         <section :class="bemm('copy')" aria-label="Use this icon">
@@ -106,6 +119,7 @@ if (icon) {
             </button>
           </div>
           <CodeBlock :code="code" :label="`${FRAMEWORKS.find((entry) => entry.id === framework)?.label} code`" />
+          <p v-if="framework === 'svg' && motion" :class="bemm('quiet')">The SVG file stands still. Use one of the packages for movement.</p>
           <p v-if="framework !== 'svg'" :class="bemm('quiet')">The 2.0 packages are not on npm yet. The SVG works on its own.</p>
           <div :class="bemm('row')">
             <button type="button" class="button button--primary" @click="downloadSvg">Download SVG</button>
