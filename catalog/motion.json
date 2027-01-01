@@ -374,6 +374,46 @@
       "motion": "wiggle"
     },
     {
+      "name": "balloon|hot-air-balloon|lifebuoy",
+      "motion": "float"
+    },
+    {
+      "name": "hanger|medal|lamp|paperclip|backpack",
+      "motion": "swing"
+    },
+    {
+      "name": "sailboat",
+      "motion": "sway"
+    },
+    {
+      "name": "hammer|wrench|screwdriver|broom|gavel|hand-saw|eyedropper|eraser|sword|bone|hand|virus|theater-masks",
+      "motion": "wiggle"
+    },
+    {
+      "name": "pizza|ice-cream|drumstick|cheese|cherries|mushroom|donut|baseball|volleyball|shuttlecock|dumbbell|chess-pawn|trophy|gift",
+      "motion": "bounce"
+    },
+    {
+      "name": "phone",
+      "motion": "shake"
+    },
+    {
+      "name": "snowflake",
+      "motion": "spin"
+    },
+    {
+      "name": "dna",
+      "motion": "flip"
+    },
+    {
+      "name": "shuffle|playlist",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "ladder",
+      "motion": "nudge-up"
+    },
+    {
       "family": "american|basketball|soccer|tennis|toy",
       "motion": "bounce"
     },

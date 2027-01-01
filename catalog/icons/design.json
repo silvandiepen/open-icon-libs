@@ -1339,7 +1339,9 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "flip"
+    ]
   },
   {
     "id": "flip-vertical",
@@ -1365,6 +1367,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "flip"
+    ]
   }
 ]
