@@ -1,0 +1,961 @@
+[
+  {
+    "id": "armchair",
+    "name": "armchair",
+    "label": "Armchair",
+    "description": "An armchair with a high square back.",
+    "source": "misc/furniture-chair.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "seat",
+      "chair"
+    ],
+    "aliases": [
+      "chair"
+    ],
+    "family": "armchair",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "armchair-low",
+    "name": "armchair-low",
+    "label": "Armchair low",
+    "description": "An armchair with rounded arms and a straight back.",
+    "source": "misc/furniture-chair 2.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "seat",
+      "living-room"
+    ],
+    "aliases": [],
+    "family": "armchair",
+    "state": "low",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "armchair-rounded",
+    "name": "armchair-rounded",
+    "label": "Armchair rounded",
+    "description": "An armchair with a domed back.",
+    "source": "misc/furniture-chair 4.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "seat",
+      "living-room"
+    ],
+    "aliases": [],
+    "family": "armchair",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "armchair-wide",
+    "name": "armchair-wide",
+    "label": "Armchair wide",
+    "description": "An armchair with arms flaring outward.",
+    "source": "misc/furniture-chair 3.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "seat",
+      "living-room"
+    ],
+    "aliases": [],
+    "family": "armchair",
+    "state": "wide",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bed",
+    "name": "bed",
+    "label": "Bed",
+    "description": "A bed with two pillows.",
+    "source": "misc/furniture-bed.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "sleep",
+      "hotel",
+      "bedroom"
+    ],
+    "aliases": [
+      "double-bed"
+    ],
+    "family": "bed",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bed-double-striped",
+    "name": "bed-double-striped",
+    "label": "Bed double striped",
+    "description": "A double bed with two lines across the cover.",
+    "source": "misc/furniture-bed-2.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "sleep",
+      "bedroom"
+    ],
+    "aliases": [],
+    "family": "bed",
+    "state": "double-striped",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bed-king",
+    "name": "bed-king",
+    "label": "Bed king",
+    "description": "A wide bed with two pillows.",
+    "source": "misc/furniture-bed-king.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "sleep",
+      "hotel"
+    ],
+    "aliases": [],
+    "family": "bed",
+    "state": "king",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bed-king-striped",
+    "name": "bed-king-striped",
+    "label": "Bed king striped",
+    "description": "A wide bed with two lines across the cover.",
+    "source": "misc/furniture-bed-king-2.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "sleep",
+      "hotel"
+    ],
+    "aliases": [],
+    "family": "bed",
+    "state": "king-striped",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bed-single",
+    "name": "bed-single",
+    "label": "Bed single",
+    "description": "A single bed with one pillow.",
+    "source": "misc/furniture-bed-single.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "sleep",
+      "bedroom"
+    ],
+    "aliases": [],
+    "family": "bed",
+    "state": "single",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bed-single-striped",
+    "name": "bed-single-striped",
+    "label": "Bed single striped",
+    "description": "A single bed with two lines across the cover.",
+    "source": "misc/furniture-bed-single-2.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "sleep",
+      "bedroom"
+    ],
+    "aliases": [],
+    "family": "bed",
+    "state": "single-striped",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bedside-table",
+    "name": "bedside-table",
+    "label": "Bedside table",
+    "description": "A bedside table with a lamp.",
+    "source": "misc/furniture-bedside-table.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "lamp",
+      "nightstand"
+    ],
+    "aliases": [
+      "nightstand"
+    ],
+    "family": "bedside",
+    "state": "table",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "blender",
+    "name": "blender",
+    "label": "Blender",
+    "description": "A blender jug on its base.",
+    "source": "misc/blender.svg",
+    "category": "household",
+    "tags": [
+      "kitchen",
+      "smoothie",
+      "appliance"
+    ],
+    "aliases": [
+      "mixer"
+    ],
+    "family": "blender",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bookcase",
+    "name": "bookcase",
+    "label": "Bookcase",
+    "description": "A cabinet with shelves of books.",
+    "source": "misc/bookcase.svg",
+    "category": "household",
+    "tags": [
+      "shelves",
+      "library",
+      "furniture"
+    ],
+    "aliases": [
+      "bookshelf"
+    ],
+    "family": "bookcase",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cleaning-bucket",
+    "name": "cleaning-bucket",
+    "label": "Cleaning bucket",
+    "description": "A bucket with a cleaning cloth.",
+    "source": "misc/cleaning-bucket.svg",
+    "category": "household",
+    "tags": [
+      "mop",
+      "household",
+      "wash"
+    ],
+    "aliases": [
+      "bucket"
+    ],
+    "family": "cleaning",
+    "state": "bucket",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "desk",
+    "name": "desk",
+    "label": "Desk",
+    "description": "A desk with a single drawer.",
+    "source": "misc/furniture-desk.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "table",
+      "office"
+    ],
+    "aliases": [],
+    "family": "desk",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dresser",
+    "name": "dresser",
+    "label": "Dresser",
+    "description": "A dresser with an arched mirror.",
+    "source": "misc/furniture-dressoir.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "vanity",
+      "mirror"
+    ],
+    "aliases": [
+      "dressing-table"
+    ],
+    "family": "dresser",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "frame",
+    "name": "frame",
+    "label": "Frame",
+    "description": "A picture frame with a scalloped edge.",
+    "source": "misc/artwork-frame.svg",
+    "category": "household",
+    "tags": [
+      "picture",
+      "art",
+      "stamp"
+    ],
+    "aliases": [
+      "artwork"
+    ],
+    "family": "frame",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fridge",
+    "name": "fridge",
+    "label": "Fridge",
+    "description": "A refrigerator with a freezer door.",
+    "source": "misc/fridge.svg",
+    "category": "household",
+    "tags": [
+      "refrigerator",
+      "kitchen",
+      "cold"
+    ],
+    "aliases": [
+      "refrigerator"
+    ],
+    "family": "fridge",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hair-dryer",
+    "name": "hair-dryer",
+    "label": "Hair dryer",
+    "description": "A hair dryer with its cord.",
+    "source": "misc/hairdryer.svg",
+    "category": "household",
+    "tags": [
+      "bathroom",
+      "hair",
+      "salon"
+    ],
+    "aliases": [
+      "blow-dryer"
+    ],
+    "family": "hair",
+    "state": "dryer",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "iron",
+    "name": "iron",
+    "label": "Iron",
+    "description": "A clothes iron with steam holes.",
+    "source": "misc/iron.svg",
+    "category": "household",
+    "tags": [
+      "laundry",
+      "clothes",
+      "ironing"
+    ],
+    "aliases": [],
+    "family": "iron",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "kettle",
+    "name": "kettle",
+    "label": "Kettle",
+    "description": "An electric kettle on its base.",
+    "source": "misc/watercooker.svg",
+    "category": "household",
+    "tags": [
+      "water",
+      "boil",
+      "kitchen"
+    ],
+    "aliases": [
+      "electric-kettle"
+    ],
+    "family": "kettle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "light-bulb",
+    "name": "light-bulb",
+    "label": "Light bulb",
+    "description": "A light bulb with its filament.",
+    "source": "misc/bulb.svg",
+    "category": "household",
+    "tags": [
+      "idea",
+      "lamp",
+      "electricity"
+    ],
+    "aliases": [
+      "bulb",
+      "idea"
+    ],
+    "family": "light",
+    "state": "bulb",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "microwave",
+    "name": "microwave",
+    "label": "Microwave",
+    "description": "A microwave oven with a bowl inside.",
+    "source": "misc/microwave.svg",
+    "category": "household",
+    "tags": [
+      "kitchen",
+      "appliance",
+      "heat"
+    ],
+    "aliases": [],
+    "family": "microwave",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "oven",
+    "name": "oven",
+    "label": "Oven",
+    "description": "An oven with a window and control knobs.",
+    "source": "misc/oven.svg",
+    "category": "household",
+    "tags": [
+      "kitchen",
+      "bake",
+      "appliance"
+    ],
+    "aliases": [],
+    "family": "oven",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "radiator",
+    "name": "radiator",
+    "label": "Radiator",
+    "description": "Upright heating fins with a valve.",
+    "source": "wayfinding/icon_fire-hose.svg",
+    "category": "household",
+    "tags": [
+      "heating",
+      "warmth",
+      "hose-reel"
+    ],
+    "aliases": [
+      "heater"
+    ],
+    "family": "radiator",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shovel",
+    "name": "shovel",
+    "label": "Shovel",
+    "description": "A shovel held at an angle.",
+    "source": "ui/shovel.svg",
+    "category": "household",
+    "tags": [
+      "dig",
+      "garden",
+      "tool"
+    ],
+    "aliases": [
+      "spade"
+    ],
+    "family": "shovel",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "soap-bubbles",
+    "name": "soap-bubbles",
+    "label": "Soap bubbles",
+    "description": "A soap pump bottle next to bubbles.",
+    "source": "misc/liquid-soap.svg",
+    "category": "household",
+    "tags": [
+      "hygiene",
+      "wash",
+      "foam"
+    ],
+    "aliases": [
+      "liquid-soap"
+    ],
+    "family": "soap",
+    "state": "bubbles",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "soap-dispenser",
+    "name": "soap-dispenser",
+    "label": "Soap dispenser",
+    "description": "A pump bottle of liquid soap.",
+    "source": "misc/liquid-soap 2.svg",
+    "category": "household",
+    "tags": [
+      "hygiene",
+      "wash",
+      "bathroom"
+    ],
+    "aliases": [],
+    "family": "soap",
+    "state": "dispenser",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sofa",
+    "name": "sofa",
+    "label": "Sofa",
+    "description": "A two-seat sofa with straight back cushions.",
+    "source": "misc/furniture-couch 2.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "couch",
+      "living-room"
+    ],
+    "aliases": [
+      "couch"
+    ],
+    "family": "sofa",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sofa-cushions",
+    "name": "sofa-cushions",
+    "label": "Sofa cushions",
+    "description": "A sofa with two puffy back cushions and red legs.",
+    "source": "misc/furniture-couch 3.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "couch",
+      "seat"
+    ],
+    "aliases": [],
+    "family": "sofa",
+    "state": "cushions",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sofa-raised",
+    "name": "sofa-raised",
+    "label": "Sofa raised",
+    "description": "A square two-seat sofa on tall legs.",
+    "source": "misc/furniture-couch.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "couch",
+      "legs"
+    ],
+    "aliases": [],
+    "family": "sofa",
+    "state": "raised",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sofa-rounded",
+    "name": "sofa-rounded",
+    "label": "Sofa rounded",
+    "description": "A two-seat sofa with a rounded back.",
+    "source": "misc/furniture-couch 4.svg",
+    "category": "household",
+    "tags": [
+      "furniture",
+      "couch",
+      "seat"
+    ],
+    "aliases": [],
+    "family": "sofa",
+    "state": "rounded",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "spray-bottle",
+    "name": "spray-bottle",
+    "label": "Spray bottle",
+    "description": "A spray bottle releasing droplets.",
+    "source": "misc/cleaning-spray.svg",
+    "category": "household",
+    "tags": [
+      "cleaning",
+      "mist",
+      "household"
+    ],
+    "aliases": [
+      "cleaning-spray"
+    ],
+    "family": "spray",
+    "state": "bottle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stovetop",
+    "name": "stovetop",
+    "label": "Stovetop",
+    "description": "A hob with four burners.",
+    "source": "misc/stove.svg",
+    "category": "household",
+    "tags": [
+      "cooker",
+      "hob",
+      "kitchen"
+    ],
+    "aliases": [
+      "hob",
+      "stove"
+    ],
+    "family": "stovetop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toiletries",
+    "name": "toiletries",
+    "label": "Toiletries",
+    "description": "A bottle, a toothbrush and a comb.",
+    "source": "misc/bathroom-essentials.svg",
+    "category": "household",
+    "tags": [
+      "bathroom",
+      "toothbrush",
+      "hygiene"
+    ],
+    "aliases": [
+      "bathroom"
+    ],
+    "family": "toiletries",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wardrobe",
+    "name": "wardrobe",
+    "label": "Wardrobe",
+    "description": "A wardrobe with two doors and a drawer.",
+    "source": "misc/closet.svg",
+    "category": "household",
+    "tags": [
+      "closet",
+      "clothes",
+      "furniture"
+    ],
+    "aliases": [
+      "closet"
+    ],
+    "family": "wardrobe",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "washing-machine",
+    "name": "washing-machine",
+    "label": "Washing machine",
+    "description": "A front-loading washing machine.",
+    "source": "misc/washing machine.svg",
+    "category": "household",
+    "tags": [
+      "laundry",
+      "clothes",
+      "appliance"
+    ],
+    "aliases": [
+      "washer"
+    ],
+    "family": "washing",
+    "state": "machine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "window-blind",
+    "name": "window-blind",
+    "label": "Window blind",
+    "description": "A roller blind with a pull cord.",
+    "source": "misc/room-shade.svg",
+    "category": "household",
+    "tags": [
+      "shade",
+      "curtain",
+      "roller"
+    ],
+    "aliases": [
+      "roller-blind"
+    ],
+    "family": "window",
+    "state": "blind",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

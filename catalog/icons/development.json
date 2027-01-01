@@ -1,0 +1,861 @@
+[
+  {
+    "id": "ai-face",
+    "name": "ai-face",
+    "label": "AI face",
+    "description": "A smiling square robot face with circuit pins.",
+    "source": "misc/AI-face.svg",
+    "category": "development",
+    "tags": [
+      "bot",
+      "assistant",
+      "artificial-intelligence"
+    ],
+    "aliases": [
+      "bot"
+    ],
+    "family": "ai",
+    "state": "face",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "braces",
+    "name": "braces",
+    "label": "Braces",
+    "description": "A pair of curly braces.",
+    "source": "ui/code-brackets.svg",
+    "category": "development",
+    "tags": [
+      "code",
+      "curly",
+      "json"
+    ],
+    "aliases": [
+      "curly-braces"
+    ],
+    "family": "braces",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "braces-circle",
+    "name": "braces-circle",
+    "label": "Braces circle",
+    "description": "Curly braces inside a circle.",
+    "source": "ui/code-brackets-circled.svg",
+    "category": "development",
+    "tags": [
+      "code",
+      "curly",
+      "json"
+    ],
+    "aliases": [],
+    "family": "braces",
+    "state": "circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bug",
+    "name": "bug",
+    "label": "Bug",
+    "description": "A round bug with six legs.",
+    "source": "ui/bug.svg",
+    "category": "development",
+    "tags": [
+      "insect",
+      "debug",
+      "error"
+    ],
+    "aliases": [
+      "debug"
+    ],
+    "family": "bug",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-bar-square",
+    "name": "chart-bar-square",
+    "label": "Chart bar square",
+    "description": "Three bars inside a square.",
+    "source": "ui/chart-bars-squared.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "graph",
+      "analytics"
+    ],
+    "aliases": [],
+    "family": "chart",
+    "state": "bar-square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-bubbles",
+    "name": "chart-bubbles",
+    "label": "Chart bubbles",
+    "description": "Three circles of different sizes.",
+    "source": "ui/chart-bubbles.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "scatter",
+      "data"
+    ],
+    "aliases": [
+      "bubble-chart"
+    ],
+    "family": "chart",
+    "state": "bubbles",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-candles",
+    "name": "chart-candles",
+    "label": "Chart candles",
+    "description": "Two candlesticks as used in price charts.",
+    "source": "ui/chart-candles.svg",
+    "category": "development",
+    "tags": [
+      "stocks",
+      "trading",
+      "finance"
+    ],
+    "aliases": [
+      "candlestick-chart"
+    ],
+    "family": "chart",
+    "state": "candles",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-gauge",
+    "name": "chart-gauge",
+    "label": "Chart gauge",
+    "description": "A half ring split into segments.",
+    "source": "ui/chart-half-circle.svg",
+    "category": "development",
+    "tags": [
+      "half-donut",
+      "statistics",
+      "meter"
+    ],
+    "aliases": [
+      "half-donut"
+    ],
+    "family": "chart",
+    "state": "gauge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-growth",
+    "name": "chart-growth",
+    "label": "Chart growth",
+    "description": "Bars under a rising zigzag arrow.",
+    "source": "misc/graph-up.svg",
+    "category": "development",
+    "tags": [
+      "increase",
+      "trend",
+      "analytics"
+    ],
+    "aliases": [
+      "trending-up"
+    ],
+    "family": "chart",
+    "state": "growth",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-growth-curve",
+    "name": "chart-growth-curve",
+    "label": "Chart growth curve",
+    "description": "Bars under a rising curved arrow.",
+    "source": "misc/graph-up-round.svg",
+    "category": "development",
+    "tags": [
+      "increase",
+      "trend",
+      "statistics"
+    ],
+    "aliases": [],
+    "family": "chart",
+    "state": "growth-curve",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-line",
+    "name": "chart-line",
+    "label": "Chart line",
+    "description": "A rising line on two axes.",
+    "source": "ui/chart-line.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "trend",
+      "axes"
+    ],
+    "aliases": [
+      "graph"
+    ],
+    "family": "chart",
+    "state": "line",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-line-square",
+    "name": "chart-line-square",
+    "label": "Chart line square",
+    "description": "A rising line inside a square.",
+    "source": "ui/chart-line-squared.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "trend",
+      "graph"
+    ],
+    "aliases": [],
+    "family": "chart",
+    "state": "line-square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-pie",
+    "name": "chart-pie",
+    "label": "Chart pie",
+    "description": "A pie chart with one slice pulled out.",
+    "source": "ui/chart-pie.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "share",
+      "proportion"
+    ],
+    "aliases": [
+      "pie-chart"
+    ],
+    "family": "chart",
+    "state": "pie",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "code",
+    "name": "code",
+    "label": "Code",
+    "description": "A pair of angle brackets.",
+    "source": "ui/code-chevrons-open.svg",
+    "category": "development",
+    "tags": [
+      "angle-brackets",
+      "html",
+      "developer"
+    ],
+    "aliases": [
+      "angle-brackets"
+    ],
+    "family": "code",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "code-circle",
+    "name": "code-circle",
+    "label": "Code circle",
+    "description": "Angle brackets inside a circle.",
+    "source": "ui/code-chevrons-open-circled.svg",
+    "category": "development",
+    "tags": [
+      "tag",
+      "html",
+      "developer"
+    ],
+    "aliases": [],
+    "family": "code",
+    "state": "circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "code-slash",
+    "name": "code-slash",
+    "label": "Code slash",
+    "description": "Angle brackets around a slash.",
+    "source": "ui/code-chevrons.svg",
+    "category": "development",
+    "tags": [
+      "tag",
+      "html",
+      "developer"
+    ],
+    "aliases": [],
+    "family": "code",
+    "state": "slash",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "code-slash-circle",
+    "name": "code-slash-circle",
+    "label": "Code slash circle",
+    "description": "Angle brackets and a slash inside a circle.",
+    "source": "ui/code-chevrons-circled.svg",
+    "category": "development",
+    "tags": [
+      "tag",
+      "html",
+      "developer"
+    ],
+    "aliases": [],
+    "family": "code",
+    "state": "slash-circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dashboard",
+    "name": "dashboard",
+    "label": "Dashboard",
+    "description": "A dial with tick marks and a needle.",
+    "source": "ui/dashboard.svg",
+    "category": "development",
+    "tags": [
+      "gauge",
+      "overview",
+      "speed"
+    ],
+    "aliases": [
+      "gauge"
+    ],
+    "family": "dashboard",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-branch",
+    "name": "git-branch",
+    "label": "Git branch",
+    "description": "Two commits joined to one line that forks.",
+    "source": "ui/git-branch.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "fork",
+      "code"
+    ],
+    "aliases": [
+      "branch-code"
+    ],
+    "family": "git",
+    "state": "branch",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-compare",
+    "name": "git-compare",
+    "label": "Git compare",
+    "description": "Two commits with arrows pointing at each other.",
+    "source": "ui/git-compare.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "diff",
+      "changes"
+    ],
+    "aliases": [
+      "diff"
+    ],
+    "family": "git",
+    "state": "compare",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-fork",
+    "name": "git-fork",
+    "label": "Git fork",
+    "description": "Two commits joining into one below.",
+    "source": "ui/git-repo-fork.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "repository",
+      "copy"
+    ],
+    "aliases": [
+      "fork"
+    ],
+    "family": "git",
+    "state": "fork",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-merge",
+    "name": "git-merge",
+    "label": "Git merge",
+    "description": "A branch joining back into a line.",
+    "source": "ui/git-merge.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "join",
+      "combine"
+    ],
+    "aliases": [
+      "merge"
+    ],
+    "family": "git",
+    "state": "merge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-merge-queue",
+    "name": "git-merge-queue",
+    "label": "Git merge queue",
+    "description": "A commit line with queued dots joining it.",
+    "source": "ui/git-merge-queue.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "waiting",
+      "pull-request"
+    ],
+    "aliases": [],
+    "family": "git",
+    "state": "merge-queue",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-pull-request",
+    "name": "git-pull-request",
+    "label": "Git pull request",
+    "description": "A branch arrowing back toward another line.",
+    "source": "ui/git-pull-request.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "review",
+      "code"
+    ],
+    "aliases": [
+      "pull-request"
+    ],
+    "family": "git",
+    "state": "pull-request",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-pull-request-closed",
+    "name": "git-pull-request-closed",
+    "label": "Git pull request closed",
+    "description": "A pull request with a crossed-out branch.",
+    "source": "ui/git-pull-request-closed.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "rejected",
+      "code"
+    ],
+    "aliases": [],
+    "family": "git",
+    "state": "pull-request-closed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "git-pull-request-draft",
+    "name": "git-pull-request-draft",
+    "label": "Git pull request draft",
+    "description": "A pull request with a dotted branch.",
+    "source": "ui/git-pull-request-draft.svg",
+    "category": "development",
+    "tags": [
+      "version-control",
+      "work-in-progress",
+      "code"
+    ],
+    "aliases": [],
+    "family": "git",
+    "state": "pull-request-draft",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "idea-process",
+    "name": "idea-process",
+    "label": "Idea process",
+    "description": "A light bulb feeding an arrow into a gear.",
+    "source": "misc/idea-factory.svg",
+    "category": "development",
+    "tags": [
+      "innovation",
+      "production",
+      "invention"
+    ],
+    "aliases": [],
+    "family": "idea",
+    "state": "process",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "meter",
+    "name": "meter",
+    "label": "Meter",
+    "description": "A plain dial with a pointed needle.",
+    "source": "ui/performance.svg",
+    "category": "development",
+    "tags": [
+      "performance",
+      "gauge",
+      "speed"
+    ],
+    "aliases": [],
+    "family": "meter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "robot",
+    "name": "robot",
+    "label": "Robot",
+    "description": "A robot head with antenna on a stand.",
+    "source": "misc/ai-robot.svg",
+    "category": "development",
+    "tags": [
+      "bot",
+      "machine",
+      "automation"
+    ],
+    "aliases": [
+      "android"
+    ],
+    "family": "robot",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speedometer",
+    "name": "speedometer",
+    "label": "Speedometer",
+    "description": "A dial with tick marks and a pointed needle.",
+    "source": "ui/performance-2.svg",
+    "category": "development",
+    "tags": [
+      "performance",
+      "speed",
+      "meter"
+    ],
+    "aliases": [
+      "performance"
+    ],
+    "family": "speedometer",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "terminal",
+    "name": "terminal",
+    "label": "Terminal",
+    "description": "A terminal window with a prompt.",
+    "source": "media/icon_terminal.svg",
+    "category": "development",
+    "tags": [
+      "console",
+      "shell",
+      "command-line"
+    ],
+    "aliases": [
+      "console"
+    ],
+    "family": "terminal",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "website",
+    "name": "website",
+    "label": "Website",
+    "description": "A browser window with a pointer clicking in it.",
+    "source": "media/icon_website.svg",
+    "category": "development",
+    "tags": [
+      "web",
+      "browser",
+      "page",
+      "click"
+    ],
+    "aliases": [
+      "webpage"
+    ],
+    "family": "website",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "window-browser",
+    "name": "window-browser",
+    "label": "Window browser",
+    "description": "A browser window with an address bar.",
+    "source": "ui/window-browser.svg",
+    "category": "development",
+    "tags": [
+      "web",
+      "page",
+      "app"
+    ],
+    "aliases": [
+      "browser"
+    ],
+    "family": "window",
+    "state": "browser",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "window-code",
+    "name": "window-code",
+    "label": "Window code",
+    "description": "A window with angle brackets.",
+    "source": "ui/window-code.svg",
+    "category": "development",
+    "tags": [
+      "developer",
+      "editor",
+      "inspect"
+    ],
+    "aliases": [],
+    "family": "window",
+    "state": "code",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

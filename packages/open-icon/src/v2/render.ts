@@ -25,7 +25,7 @@ const visibility = ({ from, until }: IconNode): string => {
 const isHidden = ({ state }: IconNode, on = false): boolean => state !== undefined && (state === 'on') !== on;
 
 const shapeStyle = (node: IconNode): Style => {
-	const { fill, stroke, width = 1, cap, join, dot, max, from, until, cut } = node;
+	const { fill, stroke, width = 1, cap, join, dot, dash, max, from, until, cut } = node;
 	const clipped: Style = cut ? { clipPath: cut } : {};
 	const shown = from === undefined && until === undefined ? undefined : visibility(node);
 	if (!stroke) {
@@ -45,9 +45,10 @@ const shapeStyle = (node: IconNode): Style => {
 		stroke: stroke === 'accent' ? `var(--icon-stroke-color-secondary, ${LINE_COLOR})` : LINE_COLOR,
 		// Firefox drops a calculated width without a unit and draws a hairline.
 		strokeWidth: width === 1 && max === undefined ? chosen : `calc(${limited} * ${width}px)`,
-		strokeLinecap: dot && cap ? cap : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,
+		strokeLinecap: dash || (dot && cap) ? (cap ?? 'butt') : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,
 		strokeLinejoin: `var(--icon-stroke-linejoin, ${join ?? 'miter'})`,
 		strokeMiterlimit: '10',
+		...(dash ? { strokeDasharray: dash } : {}),
 	};
 };
 
@@ -58,12 +59,13 @@ export const nodeStyle = (node: IconNode, { on }: IconSettings = {}): Style => (
 	...(node.turn ? { transformOrigin: '36px 36px', transform: on ? node.turn : 'none' } : {}),
 });
 
-/** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length. */
+/** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length, and a
+  * dashed line would lose its dashes, so it fades in instead. */
 export const nodeAttributes = (node: IconNode, { motion, on }: IconSettings = {}): Record<string, string> => ({
 	...node.geometry,
 	...(isHidden(node, on) ? { 'data-hidden': '' } : {}),
 	...(node.part ? { 'data-part': node.part } : {}),
-	...(motion === 'draw' && node.stroke && !node.dot ? { pathLength: '1' } : {}),
+	...(motion === 'draw' && node.stroke && !node.dot && !node.dash ? { pathLength: '1' } : {}),
 });
 
 /** Attributes of the svg element. */

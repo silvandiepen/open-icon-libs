@@ -1,0 +1,711 @@
+[
+  {
+    "id": "chevron-double-down",
+    "name": "chevron-double-down",
+    "label": "Chevron double down",
+    "description": "Two stacked chevrons pointing down.",
+    "source": "arrows/icon_chevron-double-down.svg",
+    "category": "navigation",
+    "tags": [
+      "scroll",
+      "bottom",
+      "expand"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "double-down",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-double-left",
+    "name": "chevron-double-left",
+    "label": "Chevron double left",
+    "description": "Two chevrons pointing left.",
+    "source": "arrows/icon_chevron-double-left.svg",
+    "category": "navigation",
+    "tags": [
+      "first",
+      "rewind",
+      "back"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "double-left",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-double-right",
+    "name": "chevron-double-right",
+    "label": "Chevron double right",
+    "description": "Two chevrons pointing right.",
+    "source": "arrows/icon_chevron-double-right.svg",
+    "category": "navigation",
+    "tags": [
+      "last",
+      "skip",
+      "next"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "double-right",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-double-up",
+    "name": "chevron-double-up",
+    "label": "Chevron double up",
+    "description": "Two stacked chevrons pointing up.",
+    "source": "arrows/icon_chevron-double-up.svg",
+    "category": "navigation",
+    "tags": [
+      "scroll",
+      "top",
+      "collapse"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "double-up",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-down",
+    "name": "chevron-down",
+    "label": "Chevron down",
+    "description": "Indicate downward navigation with a compact chevron.",
+    "source": "arrows/icon_chevron-down.svg",
+    "category": "navigation",
+    "tags": [
+      "direction",
+      "expand"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "default",
+    "direction": "down",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-left",
+    "name": "chevron-left",
+    "label": "Chevron left",
+    "description": "Indicate a previous item with a compact left chevron.",
+    "source": "arrows/icon_chevron-left.svg",
+    "category": "navigation",
+    "tags": [
+      "direction",
+      "previous"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "default",
+    "direction": "left",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-right",
+    "name": "chevron-right",
+    "label": "Chevron right",
+    "description": "Indicate a next item with a compact right chevron.",
+    "source": "arrows/icon_chevron-right.svg",
+    "category": "navigation",
+    "tags": [
+      "direction",
+      "next"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "default",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-up",
+    "name": "chevron-up",
+    "label": "Chevron up",
+    "description": "Indicate upward navigation with a compact chevron.",
+    "source": "arrows/icon_chevron-up.svg",
+    "category": "navigation",
+    "tags": [
+      "direction",
+      "collapse"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "default",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevron-up-to-line",
+    "name": "chevron-up-to-line",
+    "label": "Chevron up to line",
+    "description": "A chevron pointing up at a line.",
+    "source": "ui/key-previous-up.svg",
+    "category": "navigation",
+    "tags": [
+      "previous",
+      "top",
+      "page-up"
+    ],
+    "aliases": [],
+    "family": "chevron",
+    "state": "up-to-line",
+    "direction": "up",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevrons-close-horizontal",
+    "name": "chevrons-close-horizontal",
+    "label": "Chevrons close horizontal",
+    "description": "Two chevrons pointing toward each other from left and right.",
+    "source": "arrows/icon_chevron-connect.svg",
+    "category": "navigation",
+    "tags": [
+      "collapse",
+      "connect",
+      "columns"
+    ],
+    "aliases": [],
+    "family": "chevrons",
+    "state": "close-horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevrons-close-vertical",
+    "name": "chevrons-close-vertical",
+    "label": "Chevrons close vertical",
+    "description": "Two chevrons pointing toward each other from above and below.",
+    "source": "arrows/icon_chevron-connect 2.svg",
+    "category": "navigation",
+    "tags": [
+      "collapse",
+      "fold",
+      "rows"
+    ],
+    "aliases": [
+      "unfold-less"
+    ],
+    "family": "chevrons",
+    "state": "close-vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevrons-open-horizontal",
+    "name": "chevrons-open-horizontal",
+    "label": "Chevrons open horizontal",
+    "description": "Two chevrons pointing away from each other left and right.",
+    "source": "arrows/icon_chevron-disconnect.svg",
+    "category": "navigation",
+    "tags": [
+      "expand",
+      "disconnect",
+      "columns"
+    ],
+    "aliases": [],
+    "family": "chevrons",
+    "state": "open-horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chevrons-open-vertical",
+    "name": "chevrons-open-vertical",
+    "label": "Chevrons open vertical",
+    "description": "Two chevrons pointing away from each other up and down.",
+    "source": "arrows/icon_chevron-disconnect 2.svg",
+    "category": "navigation",
+    "tags": [
+      "expand",
+      "unfold",
+      "rows"
+    ],
+    "aliases": [
+      "unfold-more"
+    ],
+    "family": "chevrons",
+    "state": "open-vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "globe",
+    "name": "globe",
+    "label": "Globe",
+    "description": "A globe with latitude and longitude lines.",
+    "source": "ui/globe.svg",
+    "category": "navigation",
+    "tags": [
+      "world",
+      "web",
+      "internet",
+      "language"
+    ],
+    "aliases": [
+      "web",
+      "internet"
+    ],
+    "family": "globe",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "globe-accent",
+    "name": "globe-accent",
+    "label": "Globe accent",
+    "description": "A globe with red grid lines.",
+    "source": "ui/icon_globe.svg",
+    "category": "navigation",
+    "tags": [
+      "world",
+      "web",
+      "language"
+    ],
+    "aliases": [],
+    "family": "globe",
+    "state": "accent",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "globe-grid",
+    "name": "globe-grid",
+    "label": "Globe grid",
+    "description": "A globe with curved grid lines and no equator line.",
+    "source": "ui/globe-2.svg",
+    "category": "navigation",
+    "tags": [
+      "world",
+      "web",
+      "language"
+    ],
+    "aliases": [],
+    "family": "globe",
+    "state": "grid",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "home",
+    "name": "home",
+    "label": "Home",
+    "description": "Open the home view using a house outline.",
+    "source": "ui/building-house.svg",
+    "category": "navigation",
+    "tags": [
+      "start",
+      "building"
+    ],
+    "aliases": [
+      "house"
+    ],
+    "family": "home",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "menu",
+    "name": "menu",
+    "label": "Menu",
+    "description": "Open the navigation with three lines.",
+    "source": "ui/menu.svg",
+    "category": "navigation",
+    "tags": [
+      "navigation",
+      "lines"
+    ],
+    "aliases": [
+      "hamburger-menu"
+    ],
+    "family": "menu",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "more-circle",
+    "name": "more-circle",
+    "label": "More circle",
+    "description": "Three dots inside a circle.",
+    "source": "special-characters/three-dots-circled.svg",
+    "category": "navigation",
+    "tags": [
+      "options",
+      "overflow",
+      "menu"
+    ],
+    "aliases": [],
+    "family": "more",
+    "state": "circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "more-diagonal-falling",
+    "name": "more-diagonal-falling",
+    "label": "More diagonal falling",
+    "description": "Three dots running down from left to right.",
+    "source": "special-characters/three-dots-diagonal-major.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "ellipsis",
+      "options"
+    ],
+    "aliases": [],
+    "family": "more",
+    "state": "diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "more-diagonal-rising",
+    "name": "more-diagonal-rising",
+    "label": "More diagonal rising",
+    "description": "Three dots running up from left to right.",
+    "source": "special-characters/three-dots-diagonal-minor.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "ellipsis",
+      "options"
+    ],
+    "aliases": [],
+    "family": "more",
+    "state": "diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "more-horizontal",
+    "name": "more-horizontal",
+    "label": "More horizontal",
+    "description": "Three dots in a row.",
+    "source": "special-characters/three-dots-horizontal.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "ellipsis",
+      "options",
+      "overflow"
+    ],
+    "aliases": [
+      "more",
+      "ellipsis"
+    ],
+    "family": "more",
+    "state": "horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "more-outline",
+    "name": "more-outline",
+    "label": "More outline",
+    "description": "Three small rings in a row.",
+    "source": "special-characters/three-dots-lines.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "ellipsis",
+      "rings"
+    ],
+    "aliases": [],
+    "family": "more",
+    "state": "outline",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "more-vertical",
+    "name": "more-vertical",
+    "label": "More vertical",
+    "description": "Three dots in a column.",
+    "source": "special-characters/three-dots-vertical.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "kebab",
+      "options",
+      "overflow"
+    ],
+    "aliases": [
+      "kebab"
+    ],
+    "family": "more",
+    "state": "vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "two-dots-diagonal-falling",
+    "name": "two-dots-diagonal-falling",
+    "label": "Two dots diagonal falling",
+    "description": "Two dots placed on a falling diagonal.",
+    "source": "special-characters/two-dots-diagonal-minor.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "separator"
+    ],
+    "aliases": [],
+    "family": "two",
+    "state": "dots-diagonal-falling",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "two-dots-diagonal-rising",
+    "name": "two-dots-diagonal-rising",
+    "label": "Two dots diagonal rising",
+    "description": "Two dots placed on a rising diagonal.",
+    "source": "special-characters/two-dots-diagonal-major.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "separator"
+    ],
+    "aliases": [],
+    "family": "two",
+    "state": "dots-diagonal-rising",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "two-dots-horizontal",
+    "name": "two-dots-horizontal",
+    "label": "Two dots horizontal",
+    "description": "Two dots side by side.",
+    "source": "special-characters/two-dots-horizontal.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "pair",
+      "separator"
+    ],
+    "aliases": [],
+    "family": "two",
+    "state": "dots-horizontal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "two-dots-outline",
+    "name": "two-dots-outline",
+    "label": "Two dots outline",
+    "description": "Two small rings side by side.",
+    "source": "special-characters/two-dots-lines.svg",
+    "category": "navigation",
+    "tags": [
+      "rings",
+      "pair",
+      "separator"
+    ],
+    "aliases": [],
+    "family": "two",
+    "state": "dots-outline",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "two-dots-vertical",
+    "name": "two-dots-vertical",
+    "label": "Two dots vertical",
+    "description": "Two dots above each other.",
+    "source": "special-characters/two-dots-vertical.svg",
+    "category": "navigation",
+    "tags": [
+      "dots",
+      "colon",
+      "separator"
+    ],
+    "aliases": [
+      "colon"
+    ],
+    "family": "two",
+    "state": "dots-vertical",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

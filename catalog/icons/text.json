@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "ai",
+    "name": "ai",
+    "label": "AI",
+    "description": "The letters AI.",
+    "source": "misc/AI-letters.svg",
+    "category": "text",
+    "tags": [
+      "artificial-intelligence",
+      "letters",
+      "label"
+    ],
+    "aliases": [],
+    "family": "ai",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ai-circle",
+    "name": "ai-circle",
+    "label": "AI circle",
+    "description": "The letters AI inside a circle.",
+    "source": "misc/AI-letters-circled.svg",
+    "category": "text",
+    "tags": [
+      "artificial-intelligence",
+      "letters",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "ai",
+    "state": "circle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ai-square",
+    "name": "ai-square",
+    "label": "AI square",
+    "description": "The letters AI inside a square.",
+    "source": "misc/AI-letters-blocked.svg",
+    "category": "text",
+    "tags": [
+      "artificial-intelligence",
+      "letters",
+      "badge"
+    ],
+    "aliases": [],
+    "family": "ai",
+    "state": "square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "asterisk",
+    "name": "asterisk",
+    "label": "Asterisk",
+    "description": "An eight-armed asterisk.",
+    "source": "ui/radar3.svg",
+    "category": "text",
+    "tags": [
+      "required",
+      "wildcard",
+      "star"
+    ],
+    "aliases": [
+      "wildcard"
+    ],
+    "family": "asterisk",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "baht",
+    "name": "baht",
+    "label": "Baht",
+    "description": "The Thai baht currency sign.",
+    "source": "special-characters/baht-symbol.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "thailand",
+      "money"
+    ],
+    "aliases": [
+      "thai-baht"
+    ],
+    "family": "baht",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-done",
+    "name": "checklist-done",
+    "label": "Checklist done",
+    "description": "A list of three ticked items.",
+    "source": "ui/checklist-success.svg",
+    "category": "text",
+    "tags": [
+      "tasks",
+      "complete",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "done",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-done-failed",
+    "name": "checklist-done-failed",
+    "label": "Checklist done failed",
+    "description": "A list with a ticked item and a crossed item.",
+    "source": "ui/checklist-success-error.svg",
+    "category": "text",
+    "tags": [
+      "results",
+      "tests",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "done-failed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-failed",
+    "name": "checklist-failed",
+    "label": "Checklist failed",
+    "description": "A list of three crossed items.",
+    "source": "ui/checklist-error.svg",
+    "category": "text",
+    "tags": [
+      "tasks",
+      "errors",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "failed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-mixed",
+    "name": "checklist-mixed",
+    "label": "Checklist mixed",
+    "description": "A list with crossed, open and ticked items.",
+    "source": "ui/checklist-multi.svg",
+    "category": "text",
+    "tags": [
+      "tasks",
+      "status",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "mixed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-pending",
+    "name": "checklist-pending",
+    "label": "Checklist pending",
+    "description": "A list of three open items.",
+    "source": "ui/checklist-empty.svg",
+    "category": "text",
+    "tags": [
+      "tasks",
+      "todo",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "pending",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-pending-done",
+    "name": "checklist-pending-done",
+    "label": "Checklist pending done",
+    "description": "A list with an open item and a ticked item.",
+    "source": "ui/checklist-empty-success.svg",
+    "category": "text",
+    "tags": [
+      "tasks",
+      "progress",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "pending-done",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "checklist-pending-failed",
+    "name": "checklist-pending-failed",
+    "label": "Checklist pending failed",
+    "description": "A list with an open item and a crossed item.",
+    "source": "ui/checklist-empty-error.svg",
+    "category": "text",
+    "tags": [
+      "tasks",
+      "validation",
+      "list"
+    ],
+    "aliases": [],
+    "family": "checklist",
+    "state": "pending-failed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cursor-text",
+    "name": "cursor-text",
+    "label": "Cursor text",
+    "description": "A text insertion cursor.",
+    "source": "ui/pointer-text.svg",
+    "category": "text",
+    "tags": [
+      "insert",
+      "caret",
+      "typing"
+    ],
+    "aliases": [
+      "i-beam"
+    ],
+    "family": "cursor",
+    "state": "text",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-eight",
+    "name": "digit-eight",
+    "label": "Digit eight",
+    "description": "The number eight in seven-segment display style.",
+    "source": "special-characters/digit-digital-8.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "eight",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-five",
+    "name": "digit-five",
+    "label": "Digit five",
+    "description": "The number five in seven-segment display style.",
+    "source": "special-characters/digit-digital-5.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "five",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-four",
+    "name": "digit-four",
+    "label": "Digit four",
+    "description": "The number four in seven-segment display style.",
+    "source": "special-characters/digit-digital-4.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "four",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-nine",
+    "name": "digit-nine",
+    "label": "Digit nine",
+    "description": "The number nine in seven-segment display style.",
+    "source": "special-characters/digit-digital-9.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "nine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-one",
+    "name": "digit-one",
+    "label": "Digit one",
+    "description": "The number one in seven-segment display style.",
+    "source": "special-characters/digit-digital-1.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "one",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-seven",
+    "name": "digit-seven",
+    "label": "Digit seven",
+    "description": "The number seven in seven-segment display style.",
+    "source": "special-characters/digit-digital-7.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "seven",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-six",
+    "name": "digit-six",
+    "label": "Digit six",
+    "description": "The number six in seven-segment display style.",
+    "source": "special-characters/digit-digital-6.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "six",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-three",
+    "name": "digit-three",
+    "label": "Digit three",
+    "description": "The number three in seven-segment display style.",
+    "source": "special-characters/digit-digital-3.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "three",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-two",
+    "name": "digit-two",
+    "label": "Digit two",
+    "description": "The number two in seven-segment display style.",
+    "source": "special-characters/digit-digital-2.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "two",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "digit-zero",
+    "name": "digit-zero",
+    "label": "Digit zero",
+    "description": "The number zero in seven-segment display style.",
+    "source": "special-characters/digit-digtal-0.svg",
+    "category": "text",
+    "tags": [
+      "number",
+      "seven-segment",
+      "display"
+    ],
+    "aliases": [],
+    "family": "digit",
+    "state": "zero",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dollar",
+    "name": "dollar",
+    "label": "Dollar",
+    "description": "The dollar currency sign.",
+    "source": "special-characters/dollar.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "usd"
+    ],
+    "aliases": [
+      "usd"
+    ],
+    "family": "dollar",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "euro",
+    "name": "euro",
+    "label": "Euro",
+    "description": "The euro currency sign.",
+    "source": "special-characters/euro.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "eur"
+    ],
+    "aliases": [
+      "eur"
+    ],
+    "family": "euro",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "female",
+    "name": "female",
+    "label": "Female",
+    "description": "The female symbol, a circle with a cross below.",
+    "source": "special-characters/symbol-female.svg",
+    "category": "text",
+    "tags": [
+      "gender",
+      "woman",
+      "venus"
+    ],
+    "aliases": [
+      "venus"
+    ],
+    "family": "female",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "list",
+    "name": "list",
+    "label": "List",
+    "description": "A list with ring bullets.",
+    "source": "ui/list-dots.svg",
+    "category": "text",
+    "tags": [
+      "bullets",
+      "items",
+      "unordered"
+    ],
+    "aliases": [
+      "bullet-list"
+    ],
+    "family": "list",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "list-add",
+    "name": "list-add",
+    "label": "List add",
+    "description": "Text lines with a plus sign.",
+    "source": "ui/add-lines.svg",
+    "category": "text",
+    "tags": [
+      "playlist",
+      "queue",
+      "items"
+    ],
+    "aliases": [
+      "add-to-list"
+    ],
+    "family": "list",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "list-checks",
+    "name": "list-checks",
+    "label": "List checks",
+    "description": "A list with ticks and an empty circle.",
+    "source": "ui/list-checklist.svg",
+    "category": "text",
+    "tags": [
+      "checklist",
+      "todo",
+      "tasks"
+    ],
+    "aliases": [
+      "checklist",
+      "todo"
+    ],
+    "family": "list",
+    "state": "checks",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "list-numbered",
+    "name": "list-numbered",
+    "label": "List numbered",
+    "description": "A list numbered one to three.",
+    "source": "ui/list-numbered.svg",
+    "category": "text",
+    "tags": [
+      "ordered",
+      "numbers",
+      "steps"
+    ],
+    "aliases": [
+      "ordered-list"
+    ],
+    "family": "list",
+    "state": "numbered",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "list-remove",
+    "name": "list-remove",
+    "label": "List remove",
+    "description": "Text lines with a cross.",
+    "source": "ui/remove-lines.svg",
+    "category": "text",
+    "tags": [
+      "playlist",
+      "queue",
+      "delete"
+    ],
+    "aliases": [
+      "remove-from-list"
+    ],
+    "family": "list",
+    "state": "remove",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "male",
+    "name": "male",
+    "label": "Male",
+    "description": "The male symbol, a circle with an arrow.",
+    "source": "special-characters/symbol-male.svg",
+    "category": "text",
+    "tags": [
+      "gender",
+      "man",
+      "mars"
+    ],
+    "aliases": [
+      "mars"
+    ],
+    "family": "male",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "paragraph",
+    "name": "paragraph",
+    "label": "Paragraph",
+    "description": "The paragraph mark.",
+    "source": "ui/paragraph.svg",
+    "category": "text",
+    "tags": [
+      "pilcrow",
+      "formatting",
+      "text"
+    ],
+    "aliases": [
+      "pilcrow"
+    ],
+    "family": "paragraph",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "per-mille",
+    "name": "per-mille",
+    "label": "Per mille",
+    "description": "A per mille sign.",
+    "source": "special-characters/promille.svg",
+    "category": "text",
+    "tags": [
+      "ratio",
+      "rate",
+      "thousand"
+    ],
+    "aliases": [
+      "promille"
+    ],
+    "family": "per",
+    "state": "mille",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "percent",
+    "name": "percent",
+    "label": "Percent",
+    "description": "A percent sign.",
+    "source": "special-characters/percentage.svg",
+    "category": "text",
+    "tags": [
+      "discount",
+      "ratio",
+      "rate"
+    ],
+    "aliases": [
+      "percentage"
+    ],
+    "family": "percent",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pound",
+    "name": "pound",
+    "label": "Pound",
+    "description": "The pound sterling sign.",
+    "source": "special-characters/pound-symbol.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "gbp",
+      "sterling"
+    ],
+    "aliases": [
+      "gbp"
+    ],
+    "family": "pound",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ruble",
+    "name": "ruble",
+    "label": "Ruble",
+    "description": "The Russian ruble sign.",
+    "source": "special-characters/rubles-symbol.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "rub"
+    ],
+    "aliases": [
+      "rouble"
+    ],
+    "family": "ruble",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rupee",
+    "name": "rupee",
+    "label": "Rupee",
+    "description": "The Indian rupee sign.",
+    "source": "special-characters/rupee-symbol.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "india",
+      "inr"
+    ],
+    "aliases": [
+      "inr"
+    ],
+    "family": "rupee",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sort-longest-first",
+    "name": "sort-longest-first",
+    "label": "Sort longest first",
+    "description": "A downward arrow beside lines that get shorter downward.",
+    "source": "ui/text-order-asc.svg",
+    "category": "text",
+    "tags": [
+      "order",
+      "arrange",
+      "descending"
+    ],
+    "aliases": [
+      "sort-descending"
+    ],
+    "family": "sort",
+    "state": "longest-first",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sort-shortest-first",
+    "name": "sort-shortest-first",
+    "label": "Sort shortest first",
+    "description": "An upward arrow beside lines that get longer downward.",
+    "source": "ui/text-order-desc.svg",
+    "category": "text",
+    "tags": [
+      "order",
+      "arrange",
+      "ascending"
+    ],
+    "aliases": [
+      "sort-ascending"
+    ],
+    "family": "sort",
+    "state": "shortest-first",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-align-center",
+    "name": "text-align-center",
+    "label": "Text align center",
+    "description": "Lines of text centred.",
+    "source": "ui/text-align-center.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "middle"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "align-center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-align-left",
+    "name": "text-align-left",
+    "label": "Text align left",
+    "description": "Lines of text aligned to the left.",
+    "source": "ui/text-align-left.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "start"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "align-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-align-right",
+    "name": "text-align-right",
+    "label": "Text align right",
+    "description": "Lines of text aligned to the right.",
+    "source": "ui/text-align-right.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "end"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "align-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-bold",
+    "name": "text-bold",
+    "label": "Text bold",
+    "description": "A bold letter B.",
+    "source": "ui/text-bold.svg",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "strong",
+      "weight"
+    ],
+    "aliases": [
+      "bold"
+    ],
+    "family": "text",
+    "state": "bold",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-detail-list",
+    "name": "text-detail-list",
+    "label": "Text detail list",
+    "description": "A heading with a chevron above lines of text.",
+    "source": "ui/text-detail-list.svg",
+    "category": "text",
+    "tags": [
+      "outline",
+      "summary",
+      "expand"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "detail-list",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-indent",
+    "name": "text-indent",
+    "label": "Text indent",
+    "description": "Lines of text with an arrow pushing right.",
+    "source": "ui/text-indent.svg",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "paragraph",
+      "increase"
+    ],
+    "aliases": [
+      "indent"
+    ],
+    "family": "text",
+    "state": "indent",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-italic",
+    "name": "text-italic",
+    "label": "Text italic",
+    "description": "A slanted letter I.",
+    "source": "ui/text-italic.svg",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "slant",
+      "emphasis"
+    ],
+    "aliases": [
+      "italic"
+    ],
+    "family": "text",
+    "state": "italic",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-justify",
+    "name": "text-justify",
+    "label": "Text justify",
+    "description": "Lines of text of equal length.",
+    "source": "ui/text-align-justify.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "full-width"
+    ],
+    "aliases": [
+      "justify"
+    ],
+    "family": "text",
+    "state": "justify",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-justify-center",
+    "name": "text-justify-center",
+    "label": "Text justify center",
+    "description": "Justified lines with a centred last line.",
+    "source": "ui/text-align-justify-centered.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "justified"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "justify-center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-justify-left",
+    "name": "text-justify-left",
+    "label": "Text justify left",
+    "description": "Justified lines with the last line at the left.",
+    "source": "ui/text-align-justify-left.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "justified"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "justify-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-justify-right",
+    "name": "text-justify-right",
+    "label": "Text justify right",
+    "description": "Justified lines with the last line at the right.",
+    "source": "ui/text-align-justify-right.svg",
+    "category": "text",
+    "tags": [
+      "paragraph",
+      "formatting",
+      "justified"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "justify-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-lines-descending-left",
+    "name": "text-lines-descending-left",
+    "label": "Text lines descending left",
+    "description": "Left-aligned lines that get shorter downward.",
+    "source": "ui/text-align-left-ordered.svg",
+    "category": "text",
+    "tags": [
+      "sort",
+      "ragged",
+      "ranking"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "lines-descending-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-lines-descending-right",
+    "name": "text-lines-descending-right",
+    "label": "Text lines descending right",
+    "description": "Right-aligned lines that get shorter downward.",
+    "source": "ui/text-align-right-order-desc.svg",
+    "category": "text",
+    "tags": [
+      "sort",
+      "ragged",
+      "ranking"
+    ],
+    "aliases": [],
+    "family": "text",
+    "state": "lines-descending-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-outdent",
+    "name": "text-outdent",
+    "label": "Text outdent",
+    "description": "Lines of text with an arrow pulling left.",
+    "source": "ui/text-outdent.svg",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "paragraph",
+      "decrease"
+    ],
+    "aliases": [
+      "outdent"
+    ],
+    "family": "text",
+    "state": "outdent",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-strikethrough",
+    "name": "text-strikethrough",
+    "label": "Text strikethrough",
+    "description": "A letter S with a line through it.",
+    "source": "ui/text-line-through.svg",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "cross-out",
+      "delete"
+    ],
+    "aliases": [
+      "strikethrough"
+    ],
+    "family": "text",
+    "state": "strikethrough",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-underline",
+    "name": "text-underline",
+    "label": "Text underline",
+    "description": "A letter U with a line below.",
+    "source": "ui/text-underline.svg",
+    "category": "text",
+    "tags": [
+      "formatting",
+      "emphasis",
+      "line"
+    ],
+    "aliases": [
+      "underline"
+    ],
+    "family": "text",
+    "state": "underline",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "unisex",
+    "name": "unisex",
+    "label": "Unisex",
+    "description": "A combined female and male symbol.",
+    "source": "special-characters/symbol-unisex.svg",
+    "category": "text",
+    "tags": [
+      "gender",
+      "all",
+      "inclusive"
+    ],
+    "aliases": [
+      "all-gender"
+    ],
+    "family": "unisex",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "won",
+    "name": "won",
+    "label": "Won",
+    "description": "The Korean won currency sign.",
+    "source": "special-characters/rupee-symbol copy.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "korea",
+      "krw"
+    ],
+    "aliases": [
+      "krw"
+    ],
+    "family": "won",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "yen",
+    "name": "yen",
+    "label": "Yen",
+    "description": "The yen and yuan currency sign.",
+    "source": "special-characters/yen.svg",
+    "category": "text",
+    "tags": [
+      "currency",
+      "money",
+      "jpy",
+      "yuan"
+    ],
+    "aliases": [
+      "jpy",
+      "yuan"
+    ],
+    "family": "yen",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

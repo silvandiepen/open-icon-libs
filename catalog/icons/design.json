@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "angle-bottom-left",
+    "name": "angle-bottom-left",
+    "label": "Angle bottom left",
+    "description": "A right triangle with the square corner at the bottom left.",
+    "source": "ui/angle-45-bottom-left.svg",
+    "category": "design",
+    "tags": [
+      "triangle",
+      "forty-five",
+      "geometry"
+    ],
+    "aliases": [],
+    "family": "angle",
+    "state": "bottom-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "angle-bottom-right",
+    "name": "angle-bottom-right",
+    "label": "Angle bottom right",
+    "description": "A right triangle with the square corner at the bottom right.",
+    "source": "ui/angle-45-bottom-right.svg",
+    "category": "design",
+    "tags": [
+      "triangle",
+      "forty-five",
+      "geometry"
+    ],
+    "aliases": [],
+    "family": "angle",
+    "state": "bottom-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "angle-top-left",
+    "name": "angle-top-left",
+    "label": "Angle top left",
+    "description": "A right triangle with the square corner at the top left.",
+    "source": "ui/angle-45-top-left.svg",
+    "category": "design",
+    "tags": [
+      "triangle",
+      "forty-five",
+      "geometry"
+    ],
+    "aliases": [],
+    "family": "angle",
+    "state": "top-left",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "angle-top-right",
+    "name": "angle-top-right",
+    "label": "Angle top right",
+    "description": "A right triangle with the square corner at the top right.",
+    "source": "ui/angle-45-top-right.svg",
+    "category": "design",
+    "tags": [
+      "triangle",
+      "forty-five",
+      "geometry"
+    ],
+    "aliases": [],
+    "family": "angle",
+    "state": "top-right",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "art-supplies",
+    "name": "art-supplies",
+    "label": "Art supplies",
+    "description": "A ruler crossed by a paint brush.",
+    "source": "media/icon_art-supplies.svg",
+    "category": "design",
+    "tags": [
+      "ruler",
+      "brush",
+      "craft",
+      "creative"
+    ],
+    "aliases": [],
+    "family": "art",
+    "state": "supplies",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "block-handles",
+    "name": "block-handles",
+    "label": "Block handles",
+    "description": "A square block with handles on two corners.",
+    "source": "ui/block-partials.svg",
+    "category": "design",
+    "tags": [
+      "selection",
+      "resize",
+      "corners"
+    ],
+    "aliases": [],
+    "family": "block",
+    "state": "handles",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "brush-tilted",
+    "name": "brush-tilted",
+    "label": "Brush tilted",
+    "description": "A paint brush tilted as if sweeping a line.",
+    "source": "ui/paint-brush-tilted.svg",
+    "category": "design",
+    "tags": [
+      "paint",
+      "clean",
+      "clear"
+    ],
+    "aliases": [],
+    "family": "brush",
+    "state": "tilted",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cap-butt",
+    "name": "cap-butt",
+    "label": "Cap butt",
+    "description": "A line end cut flat at its endpoint.",
+    "source": "ui/cap-butt.svg",
+    "category": "design",
+    "tags": [
+      "stroke",
+      "line-end",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "cap",
+    "state": "butt",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cap-round",
+    "name": "cap-round",
+    "label": "Cap round",
+    "description": "A rounded line end.",
+    "source": "ui/cap-round.svg",
+    "category": "design",
+    "tags": [
+      "stroke",
+      "line-end",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "cap",
+    "state": "round",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cap-square",
+    "name": "cap-square",
+    "label": "Cap square",
+    "description": "A line end extending squarely past its endpoint.",
+    "source": "ui/cap-projecting.svg",
+    "category": "design",
+    "tags": [
+      "stroke",
+      "line-end",
+      "vector"
+    ],
+    "aliases": [
+      "cap-projecting"
+    ],
+    "family": "cap",
+    "state": "square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "color-fan",
+    "name": "color-fan",
+    "label": "Color fan",
+    "description": "A fan of colour sample strips.",
+    "source": "media/icon_color-swatches.svg",
+    "category": "design",
+    "tags": [
+      "swatches",
+      "samples",
+      "paint"
+    ],
+    "aliases": [
+      "color-swatches"
+    ],
+    "family": "color",
+    "state": "fan",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "color-palette",
+    "name": "color-palette",
+    "label": "Color palette",
+    "description": "A painter's palette with dabs of paint.",
+    "source": "media/icon_color-pallette.svg",
+    "category": "design",
+    "tags": [
+      "paint",
+      "art",
+      "theme"
+    ],
+    "aliases": [
+      "palette"
+    ],
+    "family": "color",
+    "state": "palette",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "color-rgb",
+    "name": "color-rgb",
+    "label": "Color rgb",
+    "description": "Three overlapping circles for mixing colours.",
+    "source": "media/icon_color-rgb.svg",
+    "category": "design",
+    "tags": [
+      "channels",
+      "mixing",
+      "circles"
+    ],
+    "aliases": [
+      "rgb"
+    ],
+    "family": "color",
+    "state": "rgb",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cube",
+    "name": "cube",
+    "label": "Cube",
+    "description": "A cube drawn with three visible faces.",
+    "source": "misc/cube-3d.svg",
+    "category": "design",
+    "tags": [
+      "3d",
+      "box",
+      "shape"
+    ],
+    "aliases": [
+      "cube-3d"
+    ],
+    "family": "cube",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "highlighter",
+    "name": "highlighter",
+    "label": "Highlighter",
+    "description": "A highlighter pen with a slanted tip.",
+    "source": "media/icon_highlight.svg",
+    "category": "design",
+    "tags": [
+      "marker",
+      "pen",
+      "annotate"
+    ],
+    "aliases": [
+      "highlight"
+    ],
+    "family": "highlighter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "join-bevel",
+    "name": "join-bevel",
+    "label": "Join bevel",
+    "description": "A stroke corner cut off diagonally.",
+    "source": "ui/join-bevel.svg",
+    "category": "design",
+    "tags": [
+      "stroke",
+      "corner",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "join",
+    "state": "bevel",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "join-miter",
+    "name": "join-miter",
+    "label": "Join miter",
+    "description": "A stroke corner meeting in a sharp point.",
+    "source": "ui/join-miter.svg",
+    "category": "design",
+    "tags": [
+      "stroke",
+      "corner",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "join",
+    "state": "miter",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "join-round",
+    "name": "join-round",
+    "label": "Join round",
+    "description": "A rounded stroke corner.",
+    "source": "ui/join-round.svg",
+    "category": "design",
+    "tags": [
+      "stroke",
+      "corner",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "join",
+    "state": "round",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "measure-tools",
+    "name": "measure-tools",
+    "label": "Measure tools",
+    "description": "A drafting compass beside a ruler.",
+    "source": "misc/measure-tools.svg",
+    "category": "design",
+    "tags": [
+      "compass",
+      "ruler",
+      "drafting"
+    ],
+    "aliases": [
+      "drafting-tools"
+    ],
+    "family": "measure",
+    "state": "tools",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "paint-brush",
+    "name": "paint-brush",
+    "label": "Paint brush",
+    "description": "A wide paint brush held upright.",
+    "source": "ui/paint-brush.svg",
+    "category": "design",
+    "tags": [
+      "paint",
+      "decorate",
+      "style"
+    ],
+    "aliases": [
+      "brush"
+    ],
+    "family": "paint",
+    "state": "brush",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "paint-roller",
+    "name": "paint-roller",
+    "label": "Paint roller",
+    "description": "A paint roller with its handle.",
+    "source": "media/icon_paint-roller.svg",
+    "category": "design",
+    "tags": [
+      "painting",
+      "decorate",
+      "wall"
+    ],
+    "aliases": [],
+    "family": "paint",
+    "state": "roller",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-crop",
+    "name": "pathfinder-crop",
+    "label": "Pathfinder crop",
+    "description": "Two squares cropped to where they overlap.",
+    "source": "ui/pathfinder-crop.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "crop",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-divide",
+    "name": "pathfinder-divide",
+    "label": "Pathfinder divide",
+    "description": "Two overlapping squares split into separate pieces.",
+    "source": "ui/pathfinder-divide.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "divide",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-exclude",
+    "name": "pathfinder-exclude",
+    "label": "Pathfinder exclude",
+    "description": "Two overlapping squares with the overlap removed.",
+    "source": "ui/pathfinder-exclude.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "exclude",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-intersect",
+    "name": "pathfinder-intersect",
+    "label": "Pathfinder intersect",
+    "description": "Two squares with only their overlap filled.",
+    "source": "ui/pathfinder-intersect.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "intersect",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-merge",
+    "name": "pathfinder-merge",
+    "label": "Pathfinder merge",
+    "description": "Two squares merged, keeping part of the inner edge.",
+    "source": "ui/pathfinder-merge.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "merge",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-minus-front",
+    "name": "pathfinder-minus-front",
+    "label": "Pathfinder minus front",
+    "description": "Two squares with the front one cut away.",
+    "source": "ui/pathfinder-minus-front.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "subtract"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "minus-front",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-outline",
+    "name": "pathfinder-outline",
+    "label": "Pathfinder outline",
+    "description": "The separate outline segments of two overlapping squares.",
+    "source": "ui/pathfinder-outline.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "edges"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "outline",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-trim",
+    "name": "pathfinder-trim",
+    "label": "Pathfinder trim",
+    "description": "Two squares where the front one trims the back one.",
+    "source": "ui/pathfinder-trim.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "pathfinder",
+    "state": "trim",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pathfinder-unite",
+    "name": "pathfinder-unite",
+    "label": "Pathfinder unite",
+    "description": "Two squares joined into one shape.",
+    "source": "ui/pathfinder-unite.svg",
+    "category": "design",
+    "tags": [
+      "boolean",
+      "shapes",
+      "combine"
+    ],
+    "aliases": [
+      "union"
+    ],
+    "family": "pathfinder",
+    "state": "unite",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pen-nib",
+    "name": "pen-nib",
+    "label": "Pen nib",
+    "description": "The nib of a fountain pen.",
+    "source": "ui/pointer-pen.svg",
+    "category": "design",
+    "tags": [
+      "vector",
+      "draw",
+      "bezier"
+    ],
+    "aliases": [
+      "pen-tool"
+    ],
+    "family": "pen",
+    "state": "nib",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "squircle",
+    "name": "squircle",
+    "label": "Squircle",
+    "description": "A square with softly bulging sides.",
+    "source": "ui/icon-rounded-square.svg",
+    "category": "design",
+    "tags": [
+      "rounded-square",
+      "shape",
+      "app-icon"
+    ],
+    "aliases": [
+      "rounded-square"
+    ],
+    "family": "squircle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "squircle-double",
+    "name": "squircle-double",
+    "label": "Squircle double",
+    "description": "Two overlapping rounded squares.",
+    "source": "ui/rounded-square-double.svg",
+    "category": "design",
+    "tags": [
+      "copy",
+      "shapes",
+      "rounded"
+    ],
+    "aliases": [],
+    "family": "squircle",
+    "state": "double",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "squircle-grid",
+    "name": "squircle-grid",
+    "label": "Squircle grid",
+    "description": "A rounded square with a grid inside.",
+    "source": "ui/rounded-square-grid.svg",
+    "category": "design",
+    "tags": [
+      "warp",
+      "mesh",
+      "distort"
+    ],
+    "aliases": [
+      "warp"
+    ],
+    "family": "squircle",
+    "state": "grid",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "squircle-inset",
+    "name": "squircle-inset",
+    "label": "Squircle inset",
+    "description": "A rounded square with a smaller one inside.",
+    "source": "ui/rounded-square-inner.svg",
+    "category": "design",
+    "tags": [
+      "offset",
+      "padding",
+      "shapes"
+    ],
+    "aliases": [],
+    "family": "squircle",
+    "state": "inset",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "squircle-selection",
+    "name": "squircle-selection",
+    "label": "Squircle selection",
+    "description": "A rounded square with a dashed one on its corner.",
+    "source": "ui/rounded-square-selection.svg",
+    "category": "design",
+    "tags": [
+      "badge",
+      "selection",
+      "corner"
+    ],
+    "aliases": [],
+    "family": "squircle",
+    "state": "selection",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stroke-align-center",
+    "name": "stroke-align-center",
+    "label": "Stroke align center",
+    "description": "A shape whose stroke sits on its edge.",
+    "source": "ui/align-stroke-center.svg",
+    "category": "design",
+    "tags": [
+      "border",
+      "outline",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "stroke",
+    "state": "align-center",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stroke-align-inside",
+    "name": "stroke-align-inside",
+    "label": "Stroke align inside",
+    "description": "A shape whose stroke sits inside its edge.",
+    "source": "ui/align-stroke-inside.svg",
+    "category": "design",
+    "tags": [
+      "border",
+      "outline",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "stroke",
+    "state": "align-inside",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stroke-align-outside",
+    "name": "stroke-align-outside",
+    "label": "Stroke align outside",
+    "description": "A shape whose stroke sits outside its edge.",
+    "source": "ui/align-stroke-outside.svg",
+    "category": "design",
+    "tags": [
+      "border",
+      "outline",
+      "vector"
+    ],
+    "aliases": [],
+    "family": "stroke",
+    "state": "align-outside",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "swatches",
+    "name": "swatches",
+    "label": "Swatches",
+    "description": "A pivoting stack of colour swatches.",
+    "source": "ui/swatches.svg",
+    "category": "design",
+    "tags": [
+      "color",
+      "samples",
+      "palette"
+    ],
+    "aliases": [],
+    "family": "swatches",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vector-curve",
+    "name": "vector-curve",
+    "label": "Vector curve",
+    "description": "A curve with anchor points and a tangent.",
+    "source": "ui/vector-curve.svg",
+    "category": "design",
+    "tags": [
+      "bezier",
+      "path",
+      "handles"
+    ],
+    "aliases": [
+      "bezier"
+    ],
+    "family": "vector",
+    "state": "curve",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vector-shape",
+    "name": "vector-shape",
+    "label": "Vector shape",
+    "description": "An irregular shape with anchor points.",
+    "source": "ui/vector-shape.svg",
+    "category": "design",
+    "tags": [
+      "path",
+      "nodes",
+      "polygon"
+    ],
+    "aliases": [],
+    "family": "vector",
+    "state": "shape",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vector-square",
+    "name": "vector-square",
+    "label": "Vector square",
+    "description": "A square with anchor points at the corners.",
+    "source": "ui/vector-square.svg",
+    "category": "design",
+    "tags": [
+      "path",
+      "nodes",
+      "rectangle"
+    ],
+    "aliases": [],
+    "family": "vector",
+    "state": "square",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vector-trapezoid",
+    "name": "vector-trapezoid",
+    "label": "Vector trapezoid",
+    "description": "A trapezoid with anchor points.",
+    "source": "ui/vector-trapezoid.svg",
+    "category": "design",
+    "tags": [
+      "path",
+      "nodes",
+      "perspective"
+    ],
+    "aliases": [],
+    "family": "vector",
+    "state": "trapezoid",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vector-triangle",
+    "name": "vector-triangle",
+    "label": "Vector triangle",
+    "description": "A triangle with anchor points.",
+    "source": "ui/vector-triangle.svg",
+    "category": "design",
+    "tags": [
+      "path",
+      "nodes",
+      "polygon"
+    ],
+    "aliases": [],
+    "family": "vector",
+    "state": "triangle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]
