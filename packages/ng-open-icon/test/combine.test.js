@@ -31,5 +31,7 @@ test('the 2.0 component renders a combined icon on the server', async () => {
 	);
 
 	assert.match(html, /clip-path:\s*polygon\([^"]*view-box/);
-	assert.match(html, /scale\(0\.5\)/);
+	// The plus, drawn small in the corner.
+	assert.match(html, /<line x1="57" y1="48" x2="57" y2="66"/);
+	assert.doesNotMatch(html, /transform=/);
 });

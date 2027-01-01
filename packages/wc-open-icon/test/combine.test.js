@@ -19,15 +19,24 @@ const draw = async (tag, attributes) => {
 	return element.shadowRoot.innerHTML;
 };
 
+// Changing an attribute of an element on the page draws it again.
+const redraw = async (element, attributes) => {
+	for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+	await new Promise((resolve) => setTimeout(resolve, 20));
+	return element.shadowRoot.innerHTML;
+};
+
 test('the 2.0 element puts a sign on a base', async (t) => {
 	const errors = t.mock.method(console, 'error', () => {});
 	defineIconElement({ tag: 'test-combine', icons: [IconFolder, IconBell, IconAdd, IconOff, combineIcons(IconBell, IconAdd)], combine: combineIcons });
 
 	const added = await draw('test-combine', { name: 'folder', sign: 'add' });
 	assert.match(added, /clip-path:polygon\(/);
-	assert.match(added, /scale\(0\.5\)/);
+	assert.match(added, /<line x1="57" y1="48"/);
 	assert.notEqual(await draw('test-combine', { name: 'folder', sign: 'add', 'sign-at': 'top-left' }), added);
 	assert.match(await draw('test-combine', { name: 'bell', sign: 'off' }), /x1="60" y1="12"/);
+	const element = window.document.body.lastElementChild;
+	assert.match(await redraw(element, { name: 'folder', sign: 'add' }), /clip-path:polygon\(/);
 	// A combined icon given up front needs no sign.
 	assert.match(await draw('test-combine', { name: 'bell-add' }), /clip-path:polygon\(/);
 	assert.equal(errors.mock.callCount(), 0);

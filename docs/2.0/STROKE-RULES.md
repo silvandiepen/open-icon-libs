@@ -118,9 +118,13 @@ The pilot tests the proposed values. Sil approves them there.
 - The sign's **outer corner** is placed, not its centre: 6 units from the edge of the viewBox, so small and
   large signs line up. Narrow signs claim the width of a wider one, so an upright line does not read as part
   of the base's side.
-- Clear space is `2 + 0.4 × width` units from the sign's painted box: 4.4 at weight 6. The cut is square, so
-  straight base lines end square.
-- Bell, shopping cart, camera, user and file have their own placement, in `combine.ts`.
+- Clear space is `2 + 0.4 × width` units from the sign's outline: 4.4 at weight 6. The cut follows the outline
+  of the heart, star, lock, search and pencil, and rounds the inner corner for the other signs.
+- Closed signs and arrows stop growing at weight 6, as `data-max` does in a source, so their openings stay.
+- A sign's size is written into its coordinates, so a CSS `transform` on a shape can't move it.
+- Where the standard place leaves a spike or a stub on a base, `combine.ts` says what differs: another corner
+  or place, a smaller sign, a shape left whole, a level line the cut stops at, or a detail that goes, in the
+  light and the heavy drawing (the house's door, a bar of the trash, a SIM card's chip).
 - The slash runs like the one in `eye-off`, from the top right. On `file` it runs the other way, to keep the
   folded corner whole.
 
