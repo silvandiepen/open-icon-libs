@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="wind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path data-part="go-right" d="M9,27h29.25c3.73,0,6.75-3.02,6.75-6.75s-3.02-6.75-6.75-6.75-6.75,3.02-6.75,6.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="go-right" d="M9,36h47.25c3.73,0,6.75-3.02,6.75-6.75s-3.02-6.75-6.75-6.75" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="go-right" d="M9,45h36c3.73,0,6.75,3.02,6.75,6.75s-3.02,6.75-6.75,6.75-6.75-3.02-6.75-6.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="trace" d="M9,27h29.25c3.73,0,6.75-3.02,6.75-6.75s-3.02-6.75-6.75-6.75-6.75,3.02-6.75,6.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="trace" d="M9,36h47.25c3.73,0,6.75-3.02,6.75-6.75s-3.02-6.75-6.75-6.75" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="trace" d="M9,45h36c3.73,0,6.75,3.02,6.75,6.75s-3.02,6.75-6.75,6.75-6.75-3.02-6.75-6.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="skateboard" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path d="M6,30c4,6,6,7.500,12,7.500h36c6,0,8-1.500,12-7.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle data-part="wheel" cx="19.5" cy="45.5" r="6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle data-part="wheel" cx="52.5" cy="45.5" r="6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="19.5" cy="45.5" r="6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="52.5" cy="45.5" r="6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
