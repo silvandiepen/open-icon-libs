@@ -22,7 +22,7 @@ The reference sheet is [`baselines/v1.html`](baselines/v1.html), captured at
 | Width | 4 on 4,311 of 4,499 stroked shapes | Author primary and accent lines at 4 |
 | Other widths | 6 (108), 8 (49), 2 (26), 12 (2), 5 (1), unset (2) | 2, 6 and 12 are optical exceptions; don't add 5 or 8 |
 | Cap | Unset (butt) on 72%, round on 23%, square on 5% | Keep what the source has; don't normalise |
-| Join | Unset (miter) on 68%, round on 31%, bevel on 8 shapes | Keep what the source has; don't normalise |
+| Join | Unset (miter) on 68%, round on 31%, bevel on 8 shapes | Keep what the source has. In 2.0, sharp corners are rounded, see below |
 
 Dots are zero-length lines. They keep their own cap whatever the line cap setting is, because the cap
 is all that shows.
@@ -38,6 +38,18 @@ control goes up to 8.
 
 Cap and join matter in composition: a butt-capped line ends exactly at its endpoint, a round or
 square cap adds half the stroke width.
+
+### Sharp corners
+
+**Proposed.** The point of a miter join grows with the line width: at 45° it reaches 2.6 half widths
+past the corner. So in 2.0 a miter corner sharper than 60° gets a round tip, and every other corner
+stays as drawn. The records do this; the sources and 1.x don't change.
+
+- A shape whose corners are all that sharp gets a round join.
+- A shape that also has wider corners keeps its miter join. Only the sharp corners are turned, in a
+  curve that starts 1 unit before the corner.
+- Where the point is what the icon means, as on the `angle-*` icons, write
+  `stroke-linejoin: miter` on the shape. It then stays as drawn.
 
 ### Heavy lines
 

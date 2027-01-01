@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { subpaths } from './faults.mjs';
+import { parseSource } from './geometry.mjs';
+
+const STROKE = 'fill: none; stroke: #000; stroke-width: 4px;';
+const parse = (d, style = '') => parseSource(`<svg viewBox="0 0 72 72"><path d="${d}" style="${STROKE}${style}"/></svg>`, 'test')[0];
+
+test('a shape with only sharp corners gets a round join and keeps its path', () => {
+	const node = parse('M18,18l36,9-36,9');
+	assert.equal(node.join, 'round');
+	assert.equal(node.geometry.d, 'M18,18l36,9-36,9');
+});
+
+test('a shape that also has wider corners keeps its miter join and turns only the sharp one', () => {
+	const node = parse('M18,18h36l-36,18Z');
+	assert.equal(node.join, undefined);
+	const [{ segments, closed }] = subpaths(node.geometry.d);
+	assert.equal(closed, true);
+	assert.equal(segments.filter((segment) => segment.length === 4).length, 1, 'only the sharp corner became a curve');
+	assert.ok(segments.some((segment) => segment[0][0] === 18 && segment[0][1] === 18), 'the right angle is still a corner');
+});
+
+test('turns a polygon with mixed corners into a path', () => {
+	const [node] = parseSource(`<svg viewBox="0 0 72 72"><polygon points="18 18 54 18 18 36" style="${STROKE}"/></svg>`, 'test');
+	assert.equal(node.tag, 'path');
+	assert.deepEqual(Object.keys(node.geometry), ['d']);
+});
+
+test('leaves other corners, fills and shapes that ask for their points alone', () => {
+	assert.equal(parse('M18,18h36v36h-36Z').join, undefined);
+	assert.equal(parse('M18,18l36,9-36,9', 'stroke-linejoin: miter;').join, undefined);
+	assert.equal(parse('M18,18l36,9-36,9', 'stroke-linejoin: bevel;').join, 'bevel');
+	const [fill] = parseSource('<svg viewBox="0 0 72 72"><path d="M18,18l36,9-36,9Z" style="fill: #000;"/></svg>', 'test');
+	assert.equal(fill.geometry.d, 'M18,18l36,9-36,9Z');
+});

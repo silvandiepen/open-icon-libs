@@ -3,8 +3,9 @@ import { test } from 'node:test';
 import { checkDrawings, findFaults, subpaths } from './faults.mjs';
 import { parseSource } from './geometry.mjs';
 
-const STROKE = 'fill: none; stroke: #000; stroke-width: 4px; stroke-miterlimit: 10;';
+const STROKE = 'fill: none; stroke: #000; stroke-width: 4px; stroke-miterlimit: 10; stroke-linejoin: miter;';
 const icon = (shapes, name = 'test') => ({ name, nodes: parseSource(`<svg viewBox="0 0 72 72">${shapes}</svg>`, name) });
+// The join is written out, so the corner rule leaves these shapes as they are.
 const path = (d, style = '') => `<path d="${d}" style="${STROKE}${style}"/>`;
 const kinds = (shapes) => findFaults(icon(shapes)).map(({ kind }) => kind);
 
