@@ -42,13 +42,14 @@ square cap adds half the stroke width.
 ### Sharp corners
 
 **Proposed.** The point of a miter join grows with the line width: at 45° it reaches 2.6 half widths
-past the corner. So in 2.0 a miter corner sharper than 60° gets a round tip, and every other corner
-stays as drawn. The records do this; the sources and 1.x don't change.
+past the corner. So in 2.0 a miter corner sharper than 60° that sticks out of its shape gets a round
+tip. A sharp notch into a closed shape, as the mouth of `arcade-muncher`, stays sharp (chosen by Sil),
+and so does every other corner. The records do this; the sources and 1.x don't change.
 
 - A shape whose corners are all that sharp gets a round join.
 - A shape that also has wider corners keeps its miter join. Only the sharp corners are turned, in a
   curve that starts 1 unit before the corner.
-- Where the point is what the icon means, as on the `angle-*` icons, or a small solid shape would turn
+- Where the point is what the icon means, as on the `angle-*` icons and `tree-pine`, or a small solid shape would turn
   into a blob, as the arrows of `text-indent` and `text-outdent`, write `stroke-linejoin: miter` on the
   shape. It then stays as drawn.
 

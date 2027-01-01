@@ -21,6 +21,16 @@ test('a shape that also has wider corners keeps its miter join and turns only th
 	assert.ok(segments.some((segment) => segment[0][0] === 18 && segment[0][1] === 18), 'the right angle is still a corner');
 });
 
+test('keeps a sharp notch into a closed shape, whichever way it is drawn', () => {
+	for (const d of ['M9,9h54v54l-27-45-27,45Z', 'M9,9v54l27-45,27,45V9Z']) {
+		const node = parse(d);
+		assert.equal(node.join, undefined);
+		const [{ segments }] = subpaths(node.geometry.d);
+		assert.ok(segments.some((segment) => segment.at(-1)[0] === 36 && segment.at(-1)[1] === 18), `the notch of ${d} is still a corner`);
+		assert.ok(!segments.some((segment) => segment.length === 3 && segment[1][0] === 36), 'no curve at the notch');
+	}
+});
+
 test('turns a polygon with mixed corners into a path', () => {
 	const [node] = parseSource(`<svg viewBox="0 0 72 72"><polygon points="18 18 54 18 18 36" style="${STROKE}"/></svg>`, 'test');
 	assert.equal(node.tag, 'path');

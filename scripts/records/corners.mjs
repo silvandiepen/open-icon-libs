@@ -1,5 +1,6 @@
 // The corner rule: a miter corner sharper than 60 degrees gets a round tip, because the point of a miter
-// grows with the line width. Every other corner stays as drawn.
+// grows with the line width. Only a tip that sticks out of its shape: a notch into a closed shape stays
+// sharp, and so does every other corner.
 import { subpaths } from './faults.mjs';
 
 const SHARP = 59.5;
@@ -22,6 +23,20 @@ const tangent = (segment, atEnd) => {
 const angle = (before, after) => {
 	const [into, out] = [tangent(before, true), tangent(after, false)];
 	return 180 - (Math.acos(Math.max(-1, Math.min(1, into[0] * out[0] + into[1] * out[1]))) * 180) / Math.PI;
+};
+
+/** Which way a closed outline runs, as the sign of its area. */
+const winding = (segments) => {
+	const points = segments.flatMap((segment) => [0, 0.25, 0.5, 0.75].map((t) => split(segment, t)[0].at(-1)));
+	return Math.sign(points.reduce((area, [x, y], index) => {
+		const [nextX, nextY] = points[(index + 1) % points.length];
+		return area + x * nextY - nextX * y;
+	}, 0));
+};
+/** Whether the corner between two segments points into the shape: it turns against the outline. */
+const inward = (before, after, way) => {
+	const [into, out] = [tangent(before, true), tangent(after, false)];
+	return Math.sign(into[0] * out[1] - into[1] * out[0]) === -way;
 };
 
 const pathData = ({ tag, geometry }) => {
@@ -109,11 +124,13 @@ export const roundSharpCorners = (node) => {
 	let wider = false;
 	const paths = subpaths(d).map((path) => {
 		const { segments, closed } = path;
+		const ends = segments.length && length(sub(segments[0][0], segments.at(-1).at(-1))) < 1e-4;
+		const way = closed || ends ? winding(segments) : 0;
 		const sharp = segments.flatMap((segment, index) => {
 			const next = segments[index + 1] ?? (closed ? segments[0] : undefined);
 			if (!next) return [];
 			const corner = angle(segment, next);
-			if (corner >= FOLDED && corner < SHARP) return [index];
+			if (corner >= FOLDED && corner < SHARP && !(way && inward(segment, next, way))) return [index];
 			if (corner < FLAT) wider = true;
 			return [];
 		});
