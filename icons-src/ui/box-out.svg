@@ -6,6 +6,6 @@
     <polyline points="14.07 23.94 36 36 57.93 23.94" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
     <line x1="36" y1="36" x2="36" y2="60.18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   </g>
-  <line x1="45" y1="45" x2="67.5" y2="45" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <polyline points="58.5 36 67.5 45 58.5 54" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="45" y1="45" x2="66" y2="45" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polyline points="57 36 66 45 57 54" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

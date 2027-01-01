@@ -5,7 +5,7 @@
   <path d="M58.5,31.5v12c0,3.31-2.69,6-6,6H19.5c-3.31,0-6-2.69-6-6v-24c0-3.31,2.69-6,6-6h12" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M58.5,31.5v21c0,3.31-2.69,6-6,6H19.5c-3.31,0-6-2.69-6-6V19.5c0-3.31,2.69-6,6-6h12" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <g>
-    <line x1="58.5" y1="31.5" x2="51.36" y2="24.36" style="fill: #fff; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <line x1="58.5" y1="31.5" x2="51.36" y2="24.36" style="stroke-linecap: round; fill: #fff; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
     <circle cx="45" cy="18" r="9" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
   </g>
 </svg>

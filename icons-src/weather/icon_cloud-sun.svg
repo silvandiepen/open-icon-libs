@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="cloud-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <line data-part="shine" x1="45.22" y1="3.41" x2="45.22" y2="9.68" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="shine" x1="45.22" y1="4" x2="45.22" y2="9.68" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="shine" x1="60.88" y1="25.33" x2="67.14" y2="25.33" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="shine" x1="29.73" y1="9.83" x2="34.15" y2="14.26" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="shine" x1="56.29" y1="14.26" x2="60.72" y2="9.83" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>

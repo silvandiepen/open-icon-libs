@@ -1,5 +1,6 @@
 // Reads an Open Icon source SVG into plain nodes: what to draw, and which role each shape has.
 import saxes from 'saxes';
+import { roundSharpCorners } from './corners.mjs';
 
 const SHAPES = {
 	path: ['d'],
@@ -147,6 +148,7 @@ const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
 		const dot = tag === 'line' && geometry.x1 === geometry.x2 && geometry.y1 === geometry.y2;
 		if (dot && cap === 'butt') fail('a zero-length line with a butt cap is invisible');
 		const dash = dashes(style['stroke-dasharray'], { cap, width, max }, fail);
+		const sharp = style['stroke-linejoin'] === 'miter';
 		add({
 			stroke: role,
 			...(width === 1 ? {} : { width }),
@@ -155,6 +157,8 @@ const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
 			...(dot ? { dot } : {}),
 			...(dash ? { dash } : {}),
 		});
+		// `stroke-linejoin: miter` written out keeps the points of this shape sharp.
+		if (!sharp) nodes.push(roundSharpCorners(nodes.pop()));
 	}
 	return nodes;
 };
