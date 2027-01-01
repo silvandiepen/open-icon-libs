@@ -580,5 +580,135 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "subtitles",
+    "name": "subtitles",
+    "label": "Subtitles",
+    "description": "A screen with lines of text along the bottom.",
+    "source": "ui/subtitles.svg",
+    "category": "media",
+    "tags": [
+      "video",
+      "accessibility",
+      "text"
+    ],
+    "aliases": [
+      "captions"
+    ],
+    "family": "subtitles",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cast",
+    "name": "cast",
+    "label": "Cast",
+    "description": "Signal waves in the corner of a screen.",
+    "source": "ui/cast.svg",
+    "category": "media",
+    "tags": [
+      "stream",
+      "share",
+      "television"
+    ],
+    "aliases": [
+      "screen-cast"
+    ],
+    "family": "cast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "picture-in-picture",
+    "name": "picture-in-picture",
+    "label": "Picture in picture",
+    "description": "A small video floating inside a screen.",
+    "source": "ui/picture-in-picture.svg",
+    "category": "media",
+    "tags": [
+      "video",
+      "window",
+      "player"
+    ],
+    "aliases": [
+      "pip"
+    ],
+    "family": "player",
+    "state": "picture-in-picture",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "playlist",
+    "name": "playlist",
+    "label": "Playlist",
+    "description": "Lines of a list with a play triangle.",
+    "source": "media/playlist.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "list",
+      "playback"
+    ],
+    "aliases": [
+      "queue"
+    ],
+    "family": "playlist",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "podcast",
+    "name": "podcast",
+    "label": "Podcast",
+    "description": "Broadcast rings around a point on a stand.",
+    "source": "media/podcast.svg",
+    "category": "media",
+    "tags": [
+      "audio",
+      "radio",
+      "live"
+    ],
+    "aliases": [
+      "broadcast"
+    ],
+    "family": "podcast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

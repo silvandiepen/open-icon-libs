@@ -604,5 +604,179 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "smartphone",
+    "name": "smartphone",
+    "label": "Smartphone",
+    "description": "An upright phone with a home indicator below the screen.",
+    "source": "ui/smartphone.svg",
+    "category": "devices",
+    "tags": [
+      "phone",
+      "device",
+      "handset"
+    ],
+    "aliases": [
+      "mobile"
+    ],
+    "family": "phone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "battery",
+    "name": "battery",
+    "label": "Battery",
+    "description": "A battery lying on its side with nothing left in it.",
+    "source": "misc/battery.svg",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "level"
+    ],
+    "aliases": [
+      "battery-empty"
+    ],
+    "family": "battery",
+    "state": "empty",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "battery-low",
+    "name": "battery-low",
+    "label": "Battery low",
+    "description": "A battery with one of three charge bars left.",
+    "source": "misc/battery-low.svg",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "level"
+    ],
+    "aliases": [],
+    "family": "battery",
+    "state": "low",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "battery-half",
+    "name": "battery-half",
+    "label": "Battery half",
+    "description": "A battery with two of three charge bars.",
+    "source": "misc/battery-half.svg",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "level"
+    ],
+    "aliases": [
+      "battery-medium"
+    ],
+    "family": "battery",
+    "state": "half",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "battery-full",
+    "name": "battery-full",
+    "label": "Battery full",
+    "description": "A battery filled with all three charge bars.",
+    "source": "misc/battery-full.svg",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "level"
+    ],
+    "aliases": [],
+    "family": "battery",
+    "state": "full",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "battery-charging",
+    "name": "battery-charging",
+    "label": "Battery charging",
+    "description": "A battery split by a lightning bolt while it takes on power.",
+    "source": "misc/battery-charging.svg",
+    "category": "devices",
+    "tags": [
+      "power",
+      "charge",
+      "electric"
+    ],
+    "aliases": [],
+    "family": "battery",
+    "state": "charging",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "keyboard",
+    "name": "keyboard",
+    "label": "Keyboard",
+    "description": "A keyboard with two rows of keys and a space bar.",
+    "source": "misc/keyboard.svg",
+    "category": "devices",
+    "tags": [
+      "typing",
+      "input",
+      "shortcuts"
+    ],
+    "aliases": [],
+    "family": "keyboard",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

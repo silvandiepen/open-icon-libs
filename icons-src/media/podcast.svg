@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="podcast" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle data-max="6" cx="36" cy="31.5" r="4.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="36" y1="45" x2="36" y2="63" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-inner" data-max="5" d="M26.45,41.05C21.18,35.77 21.18,27.23 26.45,21.95C31.73,16.68 40.27,16.68 45.55,21.95C50.82,27.23 50.82,35.77 45.55,41.05" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-outer" d="M19.03,48.47C9.66,39.1 9.66,23.9 19.03,14.53C28.4,5.16 43.6,5.16 52.97,14.53C62.34,23.9 62.34,39.1 52.97,48.47" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

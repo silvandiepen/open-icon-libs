@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="eyedropper" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M57.21,14.79L57.21,14.79C59.85,17.42 59.85,21.7 57.21,24.33L55.09,26.45C52.46,29.09 48.18,29.09 45.55,26.45L45.55,26.45C42.91,23.82 42.91,19.54 45.55,16.91L47.67,14.79C50.3,12.15 54.58,12.15 57.21,14.79Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M29.11,33.35L38.65,42.89L30.17,51.38L16.91,55.09L20.62,41.83Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M29.11,33.35L38.65,42.89" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M40.77,21.68L20.62,41.83L16.91,55.09L30.17,51.38L50.32,31.23" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M57.21,14.79L57.21,14.79C59.85,17.42 59.85,21.7 57.21,24.33L55.09,26.45C52.46,29.09 48.18,29.09 45.55,26.45L45.55,26.45C42.91,23.82 42.91,19.54 45.55,16.91L47.67,14.79C50.3,12.15 54.58,12.15 57.21,14.79Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,16.91L55.09,36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

@@ -918,5 +918,32 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "signal-bars",
+    "name": "signal-bars",
+    "label": "Signal bars",
+    "description": "Four rising bars showing reception strength.",
+    "source": "ui/signal-bars.svg",
+    "category": "connectivity",
+    "tags": [
+      "mobile",
+      "network",
+      "reception",
+      "strength"
+    ],
+    "aliases": [
+      "cellular"
+    ],
+    "family": "signal",
+    "state": "bars",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

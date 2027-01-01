@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="bookmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M22,9L50,9C52.21,9 54,10.79 54,13L54,63L36,49.5L18,63L18,13C18,10.79 19.79,9 22,9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M22,9L50,9C52.21,9 54,10.79 54,13L54,63L36,49.5L18,63L18,13C18,10.79 19.79,9 22,9Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

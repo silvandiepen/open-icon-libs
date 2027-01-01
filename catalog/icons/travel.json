@@ -1509,5 +1509,85 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "truck",
+    "name": "truck",
+    "label": "Truck",
+    "description": "A delivery truck seen from the side.",
+    "source": "wayfinding/truck.svg",
+    "category": "travel",
+    "tags": [
+      "shipping",
+      "transport",
+      "order"
+    ],
+    "aliases": [
+      "lorry",
+      "delivery"
+    ],
+    "family": "truck",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "scooter",
+    "name": "scooter",
+    "label": "Scooter",
+    "description": "A kick scooter with two wheels and a handlebar.",
+    "source": "wayfinding/scooter.svg",
+    "category": "travel",
+    "tags": [
+      "mobility",
+      "ride",
+      "transport"
+    ],
+    "aliases": [
+      "kick-scooter"
+    ],
+    "family": "scooter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "fuel-pump",
+    "name": "fuel-pump",
+    "label": "Fuel pump",
+    "description": "A filling station pump with its hose.",
+    "source": "wayfinding/fuel-pump.svg",
+    "category": "travel",
+    "tags": [
+      "petrol",
+      "charge",
+      "station"
+    ],
+    "aliases": [
+      "fuel",
+      "gas-station"
+    ],
+    "family": "fuel",
+    "state": "pump",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

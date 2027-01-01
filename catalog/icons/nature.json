@@ -1457,5 +1457,59 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "snowflake",
+    "name": "snowflake",
+    "label": "Snowflake",
+    "description": "A six armed snow crystal.",
+    "source": "weather/snowflake.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "winter",
+      "cold"
+    ],
+    "aliases": [
+      "snow",
+      "frost"
+    ],
+    "family": "snow",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wind",
+    "name": "wind",
+    "label": "Wind",
+    "description": "Three gusts that curl at their ends.",
+    "source": "weather/wind.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "air",
+      "storm"
+    ],
+    "aliases": [
+      "windy",
+      "breeze"
+    ],
+    "family": "wind",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

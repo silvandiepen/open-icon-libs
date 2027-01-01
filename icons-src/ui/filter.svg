@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="filter" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <polygon points="13.5 13.5 58.5 13.5 42 33 42 51 30 58.5 30 33" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <polygon points="13.5 13.5 58.5 13.5 42 33 42 51 30 58.5 30 33" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

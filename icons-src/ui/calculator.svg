@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="calculator" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect x="13.5" y="9" width="45" height="54" rx="4" ry="4" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <rect x="22.5" y="18" width="27" height="10.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="24" y1="39.5" x2="24" y2="39.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="36" y1="39.5" x2="36" y2="39.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="48" y1="39.5" x2="48" y2="39.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="24" y1="51.5" x2="24" y2="51.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="36" y1="51.5" x2="36" y2="51.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="48" y1="51.5" x2="48" y2="51.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <rect x="13.5" y="9" width="45" height="54" rx="4" ry="4" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

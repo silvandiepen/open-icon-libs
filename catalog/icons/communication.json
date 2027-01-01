@@ -718,5 +718,85 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "phone",
+    "name": "phone",
+    "label": "Phone",
+    "description": "A telephone handset for calls and contact details.",
+    "source": "ui/phone.svg",
+    "category": "communication",
+    "tags": [
+      "contact",
+      "ring",
+      "support"
+    ],
+    "aliases": [
+      "telephone",
+      "call"
+    ],
+    "family": "phone",
+    "state": "handset",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "megaphone",
+    "name": "megaphone",
+    "label": "Megaphone",
+    "description": "A loudhailer with its handle and a short burst of sound.",
+    "source": "ui/megaphone.svg",
+    "category": "communication",
+    "tags": [
+      "news",
+      "marketing",
+      "broadcast"
+    ],
+    "aliases": [
+      "announcement",
+      "bullhorn"
+    ],
+    "family": "megaphone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bell-snooze",
+    "name": "bell-snooze",
+    "label": "Bell snoozed",
+    "description": "A bell with a z on it for notifications put off.",
+    "source": "ui/bell-snooze.svg",
+    "category": "communication",
+    "tags": [
+      "notification",
+      "quiet",
+      "sleep"
+    ],
+    "aliases": [
+      "snooze"
+    ],
+    "family": "bell",
+    "state": "snoozed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

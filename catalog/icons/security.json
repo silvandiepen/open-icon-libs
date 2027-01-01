@@ -663,5 +663,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "scan-face",
+    "name": "scan-face",
+    "label": "Face scan",
+    "description": "A face inside four scanning corners.",
+    "source": "ui/scan-face.svg",
+    "category": "security",
+    "tags": [
+      "biometric",
+      "unlock",
+      "identity"
+    ],
+    "aliases": [
+      "face-recognition"
+    ],
+    "family": "scan",
+    "state": "face",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

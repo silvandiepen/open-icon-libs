@@ -1095,5 +1095,165 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "face-smile",
+    "name": "face-smile",
+    "label": "Smiling face",
+    "description": "A round face with two eyes and a smile.",
+    "source": "ui/face-smile.svg",
+    "category": "people",
+    "tags": [
+      "mood",
+      "happy",
+      "reaction"
+    ],
+    "aliases": [
+      "smile",
+      "emoji"
+    ],
+    "family": "face",
+    "state": "smile",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "id-card",
+    "name": "id-card",
+    "label": "ID card",
+    "description": "A card with a person on the left and two lines of details.",
+    "source": "ui/id-card.svg",
+    "category": "people",
+    "tags": [
+      "profile",
+      "licence",
+      "contact"
+    ],
+    "aliases": [
+      "identity-card",
+      "badge-card"
+    ],
+    "family": "card",
+    "state": "identity",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pill",
+    "name": "pill",
+    "label": "Pill",
+    "description": "A two part capsule held at a slant.",
+    "source": "wayfinding/pill.svg",
+    "category": "people",
+    "tags": [
+      "medicine",
+      "health",
+      "drug"
+    ],
+    "aliases": [
+      "capsule",
+      "medication"
+    ],
+    "family": "medicine",
+    "state": "pill",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "syringe",
+    "name": "syringe",
+    "label": "Syringe",
+    "description": "A syringe with its plunger, scale and needle.",
+    "source": "wayfinding/syringe.svg",
+    "category": "people",
+    "tags": [
+      "medical",
+      "health",
+      "shot"
+    ],
+    "aliases": [
+      "injection",
+      "vaccine"
+    ],
+    "family": "medicine",
+    "state": "syringe",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stethoscope",
+    "name": "stethoscope",
+    "label": "Stethoscope",
+    "description": "Earpieces and tubing ending in a chest piece.",
+    "source": "wayfinding/stethoscope.svg",
+    "category": "people",
+    "tags": [
+      "medical",
+      "health",
+      "care"
+    ],
+    "aliases": [
+      "doctor"
+    ],
+    "family": "medical",
+    "state": "stethoscope",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "heartbeat",
+    "name": "heartbeat",
+    "label": "Heartbeat",
+    "description": "A heart with a pulse trace across it.",
+    "source": "wayfinding/heartbeat.svg",
+    "category": "people",
+    "tags": [
+      "health",
+      "pulse",
+      "activity"
+    ],
+    "aliases": [
+      "vitals"
+    ],
+    "family": "heart",
+    "state": "beat",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

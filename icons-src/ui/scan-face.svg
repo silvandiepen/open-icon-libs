@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="scan-face" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M27,13.5h-9.5c-2.21,0-4,1.79-4,4v9.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M45,13.5h9.5c2.21,0,4,1.79,4,4v9.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M27,58.5h-9.5c-2.21,0-4-1.79-4-4v-9.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M45,58.5h9.5c2.21,0,4-1.79,4-4v-9.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="28.5" y1="29.25" x2="28.5" y2="29.25" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="43.5" y1="29.25" x2="43.5" y2="29.25" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path data-max="5" d="M27,42c4.5,5,13.5,5,18,0" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

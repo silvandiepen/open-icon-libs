@@ -1501,5 +1501,190 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "filter",
+    "name": "filter",
+    "label": "Filter",
+    "description": "A funnel for narrowing a list down.",
+    "source": "ui/filter.svg",
+    "category": "actions",
+    "tags": [
+      "narrow",
+      "refine",
+      "results"
+    ],
+    "aliases": [
+      "funnel"
+    ],
+    "family": "filter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bookmark",
+    "name": "bookmark",
+    "label": "Bookmark",
+    "description": "A ribbon marker with a notched end for saving a place.",
+    "source": "ui/bookmark.svg",
+    "category": "actions",
+    "tags": [
+      "save",
+      "favourite",
+      "reading"
+    ],
+    "aliases": [
+      "ribbon-bookmark"
+    ],
+    "family": "bookmark",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "power",
+    "name": "power",
+    "label": "Power",
+    "description": "A broken ring with a line through the gap, the on and off switch.",
+    "source": "ui/power.svg",
+    "category": "actions",
+    "tags": [
+      "switch",
+      "turn off",
+      "standby"
+    ],
+    "aliases": [
+      "on-off",
+      "shut-down"
+    ],
+    "family": "power",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "door-enter",
+    "name": "door-enter",
+    "label": "Door enter",
+    "description": "An arrow going into a doorway.",
+    "source": "ui/door-enter.svg",
+    "category": "actions",
+    "tags": [
+      "login",
+      "account",
+      "enter"
+    ],
+    "aliases": [
+      "log-in",
+      "sign-in"
+    ],
+    "family": "door",
+    "state": "enter",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "door-exit",
+    "name": "door-exit",
+    "label": "Door exit",
+    "description": "An arrow leaving through a doorway.",
+    "source": "ui/door-exit.svg",
+    "category": "actions",
+    "tags": [
+      "log out",
+      "account",
+      "leave"
+    ],
+    "aliases": [
+      "sign-out",
+      "logout"
+    ],
+    "family": "door",
+    "state": "exit",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "save",
+    "name": "save",
+    "label": "Save",
+    "description": "A floppy disk with its shutter and label.",
+    "source": "ui/save.svg",
+    "category": "actions",
+    "tags": [
+      "store",
+      "keep",
+      "disk"
+    ],
+    "aliases": [
+      "floppy-disk"
+    ],
+    "family": "save",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "share-nodes",
+    "name": "share-nodes",
+    "label": "Share nodes",
+    "description": "One point linked to two others.",
+    "source": "ui/share-nodes.svg",
+    "category": "actions",
+    "tags": [
+      "share",
+      "send",
+      "social"
+    ],
+    "aliases": [
+      "network-share"
+    ],
+    "family": "share",
+    "state": "nodes",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

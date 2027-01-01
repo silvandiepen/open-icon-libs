@@ -1480,5 +1480,58 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "hashtag",
+    "name": "hashtag",
+    "label": "Hashtag",
+    "description": "Two slanted uprights crossed by two bars.",
+    "source": "special-characters/hashtag.svg",
+    "category": "text",
+    "tags": [
+      "channel",
+      "tag",
+      "number"
+    ],
+    "aliases": [
+      "number-sign",
+      "hash"
+    ],
+    "family": "hashtag",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "translate",
+    "name": "translate",
+    "label": "Translate",
+    "description": "A Latin letter next to a Chinese character.",
+    "source": "special-characters/translate.svg",
+    "category": "text",
+    "tags": [
+      "locale",
+      "translation",
+      "internationalisation"
+    ],
+    "aliases": [
+      "language"
+    ],
+    "family": "translate",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

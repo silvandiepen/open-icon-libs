@@ -1743,5 +1743,32 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "paperclip",
+    "name": "paperclip",
+    "label": "Paperclip",
+    "description": "A bent wire clip for attaching things.",
+    "source": "ui/paperclip.svg",
+    "category": "files",
+    "tags": [
+      "file",
+      "add",
+      "clip"
+    ],
+    "aliases": [
+      "attachment",
+      "attach"
+    ],
+    "family": "attachment",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="snowflake" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path data-max="4" d="M29.25,11.25L36,18L42.75,11.25" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="4" d="M29.25,60.75L36,54L42.75,60.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="4" d="M54.06,17.78L51.59,27L60.81,29.47" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="4" d="M11.19,42.53L20.41,45L17.94,54.22" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="4" d="M60.81,42.53L51.59,45L54.06,54.22" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="4" d="M17.94,17.78L20.41,27L11.19,29.47" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,9L36,63" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M59.38,22.5L12.62,49.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M59.38,49.5L12.62,22.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

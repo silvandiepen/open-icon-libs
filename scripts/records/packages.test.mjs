@@ -100,7 +100,7 @@ test('Vue and React render the same icon on the server', async () => {
 const { ICON_NAMES, loadIcon, resolveIcon, suggestIcons } = await import('open-icon/lookup');
 
 test('a name or alias finds its icon, however it is written', async () => {
-	assert.equal(ICON_NAMES.length, 1069);
+	assert.equal(ICON_NAMES.length, 1129);
 	for (const name of ICON_NAMES) assert.equal((await loadIcon(name)).name, name);
 	for (const written of ['notification', 'Notification', ' bell ']) assert.equal(resolveIcon(written), 'bell');
 	for (const written of ['EyeOff', 'eye_off', 'Eye off']) assert.equal(resolveIcon(written), 'eye-off');

@@ -1105,5 +1105,58 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "scissors",
+    "name": "scissors",
+    "label": "Scissors",
+    "description": "An open pair of scissors with round handles.",
+    "source": "ui/scissors.svg",
+    "category": "design",
+    "tags": [
+      "trim",
+      "clipboard",
+      "edit"
+    ],
+    "aliases": [
+      "cut"
+    ],
+    "family": "scissors",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eyedropper",
+    "name": "eyedropper",
+    "label": "Eyedropper",
+    "description": "A pipette holding a little colour in its tip.",
+    "source": "ui/eyedropper.svg",
+    "category": "design",
+    "tags": [
+      "colour",
+      "sample",
+      "picker"
+    ],
+    "aliases": [
+      "color-picker",
+      "pipette"
+    ],
+    "family": "eyedropper",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

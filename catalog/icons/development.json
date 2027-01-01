@@ -857,5 +857,82 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "database",
+    "name": "database",
+    "label": "Database",
+    "description": "A cylinder in three stacked layers.",
+    "source": "ui/database.svg",
+    "category": "development",
+    "tags": [
+      "data",
+      "storage",
+      "sql"
+    ],
+    "aliases": [],
+    "family": "database",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "server",
+    "name": "server",
+    "label": "Server",
+    "description": "Two stacked server units with status lights.",
+    "source": "ui/server.svg",
+    "category": "development",
+    "tags": [
+      "backend",
+      "rack",
+      "infrastructure"
+    ],
+    "aliases": [
+      "hosting"
+    ],
+    "family": "server",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "puzzle-piece",
+    "name": "puzzle-piece",
+    "label": "Puzzle piece",
+    "description": "A jigsaw piece with two knobs.",
+    "source": "ui/puzzle-piece.svg",
+    "category": "development",
+    "tags": [
+      "add-on",
+      "integration",
+      "module"
+    ],
+    "aliases": [
+      "extension",
+      "plugin"
+    ],
+    "family": "puzzle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]
