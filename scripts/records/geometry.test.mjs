@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { exportName, loadRecords, renderPackages } from './generate.mjs';
+import { addHeavy, exportName, loadRecords, renderPackages } from './generate.mjs';
 import { parseSource } from './geometry.mjs';
 
 const svg = (content, viewBox = '0 0 72 72') => `<svg viewBox="${viewBox}">${content}</svg>`;
@@ -55,11 +55,17 @@ test('anything outside the drawing rules is refused with a reason', () => {
 	assert.throws(() => parseSource(`<svg viewBox="0 0 72 72">${shape}`, 'bad'), /bad: /);
 });
 
-test('the 50 records all parse, and generation is repeatable', async () => {
+test('the 52 records all parse, and generation is repeatable', async () => {
 	const records = await loadRecords();
-	assert.equal(records.length, 50);
-	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 50);
+	assert.equal(records.length, 52);
+	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 52);
 	const files = renderPackages(records);
-	assert.equal(Object.keys(files).length, 154);
+	assert.equal(Object.keys(files).length, 160);
 	assert.deepEqual(files, renderPackages(await loadRecords()));
+});
+
+test('a heavy drawing takes over at width 7 and shares what stays the same', () => {
+	const [outline, detail, simple] = ['a', 'b', 'c'].map((d) => ({ tag: 'path', geometry: { d }, stroke: 'line' }));
+	assert.deepEqual(addHeavy([outline, detail], [outline, simple], 'a'), [outline, { ...detail, until: 7 }, { ...simple, from: 7 }]);
+	assert.throws(() => addHeavy([{ ...outline, from: 3 }], [simple], 'bad'), /bad: data-from/);
 });

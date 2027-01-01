@@ -51,6 +51,10 @@ adapts, on the shape itself or on a group:
 | `data-until="7"` | Shown below weight 7 |
 | `data-from="7"` | Shown from weight 7. With `data-until`, a simpler drawing takes over |
 
+A complete simpler drawing goes in `catalog/heavy/<icon name>.svg`, as a normal source SVG. It takes over
+from weight 7, and shapes that are the same in both are drawn once. Sil chose this for the SIM card and
+the shopping cart on 2027-01-01.
+
 The limits follow the chosen weight, in plain CSS, so they also work when it changes on the page. They
 follow `--icon-stroke-width`; `data-max` on an accent line follows the accent weight. Until 1.x output is
 gone, don't use `data-from` in `icons-src`: 1.x ignores it and would draw both versions.
