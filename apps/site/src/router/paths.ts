@@ -7,6 +7,8 @@ export const sitemapPaths = (icons: string[], docs: string[]): string[] => [
   "/migrating",
   "/docs",
   "/support",
+  "/privacy",
+  "/terms",
   ...icons.map((name) => `/icons/${name}`),
   ...docs.filter((slug) => slug !== "migrating").map((slug) => `/docs/${slug}`),
 ];

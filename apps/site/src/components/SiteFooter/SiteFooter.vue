@@ -16,6 +16,8 @@ const bemm = useBemm("site-footer", { includeBaseClass: true });
         <RouterLink :class="bemm('link')" to="/support">Support</RouterLink>
         <RouterLink :class="bemm('link')" to="/docs/contributing">Contributing</RouterLink>
         <a :class="bemm('link')" :href="REPOSITORY_URL">GitHub</a>
+        <RouterLink :class="bemm('link')" to="/privacy">Privacy</RouterLink>
+        <RouterLink :class="bemm('link')" to="/terms">Terms</RouterLink>
         <a :class="bemm('link')" :href="ISSUES_URL">Report a problem</a>
       </nav>
     </div>
