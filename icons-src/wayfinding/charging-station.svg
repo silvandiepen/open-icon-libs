@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="charging-station" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path d="M13.500,63V15c0-3.300,2.700-6,6-6h18c3.300,0,6,2.700,6,6v48Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path data-part="bolt" d="M31.500,20L22.500,38h12l-9,17" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="cable" d="M43.500,36h4.500c2.500,0,4.500,2,4.500,4.500v9c0,2.500,2,4.500,4.500,4.500s4.500-2,4.500-4.500V27l-6-7.500" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="flash" d="M31.500,20L22.500,38h12l-9,17" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M43.500,36h4.500c2.500,0,4.500,2,4.500,4.500v9c0,2.500,2,4.500,4.500,4.500s4.500-2,4.500-4.500V27l-6-7.500" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M13.500,63V15c0-3.300,2.700-6,6-6h18c3.300,0,6,2.700,6,6v48" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="9" y1="63" x2="48" y2="63" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

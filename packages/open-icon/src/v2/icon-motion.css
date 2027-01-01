@@ -19,13 +19,11 @@
 		& > [data-part] {
 			transform-box: view-box;
 			transform-origin: var(--_o, 36px 36px);
-			animation: var(--_m, none) var(--motion-duration, var(--icon-motion-duration, var(--_t, 0.9s))) var(--_e, ease-in-out) var(--_d, 0s)
+			animation: var(--_m, p-to) var(--motion-duration, var(--icon-motion-duration, var(--_t, 0.9s))) var(--_e, ease-in-out) var(--_d, 0s)
 				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
 		}
 
-		/* Moves, scales or leans, and comes back. */
-		& > :is([data-part^='knob-'], [data-part^='start-'], [data-part^='end-'], [data-part^='go-'], [data-part='blink'], [data-part='mercury'],
-			[data-part='flap'], [data-part='lid'], [data-part='shackle'], [data-part='paper'], [data-part='lift']) { --_m: p-to; }
+		/* Moves, scales or leans, and comes back: what a part does unless a rule below says otherwise. */
 		& > [data-part='knob-right'] { --_x: 4.5px; }
 		& > [data-part='knob-left'] { --_x: -4.5px; }
 		/* The track on both sides of a knob follows it: start- grows from the left end, end- from the right. */
@@ -41,28 +39,59 @@
 		& > [data-part='go-down'] { --_y: 6px; }
 		& > [data-part='go-left'] { --_x: -6px; }
 		& > [data-part='go-right'] { --_x: 6px; }
-		& > [data-part='blink'] { --_t: 0.6s; --_sy: 0.15; }
+		& > [data-part='blink'] { transform-box: fill-box; --_o: 50% 50%; --_t: 0.6s; --_sy: 0.15; }
 		& > [data-part='mercury'] { --_o: 36px 47.25px; --_sy: 0.35; }
 		& > [data-part='flap'] { --_o: 36px 19.2px; --_t: 1.4s; --_sy: -1; }
 		& > [data-part='lid'] { --_o: 56px 18px; --_a: 11deg; }
 		& > [data-part='shackle'] { --_y: -6px; }
 		& > [data-part='paper'] { --_y: 5px; }
 		& > [data-part='lift'] { --_y: -6px; }
+		& > [data-part='push-up-right'] { --_x: 3px; --_y: -3px; }
+		& > [data-part='push-down-left'] { --_x: -3px; --_y: 3px; }
+		& > [data-part='slide-left'] { --_x: -24px; }
+		& > [data-part='slide-right'] { --_x: 24px; }
+		/* Scissors close around their pivot. */
+		& > [data-part^='blade-'] { --_o: 40.85px 36px; --_a: -11deg; }
+		& > [data-part='blade-lower'] { --_a: 11deg; }
+		& > [data-part^='stick-'] { --_x: 3px; --_y: 5px; }
+		& > [data-part='stick-right'] { --_x: -3px; --_d: 0.2s; }
+		/* A balance: the beam tips and the pans follow. */
+		& > [data-part^='pan-'] { --_y: 4px; }
+		& > [data-part='pan-right'] { --_y: -4px; }
+		& > [data-part='tilt'] { --_o: 36px 18px; --_a: -12.5deg; }
+		& > [data-part='open'] { --_o: 18px 36px; --_sx: 0.65; }
 
 		/* Swings to one side and settles. */
-		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle']) { --_m: p-turn; }
+		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle'], [data-part='arm'], [data-part='doze'], [data-part='sprout'], [data-part='hang'],
+			[data-part='wag']) { --_m: p-turn; }
 		& > [data-part='bell'] { --_o: 36px 12px; --_a: 14deg; }
 		& > [data-part='clapper'] { --_o: 36px 12px; --_a: 22deg; --_d: 0.05s; }
 		& > [data-part='thumb-up'] { --_o: 16px 52px; --_a: -16deg; }
 		& > [data-part='thumb-down'] { --_o: 56px 20px; --_a: -16deg; }
 		& > [data-part='needle'] { --_o: 36px 40.5px; --_a: 32deg; }
 		& > [data-part='dial-needle'] { --_o: 36px 49.5px; --_a: 32deg; }
+		& > [data-part='scale-needle'] { --_o: 36px 34.5px; --_a: 18deg; }
+		& > [data-part='arm'] { --_o: 36px 45px; --_a: -24deg; --_t: 1.4s; }
+		& > [data-part='doze'] { --_o: 36px 13.5px; --_a: 6deg; --_t: 1.8s; }
+		/* Ears, stems and tails turn about their own foot, top or middle. */
+		& > :is([data-part='sprout'], [data-part='hang'], [data-part='wag']) { transform-box: fill-box; --_o: 50% 100%; --_a: 9deg; }
+		& > [data-part='hang'] { --_o: 50% 0; }
+		& > [data-part='wag'] { --_o: 50% 50%; }
 		/* A compass turns whole: its ring looks the same, and the needle's hole in the fill goes with it. */
 		& > [data-part='compass-needle'] { --_a: 18deg; }
 		& > [data-part='pocket-needle'] { --_o: 36px 40.5px; --_a: 18deg; }
 
 		/* Turns. */
-		& > :is([data-part='minute'], [data-part='drum']) { --_m: motion-spin; }
+		& > :is([data-part='minute'], [data-part='drum'], [data-part='fan'], [data-part='hand'], [data-part='dial']) { --_m: motion-spin; }
+		& > [data-part='fan'] { --_o: 36px 30px; --_t: 1.2s; }
+		& > [data-part='hand'] { --_o: 36px 39px; }
+		& > [data-part='dial'] { --_o: 39px 36px; --_t: 1.4s; }
+		/* A ring looks the same turned, so a wheel shows a gap going round. */
+		& > [data-part='wheel'][pathLength] { --_m: p-roll; --_e: linear; }
+		& > [data-part='rotor'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-rotor; }
+		& > [data-part='wing'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.5; --_b: 1.1; --_c: 0.6; --_t: 0.6s; }
+		& > [data-part='throb'] { transform-box: fill-box; --_o: 50% 50%; --_m: motion-beat; --_t: 1.2s; }
+		& > [data-part='dash'] { --_m: p-leave; --_x: 0px; --_y: 7px; }
 		& > [data-part='rewind'] { --_m: motion-spin-back; --_t: 1s; }
 		& > :is([data-part='hour'], [data-part='rays']) { --_m: p-by; }
 		& > [data-part='hour'] { --_a: 30deg; }
@@ -114,6 +143,8 @@
 @keyframes p-to { 35%, 65% { translate: var(--_x, 0px) var(--_y, 0px); scale: var(--_sx, 1) var(--_sy, 1); rotate: var(--_a, 0deg); } }
 @keyframes p-turn { 20% { rotate: var(--_a); } 45% { rotate: calc(var(--_a) * -0.7); } 68% { rotate: calc(var(--_a) * 0.45); } 85% { rotate: calc(var(--_a) * -0.2); } }
 @keyframes p-by { to { rotate: var(--_a); } }
+@keyframes p-roll { 15% { stroke-dasharray: 0.85 0.15; stroke-dashoffset: -0.15; } 85% { stroke-dasharray: 0.85 0.15; stroke-dashoffset: -0.85; } 0% { stroke-dasharray: 1 0; stroke-dashoffset: 0; } 100% { stroke-dasharray: 1 0; stroke-dashoffset: -1; } }
+@keyframes p-rotor { 25%, 75% { scale: 0.25 1; } 50% { scale: 1 1; } }
 @keyframes p-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
 @keyframes p-leave {
 	45% { translate: var(--_x) var(--_y); fill-opacity: 0; stroke-opacity: 0; }

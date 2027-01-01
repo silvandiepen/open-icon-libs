@@ -78,7 +78,7 @@ import 'open-icon-motion/motion.css';
 // <button data-motion="pulse" data-motion-on="hover">Save</button>
 ```
 
-`open-icon/motion.css` holds these too, plus the moving parts of icons (9.7 kB minified, 2.3 kB
+`open-icon/motion.css` holds these too, plus the moving parts of icons (11.2 kB minified, 2.6 kB
 compressed). With `motion="own"` an icon without moving parts renders its general movement
 (`data-motion="nudge-right"` on an arrow), so the small stylesheet is enough for it.
 

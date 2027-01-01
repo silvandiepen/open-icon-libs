@@ -60,12 +60,12 @@ export const nodeStyle = (node: IconNode, { on }: IconSettings = {}): Style => (
 });
 
 /** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length, and a
-  * dashed line would lose its dashes, so it fades in instead. With `own`, only the parts that trace are drawn. */
+  * dashed line would lose its dashes, so it fades in instead. With `own`, only the parts that trace or roll need it. */
 export const nodeAttributes = (node: IconNode, { motion, on }: IconSettings = {}): Record<string, string> => ({
 	...node.geometry,
 	...(isHidden(node, on) ? { 'data-hidden': '' } : {}),
 	...(node.part ? { 'data-part': node.part } : {}),
-	...((motion === 'draw' || (motion === 'own' && node.part === 'trace')) && node.stroke && !node.dot && !node.dash ? { pathLength: '1' } : {}),
+	...((motion === 'draw' || (motion === 'own' && (node.part === 'trace' || node.part === 'wheel'))) && node.stroke && !node.dot && !node.dash ? { pathLength: '1' } : {}),
 });
 
 /** `own` stays when a part of the icon moves; otherwise it is the icon's general movement. */

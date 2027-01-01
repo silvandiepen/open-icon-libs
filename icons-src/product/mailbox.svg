@@ -2,7 +2,7 @@
 <svg id="mailbox" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path d="M9,51V30c0-7,5-12,12-12s12,5,12,12v21Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <path d="M21,18h30c7,0,12,5,12,12v21H33V30c0-7-5-12-12-12Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path data-part="flag" d="M45,33V9h9v7.500h-9" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="sprout" d="M45,33V9h9v7.500h-9" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M9,51V30c0-7,5-12,12-12s12,5,12,12v21Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M21,18h30c7,0,12,5,12,12v21H33" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="36" y1="51" x2="36" y2="63" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>

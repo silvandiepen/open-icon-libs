@@ -2,7 +2,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
-export const minifyCss = (css) => css.replace(/\/\*[^]*?\*\//g, '').replace(/\s+/g, ' ').trim();
+export const minifyCss = (css) => css.replace(/\/\*[^]*?\*\//g, '').replace(/\s+/g, ' ').replace(/ ?([{};,]) ?/g, '$1').trim();
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 	const css = await readFile(new URL('../src/motion.css', import.meta.url), 'utf8');

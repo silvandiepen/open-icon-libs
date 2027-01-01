@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="recycle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path data-part="arrow" data-max="5" d="M26.3,28.8L32.61,17.88C34.98,13.76 37.02,13.76 39.4,17.88L46.19,29.64" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="arrow" data-max="5" d="M36.04,26.92L46.19,29.64L48.9,19.5" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="arrow" data-max="5" d="M50.55,37.2L56.85,48.12C59.23,52.24 58.21,54 53.46,54L39.88,54" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="arrow" data-max="5" d="M47.3,46.58L39.88,54L47.3,61.43" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="arrow" data-max="5" d="M31.15,54L18.54,54C13.79,54 12.77,52.24 15.15,48.12L21.94,36.36" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="arrow" data-max="5" d="M24.65,46.5L21.94,36.36L11.79,39.08" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M26.3,28.8L32.61,17.88C34.98,13.76 37.02,13.76 39.4,17.88L46.19,29.64" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M36.04,26.92L46.19,29.64L48.9,19.5" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M50.55,37.2L56.85,48.12C59.23,52.24 58.21,54 53.46,54L39.88,54" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M47.3,46.58L39.88,54L47.3,61.43" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M31.15,54L18.54,54C13.79,54 12.77,52.24 15.15,48.12L21.94,36.36" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M24.65,46.5L21.94,36.36L11.79,39.08" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

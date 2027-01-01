@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="snake" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path data-part="tongue" data-max="4" d="M60,21l6-4.500M60,21l6,4.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="go-right" data-max="4" d="M60,21l6-4.500M60,21l6,4.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="8" d="M54,21H30c-7,0-12,4-12,9.500S23,40,30,40h15c6,0,10.500,4,10.500,10S51,60,45,60H12" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
   <line data-max="12" x1="52" y1="21" x2="52" y2="21" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 12px;"/>
 </svg>

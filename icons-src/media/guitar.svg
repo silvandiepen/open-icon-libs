@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="guitar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path d="M40.24,31.76C45.9,37.41 45.19,42.36 40.95,45.19C37.41,47.31 36,48.73 35.29,53.68C33.17,62.87 21.86,64.28 14.79,57.21C7.72,50.14 9.13,38.83 18.32,36.71C23.27,36 24.69,34.59 26.81,31.05C29.64,26.81 34.59,26.1 40.24,31.76Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path data-part="bridge" d="M17.97,45.55L26.45,54.03" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="neck" d="M57.21,14.79L30.7,41.3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M17.97,45.55L26.45,54.03" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M57.21,14.79L30.7,41.3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M51.56,11.96L60.04,20.44" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="4" d="M31.76,47.31C29.8,49.27 26.64,49.27 24.69,47.31C22.73,45.36 22.73,42.2 24.69,40.24C26.64,38.29 29.8,38.29 31.76,40.24C33.71,42.2 33.71,45.36 31.76,47.31" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M40.24,31.76C45.9,37.41 45.19,42.36 40.95,45.19C37.41,47.31 36,48.73 35.29,53.68C33.17,62.87 21.86,64.28 14.79,57.21C7.72,50.14 9.13,38.83 18.32,36.71C23.27,36 24.69,34.59 26.81,31.05C29.64,26.81 34.59,26.1 40.24,31.76Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>

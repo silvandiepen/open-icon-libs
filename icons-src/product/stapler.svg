@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="stapler" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M9,33c0-10,8-16.500,18-16.500h31.500c2.500,0,4.500,2,4.500,4.500V33Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="go-down" d="M9,33c0-10,8-16.500,18-16.500h31.500c2.500,0,4.500,2,4.500,4.500V33Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <path d="M9,51h54v9c0,2-1,3-3,3H12c-2,0-3-1-3-3Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <line data-part="head" x1="45" y1="33" x2="45" y2="42" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="top" d="M9,33c0-10,8-16.500,18-16.500h31.500c2.500,0,4.500,2,4.500,4.500V33Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="top" d="M15,33v18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="go-down" x1="45" y1="33" x2="45" y2="42" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="go-down" d="M9,33c0-10,8-16.500,18-16.500h31.500c2.500,0,4.500,2,4.500,4.500V33Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="go-down" d="M15,33v18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M9,51h54v9c0,2-1,3-3,3H12c-2,0-3-1-3-3Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

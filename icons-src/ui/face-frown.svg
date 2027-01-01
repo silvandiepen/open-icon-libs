@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="face-frown" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <circle cx="36" cy="36" r="22.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <line data-part="eyes" data-max="5" x1="28.5" y1="30" x2="28.5" y2="30" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
-  <line data-part="eyes" data-max="5" x1="43.5" y1="30" x2="43.5" y2="30" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
-  <path data-part="mouth" data-max="5" d="M27,46.5c4.5-5,13.5-5,18,0" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="blink" data-max="5" x1="28.5" y1="30" x2="28.5" y2="30" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-part="blink" data-max="5" x1="43.5" y1="30" x2="43.5" y2="30" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path data-max="5" d="M27,46.5c4.5-5,13.5-5,18,0" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="36" cy="36" r="22.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

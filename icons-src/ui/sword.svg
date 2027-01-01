@@ -4,5 +4,5 @@
   <path data-max="4" d="M48.73,23.27L33.88,38.12" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M25.39,38.12L48.02,15.49L57.21,14.79L56.51,23.98L33.88,46.61Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M20.09,32.82L39.18,51.91" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="grip" data-max="6" d="M29.64,42.36L16.91,55.09" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path data-max="6" d="M29.64,42.36L16.91,55.09" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
 </svg>
