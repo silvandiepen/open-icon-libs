@@ -16,14 +16,27 @@ const signs = SIGN_NAMES.map((name) =>
 	all[`Icon${name.split('-').map((word) => word[0].toUpperCase() + word.slice(1)).join('')}`]
 );
 
+/** One `calc()`, `min()`, `max()` or pixel value of a cut as a number. */
+const solve = (value, width) => {
+	const limit = value.match(/^(min|max)\((.*)\)$/);
+	if (limit) return Math[limit[1]](...limit[2].split(/, (?=calc|-?[\d.])/).map((part) => solve(part, width)));
+	const calc = value.match(/^calc\((-?[\d.]+)px ([+-]) W \* ([\d.]+)px\)$/);
+	return calc ? Number(calc[1]) + (calc[2] === '-' ? -1 : 1) * Number(calc[3]) * width : Number.parseFloat(value);
+};
+
 /** The corners of a cut for one line width, as numbers. */
-const corners = (cut, width) =>
-	cut.replaceAll('var(--icon-stroke-width, 5)', 'W').replace(/^polygon\(/, '').replace(/\) view-box$/, '').split(', ').map((point) =>
-		point.match(/calc\([^()]*\)|-?[\d.]+px/g).map((value) => {
-			const [, fixed, sign, factor] = value.match(/^calc\((-?[\d.]+)px ([+-]) W \* ([\d.]+)px\)$/) ?? [null, value.slice(0, -2), '+', '0'];
-			return Number(fixed) + (sign === '-' ? -1 : 1) * Number(factor) * width;
-		})
-	);
+const corners = (cut, width) => {
+	const values = cut
+		.replaceAll('var(--icon-stroke-width, 5)', 'W')
+		.replace(/^polygon\(/, '')
+		.replace(/\) view-box$/, '')
+		.match(/(?:min|max)\(calc\([^()]*\), calc\([^()]*\)\)|calc\([^()]*\)|-?[\d.]+px/g)
+		.map((value) => solve(value, width));
+	return values.flatMap((value, index) => (index % 2 ? [] : [[value, values[index + 1]]]));
+};
+
+/** The corners that bound the cut: the other points are far outside the drawing. */
+const inner = (cut, width) => corners(cut, width).filter(([x, y]) => x > 0 && x < 72 && y > 0 && y < 72);
 
 test('every sign makes an icon on every base', () => {
 	for (const base of Object.values(all)) {
@@ -49,21 +62,56 @@ test('the base is cut and the sign is not, and the icons given stay as they were
 test('the line of a sign weighs the same as the line of the base', () => {
 	for (const sign of signs.filter((sign) => sign !== IconOff)) {
 		for (const node of combineIcons(IconFolder, sign).nodes.filter((node) => !node.cut && node.stroke)) {
-			const scale = Number(node.geometry.transform.match(/scale\(([\d.]+)\)/)[1]);
 			const source = sign.nodes.find(({ tag, stroke }) => tag === node.tag && stroke === node.stroke);
-			assert.ok(Math.abs(node.width * scale - (source.width ?? 1)) < 0.001, `${sign.name}: ${node.width} at ${scale}`);
-			assert.match(nodeStyle(node).strokeWidth, /^calc\(var\(--icon-stroke-width.*px\)$/);
+			assert.equal(node.width, source.width, sign.name);
 		}
 	}
 });
 
-test('the cut grows with the chosen width', () => {
-	const { cut } = combineIcons(IconFolder, IconAdd).nodes[0];
-	// The fourth corner is the inner one. It moves away from the sign as the line gets heavier.
-	const [thin, heavy] = [3, 7].map((width) => corners(cut, width)[3]);
-	assert.ok(heavy[0] < thin[0] && heavy[1] < thin[1]);
-	// At the heaviest reviewed width nothing of the sign's box comes within the clear space.
-	assert.ok(corners(cut, 6)[3][0] <= 57 - 9 - 4.4);
+test('closed and narrow signs stop growing at weight 6, so they stay open', () => {
+	const strokes = (name) => combineIcons(IconFolder, signs.find((sign) => sign.name === name)).nodes.filter(({ cut, stroke, dot }) => !cut && stroke && !dot);
+	for (const name of ['heart', 'star', 'lock', 'search', 'edit', 'help', 'arrow-up', 'arrow-down']) {
+		assert.ok(strokes(name).every(({ max }) => max === 6), name);
+	}
+	for (const name of ['add', 'minus', 'close', 'check', 'exclamation']) {
+		assert.ok(strokes(name).every(({ max }) => max === undefined), name);
+	}
+});
+
+test('a sign has its size in its own numbers, so no stylesheet transform can move it', () => {
+	for (const sign of signs) {
+		for (const node of combineIcons(IconFolder, sign).nodes.filter(({ cut }) => !cut)) {
+			assert.equal(node.geometry.transform, undefined, sign.name);
+		}
+	}
+	// The plus is half the size of the library's, in the bottom right corner.
+	assert.deepEqual(combineIcons(IconFile, IconAdd).nodes.at(-1).geometry, { x1: '48', y1: '57', x2: '66', y2: '57' });
+	const heart = combineIcons(IconFile, signs.find(({ name }) => name === 'heart')).nodes.at(-1).geometry.d;
+	const [x, y] = heart.match(/-?[\d.]+/g).map(Number);
+	assert.ok(x > 40 && x < 66 && y > 40 && y < 66, heart);
+});
+
+test('no sign has an arc, which the scaling of paths does not read', () => {
+	for (const sign of signs) for (const { geometry } of sign.nodes) assert.doesNotMatch(geometry.d ?? '', /a/i, sign.name);
+});
+
+test('the cut grows with the chosen width and follows the outline of the sign', () => {
+	const { cut } = combineIcons(IconFile, IconAdd).nodes[0];
+	const [thin, heavy] = [3, 7].map((width) => inner(cut, width));
+	// The plus has a box for an outline: a rounded corner, whose ends move away as the line gets heavier.
+	assert.ok(heavy[0][1] < thin[0][1] && heavy.at(-1)[0] < thin.at(-1)[0]);
+	// At weight 6 the clear space left of the sign's box is the rule's 4.5 units or more.
+	assert.ok(Math.min(...inner(cut, 6).map(([x]) => x)) <= 48 - 4.4);
+	const star = combineIcons(IconFile, signs.find(({ name }) => name === 'star')).nodes[0];
+	const [left, , , , top] = inner(star.cut, 5).reverse();
+	// A star is pointed at the top, so the cut slants where a box would be square.
+	assert.ok(top[0] - left[0] > 10);
+});
+
+test('the cut stops short of a line no sign reaches', () => {
+	const { cut } = combineIcons(IconFolder, signs.find(({ name }) => name === 'lock')).nodes[0];
+	// The folder's line is at 31.5: the cut stays below it at every width.
+	for (const width of [3, 5, 8]) assert.ok(Math.min(...inner(cut, width).map(([, y]) => y)) >= 31.5 + width / 2);
 });
 
 test('a shape with a transform is cut in the same place as the others', () => {
@@ -82,7 +130,7 @@ test('dots that would be cut in half go', () => {
 });
 
 test('the sign can go to any corner, and some bases have their own', () => {
-	const centre = (icon) => icon.nodes.at(-1).geometry.transform;
+	const centre = (icon) => JSON.stringify(icon.nodes.at(-1).geometry);
 	assert.notEqual(centre(combineIcons(IconFolder, IconAdd, { at: 'top-left' })), centre(combineIcons(IconFolder, IconAdd)));
 	assert.equal(centre(combineIcons(IconBell, IconAdd)), centre(combineIcons(IconBell, IconAdd, { at: 'top-right' })));
 	assert.notEqual(centre(combineIcons(IconCamera, IconAdd)), centre(combineIcons(IconFolder, IconAdd)));
@@ -92,8 +140,10 @@ test('off draws one slash over the icon', () => {
 	const icon = combineIcons(IconBell, IconOff);
 	assert.equal(icon.name, 'bell-off');
 	assert.deepEqual(icon.nodes.at(-1), IconOff.nodes[0]);
+	// A house is crossed out whole, door and all, unlike with a sign in the corner.
+	assert.ok(combineIcons(all.IconHome, IconOff).nodes.length > combineIcons(all.IconHome, IconAdd).nodes.length - 2);
 	// The folded corner of a file is at the top right, so its slash runs the other way.
-	assert.deepEqual(combineIcons(IconFile, IconOff).nodes.at(-1).geometry, { x1: '12', y1: '12', x2: '60', y2: '60' });
+	assert.deepEqual(combineIcons(IconFile, IconOff).nodes.at(-1).geometry, { x1: '13.5', y1: '10.5', x2: '61.5', y2: '58.5' });
 });
 
 test('an icon that is no good as a sign says which ones are', () => {
@@ -115,7 +165,7 @@ test('Vue, React and plain SVG draw the same cut on the server, without ids', as
 		tags: html.match(/<[a-z]+/g),
 		cuts: html.match(/polygon\([^"]*view-box/g),
 		widths: html.match(/stroke-width:[^;"]*/g),
-		transforms: html.match(/ transform="[^"]*"/g),
+		lines: html.match(/ (?:x1|y1|x2|y2|d|points)="[^"]*"/g),
 	});
 	const fromVue = await renderVue();
 	const plain = toSvg(icon, settings);
@@ -140,7 +190,7 @@ test('combining adds the two icons and a small function, and nothing for other i
 	const code = await bundle(`${parts} import { combineIcons } from 'open-icon/combine'; console.log(combineIcons(IconFolder, IconAdd));`);
 	assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",nodes/g)].map(([, name]) => name).sort(), ['add', 'folder', 'off']);
 	console.log(`combine bytes: ${code.length - without.length}`);
-	assert.ok(code.length - without.length < 3500, `combine adds ${code.length - without.length} bytes`);
+	assert.ok(code.length - without.length < 5500, `combine adds ${code.length - without.length} bytes`);
 	const single = await bundle("export { IconBell } from 'vue-open-icon/icons/bell';", ['vue']);
 	assert.doesNotMatch(single, /polygon|view-box/);
 });

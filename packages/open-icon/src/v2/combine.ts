@@ -7,22 +7,28 @@ export interface CombineOptions {
 	at?: SignCorner;
 }
 
-/** A point or a length that grows with the line width: `[fixed, per unit of width]`. */
-type Linear = [number, number];
+/** A length that grows with the line width: `[fixed, per unit of width, level line the cut stops at]`. */
+type Linear = [number, number, ['min' | 'max', number]?];
 type Point = [Linear, Linear];
 
 const WIDTH = 'var(--icon-stroke-width, 5)';
 /** Room left between the base and the painted edge of the sign: this plus 0.6 of the line width. */
 const GAP = 2;
 const GAP_PER_WIDTH = 0.4;
+/** Where the line of a closed or narrow sign stops growing, so its openings stay open. */
+const SIGN_MAX = 6;
 /** Far outside the drawing. */
 const FAR = 144;
 
+/** A corner of a sign's outline, as `[x, y, radius]` from its middle. */
+type Round = [number, number, number];
+
 /**
  * Signs that stay readable when small, as `[scale, centre x, centre y, half width, half height, outline]` of the
- * library drawing. An outline sign is closed, so half a line sticks out on every side.
+ * library drawing. An outline sign is closed, so half a line sticks out on every side. The cut follows the
+ * outline when there is one, and otherwise the sign's box, rounded.
  */
-const SIGNS: Record<string, [number, number, number, number, number, 0 | 1]> = {
+const SIGNS: Record<string, [number, number, number, number, number, 0 | 1, Round[]?]> = {
 	add: [0.5, 36, 36, 9, 9, 0],
 	minus: [0.5, 36, 36, 9, 9, 0],
 	close: [0.65, 36, 36, 9, 9, 0],
@@ -30,11 +36,11 @@ const SIGNS: Record<string, [number, number, number, number, number, 0 | 1]> = {
 	// Narrow signs claim more width, or their upright line reads as a piece of the base's side.
 	'arrow-up': [0.55, 36, 36, 12, 12.375, 0],
 	'arrow-down': [0.55, 36, 36, 12, 12.375, 0],
-	heart: [0.55, 36, 36, 12, 10, 1],
-	star: [0.52, 36, 36, 11.75, 11.25, 1],
-	lock: [0.45, 36, 36, 9.25, 11.25, 1],
-	search: [0.6, 36, 36, 11, 11, 1],
-	edit: [0.6, 36, 36, 11, 11, 1],
+	heart: [0.55, 36, 36, 12, 10, 1, [[-5.5, -4, 6.5], [5.5, -4, 6.5], [0, 10, 0]]],
+	star: [0.52, 36, 36, 11.75, 11.25, 1, [[0, -11, 0.5], [-11.5, -3.5, 0.5], [11.5, -3.5, 0.5], [-7.25, 11, 0.5], [7.25, 11, 0.5]]],
+	lock: [0.45, 36, 36, 9.25, 11.25, 1, [[0, -4, 7], [-7, 1, 2], [7, 1, 2], [-7, 9, 2], [7, 9, 2]]],
+	search: [0.6, 36, 36, 11, 11, 1, [[-2, -2, 8.75], [10.5, 10.5, 0]]],
+	edit: [0.6, 36, 36, 11, 11, 1, [[-11, 11, 0], [-9.5, 4, 0], [6, -9.5, 2], [9.5, -6, 2], [-4, 9.5, 0]]],
 	help: [0.65, 36, 38.25, 12, 10.25, 1],
 	exclamation: [0.65, 36, 38.25, 12, 10.25, 0],
 };
@@ -57,27 +63,96 @@ export const IconOff: IconData = {
 	nodes: [{ tag: 'line', geometry: { x1: '60', y1: '12', x2: '12', y2: '60' }, stroke: 'line' }],
 };
 
+interface Base {
+	at?: SignCorner;
+	scale?: number;
+	/** Where the sign's outer corner goes in the usual corner, instead of 6 units from the edge. */
+	edge?: [number, number];
+	/** Shapes with this tag are not cut in the usual corner: the sign stays clear of them. */
+	whole?: IconNode['tag'];
+	/** Leave the accent lines out: the cut would leave slivers of them. */
+	plain?: boolean;
+	mirror?: boolean;
+	/** A level line of the base that no sign reaches. The cut stops short of it. */
+	level?: number;
+	/** Moves the slash off the middle, over a corner it would leave a crumb of. */
+	shift?: number;
+}
+
 /** Bases where the standard place, bottom right with the sign's outside at 66, looks bad. */
-const BASES: Record<string, { at?: SignCorner; scale?: number; edge?: Partial<Record<SignCorner, [number, number]>>; mirror?: boolean }> = {
+const BASES: Record<string, Base> = {
 	// The clapper is at the bottom, as are the cart's wheels.
 	bell: { at: 'top-right' },
-	// Smaller and higher, so the cut stays above the bottom of the basket.
-	'shopping-cart': { at: 'top-right', scale: 0.85, edge: { 'top-right': [66, 5] } },
-	// Lower, so the cut doesn't run along the shoulder.
-	user: { edge: { 'bottom-right': [68, 68] } },
-	// Smaller and further out, so the cut misses the lens.
-	camera: { scale: 0.8, edge: { 'bottom-right': [67, 67] } },
+	// Higher and smaller, so the cut stays above the bottom of the basket.
+	'shopping-cart': { at: 'top-right', scale: 0.82, edge: [66, 4], level: 34.5 },
+	// Lower or further out, so the cut crosses these lines squarely instead of running along them.
+	user: { scale: 0.9, edge: [68, 65] },
+	camera: { scale: 0.82, edge: [68, 68], whole: 'circle' },
+	// The line across the folder.
+	folder: { level: 31.5 },
+	mail: { scale: 0.9, edge: [68, 68] },
+	lock: { scale: 0.9, edge: [66, 68] },
+	unlock: { scale: 0.9, edge: [66, 68] },
+	clock: { scale: 0.82, edge: [63, 66] },
+	wifi: { scale: 0.9, edge: [68, 66] },
+	warning: { scale: 0.9, edge: [66, 66] },
+	upload: { scale: 0.9, edge: [68, 68] },
+	users: { scale: 0.9, edge: [63, 66] },
+	heart: { edge: [63, 60] },
+	trash: { scale: 0.82, edge: [66, 68] },
+	'shield-check': { scale: 0.82, edge: [63, 68] },
+	// The door would be left in pieces.
+	home: { plain: true },
 	// A slash from the top left leaves the folded corner whole.
-	file: { mirror: true },
-	'file-text': { mirror: true },
+	file: { mirror: true, shift: -3 },
+	'file-text': { mirror: true, shift: -3 },
 };
 
 const placeOf = ({ name }: IconData) => (Object.hasOwn(BASES, name) ? BASES[name] : undefined);
 
 const round = (value: number): number => Math.round(value * 1000) / 1000 || 0;
 
-const length = ([fixed, factor]: Linear): string =>
+const sum = (fixed: number, factor: number): string =>
 	factor ? `calc(${round(fixed)}px ${factor < 0 ? '-' : '+'} ${WIDTH} * ${round(Math.abs(factor))}px)` : `${round(fixed)}px`;
+
+const length = ([fixed, factor, limit]: Linear): string =>
+	limit ? `${limit[0]}(${sum(fixed, factor)}, ${sum(limit[1], limit[0] === 'min' ? -0.5 : 0.5)})` : sum(fixed, factor);
+
+/**
+ * Moves and scales a shape in its own numbers, so a sign needs no `transform` that a stylesheet could override.
+ * No sign has an arc, so the numbers of a path are all points or distances.
+ */
+const place = ({ tag, geometry }: IconNode, scale: number, dx: number, dy: number): Record<string, string> => {
+	const x = (value: number): number => round(value * scale + dx);
+	const y = (value: number): number => round(value * scale + dy);
+	const size = (value: number): number => round(value * scale);
+	const numbers = (text: string): number[] => (text.match(/-?(\d*\.\d+|\d+)(e-?\d+)?/g) ?? []).map(Number);
+	if (tag === 'path') {
+		let first = true;
+		const d = geometry.d.replace(/([a-z])([^a-z]*)/gi, (_, command: string, list: string) => {
+			const values = numbers(list);
+			const upper = command.toUpperCase();
+			const absolute = command === upper;
+			const moved = values.map((value, index) => {
+				// A path that starts with a small `m` still starts at an absolute point.
+				if (!absolute && !(first && index < 2)) return size(value);
+				return upper === 'V' || (upper !== 'H' && index % 2) ? y(value) : x(value);
+			});
+			first = false;
+			return `${command}${moved.join(' ')}`;
+		});
+		return { d };
+	}
+	if (tag === 'polyline' || tag === 'polygon') {
+		return { points: numbers(geometry.points).map((value, index) => (index % 2 ? y(value) : x(value))).join(' ') };
+	}
+	return Object.fromEntries(
+		Object.entries(geometry).map(([key, value]) => [
+			key,
+			String(/^(x|x1|x2|cx)$/.test(key) ? x(Number(value)) : /^(y|y1|y2|cy)$/.test(key) ? y(Number(value)) : size(Number(value))),
+		])
+	);
+};
 
 /** A `transform` attribute as a matrix `[a, b, c, d, e, f]`. */
 const matrix = (transform: string): number[] => {
@@ -101,28 +176,33 @@ const matrix = (transform: string): number[] => {
 const clip = (points: Point[], transform?: string): string => {
 	const [a, b, c, d, e, f] = matrix(transform ?? '');
 	const det = a * d - b * c;
-	const corners = points.map(([[x, dx], [y, dy]]) => [
-		length([(d * (x - e) - c * (y - f)) / det, (d * dx - c * dy) / det]),
-		length([(a * (y - f) - b * (x - e)) / det, (a * dy - b * dx) / det]),
-	].join(' '));
+	const local = ([[x, dx], [y, dy]]: Point): Point => [
+		[(d * (x - e) - c * (y - f)) / det, (d * dx - c * dy) / det],
+		[(a * (y - f) - b * (x - e)) / det, (a * dy - b * dx) / det],
+	];
+	const corners = points.map((point) => (transform ? local(point) : point).map(length).join(' '));
 	return `polygon(${corners.join(', ')}) view-box`;
 };
 
 /** Cuts the base. Parts stop moving, or the cut would move with them. */
-const cutBase = (base: IconData, points: Point[], covered: (x: number, y: number, radius: number) => boolean): IconNode[] =>
+const cutBase = (base: IconData, points: Point[], covered: (x: number, y: number, radius: number) => boolean, own?: Base): IconNode[] =>
 	base.nodes
 		// Half a dot looks like a mistake, so a dot that touches the cut goes.
+		.filter(({ stroke }) => !own?.plain || stroke !== 'accent')
 		.filter(({ dot, geometry, width = 1 }) => !dot || !covered(Number(geometry.x1), Number(geometry.y1), 3.5 * width))
-		.map(({ part: _, ...node }) => ({ ...node, cut: clip(points, node.geometry.transform) }));
+		// A shape the sign stays clear of is left whole: a cut that only grazes it leaves a sliver.
+		.map(({ part: _, ...node }) => (node.tag === own?.whole ? node : { ...node, cut: clip(points, node.geometry.transform) }));
 
 /** Crosses an icon out with a slash, such as `bell-off`. */
 const crossOut = (base: IconData): IconData => {
 	const mirror = placeOf(base)?.mirror ?? false;
 	const flip = (x: number): number => (mirror ? 72 - x : x);
+	const shift = placeOf(base)?.shift ?? 0;
+	const middle = 72 + shift;
 	// The slash runs from the top right to the bottom left, where x + y is 72. Mirrored bases swap left and right.
 	const reach: Linear = [GAP * Math.SQRT2, (GAP_PER_WIDTH + 0.5) * Math.SQRT2];
-	const low: Linear = [72 - reach[0], -reach[1]];
-	const high: Linear = [72 + reach[0], reach[1]];
+	const low: Linear = [middle - reach[0], -reach[1]];
+	const high: Linear = [middle + reach[0], reach[1]];
 	const at = (x: number, y: number): Point => [[x, 0], [y, 0]];
 	const edge = (sum: Linear, x: number): Point => [[x, 0], [sum[0] - x, sum[1]]];
 	const back = (sum: Linear, y: number): Point => [[sum[0] - y, sum[1]], [y, 0]];
@@ -133,10 +213,12 @@ const crossOut = (base: IconData): IconData => {
 		at(FAR * 2, FAR * 2), at(-FAR * 2, FAR * 3),
 	];
 	const shown = mirror ? points.map(([[x, dx], y]): Point => [[72 - x, dx ? -dx : 0], y]) : points;
-	const covered = (x: number, y: number, radius: number): boolean => Math.abs(flip(x) + y - 72) < reach[0] + reach[1] * 7 + radius;
-	const slash: IconNode = mirror
-		? { ...IconOff.nodes[0], geometry: { x1: '12', y1: '12', x2: '60', y2: '60' } }
-		: IconOff.nodes[0];
+	const covered = (x: number, y: number, radius: number): boolean => Math.abs(flip(x) + y - middle) < reach[0] + reach[1] * 7 + radius;
+	const [near, far] = [12 + shift / 2, 60 + shift / 2];
+	const slash: IconNode = {
+		...IconOff.nodes[0],
+		geometry: { x1: String(flip(far)), y1: String(near), x2: String(flip(near)), y2: String(far) },
+	};
 	return { name: `${base.name}-off`, nodes: [...cutBase(base, shown, covered), slash] };
 };
 
@@ -150,34 +232,45 @@ export const combineIcons = (base: IconData, sign: IconData, { at }: CombineOpti
 	if (!spec) {
 		throw new Error(`"${sign.name}" can't be used as a sign: it does not stay readable that small. Use one of ${SIGN_NAMES.join(', ')}.`);
 	}
-	const place = placeOf(base);
-	const smaller = place?.scale ?? 1;
-	const [, x, y, , , outline] = spec;
+	const own = placeOf(base);
+	const smaller = own?.scale ?? 1;
+	const [, x, y, , , outline, shape] = spec;
 	const [scale, halfWidth, halfHeight] = [spec[0], spec[3], spec[4]].map((value) => value * smaller);
-	const corner = at ?? place?.at ?? 'bottom-right';
+	const corner = at ?? own?.at ?? 'bottom-right';
 	const right = corner.endsWith('right') ? 1 : -1;
 	const down = corner.startsWith('bottom') ? 1 : -1;
-	const [edgeX, edgeY] = place?.edge?.[corner] ?? [36 + right * 30, 36 + down * 30];
+	const usual = corner === (own?.at ?? 'bottom-right');
+	const [edgeX, edgeY] = (usual && own?.edge) || [36 + right * 30, 36 + down * 30];
 	const cx = edgeX - right * halfWidth;
 	const cy = edgeY - down * halfHeight;
 
-	// Worked out for the bottom right corner and mirrored for the others.
-	const pad = GAP;
+	const limit: Linear[2] = own?.level === undefined ? undefined : [down > 0 ? 'max' : 'min', own.level];
 	// A closed sign has half a line on every side; an open one only sticks out where a cap does.
 	const factor = GAP_PER_WIDTH + (outline ? 0.5 : 0.25);
-	const cutX: Linear = [cx - right * (halfWidth + pad), -right * factor];
-	const cutY: Linear = [cy - down * (halfHeight + pad), -down * factor];
+	// Worked out as if the sign is in the bottom right corner, then mirrored.
+	const outlineCorners: Round[] = shape
+		? shape.map(([u, v, radius]) => [u * right * smaller, v * down * smaller, radius * smaller])
+		: [[-halfWidth, -halfHeight, 0]];
+	const edgePoints = [180, 202.5, 225, 247.5, 270].map((degrees): Point => {
+		const [cos, sin] = [Math.cos((degrees * Math.PI) / 180), Math.sin((degrees * Math.PI) / 180)];
+		const reach = ([u, v, radius]: Round): number => u * cos + v * sin + radius;
+		const [u, v, radius] = outlineCorners.reduce((best, next) => (reach(next) > reach(best) ? next : best));
+		return [
+			[cx + right * (u + (radius + GAP) * cos), right * factor * cos],
+			[cy + down * (v + (radius + GAP) * sin), down * factor * sin, limit],
+		];
+	});
+	const [leftEnd, topEnd] = [edgePoints[0], edgePoints[4]];
 	const farX: Linear = [36 - right * FAR, 0];
 	const farY: Linear = [36 - down * FAR, 0];
 	const endX: Linear = [36 + right * FAR, 0];
 	const endY: Linear = [36 + down * FAR, 0];
-	const points: Point[] = [[farX, farY], [endX, farY], [endX, cutY], [cutX, cutY], [cutX, endY], [farX, endY]];
+	const points: Point[] = [[farX, farY], [endX, farY], [endX, topEnd[1]], ...edgePoints.reverse(), [leftEnd[0], endY], [farX, endY]];
 
 	// Judged at a heavy width, so a dot never ends up half cut.
 	const covered = (dotX: number, dotY: number, radius: number): boolean =>
-		right * (dotX - cutX[0] - cutX[1] * 7) + radius > 0 && down * (dotY - cutY[0] - cutY[1] * 7) + radius > 0;
+		right * (dotX - leftEnd[0][0] - leftEnd[0][1] * 7) + radius > 0 && down * (dotY - topEnd[1][0] - topEnd[1][1] * 7) + radius > 0;
 
-	const shift = `translate(${round(cx - x * scale)} ${round(cy - y * scale)}) scale(${scale})`;
 	const seen = new Set<string>();
 	const signNodes = sign.nodes
 		.filter((node) => {
@@ -187,12 +280,15 @@ export const combineIcons = (base: IconData, sign: IconData, { at }: CombineOpti
 			seen.add(key);
 			return kept;
 		})
-		.map(({ part: _, ...node }): IconNode => ({
-			...node,
-			geometry: { ...node.geometry, transform: node.geometry.transform ? `${shift} ${node.geometry.transform}` : shift },
-			// The drawing is scaled down, so the line is scaled up to weigh the same as the base's.
-			...(node.stroke ? { width: round((node.width ?? 1) / scale) } : {}),
-		}));
+		.map(({ part: _, ...node }): IconNode => {
+			if (node.geometry.transform) throw new Error(`"${sign.name}" can't be used as a sign: a shape of it has a transform.`);
+			const capped = node.stroke && !node.dot && (outline || sign.name.startsWith('arrow'));
+			return {
+				...node,
+				geometry: place(node, scale, cx - x * scale, cy - y * scale),
+				...(capped ? { max: Math.min(node.max ?? SIGN_MAX, SIGN_MAX) } : {}),
+			};
+		});
 
-	return { name: `${base.name}-${sign.name}`, nodes: [...cutBase(base, points, covered), ...signNodes] };
+	return { name: `${base.name}-${sign.name}`, nodes: [...cutBase(base, points, covered, { ...own, whole: usual ? own?.whole : undefined }), ...signNodes] };
 };
