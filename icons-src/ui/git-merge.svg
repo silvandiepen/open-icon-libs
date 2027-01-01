@@ -6,6 +6,6 @@
   <circle cx="22.5" cy="18" r="4.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="22.5" cy="54" r="4.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="49.5" cy="36" r="4.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line x1="22.5" y1="22.5" x2="22.5" y2="49.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M45,36h-9c-7.46,0-13.5-6.04-13.5-13.5h0" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="trace" x1="22.5" y1="22.5" x2="22.5" y2="49.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="trace" d="M45,36h-9c-7.46,0-13.5-6.04-13.5-13.5h0" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
