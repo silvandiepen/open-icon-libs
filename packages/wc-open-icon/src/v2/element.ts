@@ -16,12 +16,25 @@ export interface IconElementOptions {
 export const defineIconElement = ({ tag = 'open-icon', icons = [], load, motion = '' }: IconElementOptions = {}): void => {
 	if (!globalThis.customElements || globalThis.customElements.get(tag)) return;
 	const known = new Map(icons.map((icon) => [icon.name, icon]));
+	/** The movement stylesheet, read once and shared by every element. */
+	let sheet: CSSStyleSheet | undefined;
 
 	class IconElement extends HTMLElement {
 		static observedAttributes = ['name', 'size', 'width', 'label', 'motion', 'motion-on', 'on'];
 		readonly #root = this.attachShadow({ mode: 'open' });
 		/** What is drawn now, apart from `on`. */
 		#drawn?: { icon: IconData; settings: string };
+
+		constructor() {
+			super();
+			if (motion && 'adoptedStyleSheets' in this.#root) {
+				if (!sheet) {
+					sheet = new CSSStyleSheet();
+					sheet.replaceSync(motion);
+				}
+				this.#root.adoptedStyleSheets = [sheet];
+			}
+		}
 
 		connectedCallback(): void {
 			void this.#render();
@@ -65,7 +78,7 @@ export const defineIconElement = ({ tag = 'open-icon', icons = [], load, motion 
 				switchSvg(svg, icon, { ...settings, on });
 				return;
 			}
-			this.#root.innerHTML = `<style>:host{display:inline-block;line-height:0}${motion}</style>${toSvg(icon, { ...settings, on: on || icon.nodes.some(({ state, turn }) => state || turn) ? on : undefined })}`;
+			this.#root.innerHTML = `<style>:host{display:inline-block;line-height:0}${sheet ? '' : motion}</style>${toSvg(icon, { ...settings, on: on || icon.nodes.some(({ state, turn }) => state || turn) ? on : undefined })}`;
 			this.#drawn = { icon, settings: key };
 		}
 	}
