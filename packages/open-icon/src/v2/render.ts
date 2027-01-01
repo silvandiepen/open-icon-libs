@@ -24,7 +24,7 @@ const visibility = ({ from, until }: IconNode): string => {
 
 /** Style of one shape, with camelCase properties. */
 export const nodeStyle = (node: IconNode): Style => {
-	const { fill, stroke, width = 1, cap, join, dot, max, from, until } = node;
+	const { fill, stroke, width = 1, cap, join, dot, dash, max, from, until } = node;
 	const shown = from === undefined && until === undefined ? undefined : visibility(node);
 	if (!stroke) {
 		const opacity = [...(fill === 'area' ? ['var(--icon-fill-opacity, 1)'] : []), ...(shown ? [shown] : [])];
@@ -41,17 +41,19 @@ export const nodeStyle = (node: IconNode): Style => {
 		stroke: stroke === 'accent' ? `var(--icon-stroke-color-secondary, ${LINE_COLOR})` : LINE_COLOR,
 		// Firefox drops a calculated width without a unit and draws a hairline.
 		strokeWidth: width === 1 && max === undefined ? chosen : `calc(${limited} * ${width}px)`,
-		strokeLinecap: dot && cap ? cap : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,
+		strokeLinecap: dash || (dot && cap) ? (cap ?? 'butt') : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,
 		strokeLinejoin: `var(--icon-stroke-linejoin, ${join ?? 'miter'})`,
 		strokeMiterlimit: '10',
+		...(dash ? { strokeDasharray: dash } : {}),
 	};
 };
 
-/** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length. */
-export const nodeAttributes = ({ geometry, part, stroke, dot }: IconNode, { motion }: IconSettings = {}): Record<string, string> => ({
+/** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length, and a
+ * dashed line would lose its dashes, so it fades in instead. */
+export const nodeAttributes = ({ geometry, part, stroke, dot, dash }: IconNode, { motion }: IconSettings = {}): Record<string, string> => ({
 	...geometry,
 	...(part ? { 'data-part': part } : {}),
-	...(motion === 'draw' && stroke && !dot ? { pathLength: '1' } : {}),
+	...(motion === 'draw' && stroke && !dot && !dash ? { pathLength: '1' } : {}),
 });
 
 /** Attributes of the svg element. */

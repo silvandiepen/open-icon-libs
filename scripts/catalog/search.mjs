@@ -34,6 +34,8 @@ export function searchIcons(index, query, { category, limit = 24 } = {}) {
 			else if (token.length >= 4 && words.some((word) => Math.abs(word.length - token.length) <= 1 && distance(word, token) === 1)) score += 1;
 			else return null;
 		}
+		// A misspelled name still means that icon before the many others that only mention the word.
+		if (normalized.length >= 4 && names.some((name) => Math.abs(name.length - normalized.length) <= 1 && distance(name, normalized) === 1)) score += 5;
 		return { icon, score };
 	}).filter(Boolean).sort((a, b) => b.score - a.score || a.icon.name.localeCompare(b.icon.name, 'en')).slice(0, limit).map(({ icon }) => icon);
 }

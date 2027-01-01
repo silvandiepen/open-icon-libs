@@ -1,0 +1,1747 @@
+[
+  {
+    "id": "archive",
+    "name": "archive",
+    "label": "Archive",
+    "description": "A lidded storage box with a label slot.",
+    "source": "ui/file-archive.svg",
+    "category": "files",
+    "tags": [
+      "storage",
+      "box",
+      "store"
+    ],
+    "aliases": [
+      "file-archive"
+    ],
+    "family": "archive",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file",
+    "name": "file",
+    "label": "File",
+    "description": "Represent a document using a folded-corner sheet.",
+    "source": "ui/file.svg",
+    "category": "files",
+    "tags": [
+      "page",
+      "storage"
+    ],
+    "aliases": [
+      "document"
+    ],
+    "family": "file",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-add",
+    "name": "file-add",
+    "label": "File add",
+    "description": "A file with a plus sign in it.",
+    "source": "ui/file-add.svg",
+    "category": "files",
+    "tags": [
+      "new",
+      "document",
+      "create"
+    ],
+    "aliases": [
+      "new-file"
+    ],
+    "family": "file",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-add-corner",
+    "name": "file-add-corner",
+    "label": "File add corner",
+    "description": "A file with a plus sign on its corner.",
+    "source": "ui/file-add-2.svg",
+    "category": "files",
+    "tags": [
+      "new",
+      "document",
+      "create"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "add-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-binary",
+    "name": "file-binary",
+    "label": "File binary",
+    "description": "A file marked with a zero and a one.",
+    "source": "ui/file-binary.svg",
+    "category": "files",
+    "tags": [
+      "data",
+      "bits",
+      "code"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "binary",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-chart",
+    "name": "file-chart",
+    "label": "File chart",
+    "description": "A file with a bar chart in it.",
+    "source": "ui/file-graphs.svg",
+    "category": "files",
+    "tags": [
+      "report",
+      "statistics",
+      "bars"
+    ],
+    "aliases": [
+      "report"
+    ],
+    "family": "file",
+    "state": "chart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-check",
+    "name": "file-check",
+    "label": "File check",
+    "description": "A file with a check mark in it.",
+    "source": "ui/file-check.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "approved",
+      "done"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-check-corner",
+    "name": "file-check-corner",
+    "label": "File check corner",
+    "description": "A file with a check mark on its corner.",
+    "source": "ui/file-check-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "approved",
+      "verified"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "check-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-cloud",
+    "name": "file-cloud",
+    "label": "File cloud",
+    "description": "A file with a cloud in it.",
+    "source": "ui/file-cloud.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "sync",
+      "online"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "cloud",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-code",
+    "name": "file-code",
+    "label": "File code",
+    "description": "A file with angle brackets in it.",
+    "source": "ui/file-code.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "source",
+      "developer"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "code",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-edit",
+    "name": "file-edit",
+    "label": "File edit",
+    "description": "A file with a pencil in it.",
+    "source": "ui/file-edit.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "modify",
+      "write"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "edit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-edit-corner",
+    "name": "file-edit-corner",
+    "label": "File edit corner",
+    "description": "A file with a pencil on its corner.",
+    "source": "ui/file-edit-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "modify",
+      "pencil"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "edit-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-exclamation",
+    "name": "file-exclamation",
+    "label": "File exclamation",
+    "description": "A file with an exclamation mark in it.",
+    "source": "ui/file-exclamation-mark.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "warning",
+      "error"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "exclamation",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-exclamation-corner",
+    "name": "file-exclamation-corner",
+    "label": "File exclamation corner",
+    "description": "A file with an exclamation mark on its corner.",
+    "source": "ui/file-exclamation-mark-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "warning",
+      "problem"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "exclamation-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-eye",
+    "name": "file-eye",
+    "label": "File eye",
+    "description": "A file with an eye in it.",
+    "source": "ui/file-visible.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "view",
+      "preview"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "eye",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-eye-corner",
+    "name": "file-eye-corner",
+    "label": "File eye corner",
+    "description": "A file with an eye on its corner.",
+    "source": "ui/file-visible-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "visible",
+      "preview"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "eye-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-eye-off",
+    "name": "file-eye-off",
+    "label": "File eye off",
+    "description": "A file with a crossed-out eye in it.",
+    "source": "ui/file-invisible.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "hidden",
+      "private"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "eye-off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-eye-off-corner",
+    "name": "file-eye-off-corner",
+    "label": "File eye off corner",
+    "description": "A file with a crossed-out eye on its corner.",
+    "source": "ui/file-invisible-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "hidden",
+      "private"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "eye-off-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-heart",
+    "name": "file-heart",
+    "label": "File heart",
+    "description": "A file with a heart in it.",
+    "source": "ui/file-heart.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "favorite",
+      "like"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-heart-broken",
+    "name": "file-heart-broken",
+    "label": "File heart broken",
+    "description": "A file with a broken heart in it.",
+    "source": "ui/file-broken-heart.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "unlike",
+      "damaged"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "heart-broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-heart-broken-corner",
+    "name": "file-heart-broken-corner",
+    "label": "File heart broken corner",
+    "description": "A file with a broken heart on its corner.",
+    "source": "ui/file-broken-heart-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "unlike",
+      "damaged"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "heart-broken-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-heart-corner",
+    "name": "file-heart-corner",
+    "label": "File heart corner",
+    "description": "A file with a heart on its corner.",
+    "source": "ui/file-heart-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "favorite",
+      "like"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "heart-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-help",
+    "name": "file-help",
+    "label": "File help",
+    "description": "A file with a question mark in it.",
+    "source": "ui/file-question-mark.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "question",
+      "unknown"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-help-corner",
+    "name": "file-help-corner",
+    "label": "File help corner",
+    "description": "A file with a question mark on its corner.",
+    "source": "ui/file-question-mark-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "question",
+      "unknown"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "help-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-info",
+    "name": "file-info",
+    "label": "File info",
+    "description": "A file with a letter i in it.",
+    "source": "ui/file-info.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "details",
+      "about"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-info-corner",
+    "name": "file-info-corner",
+    "label": "File info corner",
+    "description": "A file with a letter i on its corner.",
+    "source": "ui/file-info-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "details",
+      "about"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "info-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-minus",
+    "name": "file-minus",
+    "label": "File minus",
+    "description": "A file with a minus sign in it.",
+    "source": "ui/file-subtract.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "remove",
+      "subtract"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "minus",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-minus-corner",
+    "name": "file-minus-corner",
+    "label": "File minus corner",
+    "description": "A file with a minus sign on its corner.",
+    "source": "ui/file-subtract-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "remove",
+      "subtract"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "minus-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-search",
+    "name": "file-search",
+    "label": "File search",
+    "description": "A file with a magnifying glass in it.",
+    "source": "ui/file-search.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "find",
+      "preview"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "search",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-search-corner",
+    "name": "file-search-corner",
+    "label": "File search corner",
+    "description": "A file with a magnifying glass on its corner.",
+    "source": "ui/file-search-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "find",
+      "magnifier"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "search-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-star",
+    "name": "file-star",
+    "label": "File star",
+    "description": "A file with a star in it.",
+    "source": "ui/file-star.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "favorite",
+      "important"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "star",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-star-corner",
+    "name": "file-star-corner",
+    "label": "File star corner",
+    "description": "A file with a star on its corner.",
+    "source": "ui/file-star-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "favorite",
+      "important"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "star-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-table",
+    "name": "file-table",
+    "label": "File table",
+    "description": "A file with a table in it.",
+    "source": "ui/file-columns.svg",
+    "category": "files",
+    "tags": [
+      "spreadsheet",
+      "columns",
+      "csv"
+    ],
+    "aliases": [
+      "spreadsheet"
+    ],
+    "family": "file",
+    "state": "table",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-text",
+    "name": "file-text",
+    "label": "Text file",
+    "description": "Represent a document containing written text.",
+    "source": "ui/file-text.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "content"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "text",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-trend-up",
+    "name": "file-trend-up",
+    "label": "File trend up",
+    "description": "A file with a rising arrow.",
+    "source": "ui/file-arrow-up.svg",
+    "category": "files",
+    "tags": [
+      "report",
+      "growth",
+      "analytics"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "trend-up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-user",
+    "name": "file-user",
+    "label": "File user",
+    "description": "A file with a person in it.",
+    "source": "ui/file-user.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "profile",
+      "resume"
+    ],
+    "aliases": [
+      "resume"
+    ],
+    "family": "file",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-user-corner",
+    "name": "file-user-corner",
+    "label": "File user corner",
+    "description": "A file with a person on its corner.",
+    "source": "ui/file-user-2.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "owner",
+      "author"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "user-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-x",
+    "name": "file-x",
+    "label": "File x",
+    "description": "A file with a cross in it.",
+    "source": "ui/file-multiply.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "remove",
+      "failed"
+    ],
+    "aliases": [],
+    "family": "file",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "file-x-corner",
+    "name": "file-x-corner",
+    "label": "File x corner",
+    "description": "A file with a cross on its corner.",
+    "source": "ui/file-remove.svg",
+    "category": "files",
+    "tags": [
+      "document",
+      "delete",
+      "remove"
+    ],
+    "aliases": [
+      "file-remove"
+    ],
+    "family": "file",
+    "state": "x-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder",
+    "name": "folder",
+    "label": "Folder",
+    "description": "Group files in a closed folder.",
+    "source": "ui/folder.svg",
+    "category": "files",
+    "tags": [
+      "organize",
+      "storage"
+    ],
+    "aliases": [
+      "directory"
+    ],
+    "family": "folder",
+    "state": "closed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-add",
+    "name": "folder-add",
+    "label": "Add folder",
+    "description": "Create a folder, shown with a plus indicator.",
+    "source": "ui/folder-add.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "new",
+      "create"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "add",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-add-corner",
+    "name": "folder-add-corner",
+    "label": "Folder add corner",
+    "description": "A folder with a plus sign on its corner.",
+    "source": "ui/folder-add-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "create",
+      "new"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "add-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-check",
+    "name": "folder-check",
+    "label": "Folder check",
+    "description": "A folder with a check mark in it.",
+    "source": "ui/folder-check.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "approved",
+      "done"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-check-corner",
+    "name": "folder-check-corner",
+    "label": "Folder check corner",
+    "description": "A folder with a check mark on its corner.",
+    "source": "ui/folder-check-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "approved",
+      "done"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "check-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-edit",
+    "name": "folder-edit",
+    "label": "Folder edit",
+    "description": "A folder with a pencil in it.",
+    "source": "ui/folder-edit.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "rename",
+      "modify"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "edit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-edit-corner",
+    "name": "folder-edit-corner",
+    "label": "Folder edit corner",
+    "description": "A folder with a pencil on its corner.",
+    "source": "ui/folder-edit-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "rename",
+      "pencil"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "edit-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-exclamation",
+    "name": "folder-exclamation",
+    "label": "Folder exclamation",
+    "description": "A folder with an exclamation mark in it.",
+    "source": "ui/folder-exclamation-mark.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "warning",
+      "error"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "exclamation",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-exclamation-corner",
+    "name": "folder-exclamation-corner",
+    "label": "Folder exclamation corner",
+    "description": "A folder with an exclamation mark on its corner.",
+    "source": "ui/folder-exclamation-mark-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "warning",
+      "problem"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "exclamation-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-eye",
+    "name": "folder-eye",
+    "label": "Folder eye",
+    "description": "A folder with an eye in it.",
+    "source": "ui/folder-visible.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "view",
+      "preview"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "eye",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-eye-corner",
+    "name": "folder-eye-corner",
+    "label": "Folder eye corner",
+    "description": "A folder with an eye on its corner.",
+    "source": "ui/folder-visible-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "visible",
+      "preview"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "eye-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-eye-off",
+    "name": "folder-eye-off",
+    "label": "Folder eye off",
+    "description": "A folder with a crossed-out eye in it.",
+    "source": "ui/folder-invisible.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "hidden",
+      "private"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "eye-off",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-eye-off-corner",
+    "name": "folder-eye-off-corner",
+    "label": "Folder eye off corner",
+    "description": "A folder with a crossed-out eye on its corner.",
+    "source": "ui/folder-invisible-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "hidden",
+      "private"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "eye-off-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-heart",
+    "name": "folder-heart",
+    "label": "Folder heart",
+    "description": "A folder with a heart in it.",
+    "source": "ui/folder-heart.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "favorite",
+      "like"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "heart",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-heart-broken",
+    "name": "folder-heart-broken",
+    "label": "Folder heart broken",
+    "description": "A folder with a broken heart in it.",
+    "source": "ui/folder-broken-heart.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "unlike",
+      "damaged"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "heart-broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-heart-broken-corner",
+    "name": "folder-heart-broken-corner",
+    "label": "Folder heart broken corner",
+    "description": "A folder with a broken heart on its corner.",
+    "source": "ui/folder-broken-heart-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "unlike",
+      "damaged"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "heart-broken-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-heart-corner",
+    "name": "folder-heart-corner",
+    "label": "Folder heart corner",
+    "description": "A folder with a heart on its corner.",
+    "source": "ui/folder-heart-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "favorite",
+      "like"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "heart-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-help",
+    "name": "folder-help",
+    "label": "Folder help",
+    "description": "A folder with a question mark in it.",
+    "source": "ui/folder-question-mark.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "question",
+      "unknown"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "help",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-help-corner",
+    "name": "folder-help-corner",
+    "label": "Folder help corner",
+    "description": "A folder with a question mark on its corner.",
+    "source": "ui/folder-question-mark-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "question",
+      "unknown"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "help-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-info",
+    "name": "folder-info",
+    "label": "Folder info",
+    "description": "A folder with a letter i in it.",
+    "source": "ui/folder-info.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "details",
+      "about"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "info",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-info-corner",
+    "name": "folder-info-corner",
+    "label": "Folder info corner",
+    "description": "A folder with a letter i on its corner.",
+    "source": "ui/folder-info-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "details",
+      "about"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "info-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-minus",
+    "name": "folder-minus",
+    "label": "Folder minus",
+    "description": "A folder with a minus sign in it.",
+    "source": "ui/folder-subtract.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "remove",
+      "subtract"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "minus",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-minus-corner",
+    "name": "folder-minus-corner",
+    "label": "Folder minus corner",
+    "description": "A folder with a minus sign on its corner.",
+    "source": "ui/folder-subtract-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "remove",
+      "subtract"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "minus-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-search",
+    "name": "folder-search",
+    "label": "Folder search",
+    "description": "A folder with a magnifying glass in it.",
+    "source": "ui/folder-search.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "find",
+      "browse"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "search",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-search-corner",
+    "name": "folder-search-corner",
+    "label": "Folder search corner",
+    "description": "A folder with a magnifying glass on its corner.",
+    "source": "ui/folder-search-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "find",
+      "magnifier"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "search-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-star",
+    "name": "folder-star",
+    "label": "Folder star",
+    "description": "A folder with a star in it.",
+    "source": "ui/folder-star.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "favorite",
+      "important"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "star",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-star-corner",
+    "name": "folder-star-corner",
+    "label": "Folder star corner",
+    "description": "A folder with a star on its corner.",
+    "source": "ui/folder-star-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "favorite",
+      "important"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "star-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-user",
+    "name": "folder-user",
+    "label": "Folder user",
+    "description": "A folder with a person in it.",
+    "source": "ui/folder-user.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "personal",
+      "shared"
+    ],
+    "aliases": [
+      "shared-folder"
+    ],
+    "family": "folder",
+    "state": "user",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-user-corner",
+    "name": "folder-user-corner",
+    "label": "Folder user corner",
+    "description": "A folder with a person on its corner.",
+    "source": "ui/folder-user-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "shared",
+      "owner"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "user-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-x",
+    "name": "folder-x",
+    "label": "Folder x",
+    "description": "A folder with a cross in it.",
+    "source": "ui/folder-multiply.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "remove",
+      "failed"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "x",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "folder-x-corner",
+    "name": "folder-x-corner",
+    "label": "Folder x corner",
+    "description": "A folder with a cross on its corner.",
+    "source": "ui/folder-multiply-2.svg",
+    "category": "files",
+    "tags": [
+      "directory",
+      "delete",
+      "remove"
+    ],
+    "aliases": [],
+    "family": "folder",
+    "state": "x-corner",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tray",
+    "name": "tray",
+    "label": "Tray",
+    "description": "A document tray.",
+    "source": "ui/file-tray.svg",
+    "category": "files",
+    "tags": [
+      "inbox",
+      "documents",
+      "incoming"
+    ],
+    "aliases": [
+      "inbox"
+    ],
+    "family": "tray",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trays",
+    "name": "trays",
+    "label": "Trays",
+    "description": "Two stacked document trays.",
+    "source": "ui/file-tray-stack.svg",
+    "category": "files",
+    "tags": [
+      "inbox",
+      "stack",
+      "queue"
+    ],
+    "aliases": [],
+    "family": "trays",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

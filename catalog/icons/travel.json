@@ -1,0 +1,1513 @@
+[
+  {
+    "id": "airplane",
+    "name": "airplane",
+    "label": "Airplane",
+    "description": "An airplane seen from above.",
+    "source": "wayfinding/icon_airplane.svg",
+    "category": "travel",
+    "tags": [
+      "flight",
+      "travel",
+      "airport"
+    ],
+    "aliases": [
+      "plane",
+      "flight"
+    ],
+    "family": "airplane",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "airplane-arrival",
+    "name": "airplane-arrival",
+    "label": "Airplane arrival",
+    "description": "An airplane descending to the ground.",
+    "source": "wayfinding/icon_airplane-arrivals.svg",
+    "category": "travel",
+    "tags": [
+      "flight",
+      "landing",
+      "airport"
+    ],
+    "aliases": [
+      "arrivals"
+    ],
+    "family": "airplane",
+    "state": "arrival",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "airplane-departure",
+    "name": "airplane-departure",
+    "label": "Airplane departure",
+    "description": "An airplane climbing from the ground.",
+    "source": "wayfinding/icon_airplane-departures.svg",
+    "category": "travel",
+    "tags": [
+      "flight",
+      "takeoff",
+      "airport"
+    ],
+    "aliases": [
+      "departures"
+    ],
+    "family": "airplane",
+    "state": "departure",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "anchor",
+    "name": "anchor",
+    "label": "Anchor",
+    "description": "A ship's anchor.",
+    "source": "wayfinding/icon_anchor.svg",
+    "category": "travel",
+    "tags": [
+      "marina",
+      "harbour",
+      "ship"
+    ],
+    "aliases": [
+      "harbor"
+    ],
+    "family": "anchor",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "baggage-belt",
+    "name": "baggage-belt",
+    "label": "Baggage belt",
+    "description": "A suitcase on a conveyor.",
+    "source": "wayfinding/icon_luggage-belt.svg",
+    "category": "travel",
+    "tags": [
+      "luggage",
+      "airport",
+      "claim"
+    ],
+    "aliases": [
+      "baggage-claim"
+    ],
+    "family": "baggage",
+    "state": "belt",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "baggage-greeting",
+    "name": "baggage-greeting",
+    "label": "Baggage greeting",
+    "description": "A person waving beside two suitcases.",
+    "source": "wayfinding/icon_hello-goodbye.svg",
+    "category": "travel",
+    "tags": [
+      "arrivals",
+      "welcome",
+      "farewell"
+    ],
+    "aliases": [],
+    "family": "baggage",
+    "state": "greeting",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bicycle",
+    "name": "bicycle",
+    "label": "Bicycle",
+    "description": "A bicycle seen from the side.",
+    "source": "wayfinding/icon_bicycle.svg",
+    "category": "travel",
+    "tags": [
+      "bike",
+      "cycling",
+      "transport"
+    ],
+    "aliases": [
+      "bike"
+    ],
+    "family": "bicycle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bus",
+    "name": "bus",
+    "label": "Bus",
+    "description": "A city bus seen from the front.",
+    "source": "wayfinding/icon_city-bus.svg",
+    "category": "travel",
+    "tags": [
+      "public-transport",
+      "coach",
+      "stop"
+    ],
+    "aliases": [
+      "city-bus"
+    ],
+    "family": "bus",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "camper-van",
+    "name": "camper-van",
+    "label": "Camper van",
+    "description": "A camper van seen from the side.",
+    "source": "misc/camper.svg",
+    "category": "travel",
+    "tags": [
+      "motorhome",
+      "holiday",
+      "vehicle"
+    ],
+    "aliases": [
+      "motorhome"
+    ],
+    "family": "camper",
+    "state": "van",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "car",
+    "name": "car",
+    "label": "Car",
+    "description": "A car seen from the front.",
+    "source": "wayfinding/icon_car.svg",
+    "category": "travel",
+    "tags": [
+      "vehicle",
+      "drive",
+      "transport"
+    ],
+    "aliases": [
+      "automobile"
+    ],
+    "family": "car",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "car-parking",
+    "name": "car-parking",
+    "label": "Car parking",
+    "description": "A car with a parking sign.",
+    "source": "wayfinding/icon_car-parking.svg",
+    "category": "travel",
+    "tags": [
+      "vehicle",
+      "lot",
+      "sign"
+    ],
+    "aliases": [
+      "parking"
+    ],
+    "family": "car",
+    "state": "parking",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "car-parking-indoor",
+    "name": "car-parking-indoor",
+    "label": "Car parking indoor",
+    "description": "A car under a roof.",
+    "source": "wayfinding/icon_car-parking-indoor.svg",
+    "category": "travel",
+    "tags": [
+      "garage",
+      "covered",
+      "vehicle"
+    ],
+    "aliases": [
+      "garage"
+    ],
+    "family": "car",
+    "state": "parking-indoor",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "car-parking-outdoor",
+    "name": "car-parking-outdoor",
+    "label": "Car parking outdoor",
+    "description": "A car under the sun.",
+    "source": "wayfinding/icon_car-parking-outside.svg",
+    "category": "travel",
+    "tags": [
+      "open-air",
+      "vehicle",
+      "lot"
+    ],
+    "aliases": [],
+    "family": "car",
+    "state": "parking-outdoor",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "car-rental",
+    "name": "car-rental",
+    "label": "Car rental",
+    "description": "A car with a key above it.",
+    "source": "wayfinding/icon_rental-car.svg",
+    "category": "travel",
+    "tags": [
+      "hire",
+      "vehicle",
+      "key"
+    ],
+    "aliases": [
+      "rental-car"
+    ],
+    "family": "car",
+    "state": "rental",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "caravan",
+    "name": "caravan",
+    "label": "Caravan",
+    "description": "A small caravan with a tow bar.",
+    "source": "misc/caravan.svg",
+    "category": "travel",
+    "tags": [
+      "trailer",
+      "camping",
+      "holiday"
+    ],
+    "aliases": [],
+    "family": "caravan",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "check-in",
+    "name": "check-in",
+    "label": "Check in",
+    "description": "A traveller with luggage at a desk with an attendant.",
+    "source": "wayfinding/icon_check in.svg",
+    "category": "travel",
+    "tags": [
+      "airport",
+      "hotel",
+      "reception"
+    ],
+    "aliases": [
+      "reception"
+    ],
+    "family": "check",
+    "state": "in",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "compass",
+    "name": "compass",
+    "label": "Compass",
+    "description": "A round compass dial with a needle.",
+    "source": "misc/compass.svg",
+    "category": "travel",
+    "tags": [
+      "navigate",
+      "direction",
+      "explore"
+    ],
+    "aliases": [
+      "safari"
+    ],
+    "family": "compass",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "compass-pocket",
+    "name": "compass-pocket",
+    "label": "Compass pocket",
+    "description": "A hanging compass with a needle.",
+    "source": "misc/compass 2.svg",
+    "category": "travel",
+    "tags": [
+      "navigate",
+      "direction",
+      "hiking"
+    ],
+    "aliases": [],
+    "family": "compass",
+    "state": "pocket",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cruise-ship",
+    "name": "cruise-ship",
+    "label": "Cruise ship",
+    "description": "A large ship on waves seen from the front.",
+    "source": "wayfinding/icon_cruiseship.svg",
+    "category": "travel",
+    "tags": [
+      "boat",
+      "holiday",
+      "sea"
+    ],
+    "aliases": [
+      "cruise"
+    ],
+    "family": "cruise",
+    "state": "ship",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "elevator",
+    "name": "elevator",
+    "label": "Elevator",
+    "description": "A lift car with arrows up and down.",
+    "source": "wayfinding/icon_elevator-4.svg",
+    "category": "travel",
+    "tags": [
+      "lift",
+      "up-down",
+      "floors"
+    ],
+    "aliases": [],
+    "family": "elevator",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "elevator-call",
+    "name": "elevator-call",
+    "label": "Elevator call",
+    "description": "Lift doors with floor indicators and call buttons.",
+    "source": "wayfinding/icon_elevator-3.svg",
+    "category": "travel",
+    "tags": [
+      "lift",
+      "floor-indicator",
+      "buttons"
+    ],
+    "aliases": [],
+    "family": "elevator",
+    "state": "call",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "elevator-doors",
+    "name": "elevator-doors",
+    "label": "Elevator doors",
+    "description": "Closed lift doors with down and up arrows.",
+    "source": "wayfinding/icon_elevator-1.svg",
+    "category": "travel",
+    "tags": [
+      "lift",
+      "floors",
+      "building"
+    ],
+    "aliases": [
+      "lift"
+    ],
+    "family": "elevator",
+    "state": "doors",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "elevator-person",
+    "name": "elevator-person",
+    "label": "Elevator person",
+    "description": "A lift panel with a person and up and down chevrons.",
+    "source": "wayfinding/icon_elevator-2.svg",
+    "category": "travel",
+    "tags": [
+      "lift",
+      "passenger",
+      "floors"
+    ],
+    "aliases": [],
+    "family": "elevator",
+    "state": "person",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "escalator",
+    "name": "escalator",
+    "label": "Escalator",
+    "description": "A passenger on an escalator.",
+    "source": "wayfinding/icon_escalator.svg",
+    "category": "travel",
+    "tags": [
+      "stairs",
+      "moving",
+      "floor"
+    ],
+    "aliases": [],
+    "family": "escalator",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "escalator-down",
+    "name": "escalator-down",
+    "label": "Escalator down",
+    "description": "An escalator with a passenger and a downward arrow.",
+    "source": "wayfinding/icon_escalator-down.svg",
+    "category": "travel",
+    "tags": [
+      "stairs",
+      "descend",
+      "floor"
+    ],
+    "aliases": [],
+    "family": "escalator",
+    "state": "down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "escalator-up",
+    "name": "escalator-up",
+    "label": "Escalator up",
+    "description": "An escalator with a passenger and an upward arrow.",
+    "source": "wayfinding/icon_escalator-up.svg",
+    "category": "travel",
+    "tags": [
+      "stairs",
+      "ascend",
+      "floor"
+    ],
+    "aliases": [],
+    "family": "escalator",
+    "state": "up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ferry",
+    "name": "ferry",
+    "label": "Ferry",
+    "description": "A ferry on waves.",
+    "source": "wayfinding/icon_ferry.svg",
+    "category": "travel",
+    "tags": [
+      "boat",
+      "crossing",
+      "water"
+    ],
+    "aliases": [],
+    "family": "ferry",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flight-connection",
+    "name": "flight-connection",
+    "label": "Flight connection",
+    "description": "Two airplanes joined by a dotted line.",
+    "source": "wayfinding/icon_airport-connect-flights.svg",
+    "category": "travel",
+    "tags": [
+      "layover",
+      "transfer",
+      "route"
+    ],
+    "aliases": [],
+    "family": "flight",
+    "state": "connection",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flight-transfer",
+    "name": "flight-transfer",
+    "label": "Flight transfer",
+    "description": "Departing and arriving planes with arrows between them.",
+    "source": "wayfinding/icon_airport-transfer.svg",
+    "category": "travel",
+    "tags": [
+      "airport",
+      "shuttle",
+      "connection"
+    ],
+    "aliases": [],
+    "family": "flight",
+    "state": "transfer",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flight-transfer-return",
+    "name": "flight-transfer-return",
+    "label": "Flight transfer return",
+    "description": "Departing and arriving planes with a turning arrow.",
+    "source": "wayfinding/icon_airport-transfer-2.svg",
+    "category": "travel",
+    "tags": [
+      "airport",
+      "connection",
+      "rebook"
+    ],
+    "aliases": [],
+    "family": "flight",
+    "state": "transfer-return",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "home-location",
+    "name": "home-location",
+    "label": "Home location",
+    "description": "A house with a map pin.",
+    "source": "ui/home-location.svg",
+    "category": "travel",
+    "tags": [
+      "address",
+      "house",
+      "pin"
+    ],
+    "aliases": [
+      "address"
+    ],
+    "family": "home",
+    "state": "location",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "location-pin",
+    "name": "location-pin",
+    "label": "Location pin",
+    "description": "A round-headed map pin.",
+    "source": "wayfinding/icon_location-pin.svg",
+    "category": "travel",
+    "tags": [
+      "place",
+      "marker",
+      "point"
+    ],
+    "aliases": [],
+    "family": "location",
+    "state": "pin",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lounge",
+    "name": "lounge",
+    "label": "Lounge",
+    "description": "A person relaxing in a reclining seat.",
+    "source": "wayfinding/icon_lounge.svg",
+    "category": "travel",
+    "tags": [
+      "seat",
+      "airport",
+      "relax"
+    ],
+    "aliases": [
+      "airport-lounge"
+    ],
+    "family": "lounge",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "luggage",
+    "name": "luggage",
+    "label": "Luggage",
+    "description": "A suitcase with straps.",
+    "source": "wayfinding/icon_luggage.svg",
+    "category": "travel",
+    "tags": [
+      "suitcase",
+      "baggage",
+      "travel"
+    ],
+    "aliases": [
+      "suitcase",
+      "baggage"
+    ],
+    "family": "luggage",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "luggage-locker",
+    "name": "luggage-locker",
+    "label": "Luggage locker",
+    "description": "A suitcase inside a square locker.",
+    "source": "wayfinding/icon_luggage-locker.svg",
+    "category": "travel",
+    "tags": [
+      "storage",
+      "baggage",
+      "locker"
+    ],
+    "aliases": [],
+    "family": "luggage",
+    "state": "locker",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "luggage-trolley",
+    "name": "luggage-trolley",
+    "label": "Luggage trolley",
+    "description": "A suitcase on a trolley.",
+    "source": "wayfinding/icon_luggage-trolley.svg",
+    "category": "travel",
+    "tags": [
+      "cart",
+      "baggage",
+      "airport"
+    ],
+    "aliases": [],
+    "family": "luggage",
+    "state": "trolley",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "map",
+    "name": "map",
+    "label": "Map",
+    "description": "A folded map.",
+    "source": "wayfinding/icon_map.svg",
+    "category": "travel",
+    "tags": [
+      "navigation",
+      "folded",
+      "atlas"
+    ],
+    "aliases": [],
+    "family": "map",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "map-flat-marker",
+    "name": "map-flat-marker",
+    "label": "Map flat marker",
+    "description": "A map lying flat with a marker above it.",
+    "source": "wayfinding/icon_map3.svg",
+    "category": "travel",
+    "tags": [
+      "location",
+      "destination",
+      "navigation"
+    ],
+    "aliases": [],
+    "family": "map",
+    "state": "flat-marker",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "map-marker",
+    "name": "map-marker",
+    "label": "Map marker",
+    "description": "A teardrop map marker.",
+    "source": "wayfinding/icon_location-marker.svg",
+    "category": "travel",
+    "tags": [
+      "location",
+      "place",
+      "pin"
+    ],
+    "aliases": [
+      "location",
+      "marker"
+    ],
+    "family": "map",
+    "state": "marker",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "map-streets-marker",
+    "name": "map-streets-marker",
+    "label": "Map streets marker",
+    "description": "A street map with a marker.",
+    "source": "wayfinding/icon_map2.svg",
+    "category": "travel",
+    "tags": [
+      "city",
+      "location",
+      "navigation"
+    ],
+    "aliases": [],
+    "family": "map",
+    "state": "streets-marker",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "metro",
+    "name": "metro",
+    "label": "Metro",
+    "description": "A metro train on rails.",
+    "source": "wayfinding/icon_metro.svg",
+    "category": "travel",
+    "tags": [
+      "subway",
+      "underground",
+      "train"
+    ],
+    "aliases": [
+      "subway"
+    ],
+    "family": "metro",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "metro-tunnel",
+    "name": "metro-tunnel",
+    "label": "Metro tunnel",
+    "description": "A train coming out of a round tunnel.",
+    "source": "wayfinding/icon_metro-2.svg",
+    "category": "travel",
+    "tags": [
+      "subway",
+      "underground",
+      "train"
+    ],
+    "aliases": [],
+    "family": "metro",
+    "state": "tunnel",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rocket",
+    "name": "rocket",
+    "label": "Rocket",
+    "description": "A rocket flying up with a flame.",
+    "source": "misc/rocket.svg",
+    "category": "travel",
+    "tags": [
+      "launch",
+      "space",
+      "startup"
+    ],
+    "aliases": [
+      "launch"
+    ],
+    "family": "rocket",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "route",
+    "name": "route",
+    "label": "Route",
+    "description": "Two map markers joined by a dotted path.",
+    "source": "wayfinding/icon_location-path-2.svg",
+    "category": "travel",
+    "tags": [
+      "directions",
+      "journey",
+      "waypoints"
+    ],
+    "aliases": [
+      "directions"
+    ],
+    "family": "route",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "route-winding",
+    "name": "route-winding",
+    "label": "Route winding",
+    "description": "Two map markers joined by a winding dotted path.",
+    "source": "wayfinding/icon_location-path.svg",
+    "category": "travel",
+    "tags": [
+      "directions",
+      "journey",
+      "trail"
+    ],
+    "aliases": [],
+    "family": "route",
+    "state": "winding",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "security-check",
+    "name": "security-check",
+    "label": "Security check",
+    "description": "A person with raised arms in a scanner beside an officer.",
+    "source": "wayfinding/icon_security-check.svg",
+    "category": "travel",
+    "tags": [
+      "airport",
+      "scanner",
+      "screening"
+    ],
+    "aliases": [],
+    "family": "security",
+    "state": "check",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ship",
+    "name": "ship",
+    "label": "Ship",
+    "description": "A ship's bow on waves.",
+    "source": "wayfinding/icon_ship.svg",
+    "category": "travel",
+    "tags": [
+      "boat",
+      "vessel",
+      "sea"
+    ],
+    "aliases": [
+      "boat"
+    ],
+    "family": "ship",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "signpost",
+    "name": "signpost",
+    "label": "Signpost",
+    "description": "A post with one sign pointing left.",
+    "source": "wayfinding/icon_signpost.svg",
+    "category": "travel",
+    "tags": [
+      "directions",
+      "wayfinding",
+      "sign"
+    ],
+    "aliases": [
+      "sign"
+    ],
+    "family": "signpost",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "signpost-two-way",
+    "name": "signpost-two-way",
+    "label": "Signpost two way",
+    "description": "A post with signs pointing both ways.",
+    "source": "wayfinding/icon_signpost-2.svg",
+    "category": "travel",
+    "tags": [
+      "directions",
+      "wayfinding",
+      "fork"
+    ],
+    "aliases": [],
+    "family": "signpost",
+    "state": "two-way",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stairs",
+    "name": "stairs",
+    "label": "Stairs",
+    "description": "A flight of steps.",
+    "source": "wayfinding/icon_stairs.svg",
+    "category": "travel",
+    "tags": [
+      "steps",
+      "staircase",
+      "floor"
+    ],
+    "aliases": [
+      "steps"
+    ],
+    "family": "stairs",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stairs-down",
+    "name": "stairs-down",
+    "label": "Stairs down",
+    "description": "Steps with an arrow pointing down.",
+    "source": "wayfinding/icon_stairs-down.svg",
+    "category": "travel",
+    "tags": [
+      "steps",
+      "descend",
+      "floor"
+    ],
+    "aliases": [],
+    "family": "stairs",
+    "state": "down",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stairs-up",
+    "name": "stairs-up",
+    "label": "Stairs up",
+    "description": "Steps with an arrow pointing up.",
+    "source": "wayfinding/icon_stairs-up.svg",
+    "category": "travel",
+    "tags": [
+      "steps",
+      "climb",
+      "floor"
+    ],
+    "aliases": [],
+    "family": "stairs",
+    "state": "up",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "taxi",
+    "name": "taxi",
+    "label": "Taxi",
+    "description": "A taxi with a roof sign.",
+    "source": "wayfinding/icon_taxi.svg",
+    "category": "travel",
+    "tags": [
+      "cab",
+      "car",
+      "ride"
+    ],
+    "aliases": [
+      "cab"
+    ],
+    "family": "taxi",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "taxi-stand",
+    "name": "taxi-stand",
+    "label": "Taxi stand",
+    "description": "A person with luggage hailing a taxi.",
+    "source": "wayfinding/icon_taxi-stop.svg",
+    "category": "travel",
+    "tags": [
+      "cab",
+      "pickup",
+      "hail"
+    ],
+    "aliases": [
+      "taxi-stop"
+    ],
+    "family": "taxi",
+    "state": "stand",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "train-track",
+    "name": "train-track",
+    "label": "Train track",
+    "description": "A stretch of railway track.",
+    "source": "wayfinding/icon_train-track.svg",
+    "category": "travel",
+    "tags": [
+      "rails",
+      "railway",
+      "sleepers"
+    ],
+    "aliases": [
+      "railway"
+    ],
+    "family": "train",
+    "state": "track",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tram",
+    "name": "tram",
+    "label": "Tram",
+    "description": "A tram with an overhead pickup.",
+    "source": "wayfinding/icon_train.svg",
+    "category": "travel",
+    "tags": [
+      "train",
+      "public-transport",
+      "rail"
+    ],
+    "aliases": [
+      "train",
+      "streetcar"
+    ],
+    "family": "tram",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "traveler-walking",
+    "name": "traveler-walking",
+    "label": "Traveler walking",
+    "description": "A person walking with a suitcase.",
+    "source": "wayfinding/icon_walking-2.svg",
+    "category": "travel",
+    "tags": [
+      "pedestrian",
+      "suitcase",
+      "departure"
+    ],
+    "aliases": [],
+    "family": "traveler",
+    "state": "walking",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ufo",
+    "name": "ufo",
+    "label": "Ufo",
+    "description": "A flying saucer on legs.",
+    "source": "misc/ufo.svg",
+    "category": "travel",
+    "tags": [
+      "alien",
+      "space",
+      "saucer"
+    ],
+    "aliases": [
+      "flying-saucer"
+    ],
+    "family": "ufo",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "walking",
+    "name": "walking",
+    "label": "Walking",
+    "description": "A person walking.",
+    "source": "wayfinding/icon_walking.svg",
+    "category": "travel",
+    "tags": [
+      "pedestrian",
+      "person",
+      "on-foot"
+    ],
+    "aliases": [
+      "pedestrian"
+    ],
+    "family": "walking",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "world-map",
+    "name": "world-map",
+    "label": "World map",
+    "description": "The earth with its continents.",
+    "source": "ui/world.svg",
+    "category": "travel",
+    "tags": [
+      "earth",
+      "planet",
+      "continents"
+    ],
+    "aliases": [
+      "world",
+      "earth"
+    ],
+    "family": "world",
+    "state": "map",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

@@ -15,7 +15,7 @@ const ACCENT = new Set(['#ed2024', '#ed1c24', '#ed1f24', '#ee1c4e', '#ed1e2b', '
 const SECOND = new Set(['#fff', '#ffffff', 'white']);
 // Source width to a factor of the chosen width. 8 and 5 keep their 1.x size at the default of 5.
 const WIDTHS = { 2: 0.5, 4: 1, 5: 1, 6: 1.5, 8: 1.6, 12: 3 };
-const STYLE = new Set(['fill', 'stroke', 'opacity', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit']);
+const STYLE = new Set(['fill', 'stroke', 'opacity', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit', 'stroke-dasharray']);
 const SLUG = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
 
 const parseStyle = (value, fail) => {
@@ -28,6 +28,24 @@ const parseStyle = (value, fail) => {
 		style[name] = rest.join(':').trim();
 	}
 	return style;
+};
+
+/**
+ * A dash pattern, if the shape has one. Flat dashes look the same at every width. Round and square caps
+ * grow into the gaps, so such a line needs a data-max that keeps every gap open.
+ */
+const dashes = (value, { cap, width, max }, fail) => {
+	if (value === undefined || value === 'none') return undefined;
+	const lengths = value.split(/[\s,]+/).filter(Boolean).map(Number);
+	if (!lengths.length || lengths.length % 2 || lengths.some((length) => !(length >= 0))) fail(`dash pattern "${value}" must be pairs of a dash and a gap`);
+	const gaps = lengths.filter((_, index) => index % 2);
+	if (gaps.includes(0)) fail(`dash pattern "${value}" has an empty gap`);
+	if (cap === 'butt') {
+		if (lengths.some((length, index) => !(index % 2) && length === 0)) fail('a zero-length dash with a butt cap is invisible');
+	} else if (max === undefined || max * width >= Math.min(...gaps)) {
+		fail(`dash pattern "${value}" closes up on a heavy line; add data-max below ${Math.min(...gaps) / width}`);
+	}
+	return lengths.join(' ');
 };
 
 /** Returns the nodes of one shape: a fill, a stroke, or both in drawing order. */
@@ -60,12 +78,14 @@ const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
 		if (!['miter', 'round', 'bevel'].includes(join)) fail(`line join ${join} is not supported`);
 		const dot = tag === 'line' && geometry.x1 === geometry.x2 && geometry.y1 === geometry.y2;
 		if (dot && cap === 'butt') fail('a zero-length line with a butt cap is invisible');
+		const dash = dashes(style['stroke-dasharray'], { cap, width, max }, fail);
 		add({
 			stroke: role,
 			...(width === 1 ? {} : { width }),
 			...(cap === 'butt' ? {} : { cap }),
 			...(join === 'miter' ? {} : { join }),
 			...(dot ? { dot } : {}),
+			...(dash ? { dash } : {}),
 		});
 	}
 	return nodes;

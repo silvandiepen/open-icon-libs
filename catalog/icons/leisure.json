@@ -1,0 +1,750 @@
+[
+  {
+    "id": "american-football",
+    "name": "american-football",
+    "label": "American football",
+    "description": "An oval ball with laces.",
+    "source": "sports/ball-rugby.svg",
+    "category": "leisure",
+    "tags": [
+      "ball",
+      "sport",
+      "rugby"
+    ],
+    "aliases": [
+      "rugby-ball"
+    ],
+    "family": "american",
+    "state": "football",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "arcade-muncher",
+    "name": "arcade-muncher",
+    "label": "Arcade muncher",
+    "description": "A round arcade character with an open mouth and one eye.",
+    "source": "media/icon_pacman.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "retro",
+      "arcade"
+    ],
+    "aliases": [
+      "pacman"
+    ],
+    "family": "arcade",
+    "state": "muncher",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "basketball",
+    "name": "basketball",
+    "label": "Basketball",
+    "description": "A basketball with curved seams.",
+    "source": "sports/ball-basketball.svg",
+    "category": "leisure",
+    "tags": [
+      "ball",
+      "sport",
+      "game"
+    ],
+    "aliases": [],
+    "family": "basketball",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bicycle-surfboard",
+    "name": "bicycle-surfboard",
+    "label": "Bicycle surfboard",
+    "description": "A bicycle standing beside a surfboard.",
+    "source": "wayfinding/icon_bicycle-surfboard.svg",
+    "category": "leisure",
+    "tags": [
+      "beach",
+      "cycling",
+      "surfing"
+    ],
+    "aliases": [],
+    "family": "bicycle",
+    "state": "surfboard",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "campsite",
+    "name": "campsite",
+    "label": "Campsite",
+    "description": "A tent under the sun beside a pine tree.",
+    "source": "misc/tent-camping.svg",
+    "category": "leisure",
+    "tags": [
+      "camping",
+      "tent",
+      "outdoors"
+    ],
+    "aliases": [
+      "camping"
+    ],
+    "family": "campsite",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-eight",
+    "name": "dice-eight",
+    "label": "Dice eight",
+    "description": "Eight dots around a hollow centre line.",
+    "source": "special-characters/dice-8.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "count"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "eight",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-five",
+    "name": "dice-five",
+    "label": "Dice five",
+    "description": "Five dots in a cross pattern.",
+    "source": "special-characters/dice-5.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "random"
+    ],
+    "aliases": [
+      "dice"
+    ],
+    "family": "dice",
+    "state": "five",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-four",
+    "name": "dice-four",
+    "label": "Dice four",
+    "description": "Four dots in the corners.",
+    "source": "special-characters/dice-4.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "random"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "four",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-nine",
+    "name": "dice-nine",
+    "label": "Dice nine",
+    "description": "Nine dots in a square grid.",
+    "source": "special-characters/dice-9.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "grid"
+    ],
+    "aliases": [
+      "grid-dots"
+    ],
+    "family": "dice",
+    "state": "nine",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-one",
+    "name": "dice-one",
+    "label": "Dice one",
+    "description": "One dot in the middle, the face of a die.",
+    "source": "special-characters/dice-1.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "random"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "one",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-seven",
+    "name": "dice-seven",
+    "label": "Dice seven",
+    "description": "Seven dots arranged in an H shape.",
+    "source": "special-characters/dice-7.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "count"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "seven",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-six",
+    "name": "dice-six",
+    "label": "Dice six",
+    "description": "Six dots in two columns.",
+    "source": "special-characters/dice-6.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "random"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "six",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-three",
+    "name": "dice-three",
+    "label": "Dice three",
+    "description": "Three diagonal dots, the face of a die.",
+    "source": "special-characters/dice-3.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "random"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "three",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dice-two",
+    "name": "dice-two",
+    "label": "Dice two",
+    "description": "Two diagonal dots, the face of a die.",
+    "source": "special-characters/dice-2.svg",
+    "category": "leisure",
+    "tags": [
+      "die",
+      "game",
+      "random"
+    ],
+    "aliases": [],
+    "family": "dice",
+    "state": "two",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flag-golf",
+    "name": "flag-golf",
+    "label": "Flag golf",
+    "description": "A golf flag standing in a hole.",
+    "source": "ui/flag-golf.svg",
+    "category": "leisure",
+    "tags": [
+      "golf",
+      "hole",
+      "goal"
+    ],
+    "aliases": [
+      "golf"
+    ],
+    "family": "flag",
+    "state": "golf",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "globe-stand",
+    "name": "globe-stand",
+    "label": "Globe stand",
+    "description": "A desktop globe on a stand.",
+    "source": "ui/globe-3.svg",
+    "category": "leisure",
+    "tags": [
+      "school",
+      "geography",
+      "desk"
+    ],
+    "aliases": [
+      "desk-globe"
+    ],
+    "family": "globe",
+    "state": "stand",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "graduation-cap",
+    "name": "graduation-cap",
+    "label": "Graduation cap",
+    "description": "A graduation cap with a tassel.",
+    "source": "misc/education.svg",
+    "category": "leisure",
+    "tags": [
+      "education",
+      "school",
+      "study"
+    ],
+    "aliases": [
+      "education",
+      "mortarboard"
+    ],
+    "family": "graduation",
+    "state": "cap",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "island-parasol",
+    "name": "island-parasol",
+    "label": "Island parasol",
+    "description": "A beach umbrella on a small island.",
+    "source": "wayfinding/icon_parasol-island.svg",
+    "category": "leisure",
+    "tags": [
+      "beach",
+      "holiday",
+      "shade"
+    ],
+    "aliases": [],
+    "family": "island",
+    "state": "parasol",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "island-parasol-waves",
+    "name": "island-parasol-waves",
+    "label": "Island parasol waves",
+    "description": "A beach umbrella on an island with a wave.",
+    "source": "wayfinding/icon_parasol-island-wave.svg",
+    "category": "leisure",
+    "tags": [
+      "beach",
+      "holiday",
+      "sea"
+    ],
+    "aliases": [],
+    "family": "island",
+    "state": "parasol-waves",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "parasol",
+    "name": "parasol",
+    "label": "Parasol",
+    "description": "A beach umbrella.",
+    "source": "wayfinding/icon_parasol.svg",
+    "category": "leisure",
+    "tags": [
+      "beach",
+      "umbrella",
+      "sun"
+    ],
+    "aliases": [
+      "beach-umbrella",
+      "umbrella"
+    ],
+    "family": "parasol",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "soccer-ball",
+    "name": "soccer-ball",
+    "label": "Soccer ball",
+    "description": "A football with a pentagon pattern.",
+    "source": "sports/ball-football.svg",
+    "category": "leisure",
+    "tags": [
+      "ball",
+      "sport",
+      "football"
+    ],
+    "aliases": [
+      "football"
+    ],
+    "family": "soccer",
+    "state": "ball",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "spyglass",
+    "name": "spyglass",
+    "label": "Spyglass",
+    "description": "An extendable telescope held at an angle.",
+    "source": "misc/binoculars.svg",
+    "category": "leisure",
+    "tags": [
+      "telescope",
+      "explore",
+      "zoom"
+    ],
+    "aliases": [
+      "telescope"
+    ],
+    "family": "spyglass",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "surfboard",
+    "name": "surfboard",
+    "label": "Surfboard",
+    "description": "A surfboard with a centre line.",
+    "source": "misc/surfboard.svg",
+    "category": "leisure",
+    "tags": [
+      "surfing",
+      "sea",
+      "sport"
+    ],
+    "aliases": [],
+    "family": "surfboard",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "swimming-pool",
+    "name": "swimming-pool",
+    "label": "Swimming pool",
+    "description": "A pool with a ladder and waves.",
+    "source": "misc/swimming-pool.svg",
+    "category": "leisure",
+    "tags": [
+      "swim",
+      "water",
+      "ladder"
+    ],
+    "aliases": [
+      "pool"
+    ],
+    "family": "swimming",
+    "state": "pool",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tennis-ball",
+    "name": "tennis-ball",
+    "label": "Tennis ball",
+    "description": "A tennis ball with two curved seams.",
+    "source": "sports/ball-tennis.svg",
+    "category": "leisure",
+    "tags": [
+      "ball",
+      "sport",
+      "game"
+    ],
+    "aliases": [],
+    "family": "tennis",
+    "state": "ball",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tent",
+    "name": "tent",
+    "label": "Tent",
+    "description": "A ridge tent.",
+    "source": "misc/tent.svg",
+    "category": "leisure",
+    "tags": [
+      "camping",
+      "shelter",
+      "outdoors"
+    ],
+    "aliases": [],
+    "family": "tent",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toy-brick",
+    "name": "toy-brick",
+    "label": "Toy brick",
+    "description": "Two stacked toy bricks with studs.",
+    "source": "misc/toy-blocks.svg",
+    "category": "leisure",
+    "tags": [
+      "blocks",
+      "build",
+      "lego"
+    ],
+    "aliases": [
+      "lego"
+    ],
+    "family": "toy",
+    "state": "brick",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toy-bricks-pyramid",
+    "name": "toy-bricks-pyramid",
+    "label": "Toy bricks pyramid",
+    "description": "Three toy bricks stacked as a pyramid.",
+    "source": "misc/toy-blocks-2.svg",
+    "category": "leisure",
+    "tags": [
+      "blocks",
+      "build",
+      "play"
+    ],
+    "aliases": [],
+    "family": "toy",
+    "state": "bricks-pyramid",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toy-castle",
+    "name": "toy-castle",
+    "label": "Toy castle",
+    "description": "Wooden toy blocks stacked into a castle.",
+    "source": "misc/toy-blocks-3.svg",
+    "category": "leisure",
+    "tags": [
+      "blocks",
+      "build",
+      "play"
+    ],
+    "aliases": [],
+    "family": "toy",
+    "state": "castle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "toy-figure-head",
+    "name": "toy-figure-head",
+    "label": "Toy figure head",
+    "description": "The smiling head of a toy figure.",
+    "source": "misc/toy-head.svg",
+    "category": "leisure",
+    "tags": [
+      "minifigure",
+      "play",
+      "face"
+    ],
+    "aliases": [],
+    "family": "toy",
+    "state": "figure-head",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]

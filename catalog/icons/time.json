@@ -1,0 +1,179 @@
+[
+  {
+    "id": "calendar",
+    "name": "calendar",
+    "label": "Calendar",
+    "description": "Represent dates with a detailed monthly calendar grid.",
+    "source": "ui/calendar.svg",
+    "category": "time",
+    "tags": [
+      "schedule",
+      "month"
+    ],
+    "aliases": [
+      "date"
+    ],
+    "family": "calendar",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Detailed grid needs review at 16, 20 and 24 CSS pixels."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "calendar-dots",
+    "name": "calendar-dots",
+    "label": "Calendar dots",
+    "description": "A spiral calendar with a grid of small dots.",
+    "source": "ui/calendar-2.svg",
+    "category": "time",
+    "tags": [
+      "schedule",
+      "month",
+      "days"
+    ],
+    "aliases": [],
+    "family": "calendar",
+    "state": "dots",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "clock",
+    "name": "clock",
+    "label": "Clock",
+    "description": "Represent time with an analog clock face and hands.",
+    "source": "ui/clock.svg",
+    "category": "time",
+    "tags": [
+      "hour",
+      "schedule"
+    ],
+    "aliases": [
+      "time"
+    ],
+    "family": "clock",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Known defect: transformed hands have no stroke; requires repair before approval."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "clock-recent",
+    "name": "clock-recent",
+    "label": "Clock recent",
+    "description": "A clock whose outline turns dotted in its last quarter.",
+    "source": "arrows/icon_arrow-time-recent.svg",
+    "category": "time",
+    "tags": [
+      "recently",
+      "elapsed",
+      "history"
+    ],
+    "aliases": [],
+    "family": "clock",
+    "state": "recent",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "history",
+    "name": "history",
+    "label": "History",
+    "description": "A clock inside an arrow that turns backward.",
+    "source": "arrows/icon_arrow-time-past.svg",
+    "category": "time",
+    "tags": [
+      "past",
+      "restore",
+      "recent",
+      "clock"
+    ],
+    "aliases": [
+      "time-past"
+    ],
+    "family": "history",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "planner",
+    "name": "planner",
+    "label": "Planner",
+    "description": "A calendar with blocks of appointments.",
+    "source": "ui/planner.svg",
+    "category": "time",
+    "tags": [
+      "schedule",
+      "agenda",
+      "calendar"
+    ],
+    "aliases": [
+      "agenda"
+    ],
+    "family": "planner",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "watch",
+    "name": "watch",
+    "label": "Watch",
+    "description": "A wrist watch with its strap.",
+    "source": "ui/watch.svg",
+    "category": "time",
+    "tags": [
+      "wristwatch",
+      "clock",
+      "wearable"
+    ],
+    "aliases": [
+      "wristwatch"
+    ],
+    "family": "watch",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  }
+]
