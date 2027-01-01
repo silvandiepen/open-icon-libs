@@ -1,0 +1,47 @@
+/*
+ * Motion for Open Icon. Import it once; icons without `motion` are not affected.
+ * People who ask for less motion see the normal, still icon.
+ * Adjust with --icon-motion-duration and --icon-motion-count.
+ */
+@media (prefers-reduced-motion: no-preference) {
+	svg:is(
+		[data-motion-on='load'],
+		[data-motion-on='loop'],
+		[data-motion-on='hover']:hover,
+		:host(:hover) [data-motion-on='hover'],
+		:is(a, button, summary, label, [role='button']):is(:hover, :focus-visible) [data-motion-on='hover']
+	) {
+		&[data-motion='pulse'] { animation: icon-pulse var(--icon-motion-duration, 0.9s) ease-in-out var(--icon-motion-count, 1); }
+		&[data-motion='spin'] { animation: icon-spin var(--icon-motion-duration, 1s) linear var(--icon-motion-count, 1); }
+		&[data-motion='bounce'] { animation: icon-bounce var(--icon-motion-duration, 0.7s) ease-out var(--icon-motion-count, 1); }
+		&[data-motion='shake'] { animation: icon-shake var(--icon-motion-duration, 0.5s) ease-in-out var(--icon-motion-count, 1); }
+		&[data-motion='draw'] > [pathLength] { animation: icon-draw var(--icon-motion-duration, 0.9s) ease-in-out var(--icon-motion-count, 1) backwards; }
+		&[data-motion='draw'] > :not([pathLength]) { animation: icon-appear var(--icon-motion-duration, 0.9s) ease-in var(--icon-motion-count, 1) backwards; }
+
+		/* Movements of one icon, by the name of its parts. Coordinates are on the 72-unit grid. */
+		&[data-motion='own'] { overflow: visible; }
+		&[data-motion='own'] > [data-part] {
+			transform-box: view-box;
+			animation: var(--icon-motion-duration, 0.9s) ease-in-out var(--icon-motion-count, 1);
+		}
+		&[data-motion='own'] > [data-part='bell'] { transform-origin: 36px 12px; animation-name: icon-ring; }
+		&[data-motion='own'] > [data-part='clapper'] { transform-origin: 36px 12px; animation-name: icon-clapper; }
+		&[data-motion='own'] > [data-part='lid'] { transform-origin: 56px 18px; animation-name: icon-lid; }
+		&[data-motion='own'] > [data-part='shackle'] { animation-name: icon-shackle; }
+		&[data-motion='own'] > :is([data-part='minute'], [data-part='hour']) { transform-origin: 36px 36px; animation-name: icon-spin; }
+		&[data-motion='own'] > [data-part='hour'] { animation-name: icon-hour; }
+	}
+	svg[data-motion-on='loop'] { --icon-motion-count: infinite; }
+}
+
+@keyframes icon-pulse { 50% { transform: scale(1.14); } }
+@keyframes icon-spin { to { transform: rotate(360deg); } }
+@keyframes icon-hour { to { transform: rotate(30deg); } }
+@keyframes icon-bounce { 30% { transform: translateY(-18%); } 60% { transform: translateY(0); } 80% { transform: translateY(-6%); } }
+@keyframes icon-shake { 20%, 60% { transform: translateX(-7%); } 40%, 80% { transform: translateX(7%); } }
+@keyframes icon-draw { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+@keyframes icon-appear { from, 50% { opacity: 0; } }
+@keyframes icon-ring { 15% { transform: rotate(14deg); } 35% { transform: rotate(-12deg); } 55% { transform: rotate(8deg); } 75% { transform: rotate(-4deg); } }
+@keyframes icon-clapper { 20% { transform: rotate(22deg); } 42% { transform: rotate(-18deg); } 62% { transform: rotate(11deg); } 82% { transform: rotate(-6deg); } }
+@keyframes icon-lid { 30%, 65% { transform: rotate(11deg); } }
+@keyframes icon-shackle { 25% { transform: translateY(-6px); } 60% { transform: translateY(-6px); } 78% { transform: translateY(1px); } }

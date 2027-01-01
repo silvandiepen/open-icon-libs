@@ -36,6 +36,8 @@ for (const [framework, external] of [['vue', ['vue']], ['react', ['react']]]) {
 	});
 }
 
+const { IconBell: VueBell } = await import('vue-open-icon/icons/bell');
+const { IconBell: ReactBell } = await import('react-open-icon/icons/bell');
 const { nodeStyle, toSvg } = await import('open-icon/render');
 const { IconBell, IconClock } = await import('open-icon/icons/all');
 
@@ -102,4 +104,23 @@ test('a wrong name gets a suggestion, and nonsense gets none', async () => {
 	assert.ok(suggestIcons('folder-new').includes('folder'));
 	assert.deepEqual(suggestIcons('qqqqqqqq'), []);
 	await assert.rejects(loadIcon('calender'), /no icon called "calender"\. Did you mean "calendar"\?/);
+});
+
+test('motion is opt-in and the same in every renderer', async () => {
+	const still = toSvg(IconBell);
+	assert.doesNotMatch(still, /motion|pathLength/);
+	const moving = toSvg(IconBell, { motion: 'draw', motionOn: 'hover' });
+	assert.match(moving, /data-motion="draw" data-motion-on="hover"/);
+	assert.equal(moving.match(/pathLength="1"/g).length, IconBell.nodes.filter(({ stroke }) => stroke).length);
+	const vueRequire = createRequire(new URL('../../packages/vue-open-icon/package.json', import.meta.url));
+	const reactRequire = createRequire(new URL('../../packages/react-open-icon/package.json', import.meta.url));
+	const settings = { motion: 'draw', motionOn: 'hover' };
+	const { createSSRApp, h } = vueRequire('vue');
+	const fromVue = await vueRequire('@vue/server-renderer').renderToString(createSSRApp({ render: () => h(VueBell, settings) }));
+	const fromReact = reactRequire('react-dom/server').renderToStaticMarkup(reactRequire('react').createElement(ReactBell, settings));
+	const facts = (html) => html.match(/data-[a-z-]+="[^"]*"|pathLength="1"/g);
+	assert.deepEqual(facts(fromVue), facts(moving));
+	assert.deepEqual(facts(fromReact), facts(moving));
+	const code = await bundle(`export { IconBell } from 'vue-open-icon/icons/bell';`, ['vue']);
+	assert.doesNotMatch(code, /@keyframes/);
 });
