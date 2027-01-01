@@ -1686,5 +1686,110 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "unlink",
+    "name": "unlink",
+    "label": "Unlink",
+    "description": "Two halves of a chain pulled apart.",
+    "source": "ui/unlink.svg",
+    "category": "actions",
+    "tags": [
+      "disconnect",
+      "remove",
+      "url"
+    ],
+    "aliases": [
+      "broken-link"
+    ],
+    "family": "link",
+    "state": "broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lifebuoy",
+    "name": "lifebuoy",
+    "label": "Lifebuoy",
+    "description": "A ring float with four straps.",
+    "source": "ui/lifebuoy.svg",
+    "category": "actions",
+    "tags": [
+      "support",
+      "help",
+      "rescue"
+    ],
+    "aliases": [
+      "life-ring"
+    ],
+    "family": "lifebuoy",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "recycle",
+    "name": "recycle",
+    "label": "Recycle",
+    "description": "Three arrows chasing round a triangle.",
+    "source": "ui/recycle.svg",
+    "category": "actions",
+    "tags": [
+      "eco",
+      "reuse",
+      "sustainability"
+    ],
+    "aliases": [
+      "recycling"
+    ],
+    "family": "recycle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cursor-click",
+    "name": "cursor-click",
+    "label": "Click",
+    "description": "A pointer with short lines showing a click.",
+    "source": "ui/cursor-click.svg",
+    "category": "actions",
+    "tags": [
+      "mouse",
+      "tap",
+      "interaction"
+    ],
+    "aliases": [
+      "click",
+      "pointer-click"
+    ],
+    "family": "cursor",
+    "state": "click",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

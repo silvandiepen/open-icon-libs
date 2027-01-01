@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="gavel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M19.83,28.06L32.56,15.33C33.73,14.16 35.63,14.16 36.8,15.33L43.17,21.7C44.34,22.87 44.34,24.77 43.17,25.94L30.44,38.67C29.27,39.84 27.37,39.84 26.2,38.67L19.83,32.3C18.66,31.13 18.66,29.23 19.83,28.06Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="handle" d="M36.8,32.3L54.83,50.33" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M14.53,27L31.5,43.97" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M31.5,10.03L48.47,27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M19.83,28.06L32.56,15.33C33.73,14.16 35.63,14.16 36.8,15.33L43.17,21.7C44.34,22.87 44.34,24.77 43.17,25.94L30.44,38.67C29.27,39.84 27.37,39.84 26.2,38.67L19.83,32.3C18.66,31.13 18.66,29.23 19.83,28.06Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="block" x1="9" y1="63" x2="36" y2="63" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

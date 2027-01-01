@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="usb" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect x="21" y="27" width="30" height="36" rx="4" ry="4" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M27,27v-14c0-1.1.9-2,2-2h14c1.1,0,2,.9,2,2v14" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="4" x1="32.5" y1="19" x2="32.5" y2="19" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 5px;"/>
+  <line data-max="4" x1="39.5" y1="19" x2="39.5" y2="19" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 5px;"/>
+  <rect x="21" y="27" width="30" height="36" rx="4" ry="4" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

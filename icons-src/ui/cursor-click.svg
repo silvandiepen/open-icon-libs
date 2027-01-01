@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="cursor-click" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <polygon points="27 27 63 40.5 47.25 47.25 40.5 63" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-part="click" x1="27" y1="7" x2="27" y2="16.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="click" x1="7" y1="27" x2="16.5" y2="27" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="click" x1="12.5" y1="12.5" x2="19" y2="19" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polygon points="27 27 63 40.5 47.25 47.25 40.5 63" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

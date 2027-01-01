@@ -15,12 +15,12 @@ const errors = (change) => validateManifest(edit(change)).join('\n');
 
 test('the whole library is real source-backed records', async () => {
 	const result = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'));
-	assert.equal(result.icons.length, 1129);
+	assert.equal(result.icons.length, 1189);
 	assert.deepEqual(validateManifest(result), []);
 });
 
 test('pending visual reviews explicitly block release', () => {
-	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1129);
+	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1189);
 });
 
 test('approved metadata passes the editorial release check', () => {

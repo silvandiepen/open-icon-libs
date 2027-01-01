@@ -1533,5 +1533,109 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "quote",
+    "name": "quote",
+    "label": "Quote",
+    "description": "A pair of large quotation marks.",
+    "source": "special-characters/quote.svg",
+    "category": "text",
+    "tags": [
+      "citation",
+      "blockquote",
+      "testimonial"
+    ],
+    "aliases": [
+      "quotation"
+    ],
+    "family": "quote",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "heading",
+    "name": "heading",
+    "label": "Heading",
+    "description": "A capital H with serifs.",
+    "source": "special-characters/heading.svg",
+    "category": "text",
+    "tags": [
+      "format",
+      "text",
+      "headline"
+    ],
+    "aliases": [
+      "title"
+    ],
+    "family": "heading",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "text-size",
+    "name": "text-size",
+    "label": "Text size",
+    "description": "A large and a small capital T.",
+    "source": "special-characters/text-size.svg",
+    "category": "text",
+    "tags": [
+      "format",
+      "type",
+      "resize"
+    ],
+    "aliases": [
+      "font-size"
+    ],
+    "family": "text",
+    "state": "size",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "infinity",
+    "name": "infinity",
+    "label": "Infinity",
+    "description": "A figure eight on its side.",
+    "source": "special-characters/infinity.svg",
+    "category": "text",
+    "tags": [
+      "endless",
+      "loop",
+      "maths"
+    ],
+    "aliases": [
+      "unlimited"
+    ],
+    "family": "infinity",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

@@ -1589,5 +1589,55 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "ambulance",
+    "name": "ambulance",
+    "label": "Ambulance",
+    "description": "A van with a cross on its side and a light on its roof.",
+    "source": "wayfinding/ambulance.svg",
+    "category": "travel",
+    "tags": [
+      "emergency",
+      "medical",
+      "vehicle"
+    ],
+    "aliases": [],
+    "family": "ambulance",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "traffic-light",
+    "name": "traffic-light",
+    "label": "Traffic light",
+    "description": "A signal head with three lamps.",
+    "source": "wayfinding/traffic-light.svg",
+    "category": "travel",
+    "tags": [
+      "road",
+      "status",
+      "signal"
+    ],
+    "aliases": [
+      "stoplight"
+    ],
+    "family": "traffic-light",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

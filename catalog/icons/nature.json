@@ -1511,5 +1511,133 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "dog",
+    "name": "dog",
+    "label": "Dog",
+    "description": "A dog face with two hanging ears.",
+    "source": "animals/dog.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal",
+      "vet"
+    ],
+    "aliases": [
+      "puppy"
+    ],
+    "family": "dog",
+    "state": "face",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "droplet",
+    "name": "droplet",
+    "label": "Droplet",
+    "description": "A single drop with a glint.",
+    "source": "weather/droplet.svg",
+    "category": "nature",
+    "tags": [
+      "water",
+      "liquid",
+      "humidity"
+    ],
+    "aliases": [
+      "water-drop"
+    ],
+    "family": "droplet",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "umbrella-rain",
+    "name": "umbrella-rain",
+    "label": "Rain umbrella",
+    "description": "An open umbrella with a hooked handle.",
+    "source": "weather/umbrella-rain.svg",
+    "category": "nature",
+    "tags": [
+      "rain",
+      "weather",
+      "cover"
+    ],
+    "aliases": [
+      "brolly"
+    ],
+    "family": "umbrella",
+    "state": "rain",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bone",
+    "name": "bone",
+    "label": "Bone",
+    "description": "A bone lying at a slant.",
+    "source": "animals/bone.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "dog",
+      "treat"
+    ],
+    "aliases": [
+      "dog-bone"
+    ],
+    "family": "bone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sunrise",
+    "name": "sunrise",
+    "label": "Sunrise",
+    "description": "Half a sun with rays over the horizon.",
+    "source": "weather/sunrise.svg",
+    "category": "nature",
+    "tags": [
+      "morning",
+      "weather",
+      "day"
+    ],
+    "aliases": [],
+    "family": "sun",
+    "state": "rise",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

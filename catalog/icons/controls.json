@@ -1950,5 +1950,31 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "octagon",
+    "name": "octagon",
+    "label": "Octagon",
+    "description": "An eight sided outline.",
+    "source": "ui/octagon.svg",
+    "category": "controls",
+    "tags": [
+      "shape",
+      "blocked",
+      "warning"
+    ],
+    "aliases": [
+      "stop-sign"
+    ],
+    "family": "octagon",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

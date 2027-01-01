@@ -1158,5 +1158,109 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "eraser",
+    "name": "eraser",
+    "label": "Eraser",
+    "description": "A rubber held at a slant over a line.",
+    "source": "ui/eraser.svg",
+    "category": "design",
+    "tags": [
+      "erase",
+      "clear",
+      "remove"
+    ],
+    "aliases": [
+      "rubber"
+    ],
+    "family": "eraser",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crop",
+    "name": "crop",
+    "label": "Crop",
+    "description": "Two crossing corners that frame a picture.",
+    "source": "ui/crop.svg",
+    "category": "design",
+    "tags": [
+      "image",
+      "resize",
+      "edit"
+    ],
+    "aliases": [
+      "trim-frame"
+    ],
+    "family": "crop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lasso",
+    "name": "lasso",
+    "label": "Lasso",
+    "description": "A dashed loop with a knot and a loose end.",
+    "source": "ui/lasso.svg",
+    "category": "design",
+    "tags": [
+      "selection",
+      "draw",
+      "region"
+    ],
+    "aliases": [
+      "freeform-select"
+    ],
+    "family": "selection",
+    "state": "lasso",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "contrast",
+    "name": "contrast",
+    "label": "Contrast",
+    "description": "A circle with one half filled.",
+    "source": "ui/contrast.svg",
+    "category": "design",
+    "tags": [
+      "theme",
+      "brightness",
+      "display"
+    ],
+    "aliases": [
+      "half-circle"
+    ],
+    "family": "contrast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

@@ -934,5 +934,57 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "presentation",
+    "name": "presentation",
+    "label": "Presentation",
+    "description": "A screen on a tripod showing a rising line.",
+    "source": "ui/presentation.svg",
+    "category": "development",
+    "tags": [
+      "slides",
+      "meeting",
+      "report"
+    ],
+    "aliases": [
+      "projector-screen"
+    ],
+    "family": "presentation",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flask",
+    "name": "flask",
+    "label": "Flask",
+    "description": "A conical flask part filled with liquid.",
+    "source": "misc/flask.svg",
+    "category": "development",
+    "tags": [
+      "experiment",
+      "laboratory",
+      "beta"
+    ],
+    "aliases": [
+      "beaker"
+    ],
+    "family": "flask",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

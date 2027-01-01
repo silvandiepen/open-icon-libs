@@ -755,5 +755,84 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "piggy-bank",
+    "name": "piggy-bank",
+    "label": "Piggy bank",
+    "description": "A pig seen from the side with a coin slot.",
+    "source": "product/piggy-bank.svg",
+    "category": "commerce",
+    "tags": [
+      "savings",
+      "money",
+      "budget"
+    ],
+    "aliases": [
+      "piggy"
+    ],
+    "family": "savings",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "diamond",
+    "name": "diamond",
+    "label": "Diamond",
+    "description": "A cut gem with its facets.",
+    "source": "product/diamond.svg",
+    "category": "commerce",
+    "tags": [
+      "premium",
+      "jewel",
+      "value"
+    ],
+    "aliases": [
+      "gem"
+    ],
+    "family": "diamond",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "scales",
+    "name": "scales",
+    "label": "Scales",
+    "description": "A balance with two level pans.",
+    "source": "ui/scales.svg",
+    "category": "commerce",
+    "tags": [
+      "law",
+      "compare",
+      "legal"
+    ],
+    "aliases": [
+      "balance",
+      "justice"
+    ],
+    "family": "scales",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

@@ -778,5 +778,84 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "webcam",
+    "name": "webcam",
+    "label": "Webcam",
+    "description": "A round camera on a stand.",
+    "source": "ui/webcam.svg",
+    "category": "devices",
+    "tags": [
+      "video",
+      "call",
+      "device"
+    ],
+    "aliases": [
+      "web-camera"
+    ],
+    "family": "camera",
+    "state": "webcam",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "usb",
+    "name": "usb",
+    "label": "USB drive",
+    "description": "A memory stick with its metal plug.",
+    "source": "ui/usb.svg",
+    "category": "devices",
+    "tags": [
+      "storage",
+      "memory",
+      "device"
+    ],
+    "aliases": [
+      "usb-drive",
+      "flash-drive"
+    ],
+    "family": "storage",
+    "state": "usb",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hard-drive",
+    "name": "hard-drive",
+    "label": "Hard drive",
+    "description": "A disk unit with status lights on its front.",
+    "source": "ui/hard-drive.svg",
+    "category": "devices",
+    "tags": [
+      "storage",
+      "disk",
+      "device"
+    ],
+    "aliases": [
+      "disk-drive"
+    ],
+    "family": "storage",
+    "state": "drive",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

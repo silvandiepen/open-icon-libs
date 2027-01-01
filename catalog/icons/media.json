@@ -710,5 +710,57 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "volume-low",
+    "name": "volume-low",
+    "label": "Volume low",
+    "description": "A speaker with one sound wave.",
+    "source": "media/volume-low.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "audio",
+      "quiet"
+    ],
+    "aliases": [
+      "volume-down"
+    ],
+    "family": "volume",
+    "state": "low",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "loudspeaker",
+    "name": "loudspeaker",
+    "label": "Loudspeaker",
+    "description": "A speaker cabinet with a cone and a tweeter.",
+    "source": "ui/loudspeaker.svg",
+    "category": "media",
+    "tags": [
+      "audio",
+      "music",
+      "sound"
+    ],
+    "aliases": [
+      "speaker-box"
+    ],
+    "family": "loudspeaker",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]
