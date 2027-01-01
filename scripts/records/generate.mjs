@@ -20,12 +20,30 @@ export const addHeavy = (nodes, heavy, name) => {
 		throw new Error(`${name}: with a heavy drawing, only the svg element of that drawing can have data-from`);
 	}
 	heavy = heavy.map(({ from, ...node }) => node);
-	const keys = (list) => new Set(list.map((node) => JSON.stringify(node)));
-	const [normal, other] = [keys(nodes), keys(heavy)];
-	return [
-		...nodes.map((node) => (other.has(JSON.stringify(node)) ? node : { ...node, until: start })),
-		...heavy.filter((node) => !normal.has(JSON.stringify(node))).map((node) => ({ ...node, from: start })),
-	];
+	// Shapes are shared only where that keeps the drawing order of both: the longest row they have in common.
+	const [ours, theirs] = [nodes, heavy].map((list) => list.map((node) => JSON.stringify(node)));
+	const shared = Array.from({ length: ours.length + 1 }, () => Array(theirs.length + 1).fill(0));
+	for (let a = ours.length - 1; a >= 0; a -= 1) {
+		for (let b = theirs.length - 1; b >= 0; b -= 1) {
+			shared[a][b] = ours[a] === theirs[b] ? shared[a + 1][b + 1] + 1 : Math.max(shared[a + 1][b], shared[a][b + 1]);
+		}
+	}
+	const result = [];
+	let [a, b] = [0, 0];
+	while (a < ours.length || b < theirs.length) {
+		if (a < ours.length && ours[a] === theirs[b]) {
+			result.push(nodes[a]);
+			a += 1;
+			b += 1;
+		} else if (b === theirs.length || (a < ours.length && shared[a + 1][b] >= shared[a][b + 1])) {
+			result.push({ ...nodes[a], until: start });
+			a += 1;
+		} else {
+			result.push({ ...heavy[b], from: start });
+			b += 1;
+		}
+	}
+	return result;
 };
 
 export const loadRecords = async () => {
