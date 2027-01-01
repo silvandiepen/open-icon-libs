@@ -55,6 +55,21 @@ test('anything outside the drawing rules is refused with a reason', () => {
 	assert.throws(() => parseSource(`<svg viewBox="0 0 72 72">${shape}`, 'bad'), /bad: /);
 });
 
+test('a dashed line keeps its pattern, and a dotted one must stay dotted at every width', () => {
+	const dashed = (pattern, extra = '', limit = '') =>
+		parseSource(svg(`<line ${limit} ${line} style="stroke:black;stroke-width:4;stroke-dasharray:${pattern};${extra}"/>`), 'bad')[0];
+	assert.equal(dashed('3.92, 3.92').dash, '3.92 3.92');
+	assert.equal(dashed('0 5.92', 'stroke-linecap:round', 'data-max="4"').dash, '0 5.92');
+	for (const [args, reason] of [
+		[['3'], /pairs of a dash and a gap/],
+		[['3 x'], /pairs of a dash and a gap/],
+		[['3 0'], /empty gap/],
+		[['0 5'], /invisible/],
+		[['0 5.92', 'stroke-linecap:round'], /closes up/],
+		[['0 4', 'stroke-linecap:round', 'data-max="4"'], /closes up/],
+	]) assert.throws(() => dashed(...args), reason);
+});
+
 test('the 52 records all parse, and generation is repeatable', async () => {
 	const records = await loadRecords();
 	assert.equal(records.length, 52);

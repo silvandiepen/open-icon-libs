@@ -48,6 +48,15 @@ test('plain SVG: labels are escaped and unlabelled icons are hidden', () => {
 	assert.match(toSvg(IconClock), /data-part="minute"/);
 });
 
+test('a dashed line keeps its own cap and is not drawn in, which would lose the dashes', () => {
+	const line = { tag: 'line', geometry: {}, stroke: 'line', dash: '0 5.92', cap: 'round' };
+	assert.equal(nodeStyle(line).strokeDasharray, '0 5.92');
+	assert.equal(nodeStyle(line).strokeLinecap, 'round');
+	const svg = toSvg({ name: 'dashed', nodes: [line] }, { motion: 'draw' });
+	assert.match(svg, /stroke-dasharray:0 5\.92/);
+	assert.doesNotMatch(svg, /pathLength/);
+});
+
 test('cap and join settings reach every line except dots', () => {
 	const line = { tag: 'line', geometry: {}, stroke: 'line' };
 	assert.equal(nodeStyle(line).strokeLinecap, 'var(--icon-stroke-linecap, butt)');
