@@ -9,7 +9,7 @@ export const createIcon = (icon: IconData): IconComponent => {
 	const component = forwardRef<SVGSVGElement, IconProps>(({ size, width, label, motion, motionOn, on, style, ...props }, ref) =>
 		createElement(
 			'svg',
-			{ ...rootAttributes({ size, label, motion, motionOn, on }, icon.name), ...props, ref, style: { ...rootStyle({ width }), ...style } },
+			{ ...rootAttributes({ size, label, motion, motionOn, on }, icon), ...props, ref, style: { ...rootStyle({ width }), ...style } },
 			...icon.nodes.map((node) =>
 				createElement(node.tag, { ...nodeAttributes(node, { motion, on }), style: nodeStyle(node, { on }) })
 			)

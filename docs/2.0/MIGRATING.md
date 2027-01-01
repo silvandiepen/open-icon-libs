@@ -78,8 +78,9 @@ import 'open-icon-motion/motion.css';
 // <button data-motion="pulse" data-motion-on="hover">Save</button>
 ```
 
-`open-icon/motion.css` holds these too, plus the movements of the icons (about 6.5 kB compressed). If
-you only use general movements on icons, the small stylesheet is enough.
+`open-icon/motion.css` holds these too, plus the moving parts of icons (9.7 kB minified, 2.3 kB
+compressed). With `motion="own"` an icon without moving parts renders its general movement
+(`data-motion="nudge-right"` on an arrow), so the small stylesheet is enough for it.
 
 **Two icons in one** switch with `on`:
 

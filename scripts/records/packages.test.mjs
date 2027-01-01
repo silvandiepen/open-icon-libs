@@ -172,19 +172,30 @@ const movements = readMovements(await readFile(new URL('../../packages/open-icon
 const iconCss = await readFile(new URL('../../packages/open-icon/dist/v2/motion.css', import.meta.url), 'utf8');
 const withParts = records.filter(({ nodes }) => nodes.some(({ part }) => part));
 
-test('every icon has a movement for own: its moving parts, or one the stylesheet names for it', async () => {
+test('every icon carries the movement for own, unless a part moves or it is the default', async () => {
 	const rules = await readRules();
 	assert.deepEqual([...movements.keys()].sort(), MOTIONS.filter((name) => name !== 'draw').sort());
-	const named = new Map([...iconCss.matchAll(/svg\[data-motion='own'\]:is\(((?:\[data-icon='[a-z0-9-]+'\],?)+)\) \{ (--_name: motion-[^}]*?) \}/g)]
-		.flatMap(([, list, declarations]) => [...list.matchAll(/data-icon='([a-z0-9-]+)'/g)].map(([, name]) => [name, declarations])));
+	assert.equal(rules.default, 'pulse');
+	const built = await import('open-icon/icons/all');
 	for (const record of records) {
 		const motion = suggestMotion(record, rules, movements);
-		assert.equal(named.get(record.name), motion === null || motion === rules.default ? undefined : movements.get(motion), record.name);
+		const icon = built[exportName(record.name)];
+		assert.equal(icon.own, motion === null || motion === 'pulse' ? undefined : motion, record.name);
+		const moving = motion === null ? 'own' : motion;
+		assert.ok(toSvg(icon, { motion: 'own' }).includes(`data-motion="${moving}"`), record.name);
 	}
 	const suggested = (name) => suggestMotion(records.find((record) => record.name === name), rules, movements);
-	assert.deepEqual(['arrow-right', 'arrow-up-left', 'gear', 'heart', 'warning', 'rotate-counterclockwise'].map(suggested),
-		['nudge-right', 'nudge-up-left', 'spin', 'beat', 'shake', 'spin-back']);
+	assert.deepEqual(['arrow-right', 'arrow-up-left', 'gear', 'heart', 'warning', 'rotate-counterclockwise', 'wardrobe', 'circle'].map(suggested),
+		['nudge-right', 'nudge-up-left', 'spin', 'beat', 'shake', 'spin-back', 'pulse', 'pop']);
 	assert.equal(suggested('bell'), null);
+	assert.doesNotMatch(iconCss, /data-icon/);
+});
+
+test('an icon without parts of its own falls back to a general movement', () => {
+	const bell = records.find(({ name }) => name === 'bell');
+	const stripped = { name: 'bell-add', nodes: bell.nodes.map(({ part, ...node }) => node) };
+	assert.match(toSvg(stripped, { motion: 'own' }), /data-motion="pulse"/);
+	assert.match(toSvg({ ...stripped, own: 'swing' }, { motion: 'own' }), /data-motion="swing"/);
 });
 
 test('a record or rule cannot name a movement that does not exist', () => {
@@ -196,28 +207,27 @@ test('a record or rule cannot name a movement that does not exist', () => {
 
 test('every moving part has a movement, and can move without shifting at rest', () => {
 	const parts = new Set(withParts.flatMap(({ nodes }) => nodes.map(({ part }) => part).filter(Boolean)));
-	const selectors = [...iconCss.matchAll(/\[data-part(\^?)='([a-z0-9-]+)'\]/g)];
-	for (const part of parts) assert.ok(selectors.some(([, starts, value]) => (starts ? part.startsWith(value) : part === value)), `no movement for ${part}`);
-	for (const [, starts, value] of selectors) assert.ok([...parts].some((part) => (starts ? part.startsWith(value) : part === value)), `no icon has ${value}`);
+	// Only a selector that names a movement, or keyframes for one, counts.
+	const selectors = [...iconCss.matchAll(/\[data-part([\^$]?)='([a-z0-9-]+)'\]/g)].map(([, kind, value]) => (part) =>
+		kind === '^' ? part.startsWith(value) : kind === '$' ? part.endsWith(value) : part === value);
+	for (const part of parts) assert.ok(selectors.some((matches) => matches(part)), `no movement for ${part}`);
+	selectors.forEach((matches, index) => assert.ok([...parts].some(matches), `selector ${index} matches no part`));
 	// A transform origin would move a shape that has a transform of its own.
 	for (const { name, nodes } of withParts) assert.deepEqual(nodes.filter((node) => node.part && node.geometry.transform), [], name);
 	// A heavy or hidden shape is shown by its opacity, which a movement would override.
-	for (const [, frames] of iconCss.matchAll(/@keyframes part-[\w-]+ \{((?:[^{}]*\{[^{}]*\})+)\s*\}/g)) assert.doesNotMatch(frames, /(?<![\w-])opacity:/);
+	for (const [, frames] of iconCss.matchAll(/@keyframes p-[\w-]+ \{((?:[^{}]*\{[^{}]*\})+)\s*\}/g)) assert.doesNotMatch(frames, /(?<![\w-])opacity:/);
 });
 
-test('own names the icon only when it moves, and draws only the lines that trace', async () => {
+test('own draws only the lines that trace, and adds nothing to a still icon', async () => {
 	const { IconArrowRight, IconChartLine } = await import('open-icon/icons/all');
-	assert.match(toSvg(IconArrowRight, { motion: 'own' }), /data-motion="own" data-motion-on="load" data-icon="arrow-right"/);
-	for (const settings of [{}, { motion: 'pulse' }]) assert.doesNotMatch(toSvg(IconArrowRight, settings), /data-icon/);
+	assert.doesNotMatch(toSvg(IconArrowRight), /data-motion|nudge/);
 	const chart = toSvg(IconChartLine, { motion: 'own' });
 	assert.equal(chart.match(/pathLength="1"/g).length, 1);
 	assert.match(chart, /pathLength="1"[^>]*data-part="trace"|data-part="trace"[^>]*pathLength="1"/);
-	assert.match(motionCss, /data-icon='arrow-right'/);
+	assert.ok(motionCss.length < 12_000, `the icon stylesheet is ${motionCss.length} characters`);
 });
 
-test('a movement costs an app nothing until it asks for one', async () => {
+test('an app gets no stylesheet until it asks for one', async () => {
 	const code = await bundle(`export { IconArrowRight } from 'open-icon/icons/arrow-right'; export { playMotion } from 'open-icon/motion';`);
-	assert.doesNotMatch(code, /@keyframes|nudge|data-icon/);
-	const moving = await bundle(`export { motionCss } from 'open-icon-motion';`);
-	assert.doesNotMatch(moving, /data-icon/);
+	assert.doesNotMatch(code, /@keyframes/);
 });

@@ -42,6 +42,10 @@ moves as a whole, and `motion.json` says how: the first rule whose `name`, `fami
 `direction` patterns all match wins, and `default` covers the rest. Where a rule gives something that
 does not fit one icon, put the movement in that record's `animations`.
 
+The build writes the result into the icon's data as `own`, only where it is not `default`, so the
+stylesheet holds movements and no list of icons. `own` can't be `draw`: name the lines to draw with
+`data-part="trace"`.
+
 ## Names and categories
 
 A name says what is drawn. It has no number, size or category prefix, and a variant gets a word

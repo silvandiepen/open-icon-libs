@@ -34,6 +34,8 @@ export interface IconNode {
 /** Everything needed to draw one icon. */
 export interface IconData {
 	name: string;
+	/** The general movement for `motion="own"`, when no part moves and it is not `pulse`. */
+	own?: Motion;
 	nodes: IconNode[];
 }
 

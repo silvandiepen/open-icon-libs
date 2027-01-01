@@ -1,4 +1,4 @@
-// Which movement each icon gets with motion="own", and the stylesheet that says so.
+// Which movement each icon gets with motion="own".
 import { readFile } from 'node:fs/promises';
 
 const FIELDS = ['name', 'family', 'category', 'direction'];
@@ -32,22 +32,10 @@ export const suggestMotion = (icon, rules, movements) => {
 		return null;
 	}
 	const motion = chosen ?? ruled(icon, rules);
+	// Drawing needs the lengths of the lines in the markup, which only motion="draw" or a trace part adds.
+	if (motion === 'draw') throw new Error(`${icon.name}: own cannot be "draw"; name the lines to trace instead`);
 	if (!movements.has(motion)) throw new Error(`${icon.name}: there is no movement "${motion}"`);
 	return motion;
 };
 
 export const readRules = async () => JSON.parse(await readFile(new URL('../../catalog/motion.json', import.meta.url), 'utf8'));
-
-/** One rule per movement, naming the icons that get it. The default needs none. */
-export const ownCss = (icons, rules, movements) => {
-	const groups = new Map();
-	for (const icon of icons) {
-		const motion = suggestMotion(icon, rules, movements);
-		if (motion === null || motion === rules.default) continue;
-		groups.set(motion, [...(groups.get(motion) ?? []), icon.name]);
-	}
-	const blocks = [...groups].sort(([a], [b]) => a.localeCompare(b)).map(([motion, names]) =>
-		`\tsvg[data-motion='own']:is(${names.sort().map((name) => `[data-icon='${name}']`).join(',')}) { ${movements.get(motion)} }`
-	);
-	return `@media (prefers-reduced-motion: no-preference) {\n${blocks.join('\n')}\n}\n`;
-};

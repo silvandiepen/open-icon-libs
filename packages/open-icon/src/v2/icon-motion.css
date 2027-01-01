@@ -1,14 +1,11 @@
 /*
- * Movements of one icon, for motion="own". open-icon/motion.css holds the general movements, this file
- * and, for icons without moving parts, the movement suggested for each icon by the catalogue.
- * A part is named after what it does; coordinates are on the 72-unit grid.
+ * Movements of one icon's named parts, for motion="own". open-icon/motion.css holds the general movements
+ * and this file; an icon without moving parts says in its own data which general movement it gets.
+ * A part is named after what it does; coordinates are on the 72-unit grid. A few keyframes serve most
+ * parts, with their numbers in custom properties.
  * Parts fade with stroke-opacity and fill-opacity: a heavy or hidden shape uses opacity, which stays as it is.
  */
 @media (prefers-reduced-motion: no-preference) {
-	/* An icon without parts moves as a whole; the catalogue chooses how. */
-	svg[data-motion='own'] { --_name: var(--motion-name, motion-pulse); }
-	svg[data-motion='own']:has(> [data-part]) { --_name: var(--motion-name, none); overflow: visible; }
-
 	svg[data-motion='own']:is(
 		[data-motion-on='load'],
 		[data-motion-on='loop'],
@@ -17,64 +14,93 @@
 		:host(:hover) [data-motion-on='hover'],
 		:is(a, button, summary, label, [role='button']):is(:hover, :focus-visible) [data-motion-on='hover']
 	) {
+		overflow: visible;
+
 		& > [data-part] {
 			transform-box: view-box;
-			transform-origin: 36px 36px;
-			animation: var(--motion-duration, var(--icon-motion-duration, var(--_part-time, 0.9s))) var(--_part-ease, ease-in-out)
+			transform-origin: var(--_o, 36px 36px);
+			animation: var(--_m, none) var(--motion-duration, var(--icon-motion-duration, var(--_t, 0.9s))) var(--_e, ease-in-out) var(--_d, 0s)
 				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
 		}
 
-		& > [data-part='bell'] { transform-origin: 36px 12px; animation-name: part-ring; }
-		& > [data-part='clapper'] { transform-origin: 36px 12px; animation-name: part-clapper; }
-		& > [data-part='lid'] { transform-origin: 56px 18px; animation-name: part-lid; }
-		& > [data-part='shackle'] { animation-name: part-shackle; }
-		& > :is([data-part='minute'], [data-part='hour']) { animation-name: motion-spin; }
-		& > [data-part='hour'] { animation-name: part-hour; }
+		/* Moves, scales or leans, and comes back. */
+		& > :is([data-part^='knob-'], [data-part^='start-'], [data-part^='end-'], [data-part^='go-'], [data-part='blink'], [data-part='mercury'],
+			[data-part='flap'], [data-part='lid'], [data-part='shackle'], [data-part='paper'], [data-part='lift']) { --_m: p-to; }
+		& > [data-part='knob-right'] { --_x: 4.5px; }
+		& > [data-part='knob-left'] { --_x: -4.5px; }
+		/* The track on both sides of a knob follows it: start- grows from the left end, end- from the right. */
+		& > [data-part^='start-'] { --_o: 9px 0; }
+		& > [data-part^='end-'] { --_o: 63px 0; }
+		& > [data-part$='-x200'] { --_sx: 2; }
+		& > [data-part$='-x150'] { --_sx: 1.5; }
+		& > [data-part$='-x125'] { --_sx: 1.25; }
+		& > [data-part$='-x87'] { --_sx: 0.875; }
+		& > [data-part$='-x86'] { --_sx: 0.857; }
+		& > [data-part$='-x80'] { --_sx: 0.8; }
+		& > [data-part='go-up'] { --_y: -7px; }
+		& > [data-part='go-down'] { --_y: 6px; }
+		& > [data-part='go-left'] { --_x: -6px; }
+		& > [data-part='go-right'] { --_x: 6px; }
+		& > [data-part='blink'] { --_t: 0.6s; --_sy: 0.15; }
+		& > [data-part='mercury'] { --_o: 36px 47.25px; --_sy: 0.35; }
+		& > [data-part='flap'] { --_o: 36px 19.2px; --_t: 1.4s; --_sy: -1; }
+		& > [data-part='lid'] { --_o: 56px 18px; --_a: 11deg; }
+		& > [data-part='shackle'] { --_y: -6px; }
+		& > [data-part='paper'] { --_y: 5px; }
+		& > [data-part='lift'] { --_y: -6px; }
 
-		& > [data-part='blink'] { animation-name: part-blink; }
-		& > [data-part='shutter'] { animation-name: part-shutter; }
-		& > [data-part='rays'] { animation-name: part-rays; }
-		& > [data-part='shine'] { transform-origin: 45px 25px; animation-name: part-shine; }
-		& > [data-part='look'] { animation-name: part-look; }
-		& > [data-part='knob-right'] { animation-name: part-knob-right; }
-		& > [data-part='knob-left'] { animation-name: part-knob-left; }
-		& > [data-part^='wave-'] { animation-name: part-wave; }
-		& > [data-part='wave-2'] { animation-delay: 0.15s; }
-		& > [data-part='wave-3'] { animation-delay: 0.3s; }
-		& > [data-part^='drop-'] { animation-name: part-drop; }
-		& > [data-part='drop-2'] { animation-delay: 0.25s; }
-		& > [data-part^='steam-'] { animation-name: part-steam; }
-		& > [data-part='steam-2'] { animation-delay: 0.2s; }
-		& > [data-part='trace'][pathLength] { animation-name: motion-draw; }
-		& > [data-part='trace-end'] { animation-name: part-trace-end; }
-		& > [data-part='thumb-up'] { transform-origin: 16px 52px; animation-name: part-thumb-up; }
-		& > [data-part='thumb-down'] { transform-origin: 56px 20px; animation-name: part-thumb-up; }
-		& > [data-part='flap'] { transform-origin: 36px 19px; animation-name: part-flap; }
-		& > [data-part='go-up'] { animation-name: part-go-up; }
-		& > [data-part='go-down'] { animation-name: part-go-down; }
-		& > [data-part='go-left'] { animation-name: part-go-left; }
-		& > [data-part='go-right'] { animation-name: part-go-right; }
-		& > [data-part='fly'] { animation-name: part-fly; }
-		& > [data-part='liftoff'] { animation-name: part-liftoff; }
-		& > [data-part='flame'] { transform-origin: 20px 52px; animation-name: part-flame; }
-		& > [data-part='canopy'] { transform-origin: 36px 33px; animation-name: motion-sway; }
-		& > [data-part='mercury'] { transform-origin: 36px 47.25px; animation-name: part-mercury; }
-		& > [data-part='flash'] { animation-name: part-flash; }
-		& > [data-part='drum'] { animation-name: motion-spin; }
-		& > [data-part='cloth'] { transform-origin: 18px 29px; animation-name: part-cloth; }
-		& > [data-part='golf-cloth'] { transform-origin: 36.66px 24px; animation-name: part-cloth; }
-		& > [data-part='needle'] { transform-origin: 36px 40.5px; animation-name: part-needle; }
-		& > [data-part='dial-needle'] { transform-origin: 36px 49.5px; animation-name: part-needle; }
-		& > [data-part='compass-needle'] { animation-name: part-compass; }
-		& > [data-part='pocket-needle'] { transform-origin: 36px 40.5px; animation-name: part-compass; }
-		& > [data-part^='twinkle-'] { transform-box: fill-box; transform-origin: 50% 50%; animation-name: part-twinkle; }
-		& > [data-part='twinkle-2'] { animation-delay: 0.2s; }
-		& > [data-part='twinkle-3'] { animation-delay: 0.4s; }
-		& > [data-part='paper'] { animation-name: part-paper; }
-		& > [data-part^='bar-'] { transform-box: fill-box; transform-origin: 50% 50%; animation-name: part-bar-1; }
-		& > [data-part='bar-2'] { animation-name: part-bar-2; }
-		& > [data-part='lift'] { animation-name: part-lift; }
-		& > [data-part='hop'] { animation-name: motion-bounce; }
+		/* Swings to one side and settles. */
+		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle']) { --_m: p-turn; }
+		& > [data-part='bell'] { --_o: 36px 12px; --_a: 14deg; }
+		& > [data-part='clapper'] { --_o: 36px 12px; --_a: 22deg; --_d: 0.05s; }
+		& > [data-part='thumb-up'] { --_o: 16px 52px; --_a: -16deg; }
+		& > [data-part='thumb-down'] { --_o: 56px 20px; --_a: -16deg; }
+		& > [data-part='needle'] { --_o: 36px 40.5px; --_a: 32deg; }
+		& > [data-part='dial-needle'] { --_o: 36px 49.5px; --_a: 32deg; }
+		/* A compass turns whole: its ring looks the same, and the needle's hole in the fill goes with it. */
+		& > [data-part='compass-needle'] { --_a: 18deg; }
+		& > [data-part='pocket-needle'] { --_o: 36px 40.5px; --_a: 18deg; }
+
+		/* Turns. */
+		& > :is([data-part='minute'], [data-part='drum']) { --_m: motion-spin; }
+		& > [data-part='rewind'] { --_m: motion-spin-back; --_t: 1s; }
+		& > :is([data-part='hour'], [data-part='rays']) { --_m: p-by; }
+		& > [data-part='hour'] { --_a: 30deg; }
+		& > [data-part='rays'] { --_a: 45deg; }
+
+		/* Lights up one after another. */
+		& > [data-part^='wave-'] { --_m: p-wave; }
+		& > [data-part='wave-2'] { --_d: 0.15s; }
+		& > [data-part='wave-3'] { --_d: 0.3s; }
+
+		/* Leaves one way and comes back from the other. */
+		& > :is([data-part^='drop-'], [data-part^='steam-'], [data-part='fly']) { --_m: p-leave; }
+		& > [data-part^='drop-'] { --_x: -3px; --_y: 6px; }
+		& > [data-part='drop-2'] { --_d: 0.25s; }
+		& > [data-part^='steam-'] { --_x: 0px; --_y: -5px; }
+		& > [data-part='steam-2'] { --_d: 0.2s; }
+		& > [data-part='fly'] { --_x: 16px; --_y: -16px; }
+
+		/* Draws back to a quarter of the line and out again, so it is never blank. */
+		& > [data-part='trace'][pathLength] { --_m: p-trace; --_t: 1.2s; }
+		& > [data-part='trace-end'] { --_m: p-trace-end; --_t: 1.2s; }
+
+		& > [data-part^='twinkle-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-twinkle; }
+		& > [data-part='twinkle-2'] { --_d: 0.2s; }
+		& > [data-part='twinkle-3'] { --_d: 0.4s; }
+		& > [data-part^='bar-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
+		& > [data-part='bar-2'] { --_a: 1.15; --_b: 0.5; --_c: 1.1; }
+
+		& > [data-part='shine'] { --_o: 45px 25px; --_m: motion-pulse; }
+		& > [data-part='canopy'] { --_o: 36px 33px; --_m: motion-sway; }
+		& > [data-part='hop'] { --_m: motion-bounce; }
+		& > [data-part='shutter'] { --_m: p-shutter; }
+		& > [data-part='look'] { --_m: p-look; }
+		& > [data-part='flash'] { --_m: p-flash; }
+		& > [data-part='liftoff'] { --_m: p-liftoff; }
+		& > [data-part='flame'] { --_o: 20px 52px; --_m: p-flame; }
+		& > [data-part='cloth'] { --_o: 18px 29px; --_m: p-cloth; }
+		& > [data-part='golf-cloth'] { --_o: 36.66px 24px; --_m: p-cloth; }
 	}
 
 	/* Switching between the two icons of a pair. */
@@ -85,41 +111,22 @@
 	svg[data-on] > [data-hidden] { transform: scale(0.6); }
 }
 
-@keyframes part-hour { to { rotate: 30deg; } }
-@keyframes part-ring { 15% { rotate: 14deg; } 35% { rotate: -12deg; } 55% { rotate: 8deg; } 75% { rotate: -4deg; } }
-@keyframes part-clapper { 20% { rotate: 22deg; } 42% { rotate: -18deg; } 62% { rotate: 11deg; } 82% { rotate: -6deg; } }
-@keyframes part-lid { 30%, 65% { rotate: 11deg; } }
-@keyframes part-shackle { 25%, 60% { translate: 0 -6px; } 78% { translate: 0 1px; } }
-@keyframes part-blink { 35%, 65% { scale: 1; } 50% { scale: 1 0.15; } }
-@keyframes part-shutter { 35%, 55% { scale: 0.75; } }
-@keyframes part-rays { to { rotate: 45deg; } }
-@keyframes part-shine { 50% { scale: 1.12; } }
-@keyframes part-look { 25% { translate: -4px -3px; } 50% { translate: 3px -4px; } 75% { translate: 3px 2px; } }
-@keyframes part-knob-right { 35%, 65% { translate: 4px 0; } }
-@keyframes part-knob-left { 35%, 65% { translate: -4px 0; } }
-@keyframes part-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
-@keyframes part-drop { 0% { translate: 0 0; } 45% { translate: -3px 6px; stroke-opacity: 0; } 46% { translate: 2px -4px; stroke-opacity: 0; } }
-@keyframes part-steam { 45% { translate: 0 -5px; stroke-opacity: 0; } 46% { translate: 0 3px; stroke-opacity: 0; } }
-@keyframes part-trace-end { 0%, 70% { stroke-opacity: 0; } }
-@keyframes part-thumb-up { 30% { rotate: -16deg; } 55% { rotate: 4deg; } 75% { rotate: -6deg; } }
-@keyframes part-flap { 35%, 60% { scale: 1 0.4; } }
-@keyframes part-go-up { 40% { translate: 0 -7px; } 70% { translate: 0 0; } }
-@keyframes part-go-down { 40% { translate: 0 6px; } 70% { translate: 0 0; } }
-@keyframes part-go-left { 40% { translate: -6px 0; } 70% { translate: 0 0; } }
-@keyframes part-go-right { 40% { translate: 6px 0; } 70% { translate: 0 0; } }
-@keyframes part-fly {
-	40% { translate: 16px -16px; fill-opacity: 0; stroke-opacity: 0; }
-	41% { translate: -16px 16px; fill-opacity: 0; stroke-opacity: 0; }
+@keyframes p-to { 35%, 65% { translate: var(--_x, 0px) var(--_y, 0px); scale: var(--_sx, 1) var(--_sy, 1); rotate: var(--_a, 0deg); } }
+@keyframes p-turn { 20% { rotate: var(--_a); } 45% { rotate: calc(var(--_a) * -0.7); } 68% { rotate: calc(var(--_a) * 0.45); } 85% { rotate: calc(var(--_a) * -0.2); } }
+@keyframes p-by { to { rotate: var(--_a); } }
+@keyframes p-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
+@keyframes p-leave {
+	45% { translate: var(--_x) var(--_y); fill-opacity: 0; stroke-opacity: 0; }
+	46% { translate: calc(var(--_x) * -0.6) calc(var(--_y) * -0.6); fill-opacity: 0; stroke-opacity: 0; }
 }
-@keyframes part-liftoff { 15% { translate: -2px 2px; } 55% { translate: 7px -7px; } }
-@keyframes part-flame { 15% { translate: -2px 2px; } 35% { scale: 1.3; } 45% { scale: 0.9; } 55% { translate: 7px -7px; scale: 1.35; } 75% { scale: 0.95; } }
-@keyframes part-mercury { 40% { scale: 1 0.35; } }
-@keyframes part-flash { 20%, 50% { stroke-opacity: 0.1; } 35%, 65% { stroke-opacity: 1; } }
-@keyframes part-cloth { 25% { transform: skewY(5deg); } 60% { transform: skewY(-4deg); } 80% { transform: skewY(2deg); } }
-@keyframes part-compass { 30% { rotate: 18deg; } 60% { rotate: -11deg; } 80% { rotate: 4deg; } }
-@keyframes part-needle { 30% { rotate: 32deg; } 60% { rotate: -20deg; } 80% { rotate: 7deg; } }
-@keyframes part-twinkle { 40% { scale: 0.45; } 70% { scale: 1.15; } }
-@keyframes part-paper { 40%, 60% { translate: 0 5px; } }
-@keyframes part-bar-1 { 25% { scale: 1 0.45; } 50% { scale: 1 1.15; } 75% { scale: 1 0.7; } }
-@keyframes part-bar-2 { 25% { scale: 1 1.15; } 50% { scale: 1 0.5; } 75% { scale: 1 1.1; } }
-@keyframes part-lift { 30%, 65% { translate: 0 -6px; } }
+@keyframes p-trace { 0%, 100% { stroke-dasharray: 1; stroke-dashoffset: 0; } 30% { stroke-dasharray: 1; stroke-dashoffset: 0.75; } }
+@keyframes p-trace-end { 20%, 70% { stroke-opacity: 0.25; } }
+@keyframes p-twinkle { 40% { scale: 0.45; } 70% { scale: 1.15; } }
+@keyframes p-bar { 25% { scale: 1 var(--_a); } 50% { scale: 1 var(--_b); } 75% { scale: 1 var(--_c); } }
+/* Stays within what the ring covers of the hole in the camera's fill. */
+@keyframes p-shutter { 30% { scale: 0.86; } 65% { scale: 1.18; } }
+@keyframes p-look { 25% { translate: -4px -3px; } 50% { translate: 3px -4px; } 75% { translate: 3px 2px; } }
+@keyframes p-flash { 20%, 50% { stroke-opacity: 0.1; } 35%, 65% { stroke-opacity: 1; } }
+@keyframes p-liftoff { 15% { translate: -2px 2px; } 55% { translate: 7px -7px; } }
+@keyframes p-flame { 15% { translate: -2px 2px; } 35% { scale: 1.3; } 45% { scale: 0.9; } 55% { translate: 7px -7px; scale: 1.35; } 75% { scale: 0.95; } }
+@keyframes p-cloth { 25% { transform: skewY(5deg); } 60% { transform: skewY(-4deg); } 80% { transform: skewY(2deg); } }
