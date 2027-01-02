@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="volume-low" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <polygon points="9 27 9 45 18 45 31.5 54 31.5 18 18 27" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <polygon points="9 27 9 45 18 45 31.5 54 31.5 18 18 27" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-1" d="M42,23.320c3.26,3.26,5.27,7.76,5.27,12.73s-2.01,9.47-5.27,12.73" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

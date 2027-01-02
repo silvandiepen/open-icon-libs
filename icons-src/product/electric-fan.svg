@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="electric-fan" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path data-part="fan" d="M36,30C28,24 28,13 36,12C44,13 44,24 36,30Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="fan" d="M36,30C45.2,26.07 54.72,31.57 51.59,39C46.72,45.43 37.2,39.93 36,30Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="fan" d="M36,30C34.8,39.93 25.28,45.43 20.41,39C17.28,31.57 26.8,26.07 36,30Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="fan" data-max="4" d="M36,30C28,24 28,13 36,12C44,13 44,24 36,30Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="fan" data-max="4" d="M36,30C45.2,26.07 54.72,31.57 51.59,39C46.72,45.43 37.2,39.93 36,30Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="fan" data-max="4" d="M36,30C34.8,39.93 25.28,45.43 20.41,39C17.28,31.57 26.8,26.07 36,30Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="36" cy="30" r="22.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="36" y1="52.5" x2="36" y2="63" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="21" y1="63" x2="51" y2="63" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

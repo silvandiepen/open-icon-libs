@@ -26,6 +26,9 @@ const ensureTransformModule = async () => {
 	return import(pathToFileURL(transformModulePath).href);
 };
 
+/** Part names are for the 2.0 movements. 1.x has none, so its files don't carry them. */
+export const withoutParts = (svg) => svg.replace(/\sdata-(?:part|hand)="[^"]*"/g, '');
+
 export const generatePackageIcons = async () => {
 	const sourceFiles = await walkSvgFiles(sourceIconsRoot);
 	const { transformOpenIconSvg } = await ensureTransformModule();
@@ -38,7 +41,7 @@ export const generatePackageIcons = async () => {
 			const relativePath = path.relative(sourceIconsRoot, sourceFile);
 			const outputFile = path.join(packageIconsRoot, relativePath);
 			const svg = await fs.readFile(sourceFile, 'utf8');
-			const transformedSvg = transformOpenIconSvg(svg, outputFile).trim();
+			const transformedSvg = transformOpenIconSvg(withoutParts(svg), outputFile).trim();
 
 			await fs.mkdir(path.dirname(outputFile), { recursive: true });
 			await fs.writeFile(outputFile, `${transformedSvg}\n`, 'utf8');

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="ticket" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M13,18h46c2.210,0,4,1.790,4,4v8c-3.310,0-6,2.690-6,6s2.690,6,6,6v8c0,2.210-1.790,4-4,4H13c-2.210,0-4-1.790-4-4v-8c3.310,0,6-2.690,6-6s-2.690-6-6-6v-8c0-2.210,1.790-4,4-4Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="5" x1="43.5" y1="24" x2="43.5" y2="30" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="43.5" y1="33" x2="43.5" y2="39" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="43.5" y1="42" x2="43.5" y2="48" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M13,18h46c2.210,0,4,1.790,4,4v8c-3.310,0-6,2.690-6,6s2.690,6,6,6v8c0,2.210-1.790,4-4,4H13c-2.210,0-4-1.790-4-4v-8c3.310,0,6-2.690,6-6s-2.690-6-6-6v-8c0-2.210,1.790-4,4-4Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

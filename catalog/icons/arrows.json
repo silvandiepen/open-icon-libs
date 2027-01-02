@@ -1663,7 +1663,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "step-over-gap",
@@ -1687,7 +1689,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "step-over-square",
@@ -1711,7 +1715,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "transfer-diagonal-falling",
@@ -1807,6 +1813,32 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shuffle",
+    "name": "shuffle",
+    "label": "Shuffle",
+    "description": "Two arrows that cross over each other.",
+    "source": "arrows/shuffle.svg",
+    "category": "arrows",
+    "tags": [
+      "playback",
+      "mix",
+      "order"
+    ],
+    "aliases": [
+      "random"
+    ],
+    "family": "playback",
+    "state": "shuffle",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

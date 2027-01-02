@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="siren" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M18,51V36c0-10,8-18,18-18s18,8,18,18v15" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <rect x="12" y="51" width="48" height="12" rx="3" ry="3" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+    <line data-part="flash" x1="36" y1="6" x2="36" y2="9" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="flash" x1="12" y1="15" x2="16.5" y2="19.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="flash" x1="60" y1="15" x2="55.5" y2="19.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M18,51V36c0-10,8-18,18-18s18,8,18,18v15" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect x="12" y="51" width="48" height="12" rx="3" ry="3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

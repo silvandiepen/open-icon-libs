@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="apple" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M36,24c3.5-3,8-4.5,12.5-3.5,7.5,1.7,11,8.5,11,15,0,12.5-8.5,27.5-16.5,27.5-3,0-4-2-7-2s-4,2-7,2c-8,0-16.5-15-16.5-27.5,0-6.5,3.5-13.3,11-15,4.5-1,9,.5,12.5,3.5Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="sprout" d="M36,24c0-7.5,3-12,9-15" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,24c3.5-3,8-4.5,12.5-3.5,7.5,1.7,11,8.5,11,15,0,12.5-8.5,27.5-16.5,27.5-3,0-4-2-7-2s-4,2-7,2c-8,0-16.5-15-16.5-27.5,0-6.5,3.5-13.3,11-15,4.5-1,9,.5,12.5,3.5Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

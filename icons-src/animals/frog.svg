@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="frog" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M13,30C10,22,15,12.500,22.500,12.500C28,12.500,31.500,16,33,21C35,20.700,37,20.700,39,21C40.500,16,44,12.500,49.500,12.500C57,12.500,62,22,59,30C62.500,33.500,63.500,38,63.500,42.500C63.500,53.500,52,60,36,60S8.500,53.500,8.500,42.500C8.500,38,9.500,33.500,13,30Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M9,41C19,50.500,53,50.500,63,41" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="4" x1="33" y1="34" x2="33" y2="34" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="4" x1="39" y1="34" x2="39" y2="34" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="blink" data-max="5" x1="22.5" y1="24.5" x2="22.5" y2="24.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <line data-part="blink" data-max="5" x1="49.5" y1="24.5" x2="49.5" y2="24.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <path d="M13,30C10,22,15,12.500,22.500,12.500C28,12.500,31.500,16,33,21C35,20.700,37,20.700,39,21C40.500,16,44,12.500,49.500,12.500C57,12.500,62,22,59,30C62.500,33.500,63.500,38,63.500,42.500C63.500,53.500,52,60,36,60S8.500,53.500,8.500,42.500C8.500,38,9.500,33.500,13,30Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

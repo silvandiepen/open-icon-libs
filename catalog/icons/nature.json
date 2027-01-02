@@ -873,7 +873,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "moon",
@@ -1454,6 +1456,440 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "snowflake",
+    "name": "snowflake",
+    "label": "Snowflake",
+    "description": "A six armed snow crystal.",
+    "source": "weather/snowflake.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "winter",
+      "cold"
+    ],
+    "aliases": [
+      "snow",
+      "frost"
+    ],
+    "family": "snow",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "wind",
+    "name": "wind",
+    "label": "Wind",
+    "description": "Three gusts that curl at their ends.",
+    "source": "weather/wind.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "air",
+      "storm"
+    ],
+    "aliases": [
+      "windy",
+      "breeze"
+    ],
+    "family": "wind",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dog",
+    "name": "dog",
+    "label": "Dog",
+    "description": "A dog face with two hanging ears.",
+    "source": "animals/dog.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "animal",
+      "vet"
+    ],
+    "aliases": [
+      "puppy"
+    ],
+    "family": "dog",
+    "state": "face",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "droplet",
+    "name": "droplet",
+    "label": "Droplet",
+    "description": "A single drop with a glint.",
+    "source": "weather/droplet.svg",
+    "category": "nature",
+    "tags": [
+      "water",
+      "liquid",
+      "humidity"
+    ],
+    "aliases": [
+      "water-drop"
+    ],
+    "family": "droplet",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "umbrella",
+    "name": "umbrella",
+    "label": "Umbrella",
+    "description": "An open umbrella with a hooked handle.",
+    "source": "weather/umbrella.svg",
+    "category": "nature",
+    "tags": [
+      "rain",
+      "weather",
+      "cover"
+    ],
+    "aliases": [
+      "brolly"
+    ],
+    "family": "umbrella",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bone",
+    "name": "bone",
+    "label": "Bone",
+    "description": "A bone lying at a slant.",
+    "source": "animals/bone.svg",
+    "category": "nature",
+    "tags": [
+      "pet",
+      "dog",
+      "treat"
+    ],
+    "aliases": [
+      "dog-bone"
+    ],
+    "family": "bone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sunrise",
+    "name": "sunrise",
+    "label": "Sunrise",
+    "description": "Half a sun with rays over the horizon.",
+    "source": "weather/sunrise.svg",
+    "category": "nature",
+    "tags": [
+      "morning",
+      "weather",
+      "day"
+    ],
+    "aliases": [],
+    "family": "sun",
+    "state": "rise",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cloud-fog",
+    "name": "cloud-fog",
+    "label": "Fog",
+    "description": "A cloud above two offset bars.",
+    "source": "weather/cloud-fog.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "forecast",
+      "haze"
+    ],
+    "aliases": [
+      "mist"
+    ],
+    "family": "cloud",
+    "state": "fog",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sunset",
+    "name": "sunset",
+    "label": "Sunset",
+    "description": "Half a sun with rays on the horizon and an arrow pointing down.",
+    "source": "weather/sunset.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "evening",
+      "horizon"
+    ],
+    "aliases": [
+      "sundown"
+    ],
+    "family": "sunset",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rainbow",
+    "name": "rainbow",
+    "label": "Rainbow",
+    "description": "Three arches above the ground.",
+    "source": "weather/rainbow.svg",
+    "category": "nature",
+    "tags": [
+      "weather",
+      "colour",
+      "sky"
+    ],
+    "aliases": [],
+    "family": "rainbow",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bird",
+    "name": "bird",
+    "label": "Bird",
+    "description": "A small bird seen from the side.",
+    "source": "animals/bird.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "pet",
+      "wildlife"
+    ],
+    "aliases": [],
+    "family": "bird",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rabbit",
+    "name": "rabbit",
+    "label": "Rabbit",
+    "description": "A sitting rabbit seen from the side, with long ears.",
+    "source": "animals/rabbit.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "pet",
+      "wildlife"
+    ],
+    "aliases": [
+      "bunny"
+    ],
+    "family": "rabbit",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "owl",
+    "name": "owl",
+    "label": "Owl",
+    "description": "An owl with ear tufts, round eyes and folded wings.",
+    "source": "animals/owl.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "bird",
+      "night"
+    ],
+    "aliases": [],
+    "family": "owl",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "snail",
+    "name": "snail",
+    "label": "Snail",
+    "description": "A snail carrying a spiral shell.",
+    "source": "animals/snail.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "garden",
+      "wildlife"
+    ],
+    "aliases": [
+      "slow"
+    ],
+    "family": "snail",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bee",
+    "name": "bee",
+    "label": "Bee",
+    "description": "A striped body with four wings and feelers.",
+    "source": "animals/bee.svg",
+    "category": "nature",
+    "tags": [
+      "insect",
+      "garden",
+      "wildlife"
+    ],
+    "aliases": [
+      "honeybee"
+    ],
+    "family": "bee",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "frog",
+    "name": "frog",
+    "label": "Frog",
+    "description": "A frog face with raised eyes and a wide mouth.",
+    "source": "animals/frog.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "pond",
+      "wildlife"
+    ],
+    "aliases": [],
+    "family": "frog",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "snake",
+    "name": "snake",
+    "label": "Snake",
+    "description": "A coiled snake with a raised head and a forked tongue.",
+    "source": "animals/snake.svg",
+    "category": "nature",
+    "tags": [
+      "animal",
+      "reptile",
+      "wildlife"
+    ],
+    "aliases": [
+      "serpent"
+    ],
+    "family": "snake",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

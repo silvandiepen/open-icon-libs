@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
       - run: npm run check:catalog
       - run: npm run test:catalog
 
@@ -34,3 +36,4 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run typecheck
+      - run: npm run build:new-site

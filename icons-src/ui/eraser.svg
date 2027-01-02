@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="eraser" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M18.68,36.97L38.47,17.18C40.04,15.61 42.57,15.61 44.13,17.18L53.32,26.37C54.89,27.93 54.89,30.46 53.32,32.03L33.53,51.82C31.96,53.39 29.43,53.39 27.87,51.82L18.68,42.63C17.11,41.07 17.11,38.54 18.68,36.97Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M24.33,31.32L39.18,46.17" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M18.68,36.97L38.47,17.18C40.04,15.61 42.57,15.61 44.13,17.18L53.32,26.37C54.89,27.93 54.89,30.46 53.32,32.03L33.53,51.82C31.96,53.39 29.43,53.39 27.87,51.82L18.68,42.63C17.11,41.07 17.11,38.54 18.68,36.97Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="18" y1="63" x2="58.5" y2="63" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

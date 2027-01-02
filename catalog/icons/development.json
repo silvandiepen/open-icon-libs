@@ -629,7 +629,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shake"
+    ]
   },
   {
     "id": "git-pull-request-draft",
@@ -854,6 +856,365 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "database",
+    "name": "database",
+    "label": "Database",
+    "description": "A cylinder in three stacked layers.",
+    "source": "ui/database.svg",
+    "category": "development",
+    "tags": [
+      "data",
+      "storage",
+      "sql"
+    ],
+    "aliases": [],
+    "family": "database",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "server",
+    "name": "server",
+    "label": "Server",
+    "description": "Two stacked server units with status lights.",
+    "source": "ui/server.svg",
+    "category": "development",
+    "tags": [
+      "backend",
+      "rack",
+      "infrastructure"
+    ],
+    "aliases": [
+      "hosting"
+    ],
+    "family": "server",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "puzzle-piece",
+    "name": "puzzle-piece",
+    "label": "Puzzle piece",
+    "description": "A jigsaw piece with two knobs.",
+    "source": "ui/puzzle-piece.svg",
+    "category": "development",
+    "tags": [
+      "add-on",
+      "integration",
+      "module"
+    ],
+    "aliases": [
+      "extension",
+      "plugin"
+    ],
+    "family": "puzzle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "presentation",
+    "name": "presentation",
+    "label": "Presentation",
+    "description": "A screen on a tripod showing a rising line.",
+    "source": "ui/presentation.svg",
+    "category": "development",
+    "tags": [
+      "slides",
+      "meeting",
+      "report"
+    ],
+    "aliases": [
+      "projector-screen"
+    ],
+    "family": "presentation",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flask",
+    "name": "flask",
+    "label": "Flask",
+    "description": "A conical flask part filled with liquid.",
+    "source": "misc/flask.svg",
+    "category": "development",
+    "tags": [
+      "experiment",
+      "laboratory",
+      "beta"
+    ],
+    "aliases": [
+      "beaker"
+    ],
+    "family": "flask",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "microscope",
+    "name": "microscope",
+    "label": "Microscope",
+    "description": "A tilted tube on a curved arm above a stage.",
+    "source": "product/microscope.svg",
+    "category": "development",
+    "tags": [
+      "science",
+      "research",
+      "lab"
+    ],
+    "aliases": [],
+    "family": "microscope",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "atom",
+    "name": "atom",
+    "label": "Atom",
+    "description": "A nucleus inside two crossed orbits.",
+    "source": "product/atom.svg",
+    "category": "development",
+    "tags": [
+      "science",
+      "physics",
+      "chemistry"
+    ],
+    "aliases": [],
+    "family": "atom",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "test-tube",
+    "name": "test-tube",
+    "label": "Test tube",
+    "description": "A half-filled tube held at a slant.",
+    "source": "product/test-tube.svg",
+    "category": "development",
+    "tags": [
+      "lab",
+      "experiment",
+      "science"
+    ],
+    "aliases": [
+      "vial"
+    ],
+    "family": "test-tube",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-bar",
+    "name": "chart-bar",
+    "label": "Bar chart",
+    "description": "Three solid bars of different heights on two axes.",
+    "source": "ui/chart-bar.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "data",
+      "graph"
+    ],
+    "aliases": [
+      "column-chart"
+    ],
+    "family": "chart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-area",
+    "name": "chart-area",
+    "label": "Area chart",
+    "description": "A filled line graph resting on two axes.",
+    "source": "ui/chart-area.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "data",
+      "graph"
+    ],
+    "aliases": [
+      "area-graph"
+    ],
+    "family": "chart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-donut",
+    "name": "chart-donut",
+    "label": "Donut chart",
+    "description": "A ring cut into a marked quarter.",
+    "source": "ui/chart-donut.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "data",
+      "share"
+    ],
+    "aliases": [
+      "doughnut-chart"
+    ],
+    "family": "chart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-scatter",
+    "name": "chart-scatter",
+    "label": "Scatter chart",
+    "description": "Four points spread above two axes.",
+    "source": "ui/chart-scatter.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "data",
+      "graph"
+    ],
+    "aliases": [
+      "scatter-plot"
+    ],
+    "family": "chart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-radar",
+    "name": "chart-radar",
+    "label": "Radar chart",
+    "description": "Values joined into a shape on a five-spoked web.",
+    "source": "ui/chart-radar.svg",
+    "category": "development",
+    "tags": [
+      "statistics",
+      "data",
+      "compare"
+    ],
+    "aliases": [
+      "spider-chart"
+    ],
+    "family": "chart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chart-gantt",
+    "name": "chart-gantt",
+    "label": "Gantt chart",
+    "description": "Three staggered bars above two axes.",
+    "source": "ui/chart-gantt.svg",
+    "category": "development",
+    "tags": [
+      "project",
+      "plan",
+      "schedule"
+    ],
+    "aliases": [
+      "timeline-chart"
+    ],
+    "family": "chart",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

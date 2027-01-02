@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="balloon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M36,6c-11,0-19,9-19,20s11,21,19,21,19-10,19-21S47,6,36,6Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M25.500,24c.5-5,4-8.500,9-9" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,52.500c-6,4,6,7,0,12" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="32" y1="52.5" x2="40" y2="52.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="36" y1="47" x2="36" y2="52.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,6c-11,0-19,9-19,20s11,21,19,21,19-10,19-21S47,6,36,6Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

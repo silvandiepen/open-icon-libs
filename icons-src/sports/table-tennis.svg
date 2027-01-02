@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="table-tennis" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M50.85,57.92L40.95,48.02C33.53,51.91 24.33,49.79 18.32,43.78C10.54,36 10.54,24.69 17.62,17.62C24.69,10.54 36,10.54 43.78,18.32C49.79,24.33 51.91,33.53 48.02,40.95L57.92,50.85C59.33,52.26 59.33,53.68 57.92,55.09L55.09,57.92C53.68,59.33 52.26,59.33 50.85,57.92Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M33.17,48.73L48.73,33.17" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="hop" data-max="5" x1="59" y1="14" x2="59" y2="14" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 12px;"/>
+  <path data-max="5" d="M50.85,57.92L40.95,48.02C33.53,51.91 24.33,49.79 18.32,43.78C10.54,36 10.54,24.69 17.62,17.62C24.69,10.54 36,10.54 43.78,18.32C49.79,24.33 51.91,33.53 48.02,40.95L57.92,50.85C59.33,52.26 59.33,53.68 57.92,55.09L55.09,57.92C53.68,59.33 52.26,59.33 50.85,57.92Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="paint-bucket" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M16,27h40v31c0,2.800-2.200,5-5,5H21c-2.800,0-5-2.200-5-5Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M16,37h8v8c0,5,8,5,8,0c0-5,8-5,8,0v3c0,5,8,5,8,0V37h8" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M16,27c0-12,8-19.500,20-19.500S56,15,56,27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="6" x1="11" y1="27" x2="61" y2="27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M16,27h40v31c0,2.800-2.200,5-5,5H21c-2.800,0-5-2.200-5-5Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

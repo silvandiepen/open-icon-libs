@@ -47,7 +47,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-right"
+    ]
   },
   {
     "id": "check",
@@ -149,7 +151,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shrink"
+    ]
   },
   {
     "id": "crosshair-open",
@@ -173,7 +177,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shrink"
+    ]
   },
   {
     "id": "crown",
@@ -199,7 +205,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "pulse"
+    ]
   },
   {
     "id": "crown-rounded",
@@ -223,7 +231,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "pulse"
+    ]
   },
   {
     "id": "cursor",
@@ -249,7 +259,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-left"
+    ]
   },
   {
     "id": "cursor-arrow",
@@ -275,7 +287,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-left"
+    ]
   },
   {
     "id": "cursor-arrow-split",
@@ -299,7 +313,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up-left"
+    ]
   },
   {
     "id": "cursor-hand",
@@ -325,7 +341,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "shrink"
+    ]
   },
   {
     "id": "download",
@@ -373,7 +391,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "edit-scribble",
@@ -399,7 +419,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "edit-underline",
@@ -425,7 +447,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "exclamation",
@@ -503,7 +527,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "fade"
+    ]
   },
   {
     "id": "flag",
@@ -851,7 +877,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "pin-tilted",
@@ -875,7 +903,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "search",
@@ -1123,7 +1153,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "star",
@@ -1172,7 +1204,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "spin"
+    ]
   },
   {
     "id": "sun-dim",
@@ -1475,7 +1509,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "warning",
@@ -1498,6 +1534,324 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "filter",
+    "name": "filter",
+    "label": "Filter",
+    "description": "A funnel for narrowing a list down.",
+    "source": "ui/filter.svg",
+    "category": "actions",
+    "tags": [
+      "narrow",
+      "refine",
+      "results"
+    ],
+    "aliases": [
+      "funnel"
+    ],
+    "family": "filter",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bookmark",
+    "name": "bookmark",
+    "label": "Bookmark",
+    "description": "A ribbon marker with a notched end for saving a place.",
+    "source": "ui/bookmark.svg",
+    "category": "actions",
+    "tags": [
+      "save",
+      "favourite",
+      "reading"
+    ],
+    "aliases": [
+      "ribbon-bookmark"
+    ],
+    "family": "bookmark",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "power",
+    "name": "power",
+    "label": "Power",
+    "description": "A broken ring with a line through the gap, the on and off switch.",
+    "source": "ui/power.svg",
+    "category": "actions",
+    "tags": [
+      "switch",
+      "turn off",
+      "standby"
+    ],
+    "aliases": [
+      "on-off",
+      "shut-down"
+    ],
+    "family": "power",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "door-enter",
+    "name": "door-enter",
+    "label": "Door enter",
+    "description": "An arrow going into a doorway.",
+    "source": "ui/door-enter.svg",
+    "category": "actions",
+    "tags": [
+      "login",
+      "account",
+      "enter"
+    ],
+    "aliases": [
+      "log-in",
+      "sign-in"
+    ],
+    "family": "door",
+    "state": "enter",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "door-exit",
+    "name": "door-exit",
+    "label": "Door exit",
+    "description": "An arrow leaving through a doorway.",
+    "source": "ui/door-exit.svg",
+    "category": "actions",
+    "tags": [
+      "log out",
+      "account",
+      "leave"
+    ],
+    "aliases": [
+      "sign-out",
+      "logout"
+    ],
+    "family": "door",
+    "state": "exit",
+    "direction": "right",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "save",
+    "name": "save",
+    "label": "Save",
+    "description": "A floppy disk with its shutter and label.",
+    "source": "ui/save.svg",
+    "category": "actions",
+    "tags": [
+      "store",
+      "keep",
+      "disk"
+    ],
+    "aliases": [
+      "floppy-disk"
+    ],
+    "family": "save",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "share-nodes",
+    "name": "share-nodes",
+    "label": "Share nodes",
+    "description": "One point linked to two others.",
+    "source": "ui/share-nodes.svg",
+    "category": "actions",
+    "tags": [
+      "share",
+      "send",
+      "social"
+    ],
+    "aliases": [
+      "network-share"
+    ],
+    "family": "share",
+    "state": "nodes",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "unlink",
+    "name": "unlink",
+    "label": "Unlink",
+    "description": "Two halves of a chain pulled apart.",
+    "source": "ui/unlink.svg",
+    "category": "actions",
+    "tags": [
+      "disconnect",
+      "remove",
+      "url"
+    ],
+    "aliases": [
+      "broken-link"
+    ],
+    "family": "link",
+    "state": "broken",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lifebuoy",
+    "name": "lifebuoy",
+    "label": "Lifebuoy",
+    "description": "A ring float with four straps.",
+    "source": "ui/lifebuoy.svg",
+    "category": "actions",
+    "tags": [
+      "support",
+      "help",
+      "rescue"
+    ],
+    "aliases": [
+      "life-ring"
+    ],
+    "family": "lifebuoy",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "recycle",
+    "name": "recycle",
+    "label": "Recycle",
+    "description": "Three arrows chasing round a triangle.",
+    "source": "ui/recycle.svg",
+    "category": "actions",
+    "tags": [
+      "eco",
+      "reuse",
+      "sustainability"
+    ],
+    "aliases": [
+      "recycling"
+    ],
+    "family": "recycle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": [
+      "spin"
+    ]
+  },
+  {
+    "id": "cursor-click",
+    "name": "cursor-click",
+    "label": "Click",
+    "description": "A pointer with short lines showing a click.",
+    "source": "ui/cursor-click.svg",
+    "category": "actions",
+    "tags": [
+      "mouse",
+      "tap",
+      "interaction"
+    ],
+    "aliases": [
+      "click",
+      "pointer-click"
+    ],
+    "family": "cursor",
+    "state": "click",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "signature",
+    "name": "signature",
+    "label": "Signature",
+    "description": "A cross and a handwritten flourish above a line.",
+    "source": "ui/signature.svg",
+    "category": "actions",
+    "tags": [
+      "autograph",
+      "contract",
+      "write"
+    ],
+    "aliases": [
+      "sign-document"
+    ],
+    "family": "signature",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

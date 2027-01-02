@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="school" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M9,58.5v-27h13.5v-4.5l13.5-12,13.5,12v4.5h13.5v27H9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M31.5,58.5v-9c0-1.1.9-2,2-2h5c1.1,0,2,.9,2,2v9" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-max="5" cx="36" cy="31.5" r="4.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="18" y1="43.5" x2="18" y2="43.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="54" y1="43.5" x2="54" y2="43.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path d="M9,58.5v-27h13.5v-4.5l13.5-12,13.5,12v4.5h13.5v27H9Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

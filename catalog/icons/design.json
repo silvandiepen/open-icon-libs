@@ -1105,5 +1105,270 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "scissors",
+    "name": "scissors",
+    "label": "Scissors",
+    "description": "An open pair of scissors with two blades and round handles.",
+    "source": "ui/scissors.svg",
+    "category": "design",
+    "tags": [
+      "trim",
+      "clipboard",
+      "edit"
+    ],
+    "aliases": [
+      "cut"
+    ],
+    "family": "scissors",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eyedropper",
+    "name": "eyedropper",
+    "label": "Eyedropper",
+    "description": "A dropper with a bulb, a collar and a drop below its tip.",
+    "source": "ui/eyedropper.svg",
+    "category": "design",
+    "tags": [
+      "colour",
+      "sample",
+      "picker"
+    ],
+    "aliases": [
+      "color-picker",
+      "pipette"
+    ],
+    "family": "eyedropper",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "eraser",
+    "name": "eraser",
+    "label": "Eraser",
+    "description": "A rubber held at a slant over a line.",
+    "source": "ui/eraser.svg",
+    "category": "design",
+    "tags": [
+      "erase",
+      "clear",
+      "remove"
+    ],
+    "aliases": [
+      "rubber"
+    ],
+    "family": "eraser",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "crop",
+    "name": "crop",
+    "label": "Crop",
+    "description": "Two crossing corners that frame a picture.",
+    "source": "ui/crop.svg",
+    "category": "design",
+    "tags": [
+      "image",
+      "resize",
+      "edit"
+    ],
+    "aliases": [
+      "trim-frame"
+    ],
+    "family": "crop",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lasso",
+    "name": "lasso",
+    "label": "Lasso",
+    "description": "A dashed loop held by a knot with a loose end.",
+    "source": "ui/lasso.svg",
+    "category": "design",
+    "tags": [
+      "selection",
+      "draw",
+      "region"
+    ],
+    "aliases": [
+      "freeform-select"
+    ],
+    "family": "selection",
+    "state": "lasso",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "contrast",
+    "name": "contrast",
+    "label": "Contrast",
+    "description": "A circle with one half filled.",
+    "source": "ui/contrast.svg",
+    "category": "design",
+    "tags": [
+      "theme",
+      "brightness",
+      "display"
+    ],
+    "aliases": [
+      "half-circle"
+    ],
+    "family": "contrast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ruler",
+    "name": "ruler",
+    "label": "Ruler",
+    "description": "A slanted rule with tick marks.",
+    "source": "ui/ruler.svg",
+    "category": "design",
+    "tags": [
+      "measure",
+      "size",
+      "length"
+    ],
+    "aliases": [
+      "straightedge"
+    ],
+    "family": "ruler",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "magic-wand",
+    "name": "magic-wand",
+    "label": "Magic wand",
+    "description": "A wand with three sparkles.",
+    "source": "ui/magic-wand.svg",
+    "category": "design",
+    "tags": [
+      "auto",
+      "enhance",
+      "effect"
+    ],
+    "aliases": [
+      "wand"
+    ],
+    "family": "magic-wand",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "flip-horizontal",
+    "name": "flip-horizontal",
+    "label": "Flip horizontal",
+    "description": "Two mirrored triangles beside a dashed upright axis.",
+    "source": "ui/flip-horizontal.svg",
+    "category": "design",
+    "tags": [
+      "transform",
+      "reflect",
+      "editor"
+    ],
+    "aliases": [
+      "mirror-horizontal"
+    ],
+    "family": "flip",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": [
+      "flip"
+    ]
+  },
+  {
+    "id": "flip-vertical",
+    "name": "flip-vertical",
+    "label": "Flip vertical",
+    "description": "Two mirrored triangles above and below a dashed level axis.",
+    "source": "ui/flip-vertical.svg",
+    "category": "design",
+    "tags": [
+      "transform",
+      "reflect",
+      "editor"
+    ],
+    "aliases": [
+      "mirror-vertical"
+    ],
+    "family": "flip",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": [
+      "flip"
+    ]
   }
 ]

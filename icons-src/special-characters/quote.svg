@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="quote" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M12,39C12,28 17,21 27,18V26C22,28 20,31.500 20,37.500H27V54H12Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M45,39C45,28 50,21 60,18V26C55,28 53,31.500 53,37.500H60V54H45Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M12,39C12,28 17,21 27,18V26C22,28 20,31.500 20,37.500H27V54H12Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M45,39C45,28 50,21 60,18V26C55,28 53,31.500 53,37.500H60V54H45Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

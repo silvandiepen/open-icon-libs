@@ -39,6 +39,10 @@
       "types": "./dist/v2/icons/*.d.ts",
       "import": "./dist/v2/icons/*.js"
     },
+    "./combine": {
+      "types": "./dist/v2/combine.d.ts",
+      "import": "./dist/v2/combine.js"
+    },
     "./lookup": {
       "types": "./dist/v2/lookup.d.ts",
       "import": "./dist/v2/lookup.js"
@@ -66,8 +70,8 @@
   "scripts": {
     "clean": "rm -rf dist src/generated src/icons.ts",
     "generate": "node ./scripts/generate-open-icon-package.mjs && node ../../scripts/records/generate.mjs",
-    "build": "npm run clean && npm run generate && tsc -p tsconfig.json && cp src/v2/motion.css dist/v2/motion.css",
-    "typecheck": "npm run generate && tsc -p tsconfig.json --noEmit",
+    "build": "npm --workspace open-icon-motion run build && npm run clean && npm run generate && tsc -p tsconfig.json && cp src/v2/generated/motion.css dist/v2/motion.css",
+    "typecheck": "npm --workspace open-icon-motion run build && npm run generate && tsc -p tsconfig.json --noEmit",
     "test": "npm run build && node --test ./test/*.test.js"
   },
   "keywords": [
@@ -78,6 +82,7 @@
   ],
   "license": "MIT",
   "dependencies": {
+    "open-icon-motion": "0.1.9",
     "open-icon-svg": "0.1.9"
   },
   "repository": {

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="helicopter" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M42,26c11,0,21,8,21,17c0,4-3,7-7,7H39c-7,0-11-5-12-11H11v-6h19c2-4,6-7,12-7Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M46,27v8c0,3,2,5,5,5h11" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="rotor" data-max="5" x1="15" y1="14" x2="65" y2="14" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="42" y1="14" x2="42" y2="26" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="wing" data-max="5" x1="11" y1="25" x2="11" y2="47" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="39" y1="50" x2="39" y2="61" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="53" y1="50" x2="53" y2="61" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="31" y1="61" x2="61" y2="61" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M42,26c11,0,21,8,21,17c0,4-3,7-7,7H39c-7,0-11-5-12-11H11v-6h19c2-4,6-7,12-7Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="bee" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path data-part="wing" d="M26.5,34C21,22,7,19,7,28C7,36,18,40,26,40" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="wing" d="M26,41C17,41,10,46,13,52C16,58,24,55,26,49.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="wing" d="M45.5,34C51,22,65,19,65,28C65,36,54,40,46,40" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="wing" d="M46,41C55,41,62,46,59,52C56,58,48,55,46,49.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M36,26c6.500,0,10.500,8,10.500,18.500S42,64,36,64s-10.500-9-10.500-19.500S29.500,26,36,26Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <circle cx="36" cy="20" r="6.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="5" x1="26" y1="40" x2="46" y2="40" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="26" y1="50.5" x2="46" y2="50.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wing" data-max="4" d="M26.5,34C21,22,7,19,7,28C7,36,18,40,26,40" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wing" data-max="4" d="M26,41C17,41,10,46,13,52C16,58,24,55,26,49.5" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wing" data-max="4" d="M45.5,34C51,22,65,19,65,28C65,36,54,40,46,40" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wing" data-max="4" d="M46,41C55,41,62,46,59,52C56,58,48,55,46,49.5" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="32" y1="14.5" x2="28" y2="8" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="40" y1="14.5" x2="44" y2="8" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M36,26c6.500,0,10.500,8,10.500,18.500S42,64,36,64s-10.500-9-10.500-19.500S29.500,26,36,26Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-max="5" cx="36" cy="20" r="6.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

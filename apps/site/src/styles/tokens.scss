@@ -1,0 +1,45 @@
+// The site's look in one place: change colours, type, space and corners here.
+// The yellow is the eyes of the logo, the ink its line, the red the accent of the drawings.
+@use "@sil/ui/defaults" with (
+  $project-colors: (
+    "light": #ffffff,
+    "dark": #1d191a,
+    "primary": #ffd447,
+    "secondary": #ed2024,
+    "accent-light": #d11f26,
+    "accent-dark": #ff6a6f,
+    "border": #8b8f99,
+  )
+);
+@use "@sil/ui/styles/main";
+
+:root {
+  --font-family-heading: "Outfit Variable", system-ui, sans-serif;
+  --font-family-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family: var(--font-family-body);
+  --color-ink: #231f20;
+  --color-yellow: #ffd447;
+  --color-red: #ed2024;
+  --font-family-code: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-size-display: clamp(2.5rem, 5.6vw, 5rem);
+  --font-size-title: clamp(2rem, 4.4vw, 3.5rem);
+  --font-size-heading: 1.5rem;
+  --border-radius: 0.75rem;
+  --page-width: 84rem;
+  --page-padding: clamp(1rem, 3.5vw, 3rem);
+  --section-gap: clamp(3rem, 8vw, 7rem);
+  /* Lines and quiet text are mixes of the text colour, so both modes follow. */
+  --color-line: color-mix(in srgb, var(--color-foreground), transparent 86%);
+  --color-quiet: color-mix(in srgb, var(--color-foreground), transparent 30%);
+  --color-tint: color-mix(in srgb, var(--color-foreground), transparent 94%);
+  --color-selected: color-mix(in srgb, var(--color-yellow), transparent 45%);
+  color-scheme: light dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}

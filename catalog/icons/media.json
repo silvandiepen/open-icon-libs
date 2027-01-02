@@ -124,7 +124,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "nudge-up"
+    ]
   },
   {
     "id": "image",
@@ -649,6 +651,344 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": [
+      "shake"
+    ]
+  },
+  {
+    "id": "subtitles",
+    "name": "subtitles",
+    "label": "Subtitles",
+    "description": "A screen with lines of text along the bottom.",
+    "source": "ui/subtitles.svg",
+    "category": "media",
+    "tags": [
+      "video",
+      "accessibility",
+      "text"
+    ],
+    "aliases": [
+      "captions"
+    ],
+    "family": "subtitles",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cast",
+    "name": "cast",
+    "label": "Cast",
+    "description": "Signal waves in the corner of a screen.",
+    "source": "ui/cast.svg",
+    "category": "media",
+    "tags": [
+      "stream",
+      "share",
+      "television"
+    ],
+    "aliases": [
+      "screen-cast"
+    ],
+    "family": "cast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "picture-in-picture",
+    "name": "picture-in-picture",
+    "label": "Picture in picture",
+    "description": "A small video floating inside a screen.",
+    "source": "ui/picture-in-picture.svg",
+    "category": "media",
+    "tags": [
+      "video",
+      "window",
+      "player"
+    ],
+    "aliases": [
+      "pip"
+    ],
+    "family": "player",
+    "state": "picture-in-picture",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "playlist",
+    "name": "playlist",
+    "label": "Playlist",
+    "description": "Lines of a list with a play triangle.",
+    "source": "media/playlist.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "list",
+      "playback"
+    ],
+    "aliases": [
+      "queue"
+    ],
+    "family": "playlist",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "podcast",
+    "name": "podcast",
+    "label": "Podcast",
+    "description": "Broadcast rings around a point on a stand.",
+    "source": "media/podcast.svg",
+    "category": "media",
+    "tags": [
+      "audio",
+      "radio",
+      "live"
+    ],
+    "aliases": [
+      "broadcast"
+    ],
+    "family": "podcast",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "volume-low",
+    "name": "volume-low",
+    "label": "Volume low",
+    "description": "A speaker with one sound wave.",
+    "source": "media/volume-low.svg",
+    "category": "media",
+    "tags": [
+      "sound",
+      "audio",
+      "quiet"
+    ],
+    "aliases": [
+      "volume-down"
+    ],
+    "family": "volume",
+    "state": "low",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "loudspeaker",
+    "name": "loudspeaker",
+    "label": "Loudspeaker",
+    "description": "A speaker cabinet with a cone and a tweeter.",
+    "source": "ui/loudspeaker.svg",
+    "category": "media",
+    "tags": [
+      "audio",
+      "music",
+      "sound"
+    ],
+    "aliases": [
+      "speaker-box"
+    ],
+    "family": "loudspeaker",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "guitar",
+    "name": "guitar",
+    "label": "Guitar",
+    "description": "An acoustic guitar held at a slant.",
+    "source": "media/guitar.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "instrument",
+      "song"
+    ],
+    "aliases": [
+      "acoustic-guitar"
+    ],
+    "family": "guitar",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "piano",
+    "name": "piano",
+    "label": "Piano keys",
+    "description": "A keyboard with three black keys.",
+    "source": "media/piano.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "instrument",
+      "song"
+    ],
+    "aliases": [
+      "piano-keys"
+    ],
+    "family": "piano",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "drum",
+    "name": "drum",
+    "label": "Drum",
+    "description": "A laced drum struck by two sticks.",
+    "source": "media/drum.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "instrument",
+      "rhythm"
+    ],
+    "aliases": [
+      "percussion"
+    ],
+    "family": "drum",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "vinyl-record",
+    "name": "vinyl-record",
+    "label": "Vinyl record",
+    "description": "A disc with a label and a highlight.",
+    "source": "media/vinyl-record.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "album",
+      "turntable"
+    ],
+    "aliases": [
+      "vinyl"
+    ],
+    "family": "vinyl-record",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "radio-receiver",
+    "name": "radio-receiver",
+    "label": "Radio",
+    "description": "A small set with an aerial, speaker and dials.",
+    "source": "media/radio-receiver.svg",
+    "category": "media",
+    "tags": [
+      "broadcast",
+      "audio",
+      "station"
+    ],
+    "aliases": [
+      "transistor-radio"
+    ],
+    "family": "radio-receiver",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "metronome",
+    "name": "metronome",
+    "label": "Metronome",
+    "description": "A tapered case with a swinging arm.",
+    "source": "media/metronome.svg",
+    "category": "media",
+    "tags": [
+      "music",
+      "tempo",
+      "practice"
+    ],
+    "aliases": [],
+    "family": "metronome",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

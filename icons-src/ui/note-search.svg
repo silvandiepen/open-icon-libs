@@ -8,6 +8,6 @@
   <line x1="31.5" y1="6.5" x2="31.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="40.5" y1="6.5" x2="40.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="49.5" y1="6.5" x2="49.5" y2="20" style="fill: #010101; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line x1="49.5" y1="49.5" x2="42.36" y2="42.36" style="fill: #fff; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle cx="36" cy="36" r="9" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="49.5" y1="49.5" x2="42.36" y2="42.36" style="fill: #fff; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-max="5" cx="36" cy="36" r="9" style="fill: none; stroke: #231f20; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

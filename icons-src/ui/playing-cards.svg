@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="playing-cards" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M30,18h24c2,0,3,1,3,3v39c0,2-1,3-3,3H30c-2,0-3-1-3-3V21c0-2,1-3,3-3Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" data-part="twinkle-1" d="M42,33l7,8-7,9-7-9Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M27,50l-9.500-2c-2-.4-3-2-2.500-4l7-33c.4-2,2-3,4-2.500L45,13v5" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M30,18h24c2,0,3,1,3,3v39c0,2-1,3-3,3H30c-2,0-3-1-3-3V21c0-2,1-3,3-3Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

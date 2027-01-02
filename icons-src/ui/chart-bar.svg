@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="chart-bar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line data-max="5" x1="24" y1="51" x2="24" y2="33" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <line data-max="5" x1="38" y1="51" x2="38" y2="16.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <line data-max="5" x1="52" y1="51" x2="52" y2="39" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <path data-max="6" d="M11,13.500v41c0,2.210,1.790,4,4,4h46" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

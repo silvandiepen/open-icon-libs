@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="line-height" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line data-max="5" x1="16.5" y1="12" x2="16.5" y2="60" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polyline data-max="5" points="9 19.5 16.5 12 24 19.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polyline data-max="5" points="9 52.5 16.5 60 24 52.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="33" y1="18" x2="63" y2="18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="33" y1="36" x2="63" y2="36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="33" y1="54" x2="63" y2="54" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

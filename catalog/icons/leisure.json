@@ -485,8 +485,7 @@
       "sun"
     ],
     "aliases": [
-      "beach-umbrella",
-      "umbrella"
+      "beach-umbrella"
     ],
     "family": "parasol",
     "state": "default",
@@ -743,6 +742,488 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trophy",
+    "name": "trophy",
+    "label": "Trophy",
+    "description": "A two handled cup on a stem.",
+    "source": "ui/trophy.svg",
+    "category": "leisure",
+    "tags": [
+      "win",
+      "achievement",
+      "prize"
+    ],
+    "aliases": [
+      "cup-award"
+    ],
+    "family": "award",
+    "state": "trophy",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "medal",
+    "name": "medal",
+    "label": "Medal",
+    "description": "A round medal hanging from a ribbon.",
+    "source": "ui/medal.svg",
+    "category": "leisure",
+    "tags": [
+      "win",
+      "achievement",
+      "rank"
+    ],
+    "aliases": [
+      "award"
+    ],
+    "family": "award",
+    "state": "medal",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dumbbell",
+    "name": "dumbbell",
+    "label": "Dumbbell",
+    "description": "A weight with a plate on each end.",
+    "source": "misc/dumbbell.svg",
+    "category": "leisure",
+    "tags": [
+      "fitness",
+      "gym",
+      "sport"
+    ],
+    "aliases": [
+      "weights"
+    ],
+    "family": "dumbbell",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "backpack",
+    "name": "backpack",
+    "label": "Backpack",
+    "description": "A rounded pack with a handle and front pocket.",
+    "source": "product/backpack.svg",
+    "category": "leisure",
+    "tags": [
+      "school",
+      "travel",
+      "hiking"
+    ],
+    "aliases": [
+      "rucksack"
+    ],
+    "family": "backpack",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "whistle",
+    "name": "whistle",
+    "label": "Whistle",
+    "description": "A referee whistle giving three short marks.",
+    "source": "sports/whistle.svg",
+    "category": "leisure",
+    "tags": [
+      "sport",
+      "referee",
+      "coach"
+    ],
+    "aliases": [],
+    "family": "whistle",
+    "state": "blowing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "baseball",
+    "name": "baseball",
+    "label": "Baseball",
+    "description": "A ball with two stitched seams.",
+    "source": "sports/baseball.svg",
+    "category": "leisure",
+    "tags": [
+      "sport",
+      "ball",
+      "game"
+    ],
+    "aliases": [],
+    "family": "baseball",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "volleyball",
+    "name": "volleyball",
+    "label": "Volleyball",
+    "description": "A ball split into curved panels.",
+    "source": "sports/volleyball.svg",
+    "category": "leisure",
+    "tags": [
+      "sport",
+      "ball",
+      "beach"
+    ],
+    "aliases": [],
+    "family": "volleyball",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "table-tennis",
+    "name": "table-tennis",
+    "label": "Table tennis",
+    "description": "A round bat with its ball.",
+    "source": "sports/table-tennis.svg",
+    "category": "leisure",
+    "tags": [
+      "sport",
+      "racket",
+      "game"
+    ],
+    "aliases": [
+      "ping-pong"
+    ],
+    "family": "table-tennis",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "skateboard",
+    "name": "skateboard",
+    "label": "Skateboard",
+    "description": "A deck with raised ends on two wheels.",
+    "source": "sports/skateboard.svg",
+    "category": "leisure",
+    "tags": [
+      "sport",
+      "board",
+      "street"
+    ],
+    "aliases": [],
+    "family": "skateboard",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shuttlecock",
+    "name": "shuttlecock",
+    "label": "Shuttlecock",
+    "description": "A feathered cone on a rounded cork.",
+    "source": "sports/shuttlecock.svg",
+    "category": "leisure",
+    "tags": [
+      "sport",
+      "racket",
+      "game"
+    ],
+    "aliases": [
+      "badminton"
+    ],
+    "family": "shuttlecock",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sword",
+    "name": "sword",
+    "label": "Sword",
+    "description": "A slanted blade with a crossguard and grip.",
+    "source": "ui/sword.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "fantasy",
+      "battle"
+    ],
+    "aliases": [],
+    "family": "sword",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "playing-cards",
+    "name": "playing-cards",
+    "label": "Playing cards",
+    "description": "Two overlapping cards with a diamond.",
+    "source": "ui/playing-cards.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "poker",
+      "deck"
+    ],
+    "aliases": [
+      "cards"
+    ],
+    "family": "playing-cards",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "chess-pawn",
+    "name": "chess-pawn",
+    "label": "Chess pawn",
+    "description": "A pawn standing on its base.",
+    "source": "ui/chess-pawn.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "strategy",
+      "board"
+    ],
+    "aliases": [
+      "pawn"
+    ],
+    "family": "chess-pawn",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ghost",
+    "name": "ghost",
+    "label": "Ghost",
+    "description": "A rounded ghost with a ragged hem.",
+    "source": "ui/ghost.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "halloween",
+      "character"
+    ],
+    "aliases": [
+      "spooky"
+    ],
+    "family": "ghost",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bomb",
+    "name": "bomb",
+    "label": "Bomb",
+    "description": "A round bomb with a lit fuse.",
+    "source": "ui/bomb.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "explosive",
+      "error"
+    ],
+    "aliases": [],
+    "family": "bomb",
+    "state": "lit",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "treasure-chest",
+    "name": "treasure-chest",
+    "label": "Treasure chest",
+    "description": "A banded chest with a lock.",
+    "source": "ui/treasure-chest.svg",
+    "category": "leisure",
+    "tags": [
+      "game",
+      "reward",
+      "inventory"
+    ],
+    "aliases": [
+      "loot"
+    ],
+    "family": "treasure-chest",
+    "state": "closed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "theater-masks",
+    "name": "theater-masks",
+    "label": "Theatre masks",
+    "description": "A plain mask behind a smiling one.",
+    "source": "ui/theater-masks.svg",
+    "category": "leisure",
+    "tags": [
+      "theatre",
+      "comedy",
+      "culture"
+    ],
+    "aliases": [
+      "drama"
+    ],
+    "family": "theater-masks",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "teddy-bear",
+    "name": "teddy-bear",
+    "label": "Teddy bear",
+    "description": "A bear head with round ears and muzzle.",
+    "source": "product/teddy-bear.svg",
+    "category": "leisure",
+    "tags": [
+      "toy",
+      "child",
+      "family"
+    ],
+    "aliases": [
+      "teddy"
+    ],
+    "family": "teddy-bear",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "balloon",
+    "name": "balloon",
+    "label": "Balloon",
+    "description": "A party balloon on a curled string.",
+    "source": "product/balloon.svg",
+    "category": "leisure",
+    "tags": [
+      "celebration",
+      "birthday",
+      "child"
+    ],
+    "aliases": [
+      "party-balloon"
+    ],
+    "family": "balloon",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

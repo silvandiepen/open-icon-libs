@@ -1,3 +1,5 @@
+import type { Motion, MotionTrigger } from 'open-icon-motion';
+
 /** One drawn shape. The colour and width come from the settings; the node only says which role it has. */
 export interface IconNode {
 	tag: 'path' | 'line' | 'polyline' | 'polygon' | 'circle' | 'ellipse' | 'rect';
@@ -21,10 +23,14 @@ export interface IconNode {
 	from?: number;
 	/** Shown below this chosen width. */
 	until?: number;
+	/** CSS `clip-path` that keeps this shape clear of a sign, set by `open-icon/combine`. */
+	cut?: string;
 	/** In a pair of icons: only shown while `on` is off, or only while it is on. */
 	state?: 'off' | 'on';
 	/** CSS transform while `on` is on, around the middle of the icon. */
 	turn?: string;
+	/** CSS transform of a clock hand, which starts at its pivot: puts it at `--icon-hour` and `--icon-minute`. */
+	hand?: string;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }
@@ -32,6 +38,8 @@ export interface IconNode {
 /** Everything needed to draw one icon. */
 export interface IconData {
 	name: string;
+	/** The general movement for `motion="own"`, when no part moves and it is not `pulse`. */
+	own?: Motion;
 	nodes: IconNode[];
 }
 
@@ -41,10 +49,10 @@ export interface IconSettings {
 	size?: number | string;
 	/** Line width on the 72-unit grid. Defaults to 5. */
 	width?: number | string;
-	/** Needs `open-icon/motion.css`. `own` is the movement made for this icon, if it has one. */
-	motion?: 'draw' | 'pulse' | 'spin' | 'bounce' | 'shake' | 'own';
+	/** Needs `open-icon/motion.css`. `own` is the movement that fits this icon: its moving parts, or the one the catalogue suggests. */
+	motion?: Motion | 'own';
 	/** When it moves. Defaults to `load`. `hover` also works on the button or link around the icon. `click` needs `playMotion`. */
-	motionOn?: 'load' | 'hover' | 'loop' | 'click';
+	motionOn?: MotionTrigger;
 	/** Shows the second icon of a pair, such as `IconPlayPause`. */
 	on?: boolean;
 	/** What the icon means, for people who can't see it. Leave it out when nearby text says it. */

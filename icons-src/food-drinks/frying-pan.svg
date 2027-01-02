@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="frying-pan" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle cx="28" cy="43" r="19.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M38.23,26.41L53.81,10.83C58.05,6.59 64.41,12.95 60.17,17.19L44.59,32.77Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" data-part="go-up" d="M27,33.500C31,32.500,33,36,36,37.500C40,39.500,41,42,40,45.500C39,49,35,48.500,32,51C28.500,54,22,54,19.500,50C17,46,20,43,20,40C20,36.500,23,34.500,27,33.500Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="6" x1="28" y1="42.5" x2="28" y2="42.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <path data-max="5" d="M38.23,26.41L53.81,10.83C58.05,6.59 64.41,12.95 60.17,17.19L44.59,32.77" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="28" cy="43" r="19.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

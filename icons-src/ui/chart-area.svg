@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="chart-area" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M13.500,45L27,30L37.500,37.500L58.500,16.500V58.500H17.500c-2.210,0-4-1.790-4-4Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="6" d="M13.500,13.500V45" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M13.500,45L27,30L37.500,37.500L58.500,16.500V58.500H17.500c-2.210,0-4-1.790-4-4Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

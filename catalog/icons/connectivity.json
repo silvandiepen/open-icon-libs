@@ -918,5 +918,188 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "signal-bars",
+    "name": "signal-bars",
+    "label": "Signal bars",
+    "description": "Four rising bars showing reception strength.",
+    "source": "ui/signal-bars.svg",
+    "category": "connectivity",
+    "tags": [
+      "mobile",
+      "network",
+      "reception",
+      "strength"
+    ],
+    "aliases": [
+      "cellular"
+    ],
+    "family": "signal",
+    "state": "bars",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "sd-card",
+    "name": "sd-card",
+    "label": "SD card",
+    "description": "A memory card with a cut corner and contacts.",
+    "source": "ui/sd-card.svg",
+    "category": "connectivity",
+    "tags": [
+      "storage",
+      "camera",
+      "device"
+    ],
+    "aliases": [
+      "memory-card"
+    ],
+    "family": "storage",
+    "state": "card",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "router",
+    "name": "router",
+    "label": "Router",
+    "description": "A network box with two aerials and a signal.",
+    "source": "ui/router.svg",
+    "category": "connectivity",
+    "tags": [
+      "network",
+      "internet",
+      "wifi"
+    ],
+    "aliases": [
+      "modem"
+    ],
+    "family": "router",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "plug",
+    "name": "plug",
+    "label": "Plug",
+    "description": "A power plug with two pins and its cord.",
+    "source": "ui/plug.svg",
+    "category": "connectivity",
+    "tags": [
+      "connect",
+      "electricity",
+      "integration"
+    ],
+    "aliases": [
+      "power-plug"
+    ],
+    "family": "plug",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "nfc",
+    "name": "nfc",
+    "label": "NFC",
+    "description": "Three waves spreading from a point to the side.",
+    "source": "ui/nfc.svg",
+    "category": "connectivity",
+    "tags": [
+      "pay",
+      "tap",
+      "wireless"
+    ],
+    "aliases": [
+      "contactless"
+    ],
+    "family": "signal",
+    "state": "nfc",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "rss",
+    "name": "rss",
+    "label": "RSS feed",
+    "description": "Two quarter waves rising from a point.",
+    "source": "ui/rss.svg",
+    "category": "connectivity",
+    "tags": [
+      "subscribe",
+      "news",
+      "blog"
+    ],
+    "aliases": [
+      "rss-feed"
+    ],
+    "family": "signal",
+    "state": "rss",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "satellite-dish",
+    "name": "satellite-dish",
+    "label": "Satellite dish",
+    "description": "A tilted dish receiving two waves.",
+    "source": "ui/satellite-dish.svg",
+    "category": "connectivity",
+    "tags": [
+      "broadcast",
+      "signal",
+      "space"
+    ],
+    "aliases": [
+      "antenna"
+    ],
+    "family": "antenna",
+    "state": "dish",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

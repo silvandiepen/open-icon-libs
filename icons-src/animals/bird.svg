@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="bird" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M33,24C33,16,38.500,10,45,10S56,15,56,22V34C56,47,46,56,33,56C19,56,10,46,9,31C19,35,33,35,33,24Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M56,17L66,23L56,29Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M56,17L66,23L56,29" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wing" d="M22,44c5,5,15,4.500,19-4" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="45.5" y1="21.5" x2="45.5" y2="21.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line x1="29" y1="56" x2="29" y2="65" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="39" y1="55" x2="39" y2="65" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M33,24C33,16,38.500,10,45,10S56,15,56,22V34C56,47,46,56,33,56C19,56,10,46,9,31C19,35,33,35,33,24Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

@@ -145,7 +145,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "box-open",
@@ -394,7 +396,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "swing"
+    ]
   },
   {
     "id": "shopping-bag-discount",
@@ -420,7 +424,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "swing"
+    ]
   },
   {
     "id": "shopping-cart",
@@ -598,6 +604,421 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gift",
+    "name": "gift",
+    "label": "Gift",
+    "description": "A wrapped present with a ribbon and a bow.",
+    "source": "product/gift.svg",
+    "category": "commerce",
+    "tags": [
+      "reward",
+      "birthday",
+      "offer"
+    ],
+    "aliases": [
+      "present"
+    ],
+    "family": "gift",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "calculator",
+    "name": "calculator",
+    "label": "Calculator",
+    "description": "A pocket calculator with a display and six keys.",
+    "source": "ui/calculator.svg",
+    "category": "commerce",
+    "tags": [
+      "maths",
+      "sum",
+      "price"
+    ],
+    "aliases": [],
+    "family": "calculator",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "qr-code",
+    "name": "qr-code",
+    "label": "QR code",
+    "description": "Three corner squares and loose modules of a scannable code.",
+    "source": "ui/qr-code.svg",
+    "category": "commerce",
+    "tags": [
+      "scan",
+      "code",
+      "link"
+    ],
+    "aliases": [
+      "qr"
+    ],
+    "family": "code",
+    "state": "qr",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "barcode",
+    "name": "barcode",
+    "label": "Barcode",
+    "description": "Upright bars of two thicknesses.",
+    "source": "ui/barcode.svg",
+    "category": "commerce",
+    "tags": [
+      "scan",
+      "product",
+      "price"
+    ],
+    "aliases": [],
+    "family": "code",
+    "state": "bar",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "receipt",
+    "name": "receipt",
+    "label": "Receipt",
+    "description": "A slip with a torn lower edge and printed lines.",
+    "source": "product/receipt.svg",
+    "category": "commerce",
+    "tags": [
+      "purchase",
+      "order",
+      "payment"
+    ],
+    "aliases": [
+      "invoice",
+      "bill"
+    ],
+    "family": "receipt",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ticket",
+    "name": "ticket",
+    "label": "Ticket",
+    "description": "A ticket with bitten sides and a perforated stub.",
+    "source": "product/ticket.svg",
+    "category": "commerce",
+    "tags": [
+      "event",
+      "admission",
+      "support"
+    ],
+    "aliases": [
+      "coupon",
+      "voucher"
+    ],
+    "family": "ticket",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "piggy-bank",
+    "name": "piggy-bank",
+    "label": "Piggy bank",
+    "description": "A pig seen from the side with a coin slot.",
+    "source": "product/piggy-bank.svg",
+    "category": "commerce",
+    "tags": [
+      "savings",
+      "money",
+      "budget"
+    ],
+    "aliases": [
+      "piggy"
+    ],
+    "family": "savings",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "diamond",
+    "name": "diamond",
+    "label": "Diamond",
+    "description": "A cut gem with its facets.",
+    "source": "product/diamond.svg",
+    "category": "commerce",
+    "tags": [
+      "premium",
+      "jewel",
+      "value"
+    ],
+    "aliases": [
+      "gem"
+    ],
+    "family": "diamond",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "scales",
+    "name": "scales",
+    "label": "Scales",
+    "description": "A balance with two level pans.",
+    "source": "ui/scales.svg",
+    "category": "commerce",
+    "tags": [
+      "law",
+      "compare",
+      "legal"
+    ],
+    "aliases": [
+      "balance",
+      "justice"
+    ],
+    "family": "scales",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cash-register",
+    "name": "cash-register",
+    "label": "Cash register",
+    "description": "A till with a display above its keys and drawer.",
+    "source": "product/cash-register.svg",
+    "category": "commerce",
+    "tags": [
+      "checkout",
+      "shop",
+      "sale"
+    ],
+    "aliases": [
+      "till"
+    ],
+    "family": "cash-register",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hanger",
+    "name": "hanger",
+    "label": "Hanger",
+    "description": "A coat hanger with a curled hook.",
+    "source": "product/hanger.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "wardrobe",
+      "shop"
+    ],
+    "aliases": [
+      "coat-hanger"
+    ],
+    "family": "hanger",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "shoe",
+    "name": "shoe",
+    "label": "Shoe",
+    "description": "A laced high top seen from the side.",
+    "source": "product/shoe.svg",
+    "category": "commerce",
+    "tags": [
+      "footwear",
+      "clothes",
+      "fashion"
+    ],
+    "aliases": [
+      "sneaker"
+    ],
+    "family": "shoe",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dress",
+    "name": "dress",
+    "label": "Dress",
+    "description": "A belted dress with shoulder straps.",
+    "source": "product/dress.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "fashion",
+      "shop"
+    ],
+    "aliases": [
+      "gown"
+    ],
+    "family": "dress",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "trousers",
+    "name": "trousers",
+    "label": "Trousers",
+    "description": "A pair of trousers with a waistband.",
+    "source": "product/trousers.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "fashion",
+      "shop"
+    ],
+    "aliases": [
+      "pants"
+    ],
+    "family": "trousers",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ring",
+    "name": "ring",
+    "label": "Ring",
+    "description": "A band set with a cut stone.",
+    "source": "product/ring.svg",
+    "category": "commerce",
+    "tags": [
+      "jewellery",
+      "wedding",
+      "gift"
+    ],
+    "aliases": [
+      "engagement-ring"
+    ],
+    "family": "ring",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "cap-hat",
+    "name": "cap-hat",
+    "label": "Cap",
+    "description": "A peaked cap with a button on top.",
+    "source": "product/cap-hat.svg",
+    "category": "commerce",
+    "tags": [
+      "clothes",
+      "hat",
+      "fashion"
+    ],
+    "aliases": [
+      "baseball-cap"
+    ],
+    "family": "cap-hat",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

@@ -22,7 +22,7 @@ The reference sheet is [`baselines/v1.html`](baselines/v1.html), captured at
 | Width | 4 on 4,311 of 4,499 stroked shapes | Author primary and accent lines at 4 |
 | Other widths | 6 (108), 8 (49), 2 (26), 12 (2), 5 (1), unset (2) | 2, 6 and 12 are optical exceptions; don't add 5 or 8 |
 | Cap | Unset (butt) on 72%, round on 23%, square on 5% | Keep what the source has; don't normalise |
-| Join | Unset (miter) on 68%, round on 31%, bevel on 8 shapes | Keep what the source has; don't normalise |
+| Join | Unset (miter) on 68%, round on 31%, bevel on 8 shapes | Keep what the source has. In 2.0, sharp corners are rounded, see below |
 
 Dots are zero-length lines. They keep their own cap whatever the line cap setting is, because the cap
 is all that shows.
@@ -39,6 +39,20 @@ control goes up to 8.
 Cap and join matter in composition: a butt-capped line ends exactly at its endpoint, a round or
 square cap adds half the stroke width.
 
+### Sharp corners
+
+**Proposed.** The point of a miter join grows with the line width: at 45° it reaches 2.6 half widths
+past the corner. So in 2.0 a miter corner sharper than 60° that sticks out of its shape gets a round
+tip. A sharp notch into a closed shape, as the mouth of `arcade-muncher`, stays sharp (chosen by Sil),
+and so does every other corner. The records do this; the sources and 1.x don't change.
+
+- A shape whose corners are all that sharp gets a round join.
+- A shape that also has wider corners keeps its miter join. Only the sharp corners are turned, in a
+  curve that starts 1 unit before the corner.
+- Where the point is what the icon means, as on the `angle-*` icons and `tree-pine`, or a small solid shape would turn
+  into a blob, as the arrows of `text-indent` and `text-outdent`, write `stroke-linejoin: miter` on the
+  shape. It then stays as drawn.
+
 ### Heavy lines
 
 At weight 8, 406 of the 1,125 icons lose an opening or get very tight. A source can say how a shape
@@ -49,6 +63,10 @@ adapts, on the shape itself or on a group:
 | `data-max="4"` | The line stops growing at weight 4. For small details inside a heavier outline |
 | `data-until="7"` | Shown below weight 7 |
 | `data-from="7"` | Shown from weight 7. With `data-until`, a simpler drawing takes over |
+
+Try `data-max` first. Small details inside an outline (a sign in a file or a circle, lines of text, rows of
+dots) get `data-max="5"` and then look as at the default weight while the outline gets heavier. A drawing
+that is fine detail all over, such as `bicycle` or `cutlery`, gets `data-max="6"` on every line.
 
 A complete simpler drawing goes in `catalog/heavy/<icon name>.svg`, as a normal source SVG. It takes over
 from weight 7, or from the `data-from` on its `svg` element, and shapes that are the same in both are drawn once. Sil chose this for the SIM card and
@@ -110,6 +128,35 @@ it inside the base instead, for example in folder-add, so composed icons deliber
 - A slash, as in bell-off, crosses the whole base and cuts it with the same clearance.
 
 The pilot tests the proposed values. Sil approves them there.
+
+### How composition is built
+
+`open-icon/combine` follows the rules above, with these choices. Sil approves them from the contact sheet.
+
+- The sign's **outer corner** is placed, not its centre: 6 units from the edge of the viewBox, so small and
+  large signs line up. Narrow signs claim the width of a wider one, so an upright line does not read as part
+  of the base's side.
+- Clear space is `2 + 0.4 × width` units from the sign's outline: 4.4 at weight 6. The cut follows the outline
+  of the heart, star, lock, search and pencil, and rounds the inner corner for the other signs.
+- Closed signs and arrows stop growing at weight 6, as `data-max` does in a source, so their openings stay.
+- A sign's size is written into its coordinates, so a CSS `transform` on a shape can't move it.
+- Where the standard place leaves a spike or a stub on a base, `combine.ts` says what differs: another corner
+  or place, a smaller sign, a shape left whole, a level line the cut stops at, or a detail that goes, in the
+  light and the heavy drawing (a bar of the trash, the last bar of a chart, a SIM card's chip).
+- The slash runs like the one in `eye-off`, from the top right. Its clear space is on its lower side only: a piece
+  of the drawing on the upper side stays joined to the slash, so no crumbs float. Drawings that run along it,
+  such as `ruler` or `stairs`, and `file` for its folded corner, get the slash from the top left.
+- A dot that a sign or the slash would clip is shown only at the widths that leave it whole.
+
+The cut is a CSS `clip-path: polygon()` with `view-box`, whose corners are calculated from
+`--icon-stroke-width`. Rejected:
+
+| Candidate | Why not |
+| --- | --- |
+| `clip-path: path()` | Takes no `calc()` or variables, so the gap can't follow the width |
+| CSS mask from an image | An image can't read the page's variables |
+| SVG `<mask>` with an id | In Chrome and Firefox the cut broke when the first copy on the page was `display: none`; ids must also match between server and browser |
+| Cutting the paths at build time | One gap for all widths, and code to split curves |
 
 ## What v1 shows at small sizes
 

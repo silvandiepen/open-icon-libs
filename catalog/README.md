@@ -7,7 +7,7 @@ SVG geometry. The 1.x generators still operate independently.
 
 `renamed.json` says for every 1.x name what became of it: `same` (the same drawing under a new
 name), `similar` (a fixed size or weight that became a setting, or a drawing with a corrected line
-width) or `gone`, with the reason. A new or removed source in `icons-src/` needs a line there.
+width) or `gone`, with the reason. A removed or renamed source in `icons-src/` needs a line there; a drawing that is new in 2.0 has no 1.x name and needs none.
 
 ## Identity and discovery
 
@@ -25,7 +25,7 @@ width) or `gone`, with the reason. A new or removed source in `icons-src/` needs
 | `state` | Meaningful state or variant such as `closed`, `hidden`, or `paused` |
 | `direction` | `none`, `up`, `right`, `down`, or `left`; not an automatic RTL policy |
 | `quality` | `pending` or `approved`, with notes; pending prevents editorial release approval |
-| `animations` | Empty until an implemented, tested motion contract is introduced |
+| `animations` | Empty, or the one movement `motion="own"` gives this icon instead of what `motion.json` says |
 
 All object fields are strict: misspellings produce errors. Two entries cannot claim the
 same source file. Aliases never silently win by ordering. Source file existence and
@@ -34,6 +34,17 @@ or proof of visual quality.
 
 Historical `icon_` filenames remain source references for now, not new public naming rules.
 There are no compatibility aliases for the old API. A clean 2.0 break is intentional.
+
+## Movements
+
+With `motion="own"` an icon with named parts (`data-part` in its source) moves those. Every other icon
+moves as a whole, and `motion.json` says how: the first rule whose `name`, `family`, `category` and
+`direction` patterns all match wins, and `default` covers the rest. Where a rule gives something that
+does not fit one icon, put the movement in that record's `animations`.
+
+The build writes the result into the icon's data as `own`, only where it is not `default`, so the
+stylesheet holds movements and no list of icons. `own` can't be `draw`: name the lines to draw with
+`data-part="trace"`.
 
 ## Names and categories
 
@@ -50,6 +61,24 @@ Edit a record in its category file, then run:
 npm run check:catalog
 npm run test:catalog
 ```
+
+### Drawing faults
+
+`check:catalog` also looks at every drawing, heavy ones included, and fails on what draws badly. A
+message names the icon, the kind, the place on the 72 unit grid and what to do, for example
+`warning: sliver at 34.3,16.4: ...`.
+
+| Kind | What it finds |
+| --- | --- |
+| `sliver` | A segment under 0.4 units that turns more than 30° at a miter join. Usually left by an export that closes a path 0.01 units next to its start |
+| `fold` | A miter corner under 20°: a long spike, or past the miter limit a chopped off end. Lines that only return along themselves, and corners under another line, are not counted |
+| `end` | Two flat line ends that meet at an angle and leave a bite out of the corner |
+| `canvas` | Paint more than 0.25 units outside the canvas at width 8, miter tips and caps included |
+
+It does not find everything: a line that stops just short of another, or runs just past it, and shapes
+that touch by accident still need a look. If a reported fault is what the icon means, add it to
+`drawing-exceptions.json` as `{ "icon-name": { "kind": "why" } }`. An exception that no longer
+allows anything fails too.
 
 Use `npm run check:catalog:release` for the stricter editorial release gate. It should
 fail today because all entries are pending visual review. Do not mark them approved

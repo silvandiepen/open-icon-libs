@@ -1,5 +1,8 @@
+import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { checkDrawings } from '../records/faults.mjs';
+import { loadRecords } from '../records/generate.mjs';
 import { loadManifest } from './manifest.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -8,3 +11,11 @@ if (args.some((arg) => arg !== '--release')) throw new Error('Usage: node script
 const manifest = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'), { release: args.includes('--release') });
 const pending = manifest.icons.filter((icon) => icon.quality.status !== 'approved').length;
 console.log(`Validated ${manifest.icons.length} beta manifest entries; ${pending} still require visual approval. Existing packages are not yet generated from this manifest.`);
+
+const allowed = JSON.parse(await readFile(path.join(root, 'catalog/drawing-exceptions.json'), 'utf8'));
+const faults = checkDrawings(await loadRecords(), allowed);
+if (faults.length) {
+	console.error(`${faults.join('\n')}\n${faults.length} drawing faults. See "Drawing faults" in catalog/README.md.`);
+	process.exit(1);
+}
+console.log(`No drawing faults; ${Object.keys(allowed).length} icons have an exception.`);

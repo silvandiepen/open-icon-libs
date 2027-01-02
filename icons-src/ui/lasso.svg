@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="lasso" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M36,10.5c14.9,0,27,7.4,27,16.5s-12.1,16.5-27,16.5S9,36.1,9,27s12.1-16.5,27-16.5Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M36,10.5c14.9,0,27,7.4,27,16.5s-12.1,16.5-27,16.5S9,36.1,9,27s12.1-16.5,27-16.5Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px; stroke-dasharray: 10.5 4.5;"/>
+  <line data-max="12" x1="21.5" y1="42" x2="21.5" y2="42" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <path d="M21.500,43C25,50 22.500,58 13.500,62.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

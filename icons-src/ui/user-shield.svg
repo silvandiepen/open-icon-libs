@@ -8,5 +8,5 @@
     <path d="M16.71,53.04c0,7.71,19.29,7.71,19.29,7.71,0,0,19.29,0,19.29-7.71,0-10.65-8.63-19.29-19.29-19.29s-19.29,8.63-19.29,19.29Z" style="fill: none; stroke: #010101; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
   </g>
   <path d="M42.67,42.17s0,10-6.67,13.33c-6.67-3.33-6.67-13.33-6.67-13.33l6.67-1.67,6.67,1.67Z" style="fill: #ed1c24; opacity: .5;"/>
-  <path d="M42.67,42.17s0,10-6.67,13.33c-6.67-3.33-6.67-13.33-6.67-13.33l6.67-1.67,6.67,1.67Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M42.67,42.17s0,10-6.67,13.33c-6.67-3.33-6.67-13.33-6.67-13.33l6.67-1.67,6.67,1.67Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

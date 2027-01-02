@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="rss" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line x1="17" y1="55" x2="17" y2="55" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <path data-part="wave-inner" d="M13.5,36C25.93,36 36,46.07 36,58.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-outer" d="M13.5,18C35.87,18 54,36.13 54,58.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

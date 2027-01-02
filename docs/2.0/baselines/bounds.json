@@ -12,16 +12,16 @@
     "bottom": 18
   },
   "ui/check-m.svg#default": {
-    "left": 20.4,
-    "top": 16.8,
-    "right": 15.9,
-    "bottom": 17.6
+    "left": 12.3,
+    "top": 21.3,
+    "right": 12.3,
+    "bottom": 16.5
   },
   "ui/check-m.svg#heavier": {
-    "left": 20,
-    "top": 16.5,
-    "right": 15.4,
-    "bottom": 16.6
+    "left": 12,
+    "top": 20.9,
+    "right": 12,
+    "bottom": 15.8
   },
   "arrows/icon_chevron-right.svg#default": {
     "left": 25.5,

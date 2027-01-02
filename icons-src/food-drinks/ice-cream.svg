@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="ice-cream" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M19.5,33c-3-1-4.5-3.5-4.5-6.5c0-4,3-7,7-7c1.5-6.5,7-10.5,14-10.5s12.5,4,14,10.5c4,0,7,3,7,7c0,3-1.5,5.5-4.5,6.5Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="4" x1="26" y1="33" x2="43.62" y2="50.62" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="4" x1="46" y1="33" x2="28.38" y2="50.62" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M21,33l12,28.5c1.2,2,4.8,2,6,0L51,33" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M19.5,33c-3-1-4.5-3.5-4.5-6.5c0-4,3-7,7-7c1.5-6.5,7-10.5,14-10.5s12.5,4,14,10.5c4,0,7,3,7,7c0,3-1.5,5.5-4.5,6.5Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

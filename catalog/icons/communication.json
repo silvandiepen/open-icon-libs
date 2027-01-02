@@ -718,5 +718,189 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "phone",
+    "name": "phone",
+    "label": "Phone",
+    "description": "A telephone handset for calls and contact details.",
+    "source": "ui/phone.svg",
+    "category": "communication",
+    "tags": [
+      "contact",
+      "ring",
+      "support"
+    ],
+    "aliases": [
+      "telephone",
+      "call"
+    ],
+    "family": "phone",
+    "state": "handset",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "megaphone",
+    "name": "megaphone",
+    "label": "Megaphone",
+    "description": "A loudhailer with its handle and a short burst of sound.",
+    "source": "ui/megaphone.svg",
+    "category": "communication",
+    "tags": [
+      "news",
+      "marketing",
+      "broadcast"
+    ],
+    "aliases": [
+      "announcement",
+      "bullhorn"
+    ],
+    "family": "megaphone",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "bell-snooze",
+    "name": "bell-snooze",
+    "label": "Bell snoozed",
+    "description": "A bell with a z on it for notifications put off.",
+    "source": "ui/bell-snooze.svg",
+    "category": "communication",
+    "tags": [
+      "notification",
+      "quiet",
+      "sleep"
+    ],
+    "aliases": [
+      "snooze"
+    ],
+    "family": "bell",
+    "state": "snoozed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "handshake",
+    "name": "handshake",
+    "label": "Handshake",
+    "description": "Two hands clasped between two sleeves.",
+    "source": "ui/handshake.svg",
+    "category": "communication",
+    "tags": [
+      "agreement",
+      "partner",
+      "contact"
+    ],
+    "aliases": [
+      "deal"
+    ],
+    "family": "handshake",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "voicemail",
+    "name": "voicemail",
+    "label": "Voicemail",
+    "description": "Two tape reels joined by a line.",
+    "source": "ui/voicemail.svg",
+    "category": "communication",
+    "tags": [
+      "phone",
+      "message",
+      "recording"
+    ],
+    "aliases": [
+      "voice-message"
+    ],
+    "family": "voicemail",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "speech-bubble-typing",
+    "name": "speech-bubble-typing",
+    "label": "Typing",
+    "description": "A speech bubble holding three dots.",
+    "source": "ui/speech-bubble-typing.svg",
+    "category": "communication",
+    "tags": [
+      "chat",
+      "message",
+      "writing"
+    ],
+    "aliases": [
+      "typing-indicator"
+    ],
+    "family": "speech-bubble-typing",
+    "state": "typing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "phone-ringing",
+    "name": "phone-ringing",
+    "label": "Ringing phone",
+    "description": "A handset with two waves beside it.",
+    "source": "ui/phone-ringing.svg",
+    "category": "communication",
+    "tags": [
+      "call",
+      "contact",
+      "ring"
+    ],
+    "aliases": [
+      "incoming-call"
+    ],
+    "family": "phone-ringing",
+    "state": "ringing",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

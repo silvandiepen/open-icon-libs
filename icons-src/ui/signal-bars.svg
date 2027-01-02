@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="signal-bars" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <line data-max="5" data-part="bar-one" x1="15" y1="58.5" x2="15" y2="45" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" data-part="bar-two" x1="29" y1="58.5" x2="29" y2="36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" data-part="bar-three" x1="43" y1="58.5" x2="43" y2="25" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" data-part="bar-four" x1="57" y1="58.5" x2="57" y2="13.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 6px;"/>
+</svg>

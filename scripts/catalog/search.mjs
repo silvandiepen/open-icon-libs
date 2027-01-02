@@ -21,7 +21,7 @@ export function createSearchIndex(manifest) {
 /** Exact identities first, then all-token matches, then conservative single-edit matches. */
 export function searchIcons(index, query, { category, limit = 24 } = {}) {
 	if (typeof query !== 'string' || query.length > 200) throw new TypeError('query must be a string of at most 200 characters');
-	if (!Number.isInteger(limit) || limit < 0 || limit > 1000) throw new RangeError('limit must be an integer from 0 to 1000');
+	if (!Number.isInteger(limit) || limit < 0) throw new RangeError('limit must be a whole number, 0 or more');
 	const normalized = normalize(query);
 	const tokens = [...new Set(normalized.split(/\s+/).filter(Boolean))];
 	return index.filter(({ icon }) => !category || icon.category === category).map(({ icon, names, words }) => {

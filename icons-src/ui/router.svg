@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="router" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect x="9" y="40.5" width="54" height="18" rx="4" ry="4" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line x1="18" y1="40.5" x2="18" y2="18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line x1="54" y1="40.5" x2="54" y2="18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="wave-1" d="M28.58,21.08C32.68,16.97 39.32,16.97 43.42,21.08" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="36" y1="28.5" x2="36" y2="28.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="19.5" y1="49.5" x2="19.5" y2="49.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="28.5" y1="49.5" x2="28.5" y2="49.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <rect x="9" y="40.5" width="54" height="18" rx="4" ry="4" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

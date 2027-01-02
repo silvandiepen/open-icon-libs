@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="hand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M19,40V19c0-5.500,9-5.500,9,0V14c0-5.500,9-5.500,9,0V17c0-5.500,9-5.500,9,0V24c0-5.500,9-5.500,9,0V45c0,10.500-7.500,18-18,18h-3c-6.500,0-11-2.800-14-7.500L12,45c-1.500-2.500-1-5,1-6.500c2-1.400,4.500-.8,6,1.500Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="5" x1="28" y1="19" x2="28" y2="36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="37" y1="17" x2="37" y2="36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="46" y1="24" x2="46" y2="36" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M19,40V19c0-5.500,9-5.500,9,0V14c0-5.500,9-5.500,9,0V17c0-5.500,9-5.500,9,0V24c0-5.500,9-5.500,9,0V45c0,10.500-7.500,18-18,18h-3c-6.500,0-11-2.800-14-7.500L12,45c-1.500-2.500-1-5,1-6.500c2-1.400,4.500-.8,6,1.500Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

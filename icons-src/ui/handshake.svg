@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="handshake" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M16,21L26,18L36,21L46,18L56,21V42L52,43C55,46 51,51 47,48C50,51 46,56 42,53C45,56 41,61 37,57.500L16,40Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <rect data-max="5" x="7" y="18" width="9" height="25" rx="1" ry="1" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect data-max="5" x="56" y="18" width="9" height="25" rx="1" ry="1" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M36,21L27,30.500C24,33.700 28.500,38.500 32,35.500L38,30L52,43" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M16,21L26,18L36,21L46,18L56,21" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M56,42L52,43C55,46 51,51 47,48C50,51 46,56 42,53C45,56 41,61 37,57.500L16,40" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

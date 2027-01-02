@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="rabbit" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M26,62C16,62,11,56,11,48.500C11,39,19,33.500,28,33.500C33,33.500,37,34.500,40,37C39,32,40,28,43,25.500C36,21,32,14,33.500,8C41,8.500,47.500,14.500,50,23.500C57.500,23.500,63,28,63,34C63,39,59,42,53,42C54,48,53.500,53,53,56L57,62Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M39,61c0-8-5-12.500-12-12.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="52" y1="32.5" x2="52" y2="32.5" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path d="M26,62C16,62,11,56,11,48.500C11,39,19,33.500,28,33.500C33,33.500,37,34.500,40,37C39,32,40,28,43,25.500C36,21,32,14,33.500,8C41,8.500,47.500,14.500,50,23.500C57.500,23.500,63,28,63,34C63,39,59,42,53,42C54,48,53.500,53,53,56L57,62Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

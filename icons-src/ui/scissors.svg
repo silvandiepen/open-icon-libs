@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="scissors" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle data-part="blade-upper" cx="17" cy="20" r="8" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <circle data-part="blade-lower" cx="17" cy="52" r="8" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="blade-upper" d="M23,24.500L64,54C50,57,41,49,39,36Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="blade-lower" d="M23,47.500L64,18C50,15,41,23,39,36Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="blade-lower" data-max="6" d="M23,47.500L64,18C50,15,41,23,39,36" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="blade-upper" data-max="6" d="M23,24.500L64,54C50,57,41,49,39,36" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-part="blade-upper" data-max="6" cx="17" cy="20" r="8" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-part="blade-lower" data-max="6" cx="17" cy="52" r="8" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

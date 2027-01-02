@@ -1,0 +1,433 @@
+{
+  "default": "pulse",
+  "rules": [
+    {
+      "name": ".*(?:arrow-left-right|swap-horizontal|transfer-horizontal).*",
+      "motion": "shake"
+    },
+    {
+      "name": ".*(?:arrow-up-down|swap-vertical|transfer-vertical).*",
+      "motion": "bounce"
+    },
+    {
+      "name": "(?:arrow|chevron)(?:-double)?-(?:corner|curve)-[a-z]+-(up|down|left|right)(?:-triangle)?",
+      "motion": "nudge-$1"
+    },
+    {
+      "name": "(?:(?:arrow|chevron)(?:-double)?|circle-arrow)(?:-u-turn)?-(up-left|up-right|down-left|down-right)(?:-.*)?",
+      "motion": "nudge-$1"
+    },
+    {
+      "name": "(?:(?:arrow|chevron)(?:-double)?|circle-arrow)(?:-u-turn)?-(up|down|left|right)(?:-.*)?",
+      "motion": "nudge-$1"
+    },
+    {
+      "name": "(?:arrow|arrows|transfer)-.*diagonal-rising.*|arrow-diagonal-rising.*|transfer-diagonal-rising",
+      "motion": "nudge-up-right"
+    },
+    {
+      "name": "(?:arrow|arrows|transfer)-.*diagonal-falling.*|arrow-diagonal-falling.*|transfer-diagonal-falling",
+      "motion": "nudge-down-right"
+    },
+    {
+      "name": "(?:collapse|arrows-in|chevrons-close)(?:-.*)?",
+      "motion": "shrink"
+    },
+    {
+      "name": "(?:rotate-counterclockwise|repeat-reverse|repeat-vertical-reverse)(?:-.*)?",
+      "motion": "spin-back"
+    },
+    {
+      "name": "(?:rotate-clockwise|repeat)(?:-.*)?",
+      "motion": "spin"
+    },
+    {
+      "family": "gear|spinner",
+      "motion": "spin"
+    },
+    {
+      "name": "at-sign|asterisk|american-football",
+      "motion": "spin"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:add|check|star)(?:-corner)?",
+      "motion": "pop"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-heart(?:-corner)?",
+      "motion": "beat"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:heart-broken|exclamation|x)(?:-corner)?",
+      "motion": "shake"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:edit|help|search)(?:-corner)?",
+      "motion": "wiggle"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-eye-off(?:-corner)?",
+      "motion": "fade"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-eye(?:-corner)?",
+      "motion": "blink"
+    },
+    {
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-minus(?:-corner)?",
+      "motion": "shrink"
+    },
+    {
+      "name": "heart|user-heart(?:-corner)?|medical-cross.*|first-aid-kit",
+      "motion": "beat"
+    },
+    {
+      "name": "heart-broken|warning|exclamation|no-smoking.*|fire-extinguisher|spray-bottle|blender|hair-dryer",
+      "motion": "shake"
+    },
+    {
+      "name": "add|user-add.*|list-add|follower-add|following-add",
+      "motion": "pop"
+    },
+    {
+      "name": "help|close|delete-box|user-x.*",
+      "motion": "wiggle"
+    },
+    {
+      "name": "baht|dollar|euro|pound|ruble|rupee|won|yen|banknote|credit-card",
+      "motion": "flip"
+    },
+    {
+      "name": "text-align-right|text-indent|text-justify-right|text-lines-descending-right",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "text-align-left|text-outdent|text-justify-left|text-lines-descending-left",
+      "motion": "nudge-left"
+    },
+    {
+      "family": "checklist|digit",
+      "motion": "pop"
+    },
+    {
+      "name": "list.*",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "sort-longest-first",
+      "motion": "nudge-down"
+    },
+    {
+      "name": "sort-shortest-first",
+      "motion": "nudge-up"
+    },
+    {
+      "name": "align-left|sidebar-left",
+      "motion": "nudge-left"
+    },
+    {
+      "name": "align-right|sidebar-right",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "align-top",
+      "motion": "nudge-up"
+    },
+    {
+      "name": "align-bottom",
+      "motion": "nudge-down"
+    },
+    {
+      "family": "layers",
+      "motion": "float"
+    },
+    {
+      "name": "art-supplies|brush-tilted|highlighter|paint-brush|pen-nib|color-fan|color-palette|measure-tools",
+      "motion": "wiggle"
+    },
+    {
+      "name": "paint-roller",
+      "motion": "bounce"
+    },
+    {
+      "name": "cube",
+      "motion": "flip"
+    },
+    {
+      "family": "pathfinder|vector|grid|split|panels|window|windows|dashboard",
+      "motion": "pop"
+    },
+    {
+      "family": "seal",
+      "motion": "wiggle"
+    },
+    {
+      "name": "sticker|bug|robot|robot-arm",
+      "motion": "wiggle"
+    },
+    {
+      "name": "radio-button",
+      "motion": "pop"
+    },
+    {
+      "name": "terminal|ai-face",
+      "motion": "blink"
+    },
+    {
+      "family": "chart",
+      "motion": "pop"
+    },
+    {
+      "family": "speech|message",
+      "motion": "pop"
+    },
+    {
+      "name": "mail-open",
+      "motion": "float"
+    },
+    {
+      "name": "bell-ringing-tilted|clapperboard-play",
+      "motion": "wiggle"
+    },
+    {
+      "name": "play|fast-forward|skip-next|skip-to-end",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "rewind|skip-previous|skip-to-start|backspace|enter",
+      "motion": "nudge-left"
+    },
+    {
+      "name": "pause|record-circle|television|bluetooth|light-bulb|lightning-bolt.*",
+      "motion": "blink"
+    },
+    {
+      "family": "music",
+      "motion": "swing"
+    },
+    {
+      "name": "eject|shift-key|caps-lock|arrow-up-small",
+      "motion": "nudge-up"
+    },
+    {
+      "name": "arrow-down-small|window-blind",
+      "motion": "nudge-down"
+    },
+    {
+      "family": "gamepad|joystick",
+      "motion": "wiggle"
+    },
+    {
+      "name": ".*-key",
+      "motion": "pop"
+    },
+    {
+      "family": "plug",
+      "motion": "nudge-up"
+    },
+    {
+      "name": "watch",
+      "motion": "wiggle"
+    },
+    {
+      "family": "calendar|planner",
+      "motion": "bounce"
+    },
+    {
+      "name": "walking|traveler-walking|wheelchair-active|stroller|follower-incoming",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "following-outgoing",
+      "motion": "nudge-up-right"
+    },
+    {
+      "name": "boy|girl|family|restroom",
+      "motion": "bounce"
+    },
+    {
+      "name": "smoking",
+      "motion": "float"
+    },
+    {
+      "name": "plaster|plasters-crossed",
+      "motion": "wiggle"
+    },
+    {
+      "family": "key",
+      "motion": "wiggle"
+    },
+    {
+      "family": "security",
+      "motion": "swing"
+    },
+    {
+      "family": "bag|basket|tag|tags|briefcase|luggage|anchor",
+      "motion": "swing"
+    },
+    {
+      "name": "t-shirt|cleaning-bucket",
+      "motion": "swing"
+    },
+    {
+      "name": "coins|money-bag|package|package-stacking",
+      "motion": "bounce"
+    },
+    {
+      "name": "package-in|package-out|shopping-cart.*|conveyor-belt",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "treehouse",
+      "motion": "sway"
+    },
+    {
+      "family": "grave|gravestone",
+      "motion": "fade"
+    },
+    {
+      "name": "soap-bubbles|cloud.*",
+      "motion": "float"
+    },
+    {
+      "name": "shovel|kettle|iron",
+      "motion": "wiggle"
+    },
+    {
+      "name": "soap-dispenser",
+      "motion": "bounce"
+    },
+    {
+      "name": "bottle|bottles|cognac-glass|wine-glass|cutlery|cooking-utensils|portafilter",
+      "motion": "wiggle"
+    },
+    {
+      "name": "burger|bread|cookie|coffee-beans",
+      "motion": "bounce"
+    },
+    {
+      "name": "coffee-maker|espresso.*|moka-pot|barbecue",
+      "motion": "shake"
+    },
+    {
+      "name": "beetle|cockroach|cat.*|paw-print",
+      "motion": "wiggle"
+    },
+    {
+      "name": "butterfly",
+      "motion": "flip"
+    },
+    {
+      "name": "fish.*|jellyfish|turtle|whale|lobster|squid|starfish|stingray|pufferfish|moon.*",
+      "motion": "float"
+    },
+    {
+      "name": "fire|flame|tree.*|forest|branch.*|leaf.*|leaves|cactus|potted-plant|cotton|island-palm.*|palm-tree",
+      "motion": "sway"
+    },
+    {
+      "name": "airplane|airplane-departure|spyglass|stairs-up|stairs",
+      "motion": "nudge-up-right"
+    },
+    {
+      "name": "airplane-arrival|escalator-down|escalator",
+      "motion": "nudge-down-right"
+    },
+    {
+      "name": "stairs-down",
+      "motion": "nudge-down-left"
+    },
+    {
+      "name": "escalator-up",
+      "motion": "nudge-up-left"
+    },
+    {
+      "name": "camper-van|caravan",
+      "motion": "nudge-left"
+    },
+    {
+      "name": "bicycle.*|metro.*|tram|arcade-muncher",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "bus|car.*|taxi.*|elevator.*|train-track",
+      "motion": "bounce"
+    },
+    {
+      "name": "cruise-ship|ferry|ship|surfboard",
+      "motion": "sway"
+    },
+    {
+      "name": "ufo|swimming-pool",
+      "motion": "float"
+    },
+    {
+      "name": "globe.*|world-map",
+      "motion": "flip"
+    },
+    {
+      "name": "location-pin|map-marker|home-location|graduation-cap",
+      "motion": "bounce"
+    },
+    {
+      "family": "dice",
+      "motion": "wiggle"
+    },
+    {
+      "name": "truck|ambulance|scooter|skateboard",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "balloon|hot-air-balloon|lifebuoy",
+      "motion": "float"
+    },
+    {
+      "name": "hanger|medal|lamp|paperclip|backpack",
+      "motion": "swing"
+    },
+    {
+      "name": "sailboat",
+      "motion": "sway"
+    },
+    {
+      "name": "hammer|wrench|screwdriver|broom|gavel|hand-saw|eyedropper|eraser|sword|bone|hand|virus|theater-masks",
+      "motion": "wiggle"
+    },
+    {
+      "name": "pizza|ice-cream|drumstick|cheese|cherries|mushroom|donut|baseball|volleyball|shuttlecock|dumbbell|chess-pawn|trophy|gift",
+      "motion": "bounce"
+    },
+    {
+      "name": "phone",
+      "motion": "shake"
+    },
+    {
+      "name": "snowflake",
+      "motion": "spin"
+    },
+    {
+      "name": "dna",
+      "motion": "flip"
+    },
+    {
+      "name": "shuffle|playlist",
+      "motion": "nudge-right"
+    },
+    {
+      "name": "ladder",
+      "motion": "nudge-up"
+    },
+    {
+      "family": "american|basketball|soccer|tennis|toy",
+      "motion": "bounce"
+    },
+    {
+      "category": "actions",
+      "motion": "pop"
+    },
+    {
+      "category": "controls",
+      "motion": "pop"
+    }
+  ]
+}

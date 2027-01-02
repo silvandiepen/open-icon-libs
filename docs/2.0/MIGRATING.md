@@ -13,7 +13,7 @@ whole library has moved.
 
 ### One component per icon
 
-The whole library, 1073 icons, is available as components for Vue and React, and as data for plain
+The whole library, 1309 icons, is available as components for Vue and React, and as data for plain
 SVG. [`catalog/renamed.json`](../../catalog/renamed.json) gives the new name for every 1.x name.
 
 ```ts
@@ -37,7 +37,7 @@ import { IconBell } from 'vue-open-icon/icons';
 | `--icon-stroke-width: 6px` works | Give the number only: `--icon-stroke-width: 6`. With a unit, lines with a calculated width break |
 | `--icon-line-color` | Gone. Use `--icon-stroke-color` |
 | Loaded after the page shows | In your bundle, and only the icons you import |
-| `--hours-handle` and `--minutes-handle` on `ui/clock` | Gone. The clock has normal hands |
+| `--hours-handle` and `--minutes-handle` on `ui/clock` | `--icon-hour` and `--icon-minute`, as numbers (see Motion below) |
 
 A name that is only known while the app runs goes through `open-icon/lookup`:
 
@@ -55,16 +55,39 @@ import 'open-icon/motion.css';
 // <IconBell motion="own" motionOn="hover" />
 ```
 
-- `motion`: `draw`, `pulse`, `spin`, `bounce` and `shake` work on every icon. `own` is made for one icon:
-  the bell rings, the bin opens, the lock lifts and the clock runs. Other icons stay still with `own`.
+- `motion="own"` fits the icon: the bell rings, the bin opens, the eye blinks, an arrow nudges the way it
+  points, the gear spins and the heart beats. Every icon has one. The catalogue says which.
+- Or choose a general movement, for any icon: `draw`, `pulse`, `pop`, `shrink`, `beat`, `bounce`,
+  `float`, `shake`, `wiggle`, `swing`, `sway`, `spin`, `spin-back`, `flip`, `fade`, `blink` and
+  `nudge-up`, `-right`, `-down`, `-left`, `-up-right`, `-down-right`, `-down-left` and `-up-left`.
 - `motionOn`: `load` (default), `hover`, `loop` (for instance while busy) or `click`. `hover` also works when the button or link around the icon
   is hovered or focused with the keyboard.
-- `--icon-motion-duration` and `--icon-motion-count` adjust it. People who ask for less motion see a still icon.
+- `--motion-duration` and `--motion-count` adjust it (`--icon-motion-duration` and `--icon-motion-count`
+  work too). People who ask for less motion see a still icon.
 - Web component: pass `motionCss` from `open-icon/motion` as `motion` to `defineIconElement`, and use
   `motion-on`. There, `hover` means the icon itself, not the button around it.
 
 For `click`, call `playMotion` with the button or the icon: `onClick={(event) => playMotion(event.currentTarget)}`,
 from `open-icon/motion`.
+
+**The time on the clock.** `--icon-hour` and `--icon-minute` put the hands of `clock` at that time.
+Give plain numbers: `style="--icon-hour: 10; --icon-minute: 10"`. The hour hand moves along with the
+minutes, and hours past 12 work too. Without them the clock is as drawn, and setting one alone is fine.
+No stylesheet is needed, and with `motion="own"` the hands turn from that time and come back to it.
+Only `clock` can do this: the hands of `alarm-clock`, `watch`, `clock-recent` and `history` are drawn
+as one line, and `stopwatch` has a single hand. A hand that a sign cuts (`combineIcons`) stays as drawn.
+
+**Movements without icons.** The general movements are a package of their own, `open-icon-motion`, for
+any element. It has no dependencies and its stylesheet is about 1 kB compressed:
+
+```ts
+import 'open-icon-motion/motion.css';
+// <button data-motion="pulse" data-motion-on="hover">Save</button>
+```
+
+`open-icon/motion.css` holds these too, plus the moving parts of icons (11.5 kB minified, 2.7 kB
+compressed). With `motion="own"` an icon without moving parts renders its general movement
+(`data-motion="nudge-right"` on an arrow), so the small stylesheet is enough for it.
 
 **Two icons in one** switch with `on`:
 
@@ -85,6 +108,39 @@ Leave out `load` to allow only the icons you list.
 
 **Angular:** `OpenIcon` from `ng-open-icon/component` takes the icon itself, so a wrong one is a type
 error: `<open-icon [icon]="bell" [size]="24" label="Notifications" />`.
+
+**A sign on a base.** `combineIcons` from `open-icon/combine` puts a sign on a corner of any icon and cuts
+the base around it. The result is a normal icon, named after both, such as `folder-add` or `bell-off`, and
+it follows the chosen width, colours and size like any other.
+
+```ts
+import { combineIcons, IconOff } from 'open-icon/combine';
+import { IconAdd } from 'open-icon/icons/add';
+import { IconBell } from 'open-icon/icons/bell';
+import { IconFolder } from 'open-icon/icons/folder';
+
+const folderAdd = combineIcons(IconFolder, IconAdd);
+const bellOff = combineIcons(IconBell, IconOff);
+combineIcons(IconFolder, IconAdd, { at: 'top-left' });
+```
+
+| Where | How |
+| --- | --- |
+| Vue and React | `const FolderAdd = createIcon(folderAdd)`, with `createIcon` from `vue-open-icon/create` or `react-open-icon/create` |
+| Angular | `<open-icon [icon]="folderAdd" />` |
+| Plain SVG | `toSvg(folderAdd, { size: 24 })` |
+| Web component | `defineIconElement({ icons: [IconFolder, IconAdd], combine: combineIcons })`, then `<open-icon name="folder" sign="add">`. `sign-at` picks the corner |
+
+- Signs: `add`, `minus`, `close`, `check`, `heart`, `star`, `lock`, `search`, `arrow-up`, `arrow-down`, `edit`,
+  `help` (the question mark), `exclamation` (`IconExclamation`) and `off` (`IconOff`, a slash). Any other
+  icon is an error: it would not stay readable that small.
+- Call `combineIcons` once, outside your component's render.
+- The base is cut with CSS `clip-path`. Browsers draw it; design tools and other SVG readers that skip CSS
+  show the base uncut.
+- `motion="own"` leaves a combined icon still, because a moving part would take its cut with it. The other
+  movements work.
+- A line cap of `round` or `square` does not round the ends at the cut.
+- Bases are not checked. Line icons such as arrows and chevrons make poor ones.
 
 Your own drawing becomes a component with `createIcon` from `vue-open-icon/create` or
 `react-open-icon/create`. Without a framework, use `toSvg` from `open-icon/render` with an icon from

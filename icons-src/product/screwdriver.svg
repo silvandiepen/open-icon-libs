@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="screwdriver" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M27.51,34.59C28.93,33.17 30.7,33.53 31.76,34.59L37.41,40.24C38.47,41.3 38.83,43.07 37.41,44.49L23.98,57.92C21.15,60.75 17.62,60.04 14.79,57.21C11.96,54.38 11.25,50.85 14.08,48.02Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M28.93,43.07L21.15,50.85" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M34.59,37.41L49.44,22.56" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M47.31,24.69L56.51,15.49" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path data-max="5" d="M27.51,34.59C28.93,33.17 30.7,33.53 31.76,34.59L37.41,40.24C38.47,41.3 38.83,43.07 37.41,44.49L23.98,57.92C21.15,60.75 17.62,60.04 14.79,57.21C11.96,54.38 11.25,50.85 14.08,48.02Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

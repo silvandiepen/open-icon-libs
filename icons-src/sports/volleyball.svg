@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="volleyball" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <circle cx="36" cy="36" r="27" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M36,36A24,24,0,0,1,48.68,12.16" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M26.05,40.26A34.5,34.5,0,0,1,35.46,9.01" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,36A24,24,0,0,1,50.31,58.90" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M37.28,25.25A34.5,34.5,0,0,1,59.65,49.03" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,36A24,24,0,0,1,9.02,36.94" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M44.67,42.49A34.5,34.5,0,0,1,12.89,49.97" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle cx="36" cy="36" r="27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

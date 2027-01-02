@@ -6,11 +6,11 @@
     <circle cx="36.12" cy="27.56" r="15.75" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   </g>
   <g>
-    <circle cx="35.88" cy="27.56" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-    <circle cx="35.88" cy="27.56" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-    <circle cx="26.14" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-    <circle cx="26.14" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-    <circle cx="45.63" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-    <circle cx="45.63" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <circle data-max="6" cx="35.88" cy="27.56" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <circle data-max="6" cx="35.88" cy="27.56" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <circle data-max="6" cx="26.14" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <circle data-max="6" cx="26.14" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <circle data-max="6" cx="45.63" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+    <circle data-max="6" cx="45.63" cy="44.44" r="15.75" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   </g>
 </svg>

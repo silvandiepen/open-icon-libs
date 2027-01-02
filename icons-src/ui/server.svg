@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="server" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect x="13.5" y="9" width="45" height="19.5" rx="4" ry="4" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <rect x="13.5" y="43.5" width="45" height="19.5" rx="4" ry="4" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="5" x1="22.5" y1="18.75" x2="22.5" y2="18.75" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="22.5" y1="53.25" x2="22.5" y2="53.25" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="40.5" y1="18.75" x2="49.5" y2="18.75" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="40.5" y1="53.25" x2="49.5" y2="53.25" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect x="13.5" y="9" width="45" height="19.5" rx="4" ry="4" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect x="13.5" y="43.5" width="45" height="19.5" rx="4" ry="4" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

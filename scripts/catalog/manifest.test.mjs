@@ -15,12 +15,12 @@ const errors = (change) => validateManifest(edit(change)).join('\n');
 
 test('the whole library is real source-backed records', async () => {
 	const result = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'));
-	assert.equal(result.icons.length, 1073);
+	assert.equal(result.icons.length, 1309);
 	assert.deepEqual(validateManifest(result), []);
 });
 
 test('pending visual reviews explicitly block release', () => {
-	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1073);
+	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1309);
 });
 
 test('approved metadata passes the editorial release check', () => {
@@ -43,7 +43,7 @@ for (const [name, mutate, expected] of [
 	['empty description', (m) => { m.icons[0].description = ''; }, /description/],
 	['empty tags', (m) => { m.icons[0].tags = []; }, /must not be empty/],
 	['unknown metadata field', (m) => { m.icons[0].alaises = []; }, /unknown field/],
-	['unimplemented motion', (m) => { m.icons[0].animations = ['bounce']; }, /tested motion/],
+	['two movements', (m) => { m.icons[0].animations = ['bounce', 'spin']; }, /at most one movement/],
 	['unknown quality', (m) => { m.icons[0].quality.status = 'maybe'; }, /unknown status/],
 	['unknown direction', (m) => { m.icons[0].direction = 'sideways'; }, /unknown direction/],
 	['invalid aliases', (m) => { m.icons[0].aliases = ['Search Icon']; }, /invalid value/],

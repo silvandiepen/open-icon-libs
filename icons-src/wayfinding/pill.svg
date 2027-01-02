@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="pill" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M27.51,27.51L44.49,44.49L33.88,55.09C29.19,59.78 21.59,59.78 16.91,55.09C12.22,50.41 12.22,42.81 16.91,38.12Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path d="M27.51,27.51L44.49,44.49" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M38.12,16.91C42.81,12.22 50.41,12.22 55.09,16.91C59.78,21.59 59.78,29.19 55.09,33.88L33.88,55.09C29.19,59.78 21.59,59.78 16.91,55.09C12.22,50.41 12.22,42.81 16.91,38.12Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>

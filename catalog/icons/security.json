@@ -589,7 +589,9 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [
+      "pulse"
+    ]
   },
   {
     "id": "shield-rounded",
@@ -660,6 +662,189 @@
       "status": "pending",
       "notes": [
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "scan-face",
+    "name": "scan-face",
+    "label": "Face scan",
+    "description": "A face inside four scanning corners.",
+    "source": "ui/scan-face.svg",
+    "category": "security",
+    "tags": [
+      "biometric",
+      "unlock",
+      "identity"
+    ],
+    "aliases": [
+      "face-recognition"
+    ],
+    "family": "scan",
+    "state": "face",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "gavel",
+    "name": "gavel",
+    "label": "Gavel",
+    "description": "A mallet tilted over its block.",
+    "source": "ui/gavel.svg",
+    "category": "security",
+    "tags": [
+      "law",
+      "legal",
+      "auction"
+    ],
+    "aliases": [
+      "court-hammer"
+    ],
+    "family": "gavel",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "safe",
+    "name": "safe",
+    "label": "Safe",
+    "description": "A strongbox with a dial, a handle and two feet.",
+    "source": "product/safe.svg",
+    "category": "security",
+    "tags": [
+      "money",
+      "secure",
+      "storage"
+    ],
+    "aliases": [
+      "vault"
+    ],
+    "family": "safe",
+    "state": "closed",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "password-field",
+    "name": "password-field",
+    "label": "Password",
+    "description": "Three asterisks inside a field.",
+    "source": "ui/password-field.svg",
+    "category": "security",
+    "tags": [
+      "password",
+      "login",
+      "secret",
+      "credentials"
+    ],
+    "aliases": [
+      "passcode"
+    ],
+    "family": "password-field",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "siren",
+    "name": "siren",
+    "label": "Siren",
+    "description": "A domed warning light on a base.",
+    "source": "ui/siren.svg",
+    "category": "security",
+    "tags": [
+      "emergency",
+      "alert",
+      "police"
+    ],
+    "aliases": [
+      "alarm-light"
+    ],
+    "family": "siren",
+    "state": "on",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "firewall",
+    "name": "firewall",
+    "label": "Firewall",
+    "description": "A wall of offset bricks.",
+    "source": "ui/firewall.svg",
+    "category": "security",
+    "tags": [
+      "network",
+      "protection",
+      "block"
+    ],
+    "aliases": [
+      "brick-wall"
+    ],
+    "family": "firewall",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "incognito",
+    "name": "incognito",
+    "label": "Incognito",
+    "description": "A brimmed hat above round spectacles.",
+    "source": "ui/incognito.svg",
+    "category": "security",
+    "tags": [
+      "anonymous",
+      "privacy",
+      "hidden"
+    ],
+    "aliases": [
+      "private-mode"
+    ],
+    "family": "incognito",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
     "animations": []

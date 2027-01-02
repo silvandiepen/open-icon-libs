@@ -10,12 +10,14 @@ import { IconPlay } from './icons/play.js';
  * Shapes both have stay put, as long as that keeps the drawing order of each icon.
  */
 export const pairIcons = (off: IconData, on: IconData): IconData => {
-	const keys = on.nodes.map((node) => JSON.stringify(node));
+	// A part name only says how a shape moves, so two shapes that differ in nothing else are still one.
+	const key = ({ part, ...drawn }: IconNode): string => JSON.stringify(drawn);
+	const keys = on.nodes.map(key);
 	const second = (from: number, to?: number): IconNode[] => on.nodes.slice(from, to).map((node) => ({ ...node, state: 'on' }));
 	const nodes: IconNode[] = [];
 	let next = 0;
 	for (const node of off.nodes) {
-		const shared = keys.indexOf(JSON.stringify(node), next);
+		const shared = keys.indexOf(key(node), next);
 		if (shared === -1) {
 			nodes.push({ ...node, state: 'off' });
 		} else {

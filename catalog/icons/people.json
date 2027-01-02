@@ -1095,5 +1095,555 @@
       ]
     },
     "animations": []
+  },
+  {
+    "id": "face-smile",
+    "name": "face-smile",
+    "label": "Smiling face",
+    "description": "A round face with two eyes and a smile.",
+    "source": "ui/face-smile.svg",
+    "category": "people",
+    "tags": [
+      "mood",
+      "happy",
+      "reaction"
+    ],
+    "aliases": [
+      "smile",
+      "emoji"
+    ],
+    "family": "face",
+    "state": "smile",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "id-card",
+    "name": "id-card",
+    "label": "ID card",
+    "description": "A card with a person on the left and two lines of details.",
+    "source": "ui/id-card.svg",
+    "category": "people",
+    "tags": [
+      "profile",
+      "licence",
+      "contact"
+    ],
+    "aliases": [
+      "identity-card",
+      "badge-card"
+    ],
+    "family": "card",
+    "state": "identity",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pill",
+    "name": "pill",
+    "label": "Pill",
+    "description": "A two part capsule held at a slant.",
+    "source": "wayfinding/pill.svg",
+    "category": "people",
+    "tags": [
+      "medicine",
+      "health",
+      "drug"
+    ],
+    "aliases": [
+      "capsule",
+      "medication"
+    ],
+    "family": "medicine",
+    "state": "pill",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "syringe",
+    "name": "syringe",
+    "label": "Syringe",
+    "description": "A syringe with its plunger, scale and needle.",
+    "source": "wayfinding/syringe.svg",
+    "category": "people",
+    "tags": [
+      "medical",
+      "health",
+      "shot"
+    ],
+    "aliases": [
+      "injection",
+      "vaccine"
+    ],
+    "family": "medicine",
+    "state": "syringe",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "stethoscope",
+    "name": "stethoscope",
+    "label": "Stethoscope",
+    "description": "Earpieces and tubing ending in a chest piece.",
+    "source": "wayfinding/stethoscope.svg",
+    "category": "people",
+    "tags": [
+      "medical",
+      "health",
+      "care"
+    ],
+    "aliases": [
+      "doctor"
+    ],
+    "family": "medical",
+    "state": "stethoscope",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "heartbeat",
+    "name": "heartbeat",
+    "label": "Heartbeat",
+    "description": "A heart with a pulse trace across it.",
+    "source": "wayfinding/heartbeat.svg",
+    "category": "people",
+    "tags": [
+      "health",
+      "pulse",
+      "activity"
+    ],
+    "aliases": [
+      "vitals"
+    ],
+    "family": "heart",
+    "state": "beat",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "glasses",
+    "name": "glasses",
+    "label": "Glasses",
+    "description": "A pair of round spectacles with their arms.",
+    "source": "ui/glasses.svg",
+    "category": "people",
+    "tags": [
+      "reading",
+      "vision",
+      "accessibility"
+    ],
+    "aliases": [
+      "spectacles",
+      "eyeglasses"
+    ],
+    "family": "glasses",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "ear",
+    "name": "ear",
+    "label": "Ear",
+    "description": "An ear with its inner fold.",
+    "source": "wayfinding/ear.svg",
+    "category": "people",
+    "tags": [
+      "listen",
+      "accessibility",
+      "audio"
+    ],
+    "aliases": [
+      "hearing"
+    ],
+    "family": "ear",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "hand",
+    "name": "hand",
+    "label": "Open hand",
+    "description": "A raised hand with its fingers together.",
+    "source": "ui/hand.svg",
+    "category": "people",
+    "tags": [
+      "wave",
+      "stop",
+      "permission"
+    ],
+    "aliases": [
+      "stop-hand",
+      "raised-hand"
+    ],
+    "family": "hand",
+    "state": "open",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "face-frown",
+    "name": "face-frown",
+    "label": "Frowning face",
+    "description": "A round face with a turned down mouth.",
+    "source": "ui/face-frown.svg",
+    "category": "people",
+    "tags": [
+      "mood",
+      "unhappy",
+      "reaction"
+    ],
+    "aliases": [
+      "sad"
+    ],
+    "family": "face",
+    "state": "frown",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "face-neutral",
+    "name": "face-neutral",
+    "label": "Neutral face",
+    "description": "A round face with a straight mouth.",
+    "source": "ui/face-neutral.svg",
+    "category": "people",
+    "tags": [
+      "mood",
+      "reaction",
+      "rating"
+    ],
+    "aliases": [
+      "meh"
+    ],
+    "family": "face",
+    "state": "neutral",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "tooth",
+    "name": "tooth",
+    "label": "Tooth",
+    "description": "A molar with two roots.",
+    "source": "wayfinding/tooth.svg",
+    "category": "people",
+    "tags": [
+      "dentist",
+      "health",
+      "dental"
+    ],
+    "aliases": [
+      "molar"
+    ],
+    "family": "tooth",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "lungs",
+    "name": "lungs",
+    "label": "Lungs",
+    "description": "Two lobes hanging from a forked airway.",
+    "source": "wayfinding/lungs.svg",
+    "category": "people",
+    "tags": [
+      "breath",
+      "health",
+      "organ"
+    ],
+    "aliases": [],
+    "family": "lungs",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "virus",
+    "name": "virus",
+    "label": "Virus",
+    "description": "A round cell with eight short spikes.",
+    "source": "wayfinding/virus.svg",
+    "category": "people",
+    "tags": [
+      "infection",
+      "health",
+      "disease"
+    ],
+    "aliases": [
+      "germ"
+    ],
+    "family": "virus",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "dna",
+    "name": "dna",
+    "label": "DNA",
+    "description": "Two strands twisting around four rungs.",
+    "source": "wayfinding/dna.svg",
+    "category": "people",
+    "tags": [
+      "genetics",
+      "science",
+      "biology"
+    ],
+    "aliases": [
+      "double-helix"
+    ],
+    "family": "dna",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "pill-bottle",
+    "name": "pill-bottle",
+    "label": "Pill bottle",
+    "description": "A lidded jar marked with a cross.",
+    "source": "product/pill-bottle.svg",
+    "category": "people",
+    "tags": [
+      "pharmacy",
+      "prescription",
+      "health"
+    ],
+    "aliases": [
+      "medicine-bottle"
+    ],
+    "family": "pill-bottle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "face-laugh",
+    "name": "face-laugh",
+    "label": "Laughing face",
+    "description": "A round face with an open grin.",
+    "source": "ui/face-laugh.svg",
+    "category": "people",
+    "tags": [
+      "emoji",
+      "happy",
+      "reaction"
+    ],
+    "aliases": [
+      "emoji-laugh"
+    ],
+    "family": "face",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "face-surprised",
+    "name": "face-surprised",
+    "label": "Surprised face",
+    "description": "A round face with its mouth open.",
+    "source": "ui/face-surprised.svg",
+    "category": "people",
+    "tags": [
+      "emoji",
+      "wow",
+      "reaction"
+    ],
+    "aliases": [
+      "emoji-surprised"
+    ],
+    "family": "face",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "face-wink",
+    "name": "face-wink",
+    "label": "Winking face",
+    "description": "A round face with one eye closed.",
+    "source": "ui/face-wink.svg",
+    "category": "people",
+    "tags": [
+      "emoji",
+      "playful",
+      "reaction"
+    ],
+    "aliases": [
+      "emoji-wink"
+    ],
+    "family": "face",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "baby",
+    "name": "baby",
+    "label": "Baby",
+    "description": "A round face with a single curl.",
+    "source": "wayfinding/baby.svg",
+    "category": "people",
+    "tags": [
+      "child",
+      "family",
+      "newborn"
+    ],
+    "aliases": [
+      "infant"
+    ],
+    "family": "baby",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
+  },
+  {
+    "id": "baby-bottle",
+    "name": "baby-bottle",
+    "label": "Baby bottle",
+    "description": "A feeding bottle with measure marks.",
+    "source": "product/baby-bottle.svg",
+    "category": "people",
+    "tags": [
+      "infant",
+      "milk",
+      "family"
+    ],
+    "aliases": [
+      "feeding-bottle"
+    ],
+    "family": "baby-bottle",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "New drawing for 2.0. Waiting for the owner to look at it."
+      ]
+    },
+    "animations": []
   }
 ]

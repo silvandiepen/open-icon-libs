@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="bridge" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <path d="M22,14c3,15,7.500,23,14,23s11-8,14-23V47H22Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <line data-max="4" x1="29" y1="32" x2="29" y2="47" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="4" x1="36" y1="37" x2="36" y2="47" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="4" x1="43" y1="32" x2="43" y2="47" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M22,14c3,15,7.500,23,14,23s11-8,14-23" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M8,47c7-8,12-20,14-33M64,47c-7-8-12-20-14-33" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="22" y1="11" x2="22" y2="61" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="50" y1="11" x2="50" y2="61" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="6" y1="47" x2="66" y2="47" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+</svg>
