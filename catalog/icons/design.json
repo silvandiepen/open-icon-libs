@@ -1136,7 +1136,7 @@
     "id": "eyedropper",
     "name": "eyedropper",
     "label": "Eyedropper",
-    "description": "A pipette holding a little colour in its tip.",
+    "description": "A dropper with a bulb, a collar and a drop below its tip.",
     "source": "ui/eyedropper.svg",
     "category": "design",
     "tags": [
@@ -1215,7 +1215,7 @@
     "id": "lasso",
     "name": "lasso",
     "label": "Lasso",
-    "description": "A dashed loop with a knot and a loose end.",
+    "description": "A dashed loop held by a knot with a loose end.",
     "source": "ui/lasso.svg",
     "category": "design",
     "tags": [
@@ -1293,7 +1293,7 @@
     "id": "magic-wand",
     "name": "magic-wand",
     "label": "Magic wand",
-    "description": "A slanted wand with three sparks.",
+    "description": "A wand with three sparkles.",
     "source": "ui/magic-wand.svg",
     "category": "design",
     "tags": [
@@ -1319,7 +1319,7 @@
     "id": "flip-horizontal",
     "name": "flip-horizontal",
     "label": "Flip horizontal",
-    "description": "Two mirrored triangles either side of an upright axis.",
+    "description": "Two mirrored triangles beside a dashed upright axis.",
     "source": "ui/flip-horizontal.svg",
     "category": "design",
     "tags": [
@@ -1347,7 +1347,7 @@
     "id": "flip-vertical",
     "name": "flip-vertical",
     "label": "Flip vertical",
-    "description": "Two mirrored triangles above and below a level axis.",
+    "description": "Two mirrored triangles above and below a dashed level axis.",
     "source": "ui/flip-vertical.svg",
     "category": "design",
     "tags": [

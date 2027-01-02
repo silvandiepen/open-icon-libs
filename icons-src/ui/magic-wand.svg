@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="magic-wand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M45.56,25.03L46.97,26.44C48.14,27.62 48.14,29.51 46.97,30.69L18.69,58.97C17.51,60.14 15.62,60.14 14.44,58.97L13.03,57.56C11.86,56.38 11.86,54.49 13.03,53.31L41.31,25.03C42.49,23.86 44.38,23.86 45.56,25.03Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path data-max="6" d="M35.66,30.69L41.31,36.34" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-max="6" d="M45.56,25.03L46.97,26.44C48.14,27.62 48.14,29.51 46.97,30.69L18.69,58.97C17.51,60.14 15.62,60.14 14.44,58.97L13.03,57.56C11.86,56.38 11.86,54.49 13.03,53.31L41.31,25.03C42.49,23.86 44.38,23.86 45.56,25.03Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M35.13,30.09C36.55,28.68 38.67,28.68 40.08,30.09L42.91,32.92C44.32,34.33 44.32,36.45 42.91,37.87L18.87,61.91C17.45,63.32 15.33,63.32 13.92,61.91L11.09,59.08C9.68,57.67 9.68,55.55 11.09,54.13Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M30.18,35.04L37.96,42.82" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="twinkle-1" data-max="5" x1="42" y1="15" x2="54" y2="15" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="twinkle-1" data-max="5" x1="48" y1="9" x2="48" y2="21" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="twinkle-2" data-max="5" x1="56.5" y1="33" x2="63.5" y2="33" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="twinkle-2" data-max="5" x1="60" y1="29.5" x2="60" y2="36.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="twinkle-3" data-max="5" x1="23.5" y1="12" x2="30.5" y2="12" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="twinkle-3" data-max="5" x1="27" y1="8.5" x2="27" y2="15.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M35.13,30.09C36.55,28.68 38.67,28.68 40.08,30.09L42.91,32.92C44.32,34.33 44.32,36.45 42.91,37.87L18.87,61.91C17.45,63.32 15.33,63.32 13.92,61.91L11.09,59.08C9.68,57.67 9.68,55.55 11.09,54.13Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
