@@ -45,6 +45,8 @@
 		& > [data-part='lid'] { --_o: 56px 18px; --_a: 11deg; }
 		& > [data-part='shackle'] { --_y: -6px; }
 		& > [data-part='paper'] { --_y: 5px; }
+		/* The sheet's fill grows from under the tray, so no gap opens above the sheet. */
+		& > [data-part='paper-fill'] { --_o: 36px 45px; --_sy: 1.278; }
 		& > [data-part='lift'] { --_y: -6px; }
 		& > [data-part='push-up-right'] { --_x: 3px; --_y: -3px; }
 		& > [data-part='push-down-left'] { --_x: -3px; --_y: 3px; }
