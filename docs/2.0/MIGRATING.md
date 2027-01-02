@@ -37,7 +37,7 @@ import { IconBell } from 'vue-open-icon/icons';
 | `--icon-stroke-width: 6px` works | Give the number only: `--icon-stroke-width: 6`. With a unit, lines with a calculated width break |
 | `--icon-line-color` | Gone. Use `--icon-stroke-color` |
 | Loaded after the page shows | In your bundle, and only the icons you import |
-| `--hours-handle` and `--minutes-handle` on `ui/clock` | Gone. The clock has normal hands |
+| `--hours-handle` and `--minutes-handle` on `ui/clock` | `--icon-hour` and `--icon-minute`, as numbers (see Motion below) |
 
 A name that is only known while the app runs goes through `open-icon/lookup`:
 
@@ -69,6 +69,13 @@ import 'open-icon/motion.css';
 
 For `click`, call `playMotion` with the button or the icon: `onClick={(event) => playMotion(event.currentTarget)}`,
 from `open-icon/motion`.
+
+**The time on the clock.** `--icon-hour` and `--icon-minute` put the hands of `clock` at that time.
+Give plain numbers: `style="--icon-hour: 10; --icon-minute: 10"`. The hour hand moves along with the
+minutes, and hours past 12 work too. Without them the clock is as drawn, and setting one alone is fine.
+No stylesheet is needed, and with `motion="own"` the hands turn from that time and come back to it.
+Only `clock` can do this: the hands of `alarm-clock`, `watch`, `clock-recent` and `history` are drawn
+as one line, and `stopwatch` has a single hand. A hand that a sign cuts (`combineIcons`) stays as drawn.
 
 **Movements without icons.** The general movements are a package of their own, `open-icon-motion`, for
 any element. It has no dependencies and its stylesheet is about 1 kB compressed:

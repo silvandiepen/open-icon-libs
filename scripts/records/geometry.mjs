@@ -117,8 +117,31 @@ export const closeOutline = (d) => {
 	return closed;
 };
 
+/**
+ * A clock hand is a line from the middle of the dial. This turns its name into the CSS that puts it at
+ * `--icon-hour` and `--icon-minute`; without them it stays where it is drawn.
+ */
+const setHands = (nodes, fail) => {
+	const hands = nodes.filter(({ hand }) => hand);
+	if (!hands.length) return nodes;
+	/** Degrees clockwise from twelve, as drawn. */
+	const drawn = ({ geometry: { x1, y1, x2, y2 } }) => ((Math.atan2(x2 - x1, y1 - y2) * 180) / Math.PI + 360) % 360;
+	const round = (value) => Math.round(value * 1e5) / 1e5;
+	const minute = hands.find(({ hand }) => hand === 'minute') ?? fail('a clock with hands needs a minute hand');
+	const minutes = round(drawn(minute) / 6);
+	return nodes.map((node) => {
+		if (!node.hand) return node;
+		const angle = round(drawn(node));
+		const turn =
+			node.hand === 'minute'
+				? `var(--icon-minute, ${minutes}) * 6deg`
+				: `var(--icon-hour, ${round((angle - minutes / 2) / 30)}) * 30deg + var(--icon-minute, ${minutes}) * 0.5deg`;
+		return { ...node, hand: `rotate(calc(${turn} - ${angle}deg))` };
+	});
+};
+
 /** Returns the nodes of one shape: a fill, a stroke, or both in drawing order. */
-const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
+const paint = (tag, geometry, style, { part, hand, max, from, until }, fail) => {
 	const nodes = [];
 	const add = (roles) => nodes.push({
 		tag,
@@ -128,6 +151,7 @@ const paint = (tag, geometry, style, { part, max, from, until }, fail) => {
 		...(from === undefined ? {} : { from }),
 		...(until === undefined ? {} : { until }),
 		...(part ? { part } : {}),
+		...(hand ? { hand } : {}),
 	});
 	const fill = style.fill ?? 'black';
 	const stroke = style.stroke ?? 'none';
@@ -176,7 +200,7 @@ export const parseSource = (svg, name) => {
 	parser.on('text', (text) => text.trim() && fail('text is not allowed'));
 	parser.on('opentag', ({ name: tag, attributes }) => {
 		const parent = stack.at(-1) ?? { style: {} };
-		const { id, style = '', 'data-part': part = parent.part, 'data-max': max, 'data-from': from, 'data-until': until, ...rest } = attributes;
+		const { id, style = '', 'data-part': part = parent.part, 'data-max': max, 'data-from': from, 'data-until': until, 'data-hand': hand, ...rest } = attributes;
 		const limits = { max: parent.max, from: parent.from, until: parent.until };
 		for (const [key, value] of Object.entries({ max, from, until })) {
 			if (value === undefined) continue;
@@ -210,10 +234,11 @@ export const parseSource = (svg, name) => {
 			const text = value.replace(/\s+/g, ' ').trim();
 			geometry[key] = key === 'd' ? closeOutline(text) : text;
 		}
-		nodes.push(...paint(tag, geometry, merged, { part, ...limits }, fail));
+		if (hand !== undefined && (tag !== 'line' || (hand !== 'hour' && hand !== 'minute'))) fail(`data-hand="${hand}" must be "hour" or "minute" on a line from the middle of the dial`);
+		nodes.push(...paint(tag, geometry, merged, { part, hand, ...limits }, fail));
 	});
 	parser.on('closetag', () => stack.pop());
 	parser.write(svg).close();
 	if (!nodes.length) fail('the icon draws nothing');
-	return nodes;
+	return setHands(nodes, fail);
 };
