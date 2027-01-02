@@ -2,11 +2,11 @@
 <svg id="scales" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path data-part="pan-left" d="M9,39h18c0,4.97-4.03,9-9,9s-9-4.03-9-9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <path data-part="pan-right" d="M45,39h18c0,4.97-4.03,9-9,9s-9-4.03-9-9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <polyline data-part="pan-left" points="9 39 18 18 27 39" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <polyline data-part="pan-right" points="45 39 54 18 63 39" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polyline data-max="5" data-part="pan-left" points="9 39 18 20 27 39" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <polyline data-max="5" data-part="pan-right" points="45 39 54 20 63 39" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-part="pan-left" d="M9,39h18c0,4.97-4.03,9-9,9s-9-4.03-9-9Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-part="pan-right" d="M45,39h18c0,4.97-4.03,9-9,9s-9-4.03-9-9Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-part="tilt" data-max="4" x1="18" y1="18" x2="54" y2="18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="tilt" data-max="4" x1="12" y1="19" x2="60" y2="19" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="36" y1="11" x2="36" y2="60" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="22.5" y1="60" x2="49.5" y2="60" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
