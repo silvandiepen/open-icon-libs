@@ -50,35 +50,35 @@
       "motion": "spin"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:add|check|star)(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:add|check|star)",
       "motion": "pop"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-heart(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-heart",
       "motion": "beat"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:heart-broken|exclamation|x)(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:heart-broken|exclamation|x)",
       "motion": "shake"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:edit|help|search)(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-(?:edit|help|search)",
       "motion": "wiggle"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-eye-off(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-eye-off",
       "motion": "fade"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-eye(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-eye",
       "motion": "blink"
     },
     {
-      "name": "(?:file|folder|note|button|circle|square|message|triangle)-minus(?:-corner)?",
+      "name": "(?:file|folder|note|button|circle|square|message|triangle)-minus",
       "motion": "shrink"
     },
     {
-      "name": "heart|user-heart(?:-corner)?|medical-cross.*|first-aid-kit",
+      "name": "heart|user-heart|medical-cross.*|first-aid-kit",
       "motion": "beat"
     },
     {
@@ -274,7 +274,7 @@
       "motion": "bounce"
     },
     {
-      "name": "package-in|package-out|shopping-cart.*|conveyor-belt",
+      "name": "shopping-cart.*|conveyor-belt",
       "motion": "nudge-right"
     },
     {

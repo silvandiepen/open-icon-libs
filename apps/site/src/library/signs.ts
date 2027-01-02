@@ -1,5 +1,5 @@
 // Signs that can be put on an icon, and the icons made that way.
-import { combineIcons, IconExclamation, IconOff, SIGN_NAMES } from "open-icon/combine";
+import { combineIcons, IconExclamation, IconOff, SIGN_NAMES, type SignPlace } from "open-icon/combine";
 import type { IconData } from "open-icon/render";
 import { createIcon, type IconComponent } from "vue-open-icon/create";
 
@@ -31,12 +31,30 @@ export const signs: Sign[] = SIGN_NAMES.flatMap((name) => {
 
 const made = new Map<string, CombinedIcon>();
 
+/** Where a sign can be put: empty is the icon's own place. */
+export type Place = "" | SignPlace;
+
+const PLACES: { value: Place; label: string }[] = [
+  { value: "", label: "Default" },
+  { value: "top-left", label: "Top left" },
+  { value: "top-right", label: "Top right" },
+  { value: "bottom-left", label: "Bottom left" },
+  { value: "bottom-right", label: "Bottom right" },
+  { value: "middle", label: "Middle" },
+];
+
+/** The places an icon offers: the middle only where it has an open area. */
+export const placesFor = (icon: LibraryIcon): typeof PLACES => PLACES.filter(({ value }) => value !== "middle" || icon.data.sign?.middle);
+
+/** The corner a sign takes when none is chosen. */
+export const ownCorner = (icon: LibraryIcon): string => icon.data.sign?.at ?? "bottom-right";
+
 /** Made once per combination, so the component stays the same between renders. */
-export const combined = (icon: LibraryIcon, sign: Sign): CombinedIcon => {
-  const key = `${icon.name} ${sign.name}`;
+export const combined = (icon: LibraryIcon, sign: Sign, at: Place = ""): CombinedIcon => {
+  const key = `${icon.name} ${sign.name} ${at}`;
   let result = made.get(key);
   if (!result) {
-    const data = combineIcons(icon.data, sign.data);
+    const data = combineIcons(icon.data, sign.data, { at: at || undefined });
     result = { data, component: createIcon(data) };
     made.set(key, result);
   }

@@ -200,7 +200,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "eject",
@@ -377,7 +378,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "top-right", "scale": 0.82, "edge": [68, 4] }
   },
   {
     "id": "joystick",
@@ -501,7 +503,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "shift-key",
@@ -631,7 +634,8 @@
     },
     "animations": [
       "shake"
-    ]
+    ],
+    "sign": {}
   },
   {
     "id": "battery",

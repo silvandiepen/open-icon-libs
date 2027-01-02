@@ -8,7 +8,7 @@ The `2.0` branch is preparing a free, open-source icon system with curated metad
 dependable styling, optional micro-animations, minimal per-icon imports and migration tools.
 See the [beta roadmap](docs/2.0/PLAN.md) and [manifest contract](catalog/README.md).
 
-The catalogue holds 1309 icons with validation and metadata search tests, and is generated into
+The catalogue holds 1168 icons with validation and metadata search tests, and is generated into
 components and data for the `open-icon`, Vue and React packages. The API and website **do not yet
 consume it**.
 No icon has received 2.0 visual approval and no 2.0 animation is advertised as implemented.
@@ -42,6 +42,11 @@ It is an editorial gate, not a substitute for the planned integration and visual
 - `open-icon-svg`: choose this when you only need raw packaged SVG files.
 - `open-icon-transform`: choose this when you need direct programmatic SVG transformation outside Vite.
 - `vite-plugin-open-icon`: choose this when your app uses Vite and you want transform-at-import behavior.
+
+An icon with a sign, such as a folder with a plus or a crossed-out bell, is built by `combineIcons` from
+`open-icon/combine`. Common ones are ready in `open-icon/combined`, `vue-open-icon/combined` and
+`react-open-icon/combined` (`IconFolderAdd`, `IconFileEyeCorner`). See
+[the migration guide](docs/2.0/MIGRATING.md#icons-with-a-sign-are-no-longer-drawn).
 
 Most projects combine packages:
 

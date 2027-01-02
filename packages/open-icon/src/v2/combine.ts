@@ -1,10 +1,12 @@
-import type { IconData, IconNode } from './icon.model.js';
+import type { IconData, IconNode, SignPlace } from './icon.model.js';
 
-export type SignCorner = 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right';
+export type { SignCorner, SignPlace, SignPlacement } from './icon.model.js';
 
 export interface CombineOptions {
-	/** Corner of the base that the sign sits on. Defaults to what looks best on that base. Ignored by `IconOff`. */
-	at?: SignCorner;
+	/** Where the sign sits. Defaults to the corner that looks best on that base; `middle` leaves the base whole. Ignored by `IconOff`. */
+	at?: SignPlace;
+	/** Name of the result. Defaults to both names, such as `folder-add`. */
+	name?: string;
 }
 
 /** A length that grows with the line width: `[fixed, per unit of width, level line the cut stops at]`. */
@@ -32,7 +34,7 @@ const SIGNS: Record<string, [number, number, number, number, number, 0 | 1, Roun
 	add: [0.5, 36, 36, 9, 9, 0],
 	minus: [0.5, 36, 36, 9, 9, 0],
 	close: [0.65, 36, 36, 9, 9, 0],
-	check: [0.6, 38.25, 33.75, 10, 10, 0],
+	check: [0.52, 36, 37.5, 11.5, 7.5, 0],
 	// Narrow signs claim more width, or their upright line reads as a piece of the base's side.
 	'arrow-up': [0.55, 36, 36, 12, 12.375, 0],
 	'arrow-down': [0.55, 36, 36, 12, 12.375, 0],
@@ -43,6 +45,23 @@ const SIGNS: Record<string, [number, number, number, number, number, 0 | 1, Roun
 	edit: [0.6, 36, 36, 11, 11, 1, [[-11, 11, 0], [-9.5, 4, 0], [6, -9.5, 2], [9.5, -6, 2], [-4, 9.5, 0]]],
 	help: [0.65, 36, 38.25, 12, 10.25, 1],
 	exclamation: [0.65, 36, 38.25, 12, 10.25, 0],
+	info: [0.65, 33.75, 38.25, 12, 10.25, 0],
+	eye: [0.6, 36, 36, 12, 8, 1, [[-12, 0, 0], [0, -6, 2.5], [0, 6, 2.5], [12, 0, 0]]],
+	'eye-off': [0.55, 36, 36, 11, 10, 1, [[-11, 0, 0], [10, -10, 0], [0, 5, 2.5], [-10, 10, 0], [11, 0, 0]]],
+	'heart-broken': [0.6, 36, 36, 13, 11, 1, [[-6, -4, 7], [6, -4, 7], [0, 11, 0]]],
+	user: [0.55, 36, 38.25, 8.75, 11, 1, [[0, -6, 5], [-6, 4, 3], [6, 4, 3], [-6, 8, 2.5], [6, 8, 2.5]]],
+	shield: [0.4, 36, 36, 9.75, 10.75, 1, [[-9, -6, 1], [0, -10, 1], [9, -6, 1], [-7, 4, 2], [7, 4, 2], [0, 10, 0]]],
+};
+
+/** What `motion="own"` does with a sign on a base. The others, and the slash, give the usual pulse. */
+const MOTIONS: Record<string, IconData['own']> = {
+	add: 'pop', check: 'pop', star: 'pop',
+	heart: 'beat',
+	close: 'shake', exclamation: 'shake', 'heart-broken': 'shake',
+	edit: 'wiggle', help: 'wiggle', search: 'wiggle',
+	eye: 'blink', 'eye-off': 'fade',
+	minus: 'shrink',
+	'arrow-up': 'nudge-up', 'arrow-down': 'nudge-down',
 };
 
 /** The names of the signs that `combineIcons` accepts. `off` is the slash, `IconOff`. */
@@ -63,77 +82,6 @@ export const IconOff: IconData = {
 	// Long enough to cover the corner of a square drawing, which would otherwise stick out beside it.
 	nodes: [{ tag: 'line', geometry: { x1: '62', y1: '10', x2: '10', y2: '62' }, stroke: 'line' }],
 };
-
-type Detail = (node: IconNode) => boolean;
-
-const accent: Detail = ({ stroke }) => stroke === 'accent';
-
-interface Base {
-	at?: SignCorner;
-	scale?: number;
-	/** Where the sign's outer corner goes in the usual corner, instead of 6 units from the edge. */
-	edge?: [number, number];
-	/** Shapes with this tag are not cut in the usual corner: the sign stays clear of them. */
-	whole?: IconNode['tag'];
-	/** Details the cut would leave in pieces, in the usual corner. */
-	without?: Detail;
-	/** A level line of the base that no sign reaches. The cut stops short of it. */
-	level?: number;
-}
-
-/** Bases where the standard place, bottom right with the sign's outside at 66, looks bad. */
-const BASES: Record<string, Base> = {
-	// The clapper is at the bottom, as are the cart's wheels.
-	bell: { at: 'top-right' },
-	// Higher and smaller, so the cut stays above the bottom of the basket.
-	'shopping-cart': { at: 'top-right', scale: 0.82, edge: [66, 4], level: 34.5 },
-	// Lower or further out, so the cut crosses these lines squarely instead of running along them.
-	user: { scale: 0.9, edge: [68, 65] },
-	camera: { scale: 0.82, edge: [68, 68], whole: 'circle' },
-	// The line across the folder.
-	folder: { level: 31.5 },
-	mail: { scale: 0.9, edge: [68, 68] },
-	lock: { scale: 0.9, edge: [66, 68] },
-	unlock: { scale: 0.9, edge: [66, 68] },
-	clock: { scale: 0.82, edge: [63, 66] },
-	wifi: { scale: 0.9, edge: [68, 66] },
-	warning: { scale: 0.9, edge: [66, 66] },
-	upload: { scale: 0.9, edge: [68, 68] },
-	users: { scale: 0.9, edge: [63, 66] },
-	heart: { edge: [63, 60] },
-	// The sign takes the place of the right bar.
-	trash: {
-		scale: 0.82,
-		edge: [66, 68],
-		without: (node) => accent(node) && node.tag === 'line' && Number(node.geometry.x1) > 38,
-	},
-	// The clasp is on the right, and cutting it out would leave its hole in the fill.
-	wallet: { at: 'bottom-left' },
-	// Everything inside the outline of a SIM card is its chip.
-	'sim-card': { without: ({ tag }) => tag !== 'path' },
-	// Lower and smaller, so the stand's right side is not left as a loose dash.
-	microphone: { scale: 0.82, edge: [68, 68] },
-	// The mouthpiece is bottom right; cut there it leaves a sharp sliver.
-	phone: { at: 'top-right' },
-	// The waves fill the right side and would be left as crumbs. Under the dot nothing is drawn.
-	nfc: { at: 'bottom-left', scale: 0.82, edge: [4, 68] },
-	'shield-check': { scale: 0.82, edge: [63, 68] },
-	// The sign takes the place of the last bar.
-	'chart-bar': { without: ({ tag, geometry }) => tag === 'rect' && Number(geometry.x) > 45 },
-	// The door stays whole on this side.
-	home: { at: 'bottom-left' },
-};
-
-/**
- * Bases whose slash runs from the top left instead. Most are drawn along the usual slash, which would swallow
- * them; on a file it keeps the folded corner whole.
- */
-const FALLING =
-	' airplane bone carrot chart-growth chart-growth-curve chart-line chart-scatter drumstick edit-underline eraser eyedropper file file-text ' +
-	'guitar highlighter key-diagonal leaf-curved link magic-wand paperclip pill pin-tilted plaster portafilter rocket ruler screwdriver shovel ' +
-	'spyglass stairs stairs-down stairs-up surfboard sword syringe test-tube unlink wrench ';
-
-const placeOf = ({ name }: IconData) => (Object.hasOwn(BASES, name) ? BASES[name] : undefined);
 
 const round = (value: number): number => Math.round(value * 1000) / 1000 || 0;
 
@@ -214,11 +162,11 @@ type Clear = (x: number, y: number, size: number) => number;
 
 /**
  * Cuts the base. Parts stop moving, or the cut would move with them. Half a dot looks like a mistake, so a dot
- * is only shown at the widths that leave it whole.
+ * is only shown at the widths that leave it whole. In the base's own place, shapes it marks are left out or whole.
  */
-const cutBase = (base: IconData, points: Point[], clear: Clear, { without, whole }: { without?: Detail; whole?: IconNode['tag'] }): IconNode[] =>
-	base.nodes.flatMap(({ part: _, ...node }): IconNode[] => {
-		if (without?.(node)) return [];
+const cutBase = (base: IconData, points: Point[], clear: Clear, usual: boolean): IconNode[] =>
+	base.nodes.flatMap(({ part: _, drop, whole, inner, ...node }): IconNode[] => {
+		if (usual && drop) return [];
 		const { dot, geometry, width = 1, from = 0, until = Infinity } = node;
 		const limit = dot ? Math.floor(clear(Number(geometry.x1), Number(geometry.y1), width / 2) * 2 + 1) / 2 : Infinity;
 		// Gone at every width it would show at, or too thin to be worth keeping.
@@ -226,13 +174,13 @@ const cutBase = (base: IconData, points: Point[], clear: Clear, { without, whole
 		// A shape the sign stays clear of is left whole: a cut that only grazes it leaves a sliver.
 		// The cut of a clock hand would turn with it, so a cut hand stays where it is drawn.
 		const { hand: _hand, ...still } = node;
-		const kept = node.tag === whole ? node : { ...still, cut: clip(points, geometry.transform) };
+		const kept = usual && whole ? node : { ...still, cut: clip(points, geometry.transform) };
 		return [limit <= 8 && limit < until ? { ...kept, until: limit } : kept];
 	});
 
 /** Crosses an icon out with a slash, such as `bell-off`. */
-const crossOut = (base: IconData): IconData => {
-	const mirror = FALLING.includes(` ${base.name} `);
+const crossOut = (base: IconData, name = `${base.name}-off`): IconData => {
+	const mirror = base.sign?.slash === 'down';
 	const flip = (x: number): number => (mirror ? 72 - x : x);
 	// The slash runs from the top right to the bottom left, where x + y is 72. Mirrored bases swap left and right.
 	// The cut is on its lower side only: a piece above it stays joined to the slash, so no crumbs float.
@@ -258,32 +206,50 @@ const crossOut = (base: IconData): IconData => {
 		...IconOff.nodes[0],
 		geometry: { x1: String(flip(62)), y1: '10', x2: String(flip(10)), y2: '62' },
 	};
-	return { name: `${base.name}-off`, nodes: [...cutBase(base, shown, clear, {}), slash] };
+	return { name, nodes: [...cutBase(base, shown, clear, false), slash] };
 };
+
+/**
+ * A sign inside a base leaves it whole, but for the shapes the base marks. The sign is drawn in lines only, all
+ * in the line colour: an accent or a second fill gets lost on the filled base.
+ */
+const inMiddle = (base: IconNode[], sign: IconNode[]): IconNode[] => [
+	...base.flatMap(({ part: _, drop, whole, inner, ...node }) => (inner ? [] : [node])),
+	...sign.flatMap((node): IconNode[] => {
+		if (node.fill === 'line') return [node];
+		const { fill: _, ...lines } = node;
+		// A closed sign stops growing where the old drawings stopped, so it stays open at the heavy widths.
+		return node.stroke ? [{ ...lines, stroke: 'line', ...(lines.max ? { max: 5 } : {}) }] : [];
+	}),
+];
 
 /**
  * Puts a sign on a corner of a base icon and cuts the base around it. The result is a normal icon,
  * named after both, such as `folder-add`. With `IconOff` the sign is a slash across the whole base.
  */
-export const combineIcons = (base: IconData, sign: IconData, { at }: CombineOptions = {}): IconData => {
-	if (sign.name === 'off') return crossOut(base);
+export const combineIcons = (base: IconData, sign: IconData, { at, name }: CombineOptions = {}): IconData => {
+	if (sign.name === 'off') return crossOut(base, name);
 	const spec = Object.hasOwn(SIGNS, sign.name) ? SIGNS[sign.name] : undefined;
 	if (!spec) {
 		throw new Error(`"${sign.name}" can't be used as a sign: it does not stay readable that small. Use one of ${SIGN_NAMES.join(', ')}.`);
 	}
-	const own = placeOf(base);
-	const smaller = own?.scale ?? 1;
+	const own = base.sign ?? {};
+	const middle = at === 'middle' ? own.middle : undefined;
+	if (at === 'middle' && !middle) throw new Error(`"${base.name}" has no open area for a sign in the middle.`);
 	const [, x, y, , , outline, shape] = spec;
+	// The sizes of the signs fit an area of 12 units from its middle. Closed signs have more room there than in a corner.
+	const smaller = middle ? Math.min(1, middle[2] / 12) * (outline ? 1.1 : 1) : own.scale ?? 1;
 	const [scale, halfWidth, halfHeight] = [spec[0], spec[3], spec[4]].map((value) => value * smaller);
-	const corner = at ?? own?.at ?? 'bottom-right';
+	const standard = own.at ?? 'bottom-right';
+	const corner = at === undefined || at === 'middle' ? standard : at;
 	const right = corner.endsWith('right') ? 1 : -1;
 	const down = corner.startsWith('bottom') ? 1 : -1;
-	const usual = corner === (own?.at ?? 'bottom-right');
-	const [edgeX, edgeY] = (usual && own?.edge) || [36 + right * 30, 36 + down * 30];
-	const cx = edgeX - right * halfWidth;
-	const cy = edgeY - down * halfHeight;
+	const usual = corner === standard;
+	const [edgeX, edgeY] = (usual && own.edge) || [36 + right * 30, 36 + down * 30];
+	const cx = middle ? middle[0] : edgeX - right * halfWidth;
+	const cy = middle ? middle[1] : edgeY - down * halfHeight;
 
-	const limit: Linear[2] = own?.level === undefined ? undefined : [down > 0 ? 'max' : 'min', own.level];
+	const limit: Linear[2] = own.level === undefined ? undefined : [down > 0 ? 'max' : 'min', own.level];
 	// A closed sign has half a line on every side; an open one only sticks out where a cap does.
 	const factor = GAP_PER_WIDTH + (outline ? 0.5 : 0.25);
 	// Worked out as if the sign is in the bottom right corner, then mirrored.
@@ -325,12 +291,16 @@ export const combineIcons = (base: IconData, sign: IconData, { at }: CombineOpti
 		.map(({ part: _, ...node }): IconNode => {
 			if (node.geometry.transform) throw new Error(`"${sign.name}" can't be used as a sign: a shape of it has a transform.`);
 			const capped = node.stroke && !node.dot && (outline || sign.name.startsWith('arrow'));
+			// A ring this small closes up: the pupil of the eye is a filled dot.
+			const pupil = sign.name === 'eye' && node.tag === 'circle';
 			return {
-				...node,
-				geometry: place(node, scale, cx - x * scale, cy - y * scale),
-				...(capped ? { max: Math.min(node.max ?? SIGN_MAX, SIGN_MAX) } : {}),
+				...(pupil ? { tag: node.tag, fill: 'line' as const } : node),
+				geometry: place(pupil ? { ...node, geometry: { ...node.geometry, r: '5' } } : node, scale, cx - x * scale, cy - y * scale),
+				...(capped && !pupil ? { max: Math.min(node.max ?? SIGN_MAX, SIGN_MAX) } : {}),
+				// The eye's path can close with a hair of a segment, and a sharp join there shoots out.
+				...(capped && !pupil && sign.name.startsWith('eye') ? { join: 'round' as const } : {}),
 			};
 		});
 
-	return { name: `${base.name}-${sign.name}`, nodes: [...cutBase(base, points, clear, (usual && own) || {}), ...signNodes] };
+	return { name: name ?? `${base.name}-${sign.name}`, own: MOTIONS[sign.name], nodes: middle ? inMiddle(base.nodes, signNodes) : [...cutBase(base, points, clear, usual), ...signNodes] };
 };

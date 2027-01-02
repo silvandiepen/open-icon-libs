@@ -22,7 +22,8 @@
         "Detailed grid needs review at 16, 20 and 24 CSS pixels."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "calendar-dots",
@@ -71,7 +72,8 @@
         "Known defect: transformed hands have no stroke; requires repair before approval."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [63, 66] }
   },
   {
     "id": "timer",

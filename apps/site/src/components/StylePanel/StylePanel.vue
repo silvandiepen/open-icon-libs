@@ -2,6 +2,7 @@
 import { useBemm } from "bemm";
 
 import ColorSetting from "@/components/ColorSetting";
+import SegmentedControl from "@/components/SegmentedControl";
 import { DRAWING_COLORS, LIMITS, useIconSettings } from "@/composables/useIconSettings/useIconSettings";
 
 const bemm = useBemm("style-panel", { includeBaseClass: true });
@@ -39,18 +40,8 @@ const JOINS = [
       <span>Fill opacity</span><output :class="bemm('value')">{{ Math.round(settings.fillOpacity * 100) }}%</output>
       <input v-model.number="settings.fillOpacity" type="range" name="fill-opacity" :class="bemm('input')" min="0" max="1" step="0.05" />
     </label>
-    <fieldset :class="bemm('choice')">
-      <legend :class="bemm('legend')">Line ends</legend>
-      <label v-for="cap in CAPS" :key="cap.value" :class="bemm('option')">
-        <input v-model="settings.cap" type="radio" name="cap" :value="cap.value" class="visually-hidden" /><span>{{ cap.label }}</span>
-      </label>
-    </fieldset>
-    <fieldset :class="bemm('choice')">
-      <legend :class="bemm('legend')">Corners</legend>
-      <label v-for="join in JOINS" :key="join.value" :class="bemm('option')">
-        <input v-model="settings.join" type="radio" name="join" :value="join.value" class="visually-hidden" /><span>{{ join.label }}</span>
-      </label>
-    </fieldset>
+    <SegmentedControl v-model="settings.cap" legend="Line ends" :options="CAPS" />
+    <SegmentedControl v-model="settings.join" legend="Corners" :options="JOINS" />
     <div :class="bemm('actions')">
       <button type="button" class="button" @click="Object.assign(settings, DRAWING_COLORS)">Original colours</button>
       <button type="button" class="button" :disabled="!changed" @click="reset">Reset</button>
@@ -86,44 +77,6 @@ const JOINS = [
     display: grid;
     grid-template-columns: 1fr 1fr;
     font-weight: 500;
-  }
-
-  &__choice {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.25rem;
-    margin: 0;
-    padding: 0.25rem;
-    border: 0;
-    border-radius: var(--border-radius);
-    background: var(--color-tint);
-  }
-
-  &__legend {
-    float: left;
-    grid-column: 1 / -1;
-    padding: 0.25rem 0.5rem;
-    font-weight: 500;
-  }
-
-  &__option span {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 2.5rem;
-    border-radius: 0.5rem;
-    font-size: 0.9375rem;
-    white-space: nowrap;
-    cursor: pointer;
-  }
-
-  &__option input:checked + span {
-    background: var(--color-yellow);
-    color: var(--color-ink);
-  }
-
-  &__option input:focus-visible + span {
-    outline: 3px solid var(--color-foreground);
   }
 
   &__actions {

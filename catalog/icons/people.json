@@ -746,7 +746,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.9, "edge": [68, 65] }
   },
   {
     "id": "user-add",
@@ -790,30 +791,6 @@
     "aliases": [],
     "family": "user",
     "state": "add-badge",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
-    "id": "user-add-corner",
-    "name": "user-add-corner",
-    "label": "User add corner",
-    "description": "A person with a plus sign beside the head.",
-    "source": "ui/user-add-2.svg",
-    "category": "people",
-    "tags": [
-      "invite",
-      "new",
-      "account"
-    ],
-    "aliases": [],
-    "family": "user",
-    "state": "add-corner",
     "direction": "none",
     "quality": {
       "status": "pending",
@@ -875,30 +852,6 @@
     "animations": []
   },
   {
-    "id": "user-heart-corner",
-    "name": "user-heart-corner",
-    "label": "User heart corner",
-    "description": "A person with a heart cut into the shoulder.",
-    "source": "ui/user-heart-2.svg",
-    "category": "people",
-    "tags": [
-      "favorite",
-      "follow",
-      "partner"
-    ],
-    "aliases": [],
-    "family": "user",
-    "state": "heart-corner",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
     "id": "user-shield",
     "name": "user-shield",
     "label": "User shield",
@@ -915,30 +868,6 @@
     ],
     "family": "user",
     "state": "shield",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
-    "id": "user-shield-corner",
-    "name": "user-shield-corner",
-    "label": "User shield corner",
-    "description": "A person with a shield cut into the shoulder.",
-    "source": "ui/user-shield-2.svg",
-    "category": "people",
-    "tags": [
-      "admin",
-      "protected",
-      "privacy"
-    ],
-    "aliases": [],
-    "family": "user",
-    "state": "shield-corner",
     "direction": "none",
     "quality": {
       "status": "pending",
@@ -999,30 +928,6 @@
     "animations": []
   },
   {
-    "id": "user-x-corner",
-    "name": "user-x-corner",
-    "label": "User x corner",
-    "description": "A person with a cross beside the head.",
-    "source": "ui/user-delete-2.svg",
-    "category": "people",
-    "tags": [
-      "delete",
-      "remove",
-      "account"
-    ],
-    "aliases": [],
-    "family": "user",
-    "state": "x-corner",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
     "id": "users",
     "name": "users",
     "label": "Users",
@@ -1044,7 +949,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.9, "edge": [63, 66] }
   },
   {
     "id": "wheelchair",
@@ -1285,7 +1191,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "ear",

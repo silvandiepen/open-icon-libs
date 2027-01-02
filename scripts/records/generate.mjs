@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadManifest } from '../catalog/manifest.mjs';
 import { parseSource } from './geometry.mjs';
+import { withPlacement } from './placement.mjs';
 import { minifyCss } from '../../packages/open-icon-motion/scripts/generate.mjs';
 import { readMovements, readRules, suggestMotion } from './motion.mjs';
 
@@ -75,14 +76,41 @@ export const withMotion = async (records) => {
 	});
 };
 
+/** The icons that are a sign on a base, ready-made: `catalog/combined.json` says which. */
+export const loadCombined = async () => JSON.parse(await readFile(path.join(root, 'catalog/combined.json'), 'utf8'));
+
+/** A module per ready-made icon and an index, for open-icon, Vue and React. The data is built when imported, not drawn. */
+export const renderCombined = (combined, icons) => {
+	const files = {};
+	const names = new Set(icons.map(({ name }) => name));
+	for (const [name, [base, sign, at]] of Object.entries(combined)) {
+		if (names.has(name)) throw new Error(`${name}: both a drawing and a combined icon`);
+		// The exclamation mark and the slash have no drawing of their own.
+		const own = sign === 'exclamation' || sign === 'off';
+		if (!names.has(base) || !(own || names.has(sign))) throw new Error(`${name}: needs the icons ${base} and ${sign}`);
+		const component = exportName(name);
+		const parts = own ? `combineIcons, ${exportName(sign)}` : 'combineIcons';
+		const imports = `import { ${parts} } from '../combine.js';\nimport type { IconData } from '../icon.model.js';\nimport { ${exportName(base)} } from '../icons/${base}.js';\n${own ? '' : `import { ${exportName(sign)} } from '../icons/${sign}.js';\n`}`;
+		files[`packages/open-icon/src/v2/combined/${name}.ts`] =
+			`${HEADER}${imports}\nexport const ${component}: IconData = /*#__PURE__*/ combineIcons(${exportName(base)}, ${exportName(sign)}, { ${at ? `at: '${at}', ` : ''}name: '${name}' });\n`;
+		for (const framework of ['vue', 'react']) {
+			files[`packages/${framework}-open-icon/src/v2/combined/${name}.ts`] =
+				`${HEADER}import { ${component} as icon } from 'open-icon/combined/${name}';\nimport { createIcon } from '../createIcon.js';\n\nexport const ${component} = /*#__PURE__*/ createIcon(icon);\n`;
+		}
+	}
+	const index = Object.keys(combined).sort().map((name) => `export { ${exportName(name)} } from './${name}.js';`).join('\n');
+	for (const name of ['open-icon', 'vue-open-icon', 'react-open-icon']) files[`packages/${name}/src/v2/combined/index.ts`] = `${HEADER}${index}\n`;
+	return files;
+};
+
 /** One folder per package: a module per icon and an index that only re-exports them. */
 export const renderPackages = (icons) => {
 	const files = {};
 	const index = icons.map(({ name }) => `export { ${exportName(name)} } from './${name}.js';`).sort().join('\n');
-	for (const { name, own, nodes } of icons) {
+	for (const { name, own, sign, nodes } of icons) {
 		const component = exportName(name);
 		files[`packages/open-icon/src/v2/icons/${name}.ts`] =
-			`${HEADER}import type { IconData } from '../icon.model.js';\n\nexport const ${component}: IconData = ${JSON.stringify({ name, own, nodes })};\n`;
+			`${HEADER}import type { IconData } from '../icon.model.js';\n\nexport const ${component}: IconData = ${JSON.stringify({ name, own, sign, nodes })};\n`;
 		for (const framework of ['vue', 'react']) {
 			files[`packages/${framework}-open-icon/src/v2/icons/${name}.ts`] =
 				`${HEADER}import { ${component} as icon } from 'open-icon/icons/${name}';\nimport { createIcon } from '../createIcon.js';\n\nexport const ${component} = /*#__PURE__*/ createIcon(icon);\n`;
@@ -99,7 +127,8 @@ export const renderPackages = (icons) => {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 	const records = await loadRecords();
-	const files = renderPackages(await withMotion(records));
+	const icons = (await withMotion(records)).map(withPlacement);
+	const files = { ...renderPackages(icons), ...renderCombined(await loadCombined(), icons) };
 	// One stylesheet for icons: the general movements and those of parts.
 	const general = await readFile(path.join(root, 'packages/open-icon-motion/src/motion.css'), 'utf8');
 	const parts = await readFile(path.join(root, 'packages/open-icon/src/v2/icon-motion.css'), 'utf8');

@@ -39,6 +39,36 @@ describe("snippet", () => {
     expect(off).toContain('import { combineIcons, IconOff } from "open-icon/combine";');
   });
 
+  it.each(FRAMEWORKS)("imports an icon that is its own sign once in the %s code", (framework) => {
+    const code = snippet(framework, bell, DEFAULTS, { name: "bell", exportName: "IconBell", from: "open-icon/icons/bell" });
+    expect(code.match(/import \{ IconBell \}/g)).toHaveLength(1);
+    expect(code).toContain(framework === "wc" ? "icons: [IconBell]," : "combineIcons(IconBell, IconBell)");
+  });
+
+  it.each(FRAMEWORKS)("keeps the names apart for an exclamation mark on the exclamation icon in the %s code", (framework) => {
+    const icon = { name: "exclamation", exportName: "IconExclamation", label: "Exclamation" };
+    const code = snippet(framework, icon, DEFAULTS, { name: "exclamation", exportName: "IconExclamation", from: "open-icon/combine" });
+    const imported = [...code.matchAll(/import \{ ([^}]+) \}/g)].flatMap(([, names]) => names.split(", ").map((name) => name.split(" as ").at(-1)));
+    expect(new Set(imported).size).toBe(imported.length);
+    expect(code).toContain(framework === "wc" ? 'sign="exclamation"' : "combineIcons(IconExclamation, IconExclamationSign)");
+  });
+
+  it.each(FRAMEWORKS)("imports a ready-made combination in one line in the %s code", (framework) => {
+    const ready = { name: "file-add", exportName: "IconFileAdd", label: "File", from: "combined/file-add" };
+    const code = snippet(framework, ready, DEFAULTS);
+    const library = { vue: "vue-open-icon", react: "react-open-icon", angular: "open-icon", wc: "open-icon" }[framework];
+    expect(code).toContain(`import { IconFileAdd } from "${library}/combined/file-add";`);
+    expect(code).not.toContain("combineIcons");
+    if (framework === "wc") expect(code).toContain('name="file-add"');
+  });
+
+  it.each(FRAMEWORKS)("puts the chosen place in the %s code", (framework) => {
+    const add = { name: "add", exportName: "IconAdd", from: "open-icon/icons/add" };
+    const code = snippet(framework, bell, DEFAULTS, add, undefined, "top-left");
+    expect(code).toContain(framework === "wc" ? 'sign-at="top-left"' : 'combineIcons(IconBell, IconAdd, { at: "top-left" })');
+    expect(snippet(framework, bell, DEFAULTS, add)).not.toContain("at:");
+  });
+
   it.each(FRAMEWORKS)("adds the movement and its styles to the %s code", (framework) => {
     const code = snippet(framework, bell, DEFAULTS, undefined, "own");
     expect(code).toContain('motion="own"');
