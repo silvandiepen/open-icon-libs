@@ -102,7 +102,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "top-right", "scale": 0.82, "edge": [68, 4] }
   },
   {
     "id": "baggage-belt",
@@ -980,7 +981,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "map-streets-marker",
@@ -1080,7 +1082,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "slash": "down" }
   },
   {
     "id": "route",
@@ -1644,7 +1647,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "passport",

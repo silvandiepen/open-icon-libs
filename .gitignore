@@ -11,5 +11,6 @@ apps/*/dist
 packages/open-icon/src/generated/icons
 packages/open-icon/src/generated/openIconLoaders.generated.ts
 packages/*/src/v2/icons
+packages/*/src/v2/combined
 packages/open-icon/src/v2/generated
 packages/open-icon-motion/src/generated

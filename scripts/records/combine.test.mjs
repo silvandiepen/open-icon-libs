@@ -1,5 +1,6 @@
 // Checks combined icons in the built packages. Run a build first.
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -41,7 +42,7 @@ const inner = (cut, width) => corners(cut, width).filter(([x, y]) => x > 0 && x 
 test('every sign makes an icon on every base', () => {
 	for (const base of Object.values(all)) {
 		for (const sign of signs) {
-			for (const at of ['top-left', 'top-right', 'bottom-left', 'bottom-right']) {
+			for (const at of ['top-left', 'top-right', 'bottom-left', 'bottom-right', ...(base.sign?.middle ? ['middle'] : [])]) {
 				const icon = combineIcons(base, sign, { at });
 				assert.equal(icon.name, `${base.name}-${sign.name}`);
 				assert.doesNotMatch(toSvg(icon), /NaN|Infinity|undefined| id=/);
@@ -70,10 +71,10 @@ test('the line of a sign weighs the same as the line of the base', () => {
 
 test('closed and narrow signs stop growing at weight 6, so they stay open', () => {
 	const strokes = (name) => combineIcons(IconFolder, signs.find((sign) => sign.name === name)).nodes.filter(({ cut, stroke, dot }) => !cut && stroke && !dot);
-	for (const name of ['heart', 'star', 'lock', 'search', 'edit', 'help', 'arrow-up', 'arrow-down']) {
-		assert.ok(strokes(name).every(({ max }) => max === 6), name);
+	for (const name of ['heart', 'star', 'lock', 'search', 'edit', 'help', 'arrow-up', 'arrow-down', 'eye', 'eye-off', 'heart-broken', 'user', 'shield']) {
+		assert.ok(strokes(name).every(({ max, fill }) => max === 6 || fill === 'line'), name);
 	}
-	for (const name of ['add', 'minus', 'close', 'check', 'exclamation']) {
+	for (const name of ['add', 'minus', 'close', 'check', 'exclamation', 'info']) {
 		assert.ok(strokes(name).every(({ max }) => max === undefined), name);
 	}
 });
@@ -94,7 +95,11 @@ test('a sign has its size in its own numbers, so no stylesheet transform can mov
 test('details that would be left in pieces go, in the light and the heavy drawing', () => {
 	const bars = (icon) => icon.nodes.filter(({ stroke, tag, cut, from }) => cut && tag === 'line' && stroke === 'accent' && from !== undefined).length;
 	assert.equal(bars(combineIcons(all.IconTrash, IconAdd)), bars(combineIcons(all.IconTrash, IconAdd, { at: 'top-left' })) - 1);
-	assert.ok(combineIcons(all.IconSimCard, IconAdd).nodes.filter(({ cut }) => cut).every(({ tag }) => tag === 'path'));
+	// What the build finds to be left in pieces is marked on the icon, and goes only where the sign is in its own place.
+	const dropped = all.IconCollapseTriangle.nodes.filter(({ drop }) => drop).length;
+	const cut = (options) => combineIcons(all.IconCollapseTriangle, IconAdd, options).nodes.filter((node) => node.cut).length;
+	assert.ok(dropped > 0);
+	assert.equal(cut(), cut({ at: 'top-left' }) - dropped);
 	// Beside the slash they stay: what is left of them is joined to it.
 	assert.equal(bars(combineIcons(all.IconTrash, IconOff)), all.IconTrash.nodes.filter(({ tag, stroke, from }) => tag === 'line' && stroke === 'accent' && from !== undefined).length);
 });
@@ -231,9 +236,120 @@ test('combining adds the two icons and a small function, and nothing for other i
 	const parts = "import { IconFolder } from 'open-icon/icons/folder'; import { IconAdd } from 'open-icon/icons/add';";
 	const without = await bundle(`${parts} console.log(IconFolder, IconAdd);`);
 	const code = await bundle(`${parts} import { combineIcons } from 'open-icon/combine'; console.log(combineIcons(IconFolder, IconAdd));`);
-	assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",(?:own:"[a-z-]+",)?nodes/g)].map(([, name]) => name).sort(), ['add', 'folder', 'off']);
+	assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",(?:own:"[a-z-]+",)?(?:sign:\{[^{}]*\},)?nodes/g)].map(([, name]) => name).sort(), ['add', 'folder', 'off']);
 	console.log(`combine bytes: ${code.length - without.length}`);
 	assert.ok(code.length - without.length < 6000, `combine adds ${code.length - without.length} bytes`);
 	const single = await bundle("export { IconBell } from 'vue-open-icon/icons/bell';", ['vue']);
 	assert.doesNotMatch(single, /polygon|view-box/);
+});
+
+// The places Sil accepted, each as the left and top of the plus, its width, the slash, and what is left out (-) or never cut (+).
+const APPROVED = {
+	'folder': '48,48 18 /',
+	'file': '48,48 18 \\',
+	'file-text': '48,48 18 \\',
+	'bell': '48,6 18 /',
+	'user': '51.8,48.8 16.2 /',
+	'users': '46.8,49.8 16.2 /',
+	'calendar': '48,48 18 /',
+	'mail': '51.8,51.8 16.2 /',
+	'shopping-cart': '51.24,4 14.76 /',
+	'cloud': '48,48 18 /',
+	'lock': '49.8,51.8 16.2 /',
+	'home': '6,48 18 /',
+	'camera': '53.24,53.24 14.76 / +2',
+	'trash': '51.24,53.24 14.76 / -2',
+	'wallet': '6,48 18 /',
+	'credit-card': '48,48 18 /',
+	'clipboard': '48,48 18 /',
+	'database': '48,48 18 /',
+	'shield': '48,48 18 /',
+	'phone': '48,6 18 /',
+	'speech-bubble': '48,48 18 /',
+	'clock': '48.24,51.24 14.76 /',
+	'map-marker': '48,48 18 /',
+	'tag': '48,48 18 /',
+	'bookmark': '48,48 18 /',
+	'package': '48,48 18 /',
+	'printer': '48,48 18 /',
+	'smartphone': '48,48 18 /',
+	'desktop': '48,48 18 /',
+	'image': '48,48 18 /',
+	'microphone': '53.24,53.24 14.76 /',
+	'wifi': '51.8,49.8 16.2 /',
+	'heart': '45,42 18 /',
+	'traffic-light': '48,48 18 /',
+	'router': '48,48 18 /',
+	'piggy-bank': '48,48 18 /',
+	'cash-register': '48,48 18 /',
+	'chart-bar': '48,48 18 /',
+	'rss': '48,48 18 /',
+	'nfc': '4,53.24 14.76 /',
+	'dumbbell': '48,48 18 /',
+	'glasses': '48,48 18 /',
+	'school': '48,48 18 /',
+	'kanban': '48,48 18 /',
+};
+
+test('the approved bases keep their places', () => {
+	for (const [name, expected] of Object.entries(APPROVED)) {
+		const base = all[`Icon${name.split('-').map((word) => word[0].toUpperCase() + word.slice(1)).join('')}`];
+		const [upright, level] = combineIcons(base, IconAdd).nodes.slice(-2).map(({ geometry }) => geometry);
+		const slash = combineIcons(base, IconOff).nodes.at(-1).geometry.x1 === '10' ? '\\' : '/';
+		const drop = base.nodes.filter((node) => node.drop).length;
+		const whole = base.nodes.filter((node) => node.whole).length;
+		const found = `${Number(level.x1)},${Number(upright.y1)} ${Math.round((level.x2 - level.x1) * 1000) / 1000} ${slash}${drop ? ` -${drop}` : ''}${whole ? ` +${whole}` : ''}`;
+		assert.equal(found, expected, name);
+	}
+});
+
+test('a sign in the middle sits in the open area and leaves the base whole', () => {
+	const icon = combineIcons(IconFile, IconAdd, { at: 'middle' });
+	assert.ok(icon.nodes.every(({ cut }) => !cut));
+	assert.equal(icon.nodes.length, IconFile.nodes.length + IconAdd.nodes.length);
+	assert.deepEqual(icon.nodes.at(-1).geometry, { x1: '27', y1: '45', x2: '45', y2: '45' });
+	assert.throws(() => combineIcons(all.IconMenu, IconAdd, { at: 'middle' }), /no open area/);
+});
+
+test('a sign in the middle is drawn in lines of the line colour, without what the base leaves out', () => {
+	for (const sign of signs.filter((sign) => sign !== IconOff)) {
+		const nodes = combineIcons(IconFolder, sign, { at: 'middle' }).nodes.slice(IconFolder.nodes.filter(({ inner }) => !inner).length);
+		assert.ok(nodes.every(({ stroke, fill }) => (stroke ? stroke === 'line' && (!fill || fill === 'line') : fill === 'line')), sign.name);
+	}
+	// The line across a folder goes in the middle, and only there.
+	const across = (options) => combineIcons(IconFolder, IconAdd, options).nodes.filter(({ tag, stroke }) => tag === 'line' && stroke === 'accent').length;
+	assert.deepEqual([across(), across({ at: 'middle' })], [1, 0]);
+});
+
+test('every retired drawing is a ready-made combination, under its old name', async () => {
+	const ready = JSON.parse(await readFile(new URL('../../catalog/combined.json', import.meta.url), 'utf8'));
+	const camel = (name) => `Icon${name.split('-').map((word) => word[0].toUpperCase() + word.slice(1)).join('')}`;
+	const index = await import('open-icon/combined');
+	assert.deepEqual(Object.keys(index).sort(), Object.keys(ready).map(camel).sort());
+	for (const [name, [base, sign, at]] of Object.entries(ready)) {
+		const part = (id) => ({ off: IconOff, exclamation: IconExclamation })[id] ?? all[camel(id)];
+		assert.equal(all[camel(name)], undefined, name);
+		assert.deepEqual(index[camel(name)], combineIcons(part(base), part(sign), { at, name }), name);
+	}
+	for (const pack of ['vue-open-icon', 'react-open-icon']) {
+		const one = await bundle(`export { IconFileAdd } from '${pack}/combined/file-add';`, ['vue', 'react']);
+		const from = await bundle(`export { IconFileAdd } from '${pack}/combined';`, ['vue', 'react']);
+		// One import brings one base and one sign, from the index too.
+		for (const code of [one, from]) {
+			assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",(?:own:"[a-z-]+",)?(?:sign:\{[^{}]*\},)?nodes/g)].map(([, name]) => name).filter((name) => name !== 'off').sort(), ['add', 'file'], pack);
+		}
+	}
+});
+
+test('the movement of a combination is that of its sign, ready-made or not', async () => {
+	const moving = (icon) => toSvg(icon, { motion: 'own' }).match(/data-motion="([^"]+)"/)[1];
+	assert.equal(moving(combineIcons(IconFile, all.IconHeart, { at: 'middle' })), 'beat');
+	assert.equal(moving(combineIcons(IconBell, IconAdd)), 'pop');
+	assert.equal(moving(combineIcons(IconBell, IconOff)), 'pulse');
+	const ready = await import('open-icon/combined');
+	assert.equal(moving(ready.IconFileHeart), 'beat');
+	assert.equal(moving(ready.IconFolderXCorner), 'shake');
+	assert.equal(moving(ready.IconNoteEye), 'blink');
+	assert.equal(moving(ready.IconPackageOut), 'nudge-up');
+	assert.equal(moving(ready.IconButtonInfo), 'pulse');
 });

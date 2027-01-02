@@ -250,7 +250,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "money-bag",
@@ -300,55 +301,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
-  },
-  {
-    "id": "package-in",
-    "name": "package-in",
-    "label": "Package in",
-    "description": "A box with an arrow going in.",
-    "source": "ui/box-in.svg",
-    "category": "commerce",
-    "tags": [
-      "delivery",
-      "receive",
-      "import"
-    ],
-    "aliases": [],
-    "family": "package",
-    "state": "in",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
-    "id": "package-out",
-    "name": "package-out",
-    "label": "Package out",
-    "description": "A box with an arrow going out.",
-    "source": "ui/box-out.svg",
-    "category": "commerce",
-    "tags": [
-      "delivery",
-      "ship",
-      "export"
-    ],
-    "aliases": [],
-    "family": "package",
-    "state": "out",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "package-stacking",
@@ -453,7 +407,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "top-right", "scale": 0.82, "edge": [66, 4], "level": 34.5 }
   },
   {
     "id": "shopping-cart-fast",
@@ -532,7 +487,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "tags",
@@ -582,7 +538,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "bottom-left" }
   },
   {
     "id": "wallet-flat",
@@ -786,7 +743,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "diamond",
@@ -865,7 +823,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "hanger",

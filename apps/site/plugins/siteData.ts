@@ -15,6 +15,7 @@ const ROOT = fileURLToPath(new URL("../../../", import.meta.url));
 const SOURCES = path.join(ROOT, "icons-src");
 const MANIFEST = path.join(ROOT, "catalog/manifest.json");
 const RENAMED = path.join(ROOT, "catalog/renamed.json");
+const COMBINED = path.join(ROOT, "catalog/combined.json");
 
 /** The 1.x drawing of one source file. */
 export const legacyDrawing = async (source: string): Promise<string> => {
@@ -55,16 +56,19 @@ export const loadSiteData = async (): Promise<SiteData> => {
 };
 
 /** Every 1.x icon with its drawing and what to use instead. */
-export const loadLegacyDrawings = async (): Promise<LegacyDrawing[]> =>
-  Promise.all(
+export const loadLegacyDrawings = async (): Promise<LegacyDrawing[]> => {
+  const combined: Record<string, [string, string, string?]> = JSON.parse(await readFile(COMBINED, "utf8"));
+  return Promise.all(
     (await readRenamed()).map(async ([old, { source, status, name, note }]) => ({
       name: old,
       status,
       replacement: name,
+      ...(status === "combined" ? { base: combined[name ?? ""]?.[0] } : {}),
       note,
       svg: await legacyDrawing(source),
     })),
   );
+};
 
 const MODULES: Record<string, () => Promise<unknown>> = {
   "virtual:site-data": loadSiteData,

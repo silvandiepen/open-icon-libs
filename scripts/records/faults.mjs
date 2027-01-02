@@ -223,7 +223,7 @@ const along = (points, distance) => {
 const shownAt = ({ from = 0, until = Infinity }, width) => width >= from && width < until;
 const halfWidth = ({ width: factor = 1, max = Infinity }, width) => (Math.min(width, max) * factor) / 2;
 
-const prepare = (node) => {
+export const prepare = (node) => {
 	const move = transform(node.geometry.transform);
 	return {
 		node,

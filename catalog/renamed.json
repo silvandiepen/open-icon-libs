@@ -2381,7 +2381,7 @@
   },
   "ui/board-add": {
     "source": "ui/board-add.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-add-corner"
   },
   "ui/board-multi": {
@@ -2426,7 +2426,7 @@
   },
   "ui/board-multiply-2": {
     "source": "ui/board-multiply-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-x-corner"
   },
   "ui/board-split-1-3-horizontal": {
@@ -2501,7 +2501,7 @@
   },
   "ui/board-subtract-2": {
     "source": "ui/board-subtract-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-minus-corner"
   },
   "ui/book": {
@@ -2541,7 +2541,7 @@
   },
   "ui/box-in": {
     "source": "ui/box-in.svg",
-    "status": "same",
+    "status": "combined",
     "name": "package-in"
   },
   "ui/box-line": {
@@ -2556,7 +2556,7 @@
   },
   "ui/box-out": {
     "source": "ui/box-out.svg",
-    "status": "same",
+    "status": "combined",
     "name": "package-out"
   },
   "ui/boy": {
@@ -2623,137 +2623,137 @@
   },
   "ui/button-add": {
     "source": "ui/button-add.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-add"
   },
   "ui/button-broken-heart": {
     "source": "ui/button-broken-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-heart-broken"
   },
   "ui/button-broken-heart-2": {
     "source": "ui/button-broken-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-heart-broken-corner"
   },
   "ui/button-check": {
     "source": "ui/button-check.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-check"
   },
   "ui/button-check-2": {
     "source": "ui/button-check-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-check-corner"
   },
   "ui/button-edit": {
     "source": "ui/button-edit.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-edit"
   },
   "ui/button-edit-2": {
     "source": "ui/button-edit-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-edit-corner"
   },
   "ui/button-exclamation-mark": {
     "source": "ui/button-exclamation-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-exclamation"
   },
   "ui/button-exclamation-mark-2": {
     "source": "ui/button-exclamation-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-exclamation-corner"
   },
   "ui/button-heart": {
     "source": "ui/button-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-heart"
   },
   "ui/button-heart-2": {
     "source": "ui/button-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-heart-corner"
   },
   "ui/button-info": {
     "source": "ui/button-info.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-info"
   },
   "ui/button-info-2": {
     "source": "ui/button-info-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-info-corner"
   },
   "ui/button-invisible": {
     "source": "ui/button-invisible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-eye-off"
   },
   "ui/button-invisible-2": {
     "source": "ui/button-invisible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-eye-off-corner"
   },
   "ui/button-multiply": {
     "source": "ui/button-multiply.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-x"
   },
   "ui/button-question-mark": {
     "source": "ui/button-question-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-help"
   },
   "ui/button-question-mark-2": {
     "source": "ui/button-question-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-help-corner"
   },
   "ui/button-search": {
     "source": "ui/button-search.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-search"
   },
   "ui/button-search-2": {
     "source": "ui/button-search-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-search-corner"
   },
   "ui/button-star": {
     "source": "ui/button-star.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-star"
   },
   "ui/button-star-2": {
     "source": "ui/button-star-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-star-corner"
   },
   "ui/button-subtract": {
     "source": "ui/button-subtract.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-minus"
   },
   "ui/button-user": {
     "source": "ui/button-user.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-user"
   },
   "ui/button-user-2": {
     "source": "ui/button-user-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-user-corner"
   },
   "ui/button-visible": {
     "source": "ui/button-visible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-eye"
   },
   "ui/button-visible-2": {
     "source": "ui/button-visible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "button-eye-corner"
   },
   "ui/calendar": {
@@ -3222,12 +3222,12 @@
   },
   "ui/file-add": {
     "source": "ui/file-add.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-add"
   },
   "ui/file-add-2": {
     "source": "ui/file-add-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-add-corner"
   },
   "ui/file-archive": {
@@ -3247,22 +3247,22 @@
   },
   "ui/file-broken-heart": {
     "source": "ui/file-broken-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-heart-broken"
   },
   "ui/file-broken-heart-2": {
     "source": "ui/file-broken-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-heart-broken-corner"
   },
   "ui/file-check": {
     "source": "ui/file-check.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-check"
   },
   "ui/file-check-2": {
     "source": "ui/file-check-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-check-corner"
   },
   "ui/file-cloud": {
@@ -3282,22 +3282,22 @@
   },
   "ui/file-edit": {
     "source": "ui/file-edit.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-edit"
   },
   "ui/file-edit-2": {
     "source": "ui/file-edit-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-edit-corner"
   },
   "ui/file-exclamation-mark": {
     "source": "ui/file-exclamation-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-exclamation"
   },
   "ui/file-exclamation-mark-2": {
     "source": "ui/file-exclamation-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-exclamation-corner"
   },
   "ui/file-graphs": {
@@ -3307,82 +3307,82 @@
   },
   "ui/file-heart": {
     "source": "ui/file-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-heart"
   },
   "ui/file-heart-2": {
     "source": "ui/file-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-heart-corner"
   },
   "ui/file-info": {
     "source": "ui/file-info.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-info"
   },
   "ui/file-info-2": {
     "source": "ui/file-info-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-info-corner"
   },
   "ui/file-invisible": {
     "source": "ui/file-invisible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-eye-off"
   },
   "ui/file-invisible-2": {
     "source": "ui/file-invisible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-eye-off-corner"
   },
   "ui/file-multiply": {
     "source": "ui/file-multiply.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-x"
   },
   "ui/file-question-mark": {
     "source": "ui/file-question-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-help"
   },
   "ui/file-question-mark-2": {
     "source": "ui/file-question-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-help-corner"
   },
   "ui/file-remove": {
     "source": "ui/file-remove.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-x-corner"
   },
   "ui/file-search": {
     "source": "ui/file-search.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-search"
   },
   "ui/file-search-2": {
     "source": "ui/file-search-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-search-corner"
   },
   "ui/file-star": {
     "source": "ui/file-star.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-star"
   },
   "ui/file-star-2": {
     "source": "ui/file-star-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-star-corner"
   },
   "ui/file-subtract": {
     "source": "ui/file-subtract.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-minus"
   },
   "ui/file-subtract-2": {
     "source": "ui/file-subtract-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-minus-corner"
   },
   "ui/file-text": {
@@ -3402,22 +3402,22 @@
   },
   "ui/file-user": {
     "source": "ui/file-user.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-user"
   },
   "ui/file-user-2": {
     "source": "ui/file-user-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-user-corner"
   },
   "ui/file-visible": {
     "source": "ui/file-visible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-eye"
   },
   "ui/file-visible-2": {
     "source": "ui/file-visible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "file-eye-corner"
   },
   "ui/flag-1": {
@@ -3447,152 +3447,152 @@
   },
   "ui/folder-add": {
     "source": "ui/folder-add.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-add"
   },
   "ui/folder-add-2": {
     "source": "ui/folder-add-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-add-corner"
   },
   "ui/folder-broken-heart": {
     "source": "ui/folder-broken-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-heart-broken"
   },
   "ui/folder-broken-heart-2": {
     "source": "ui/folder-broken-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-heart-broken-corner"
   },
   "ui/folder-check": {
     "source": "ui/folder-check.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-check"
   },
   "ui/folder-check-2": {
     "source": "ui/folder-check-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-check-corner"
   },
   "ui/folder-edit": {
     "source": "ui/folder-edit.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-edit"
   },
   "ui/folder-edit-2": {
     "source": "ui/folder-edit-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-edit-corner"
   },
   "ui/folder-exclamation-mark": {
     "source": "ui/folder-exclamation-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-exclamation"
   },
   "ui/folder-exclamation-mark-2": {
     "source": "ui/folder-exclamation-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-exclamation-corner"
   },
   "ui/folder-heart": {
     "source": "ui/folder-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-heart"
   },
   "ui/folder-heart-2": {
     "source": "ui/folder-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-heart-corner"
   },
   "ui/folder-info": {
     "source": "ui/folder-info.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-info"
   },
   "ui/folder-info-2": {
     "source": "ui/folder-info-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-info-corner"
   },
   "ui/folder-invisible": {
     "source": "ui/folder-invisible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-eye-off"
   },
   "ui/folder-invisible-2": {
     "source": "ui/folder-invisible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-eye-off-corner"
   },
   "ui/folder-multiply": {
     "source": "ui/folder-multiply.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-x"
   },
   "ui/folder-multiply-2": {
     "source": "ui/folder-multiply-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-x-corner"
   },
   "ui/folder-question-mark": {
     "source": "ui/folder-question-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-help"
   },
   "ui/folder-question-mark-2": {
     "source": "ui/folder-question-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-help-corner"
   },
   "ui/folder-search": {
     "source": "ui/folder-search.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-search"
   },
   "ui/folder-search-2": {
     "source": "ui/folder-search-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-search-corner"
   },
   "ui/folder-star": {
     "source": "ui/folder-star.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-star"
   },
   "ui/folder-star-2": {
     "source": "ui/folder-star-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-star-corner"
   },
   "ui/folder-subtract": {
     "source": "ui/folder-subtract.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-minus"
   },
   "ui/folder-subtract-2": {
     "source": "ui/folder-subtract-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-minus-corner"
   },
   "ui/folder-user": {
     "source": "ui/folder-user.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-user"
   },
   "ui/folder-user-2": {
     "source": "ui/folder-user-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-user-corner"
   },
   "ui/folder-visible": {
     "source": "ui/folder-visible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-eye"
   },
   "ui/folder-visible-2": {
     "source": "ui/folder-visible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "folder-eye-corner"
   },
   "ui/followed-by": {
@@ -3978,152 +3978,152 @@
   },
   "ui/note-add": {
     "source": "ui/note-add.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-add"
   },
   "ui/note-add-2": {
     "source": "ui/note-add-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-add-corner"
   },
   "ui/note-broken-heart": {
     "source": "ui/note-broken-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-heart-broken"
   },
   "ui/note-broken-heart-2": {
     "source": "ui/note-broken-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-heart-broken-corner"
   },
   "ui/note-check": {
     "source": "ui/note-check.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-check"
   },
   "ui/note-check-2": {
     "source": "ui/note-check-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-check-corner"
   },
   "ui/note-edit": {
     "source": "ui/note-edit.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-edit"
   },
   "ui/note-edit-2": {
     "source": "ui/note-edit-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-edit-corner"
   },
   "ui/note-exclamation-mark": {
     "source": "ui/note-exclamation-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-exclamation"
   },
   "ui/note-exclamation-mark-2": {
     "source": "ui/note-exclamation-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-exclamation-corner"
   },
   "ui/note-heart": {
     "source": "ui/note-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-heart"
   },
   "ui/note-heart-2": {
     "source": "ui/note-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-heart-corner"
   },
   "ui/note-info": {
     "source": "ui/note-info.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-info"
   },
   "ui/note-info-2": {
     "source": "ui/note-info-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-info-corner"
   },
   "ui/note-invisible": {
     "source": "ui/note-invisible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-eye-off"
   },
   "ui/note-invisible-2": {
     "source": "ui/note-invisible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-eye-off-corner"
   },
   "ui/note-multiply": {
     "source": "ui/note-multiply.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-x"
   },
   "ui/note-multiply-2": {
     "source": "ui/note-multiply-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-x-corner"
   },
   "ui/note-question-mark": {
     "source": "ui/note-question-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-help"
   },
   "ui/note-question-mark-2": {
     "source": "ui/note-question-mark-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-help-corner"
   },
   "ui/note-search": {
     "source": "ui/note-search.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-search"
   },
   "ui/note-search-2": {
     "source": "ui/note-search-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-search-corner"
   },
   "ui/note-star": {
     "source": "ui/note-star.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-star"
   },
   "ui/note-star-2": {
     "source": "ui/note-star-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-star-corner"
   },
   "ui/note-subtract": {
     "source": "ui/note-subtract.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-minus"
   },
   "ui/note-subtract-2": {
     "source": "ui/note-subtract-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-minus-corner"
   },
   "ui/note-user": {
     "source": "ui/note-user.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-user"
   },
   "ui/note-user-2": {
     "source": "ui/note-user-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-user-corner"
   },
   "ui/note-visible": {
     "source": "ui/note-visible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-eye"
   },
   "ui/note-visible-2": {
     "source": "ui/note-visible-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "note-eye-corner"
   },
   "ui/on-target": {
@@ -4771,77 +4771,77 @@
   },
   "ui/talk-add": {
     "source": "ui/talk-add.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-add"
   },
   "ui/talk-check": {
     "source": "ui/talk-check.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-check"
   },
   "ui/talk-delete": {
     "source": "ui/talk-delete.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-x"
   },
   "ui/talk-edit": {
     "source": "ui/talk-edit.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-edit"
   },
   "ui/talk-exclamation-mark": {
     "source": "ui/talk-exclamation-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-exclamation"
   },
   "ui/talk-heart": {
     "source": "ui/talk-heart.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-heart"
   },
   "ui/talk-heart-broken": {
     "source": "ui/talk-heart-broken.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-heart-broken"
   },
   "ui/talk-info": {
     "source": "ui/talk-info.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-info"
   },
   "ui/talk-invisible": {
     "source": "ui/talk-invisible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-eye-off"
   },
   "ui/talk-question-mark": {
     "source": "ui/talk-question-mark.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-help"
   },
   "ui/talk-search": {
     "source": "ui/talk-search.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-search"
   },
   "ui/talk-star": {
     "source": "ui/talk-star.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-star"
   },
   "ui/talk-subtract": {
     "source": "ui/talk-subtract.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-minus"
   },
   "ui/talk-user": {
     "source": "ui/talk-user.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-user"
   },
   "ui/talk-visible": {
     "source": "ui/talk-visible.svg",
-    "status": "same",
+    "status": "combined",
     "name": "message-eye"
   },
   "ui/target": {
@@ -5002,7 +5002,7 @@
   },
   "ui/user-add-2": {
     "source": "ui/user-add-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "user-add-corner"
   },
   "ui/user-add-3": {
@@ -5017,7 +5017,7 @@
   },
   "ui/user-delete-2": {
     "source": "ui/user-delete-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "user-x-corner"
   },
   "ui/user-delete-3": {
@@ -5043,7 +5043,7 @@
   },
   "ui/user-heart-2": {
     "source": "ui/user-heart-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "user-heart-corner"
   },
   "ui/user-l": {
@@ -5070,7 +5070,7 @@
   },
   "ui/user-shield-2": {
     "source": "ui/user-shield-2.svg",
-    "status": "same",
+    "status": "combined",
     "name": "user-shield-corner"
   },
   "ui/users": {

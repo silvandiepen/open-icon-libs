@@ -23,6 +23,12 @@ export interface IconNode {
 	from?: number;
 	/** Shown below this chosen width. */
 	until?: number;
+	/** Left out when a sign sits on this icon, set by the catalogue for `open-icon/combine`. */
+	drop?: boolean;
+	/** Left out when a sign sits in the middle of this icon. */
+	inner?: boolean;
+	/** Never cut by a sign: the sign stays clear of it. */
+	whole?: boolean;
 	/** CSS `clip-path` that keeps this shape clear of a sign, set by `open-icon/combine`. */
 	cut?: string;
 	/** In a pair of icons: only shown while `on` is off, or only while it is on. */
@@ -35,11 +41,34 @@ export interface IconNode {
 	part?: string;
 }
 
+/** A place a sign can sit on an icon. */
+export type SignCorner = 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right';
+
+/** A corner, or inside the icon's open area without cutting it. */
+export type SignPlace = SignCorner | 'middle';
+
+/** Where `open-icon/combine` puts a sign on this icon. */
+export interface SignPlacement {
+	/** Defaults to `bottom-right`. */
+	at?: SignCorner;
+	/** Factor of the sign's usual size. */
+	scale?: number;
+	/** The sign's outer corner, instead of 6 units from the edges. */
+	edge?: [number, number];
+	/** A level line of the icon that no sign reaches. The cut stops short of it. */
+	level?: number;
+	/** The slash of `off` runs from the top left. */
+	slash?: 'down';
+	/** The open area for a sign in the middle, as `[x, y, half its size]`. */
+	middle?: [number, number, number];
+}
+
 /** Everything needed to draw one icon. */
 export interface IconData {
 	name: string;
 	/** The general movement for `motion="own"`, when no part moves and it is not `pulse`. */
 	own?: Motion;
+	sign?: SignPlacement;
 	nodes: IconNode[];
 }
 

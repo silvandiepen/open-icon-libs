@@ -35,11 +35,16 @@ const join = (attributes: (string | false | undefined)[]): string => attributes.
 /** An icon can be its own sign, such as a heart on a heart: one import is enough then. */
 const isSame = (icon: SnippetIcon, sign: SnippetSign): boolean => icon.exportName === sign.exportName;
 
+/** `combineIcons` has an exclamation mark of its own, with the name of the icon: the sign is renamed then. */
+const signName = (icon: SnippetIcon, sign: SnippetSign): string =>
+  sign.from === "open-icon/combine" && isSame(icon, sign) ? `${sign.exportName}Sign` : sign.exportName;
+
 /** Imports for a combined icon. The sign can come from the same module as `combineIcons`. */
 const combineImports = (icon: SnippetIcon, sign: SnippetSign): string => {
   const own = sign.from === "open-icon/combine";
+  const name = own && isSame(icon, sign) ? `${sign.exportName} as ${signName(icon, sign)}` : sign.exportName;
   return [
-    `import { combineIcons${own ? `, ${sign.exportName}` : ""} } from "open-icon/combine";`,
+    `import { combineIcons${own ? `, ${name}` : ""} } from "open-icon/combine";`,
     `import { ${icon.exportName} } from "open-icon/icons/${icon.name}";`,
     ...(own || isSame(icon, sign) ? [] : [`import { ${sign.exportName} } from "${sign.from}";`]),
   ].join("\n");
@@ -53,7 +58,7 @@ export const snippet = (framework: Framework, icon: SnippetIcon, settings: IconD
   const variables = styleVariables(settings);
   const styled = Object.keys(variables).length > 0;
   const name = sign ? `${pascal(icon.name)}${pascal(sign.name)}` : icon.exportName;
-  const combine = sign && `combineIcons(${icon.exportName}, ${sign.exportName})`;
+  const combine = sign && `combineIcons(${icon.exportName}, ${signName(icon, sign)})`;
 
   const styles = motion ? 'import "open-icon/motion.css";\n' : "";
   const moves = motion && `motion="${motion}"`;
@@ -100,7 +105,7 @@ export class ExampleComponent {
   const attributes = join([`name="${icon.name}"`, sign && `sign="${sign.name}"`, `size="${size}"`, width !== undefined && `width="${width}"`, styled && `style="${css(variables)}"`, moves, moves && 'motion-on="hover"', `label="${icon.label}"`]);
   return `<script type="module">
   import { defineIconElement } from "wc-open-icon/element";${motion ? '\n  import { motionCss } from "open-icon/motion";' : ""}
-  ${sign ? combineImports(icon, sign).replace(/\n/g, "\n  ") : `import { ${name} } from "open-icon/icons/${icon.name}";`}
+  ${sign ? combineImports(icon, isSame(icon, sign) ? { ...sign, from: `open-icon/icons/${icon.name}` } : sign).replace(/\n/g, "\n  ") : `import { ${name} } from "open-icon/icons/${icon.name}";`}
 
   defineIconElement({ icons: [${sign && !isSame(icon, sign) ? `${icon.exportName}, ${sign.exportName}` : icon.exportName}]${sign ? ", combine: combineIcons" : ""}${motion ? ", motion: motionCss" : ""} });
 </script>

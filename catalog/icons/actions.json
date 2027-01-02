@@ -366,7 +366,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [68, 68] }
   },
   {
     "id": "edit",
@@ -725,7 +726,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "edge": [63, 60] }
   },
   {
     "id": "heart-broken",
@@ -1436,7 +1438,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [66, 68], "omit": [{ "tag": "line", "stroke": "accent", "over": 38 }] }
   },
   {
     "id": "trash-plain",
@@ -1483,7 +1486,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [68, 68] }
   },
   {
     "id": "vote",
@@ -1536,7 +1540,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.9, "edge": [66, 66] }
   },
   {
     "id": "filter",
@@ -1588,7 +1593,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "power",

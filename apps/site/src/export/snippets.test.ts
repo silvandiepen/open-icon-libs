@@ -45,6 +45,14 @@ describe("snippet", () => {
     expect(code).toContain(framework === "wc" ? "icons: [IconBell]," : "combineIcons(IconBell, IconBell)");
   });
 
+  it.each(FRAMEWORKS)("keeps the names apart for an exclamation mark on the exclamation icon in the %s code", (framework) => {
+    const icon = { name: "exclamation", exportName: "IconExclamation", label: "Exclamation" };
+    const code = snippet(framework, icon, DEFAULTS, { name: "exclamation", exportName: "IconExclamation", from: "open-icon/combine" });
+    const imported = [...code.matchAll(/import \{ ([^}]+) \}/g)].flatMap(([, names]) => names.split(", ").map((name) => name.split(" as ").at(-1)));
+    expect(new Set(imported).size).toBe(imported.length);
+    expect(code).toContain(framework === "wc" ? 'sign="exclamation"' : "combineIcons(IconExclamation, IconExclamationSign)");
+  });
+
   it.each(FRAMEWORKS)("adds the movement and its styles to the %s code", (framework) => {
     const code = snippet(framework, bell, DEFAULTS, undefined, "own");
     expect(code).toContain('motion="own"');

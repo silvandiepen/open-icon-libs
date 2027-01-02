@@ -60,6 +60,14 @@
       "types": "./dist/v2/switch.d.ts",
       "import": "./dist/v2/switch.js"
     },
+    "./combined": {
+      "types": "./dist/v2/combined/index.d.ts",
+      "import": "./dist/v2/combined/index.js"
+    },
+    "./combined/*": {
+      "types": "./dist/v2/combined/*.d.ts",
+      "import": "./dist/v2/combined/*.js"
+    },
     "./package.json": "./package.json"
   },
   "files": [
