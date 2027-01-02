@@ -74,7 +74,8 @@ data, so an app only carries it for icons it imports.
 ## Names and categories
 
 A name says what is drawn. It has no number, size or category prefix, and a variant gets a word
-(`tree-pine`). A sign breaking out of a corner is `-corner` (`folder-add-corner`), a solid arrowhead
+(`tree-pine`). A base with a sign is not drawn: `combineIcons` builds it, and
+[`combined.json`](combined.json) lists the ready-made ones as `"name": [base, sign, at]`. A solid arrowhead
 is `-triangle`, and a thick outlined arrow is `-block`. The check refuses a name or alias that ends
 in a number or a size suffix, and a category with more than 120 icons.
 

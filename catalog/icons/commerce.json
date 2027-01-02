@@ -305,54 +305,6 @@
     "sign": {}
   },
   {
-    "id": "package-in",
-    "name": "package-in",
-    "label": "Package in",
-    "description": "A box with an arrow going in.",
-    "source": "ui/box-in.svg",
-    "category": "commerce",
-    "tags": [
-      "delivery",
-      "receive",
-      "import"
-    ],
-    "aliases": [],
-    "family": "package",
-    "state": "in",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
-    "id": "package-out",
-    "name": "package-out",
-    "label": "Package out",
-    "description": "A box with an arrow going out.",
-    "source": "ui/box-out.svg",
-    "category": "commerce",
-    "tags": [
-      "delivery",
-      "ship",
-      "export"
-    ],
-    "aliases": [],
-    "family": "package",
-    "state": "out",
-    "direction": "none",
-    "quality": {
-      "status": "pending",
-      "notes": [
-        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
-      ]
-    },
-    "animations": []
-  },
-  {
     "id": "package-stacking",
     "name": "package-stacking",
     "label": "Package stacking",

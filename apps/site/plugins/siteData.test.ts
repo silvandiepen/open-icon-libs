@@ -13,12 +13,13 @@ describe("site data", () => {
     const { icons } = await loadSiteData();
     const legacy = await loadLegacyDrawings();
     const names = new Set(icons.map(({ name }) => name));
-    for (const { name, status, replacement, note, svg } of legacy) {
-      expect(status === "gone" ? Boolean(note) : names.has(replacement ?? ""), name).toBe(true);
+    for (const { name, status, replacement, base, note, svg } of legacy) {
+      const known = status === "combined" ? names.has(base ?? "") : names.has(replacement ?? "");
+      expect(status === "gone" ? Boolean(note) : known, name).toBe(true);
       expect(svg, name).toContain("<svg");
     }
     expect(legacy.find(({ name }) => name === "ui/search-fat")?.svg).toContain("--icon-stroke-width");
-    expect(icons.flatMap(({ formerly }) => formerly)).toHaveLength(legacy.filter(({ status }) => status !== "gone").length);
+    expect(icons.flatMap(({ formerly }) => formerly)).toHaveLength(legacy.filter(({ status }) => status === "same" || status === "similar").length);
   });
 
   it("knows which drawing each icon comes from", async () => {

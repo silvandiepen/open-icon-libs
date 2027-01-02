@@ -1,5 +1,6 @@
 // Checks combined icons in the built packages. Run a build first.
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -308,4 +309,24 @@ test('a sign in the middle sits in the open area and leaves the base whole', () 
 	assert.equal(icon.nodes.length, IconFile.nodes.length + IconAdd.nodes.length);
 	assert.deepEqual(icon.nodes.at(-1).geometry, { x1: '27', y1: '45', x2: '45', y2: '45' });
 	assert.throws(() => combineIcons(all.IconMenu, IconAdd, { at: 'middle' }), /no open area/);
+});
+
+test('every retired drawing is a ready-made combination, under its old name', async () => {
+	const ready = JSON.parse(await readFile(new URL('../../catalog/combined.json', import.meta.url), 'utf8'));
+	const camel = (name) => `Icon${name.split('-').map((word) => word[0].toUpperCase() + word.slice(1)).join('')}`;
+	const index = await import('open-icon/combined');
+	assert.deepEqual(Object.keys(index).sort(), Object.keys(ready).map(camel).sort());
+	for (const [name, [base, sign, at]] of Object.entries(ready)) {
+		const part = (id) => ({ off: IconOff, exclamation: IconExclamation })[id] ?? all[camel(id)];
+		assert.equal(all[camel(name)], undefined, name);
+		assert.deepEqual(index[camel(name)], combineIcons(part(base), part(sign), { at, name }), name);
+	}
+	for (const pack of ['vue-open-icon', 'react-open-icon']) {
+		const one = await bundle(`export { IconFileAdd } from '${pack}/combined/file-add';`, ['vue', 'react']);
+		const from = await bundle(`export { IconFileAdd } from '${pack}/combined';`, ['vue', 'react']);
+		// One import brings one base and one sign, from the index too.
+		for (const code of [one, from]) {
+			assert.deepEqual([...code.matchAll(/name:"([a-z-]+)",(?:own:"[a-z-]+",)?(?:sign:\{[^{}]*\},)?nodes/g)].map(([, name]) => name).filter((name) => name !== 'off').sort(), ['add', 'file'], pack);
+		}
+	}
 });

@@ -9,18 +9,19 @@ import { createLookup, createSearchIndex, searchIcons } from './search.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const manifest = await readManifest(path.join(root, 'catalog/manifest.json'));
+const combined = JSON.parse(await readFile(path.join(root, 'catalog/combined.json'), 'utf8'));
 const renamed = JSON.parse(await readFile(path.join(root, 'catalog/renamed.json'), 'utf8'));
 const edit = (change) => { const copy = structuredClone(manifest); change(copy); return copy; };
 const errors = (change) => validateManifest(edit(change)).join('\n');
 
 test('the whole library is real source-backed records', async () => {
 	const result = await loadManifest(path.join(root, 'catalog/manifest.json'), path.join(root, 'icons-src'));
-	assert.equal(result.icons.length, 1305);
+	assert.equal(result.icons.length, 1164);
 	assert.deepEqual(validateManifest(result), []);
 });
 
 test('pending visual reviews explicitly block release', () => {
-	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1305);
+	assert.equal(validateManifest(manifest, { release: true }).filter((message) => message.includes('visual approval')).length, 1164);
 });
 
 test('approved metadata passes the editorial release check', () => {
@@ -81,7 +82,7 @@ test('canonical name and alias searches rank their exact result first', () => {
 
 test('search uses descriptions and all query tokens, regardless of order', () => {
 	assert.equal(searchIcons(index, 'folded corner')[0].name, 'file');
-	assert.equal(searchIcons(index, 'folder create')[0].name, 'folder-add');
+	assert.equal(searchIcons(index, 'cloud document')[0].name, 'file-cloud');
 	assert.deepEqual(searchIcons(index, 'folder submarine'), []);
 });
 
@@ -130,8 +131,10 @@ test('every source is in the catalogue or has a reason, and every 1.x name says 
 	for (const source of sources) assert.ok(listed.has(source) || bySource.has(source), source);
 	const names = new Set(bySource.values());
 	for (const { source, status, name, note } of entries) {
-		assert.ok(['same', 'similar', 'gone'].includes(status), source);
+		assert.ok(['same', 'similar', 'combined', 'gone'].includes(status), source);
 		if (status === 'gone') assert.ok(note && !name && !bySource.has(source), source);
+		// No drawing of its own any more: the name is a ready-made combination.
+		else if (status === 'combined') assert.ok(combined[name] && !names.has(name) && !bySource.has(source), source);
 		else assert.ok(names.has(name), `${source}: no icon called ${name}`);
 		if (bySource.has(source)) assert.equal(name, bySource.get(source), source);
 	}

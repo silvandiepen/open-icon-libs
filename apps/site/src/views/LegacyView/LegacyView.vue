@@ -3,6 +3,7 @@ import { useBemm } from "bemm";
 import { computed, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import drawings from "virtual:site-legacy";
+import * as ready from "vue-open-icon/combined";
 
 import LegacyDrawing from "@/components/LegacyDrawing";
 import WidthSlider from "@/components/WidthSlider";
@@ -26,9 +27,19 @@ watch(query, (value) => {
 
 /** File names and component names differ only in these. */
 const plain = (value: string): string => value.toLowerCase().replace(/^icon[-_ ]?/, "").replace(/[-_ ]/g, "");
+/** A retired drawing is replaced by a ready-made combination, which is shown on the page of its base. */
+const combination = (name: string, base: string) => ({
+  name,
+  component: ready[`Icon${name.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join("")}` as keyof typeof ready],
+  page: base,
+});
+const replacement = (name: string) => {
+  const icon = findIcon(name);
+  return icon && { name: icon.name, component: icon.component, page: icon.name };
+};
 const rows = drawings.map((drawing) => ({
   ...drawing,
-  icon: drawing.replacement ? findIcon(drawing.replacement) : undefined,
+  icon: drawing.base ? combination(drawing.replacement ?? "", drawing.base) : drawing.replacement ? replacement(drawing.replacement) : undefined,
   searched: plain(`${drawing.name} ${drawing.replacement ?? ""}`),
 }));
 const matching = computed(() => {
@@ -67,11 +78,12 @@ usePageMeta({
           <LegacyDrawing :svg="row.svg" :size="SIZE" />
           <span class="page__mono">{{ row.name }}</span>
         </span>
-        <RouterLink v-if="row.icon" :class="bemm('side', 'new')" :to="`/icons/${row.icon.name}`">
+        <RouterLink v-if="row.icon" :class="bemm('side', 'new')" :to="`/icons/${row.icon.page}`">
           <component :is="row.icon.component" :size="SIZE" />
           <span>
             <span class="page__mono">{{ row.icon.name }}</span>
             <small v-if="row.status === 'similar'" :class="bemm('note')">Replaced by a similar drawing</small>
+            <small v-if="row.status === 'combined'" :class="bemm('note')">Ready-made in <code>vue-open-icon/combined</code></small>
           </span>
         </RouterLink>
         <span v-else :class="bemm('side')">

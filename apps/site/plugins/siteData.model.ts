@@ -30,7 +30,9 @@ export interface LegacyDrawing {
   /** Its name in 1.x, such as `ui/folder-add`. */
   name: string;
   /** `same` drawing, a `similar` one that replaces it, or `gone`. */
-  status: "same" | "similar" | "gone";
+  status: "same" | "similar" | "combined" | "gone";
+  /** The base of a combined replacement, which has no drawing or page of its own. */
+  base?: string;
   /** The icon to use in 2.0. */
   replacement?: string;
   note?: string;
