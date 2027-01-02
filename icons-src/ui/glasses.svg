@@ -5,6 +5,6 @@
   <path d="M30,43.5c1.5-5,10.5-5,12,0" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="19.5" cy="43.5" r="10.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="52.5" cy="43.5" r="10.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M9,43.5l6-19c.6-1.8,2.3-3,4.2-3h3.3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M63,43.5l-6-19c-.6-1.8-2.3-3-4.2-3h-3.3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M11.500,37l3.500-12.500c.6-1.8,2.3-3,4.2-3h3.3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M60.500,37l-3.500-12.500c-.6-1.8-2.3-3-4.2-3h-3.3" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="stethoscope" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <circle cx="54" cy="34" r="8" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M27,43.5v3c0,9.11,6.72,16.5,15,16.5s12-7.39,12-16.5v-4.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M18,11.25h-4.5v18.75c0,7.46,6.04,13.5,13.5,13.5s13.5-6.04,13.5-13.5V11.25h-4.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <circle cx="54" cy="34" r="8" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-max="5" x1="54" y1="34" x2="54" y2="34" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <circle cx="54" cy="35" r="8" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="6" d="M25,39v10c0,8,6.500,14,14.500,14S54,57,54,49v-6" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M18,10h-5v17c0,7,5,12,12,12s12-5,12-12V10h-5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <circle data-max="5" cx="54" cy="35" r="8" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="54" y1="35" x2="54" y2="35" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
 </svg>
