@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="umbrella-rain" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+<svg id="umbrella" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path d="M9,36c0-14.910,12.090-27,27-27s27,12.090,27,27c-3-5-10.500-5-13.500,0c-3-5-10.500-5-13.500,0c-3-5-10.500-5-13.500,0c-3-5-10.500-5-13.500,0Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <path data-max="5" d="M36,33v24c0,3.300-2.700,6-6,6s-6-2.700-6-6" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="5" d="M9,36c0-14.910,12.090-27,27-27s27,12.090,27,27c-3-5-10.500-5-13.500,0c-3-5-10.500-5-13.500,0c-3-5-10.500-5-13.500,0c-3-5-10.500-5-13.500,0Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>

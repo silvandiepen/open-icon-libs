@@ -1567,11 +1567,11 @@
     "animations": []
   },
   {
-    "id": "umbrella-rain",
-    "name": "umbrella-rain",
-    "label": "Rain umbrella",
+    "id": "umbrella",
+    "name": "umbrella",
+    "label": "Umbrella",
     "description": "An open umbrella with a hooked handle.",
-    "source": "weather/umbrella-rain.svg",
+    "source": "weather/umbrella.svg",
     "category": "nature",
     "tags": [
       "rain",
@@ -1582,7 +1582,7 @@
       "brolly"
     ],
     "family": "umbrella",
-    "state": "rain",
+    "state": "default",
     "direction": "none",
     "quality": {
       "status": "pending",
@@ -1872,7 +1872,7 @@
     "id": "snake",
     "name": "snake",
     "label": "Snake",
-    "description": "A winding body with a forked tongue.",
+    "description": "A coiled snake with a raised head and a forked tongue.",
     "source": "animals/snake.svg",
     "category": "nature",
     "tags": [

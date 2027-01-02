@@ -1828,7 +1828,7 @@
     "id": "bridge",
     "name": "bridge",
     "label": "Bridge",
-    "description": "A deck on posts above a single arch.",
+    "description": "A suspension bridge with two towers and hanging cables.",
     "source": "wayfinding/bridge.svg",
     "category": "travel",
     "tags": [
