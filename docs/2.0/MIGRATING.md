@@ -13,7 +13,7 @@ whole library has moved.
 
 ### One component per icon
 
-The whole library, 1305 icons, is available as components for Vue and React, and as data for plain
+The whole library, 1164 icons, is available as components for Vue and React, and as data for plain
 SVG. [`catalog/renamed.json`](../../catalog/renamed.json) gives the new name for every 1.x name.
 
 ```ts
@@ -103,7 +103,7 @@ Leave out `load` to allow only the icons you list.
 error: `<open-icon [icon]="bell" [size]="24" label="Notifications" />`.
 
 **A sign on a base.** `combineIcons` from `open-icon/combine` puts a sign on a corner of any icon and cuts
-the base around it. The result is a normal icon, named after both, such as `folder-add` or `bell-off`, and
+the base around it, or inside the base's open area, where nothing is cut. The result is a normal icon, named after both, such as `folder-add` or `bell-off`, and
 it follows the chosen width, colours and size like any other.
 
 ```ts
@@ -115,18 +115,23 @@ import { IconFolder } from 'open-icon/icons/folder';
 const folderAdd = combineIcons(IconFolder, IconAdd);
 const bellOff = combineIcons(IconBell, IconOff);
 combineIcons(IconFolder, IconAdd, { at: 'top-left' });
+combineIcons(IconFolder, IconAdd, { at: 'middle' });
 ```
+
+Every icon brings its own best corner: the bell takes the sign at the top right, a house at the bottom
+left. `at: 'middle'` works on icons with an open area, such as `folder`, `file`, `note`, `button` and
+`speech-bubble`, and throws on the others.
 
 | Where | How |
 | --- | --- |
 | Vue and React | `const FolderAdd = createIcon(folderAdd)`, with `createIcon` from `vue-open-icon/create` or `react-open-icon/create` |
 | Angular | `<open-icon [icon]="folderAdd" />` |
 | Plain SVG | `toSvg(folderAdd, { size: 24 })` |
-| Web component | `defineIconElement({ icons: [IconFolder, IconAdd], combine: combineIcons })`, then `<open-icon name="folder" sign="add">`. `sign-at` picks the corner |
+| Web component | `defineIconElement({ icons: [IconFolder, IconAdd], combine: combineIcons })`, then `<open-icon name="folder" sign="add">`. `sign-at` picks the corner or `middle` |
 
 - Signs: `add`, `minus`, `close`, `check`, `heart`, `star`, `lock`, `search`, `arrow-up`, `arrow-down`, `edit`,
-  `help` (the question mark), `exclamation` (`IconExclamation`) and `off` (`IconOff`, a slash). Any other
-  icon is an error: it would not stay readable that small.
+  `help` (the question mark), `info`, `eye`, `eye-off`, `heart-broken`, `user`, `shield`, `exclamation`
+  (`IconExclamation`) and `off` (`IconOff`, a slash). Any other icon is an error: it would not stay readable that small.
 - Call `combineIcons` once, outside your component's render.
 - The base is cut with CSS `clip-path`. Browsers draw it; design tools and other SVG readers that skip CSS
   show the base uncut.
@@ -134,6 +139,40 @@ combineIcons(IconFolder, IconAdd, { at: 'top-left' });
   movements work.
 - A line cap of `round` or `square` does not round the ends at the cut.
 - Bases are not checked. Line icons such as arrows and chevrons make poor ones.
+
+### Icons with a sign are no longer drawn
+
+The drawings of a base with a sign are gone: a sign in the middle of `button`, `file`, `folder`, `note`
+and the message bubble, the `-corner` versions of the first four and of `user`, and `package-in` and
+`package-out`. Each is still there ready-made, built from the two icons by `combineIcons`, under the same
+name in `open-icon/combined`. One import brings one base and one sign.
+
+```ts
+// Before
+import { IconFileAdd, IconFolderEyeCorner } from 'vue-open-icon/icons';
+// Now: the same names, from `combined`
+import { IconFileAdd } from 'vue-open-icon/combined/file-add';
+import { IconFolderEyeCorner } from 'vue-open-icon/combined';
+```
+
+| Package | Import |
+| --- | --- |
+| Data, plain SVG, Angular, web component | `open-icon/combined/file-add` or `open-icon/combined` |
+| Vue | `vue-open-icon/combined/file-add` or `vue-open-icon/combined` |
+| React | `react-open-icon/combined/file-add` or `react-open-icon/combined` |
+
+| Old name | Is now |
+| --- | --- |
+| `button-add`, `file-eye`, `folder-x`, `note-help` and the like | The sign in the middle of `button`, `file`, `folder` or `note` |
+| `message-add` and the like | The sign in the middle of `speech-bubble` |
+| `file-add-corner`, `user-shield-corner` and the like | The sign on the base's corner |
+| `x` in any of these names | The sign `close` |
+| `package-in`, `package-out` | `package` with `arrow-down` (in) or `arrow-up` (out) |
+
+[`catalog/combined.json`](../../catalog/combined.json) lists all of them with their base and sign.
+These names are not known to `open-icon/lookup`. On the web component, `name="file-add"` becomes
+`<open-icon name="file" sign="add" sign-at="middle">`.
+Drawings with other signs, such as `file-cloud` and `circle-add`, stay.
 
 Your own drawing becomes a component with `createIcon` from `vue-open-icon/create` or
 `react-open-icon/create`. Without a framework, use `toSvg` from `open-icon/render` with an icon from
@@ -149,13 +188,13 @@ These move up, with exact old and new names, when they are built.
 | Constants and exports follow the category: `UI_FOLDER`, `IconUiFolder` | One export per icon, named after it | Rename the import |
 | Fixed sizes: `ui/add-s`, `ui/add-m`, `ui/add-l`, `ui/add-fat` | One icon with a variable width and size | Use the one name, and set width and size |
 | Numbers: `ui/file-add-2` | A word that describes the variant, or no variant | See the name list |
-| Separate drawings for a sign on a base: `ui/folder-add` | A composed icon: `folder-plus` | See the name list |
+| Separate drawings for a sign on a base: `ui/folder-add` | A combination, ready-made in `open-icon/combined` | See [above](#icons-with-a-sign-are-no-longer-drawn) |
 | Icons may look different | Redrawn in the same style | Check places where exact size or alignment matters |
 
 ## Name list
 
 [`catalog/renamed.json`](../../catalog/renamed.json) lists every 1.x name, such as `ui/folder`, with
-its 2.0 name and whether the new icon is the same, similar or gone. A command that applies the exact
+its 2.0 name and whether the new icon is the same, similar, combined (ready-made in `open-icon/combined`) or gone. A command that applies the exact
 ones to your code and reports the rest comes with step 7 of [the plan](PLAN.md). New names are not
 final until the icons are approved.
 

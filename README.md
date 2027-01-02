@@ -43,6 +43,11 @@ It is an editorial gate, not a substitute for the planned integration and visual
 - `open-icon-transform`: choose this when you need direct programmatic SVG transformation outside Vite.
 - `vite-plugin-open-icon`: choose this when your app uses Vite and you want transform-at-import behavior.
 
+An icon with a sign, such as a folder with a plus or a crossed-out bell, is built by `combineIcons` from
+`open-icon/combine`. Common ones are ready in `open-icon/combined`, `vue-open-icon/combined` and
+`react-open-icon/combined` (`IconFolderAdd`, `IconFileEyeCorner`). See
+[the migration guide](docs/2.0/MIGRATING.md#icons-with-a-sign-are-no-longer-drawn).
+
 Most projects combine packages:
 
 - `open-icon` + `vite-plugin-open-icon` for app-facing icon selection plus Vite transforms.
