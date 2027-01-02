@@ -83,10 +83,10 @@ test('a dashed line keeps its pattern, and a dotted one must stay dotted at ever
 
 test('every record parses, and generation is repeatable', async () => {
 	const records = await loadRecords();
-	assert.equal(records.length, 1305);
-	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 1305);
+	assert.equal(records.length, 1309);
+	assert.equal(new Set(records.map(({ name }) => exportName(name))).size, 1309);
 	const files = renderPackages(records);
-	assert.equal(Object.keys(files).length, 1305 * 3 + 4);
+	assert.equal(Object.keys(files).length, 1309 * 3 + 4);
 	assert.deepEqual(files, renderPackages(await loadRecords()));
 });
 
