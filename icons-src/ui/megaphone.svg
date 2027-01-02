@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="megaphone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <polygon points="13.5 27 22.5 27 54 13.5 54 54 22.5 40.5 13.5 40.5" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M22.5,40.5l4.5,16c.3.9,1.1,1.5,2,1.5h5.5c1.4,0,2.4-1.4,1.9-2.7l-4-11.3" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-part="flash" x1="63" y1="27" x2="63" y2="40.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M22.5,40.5l4.5,16c.3.9,1.1,1.5,2,1.5h5.5c1.4,0,2.4-1.4,1.9-2.7l-4-11.3" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" data-part="flash" x1="63" y1="27" x2="63" y2="40.5" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <polygon points="13.5 27 22.5 27 54 13.5 54 54 22.5 40.5 13.5 40.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
