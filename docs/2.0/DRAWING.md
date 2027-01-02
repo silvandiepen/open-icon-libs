@@ -85,6 +85,13 @@ Give `data-part` to what could move on its own: `lid` on `trash`, `shackle` on `
 - A symmetrical thing is symmetrical in the path too. Check the implicit control point of an `s` segment.
 - The pale area comes first in the file, so that no fill is painted over a line.
 - Curves have no lumps: one smooth segment per side of a leaf, root or leg.
+- A small outline closes at width 8. Make a tiny part solid, or stop a thick line growing with
+  `data-max="5"` on that line.
+- A part that leaves another starts on its outline: antennae, laces, a handle. None starts inside it.
+- A red line ends under a black one or inside the shape, never a little way past it.
+- A tool or animal is told by its own silhouette: a paddle has a flat handle (a stick makes a
+  magnifying glass), a snake a coil and a head (an S-curve is a letter).
+- Check that a mark does not resemble a logo or a known character.
 
 ## Before you send it
 
