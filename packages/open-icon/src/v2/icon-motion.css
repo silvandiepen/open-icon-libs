@@ -20,7 +20,7 @@
 			transform-box: view-box;
 			transform-origin: var(--_o, 36px 36px);
 			animation: var(--_m, p-to) var(--motion-duration, var(--icon-motion-duration, var(--_t, 0.9s))) var(--_e, ease-in-out) var(--_d, 0s)
-				var(--_loop, var(--motion-count, var(--icon-motion-count, 1))) backwards;
+				var(--_loop, var(--motion-count, var(--icon-motion-count, var(--_n, 1)))) backwards;
 		}
 
 		/* Moves, scales or leans, and comes back: what a part does unless a rule below says otherwise. */
@@ -105,7 +105,8 @@
 		& > [data-part='rotor'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-rotor; }
 		& > [data-part='wing'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.5; --_b: 1.1; --_c: 0.6; --_t: 0.6s; }
 		& > [data-part='throb'] { transform-box: fill-box; --_o: 50% 50%; --_m: motion-beat; --_t: 1.2s; }
-		& > [data-part='dash'] { --_m: p-leave; --_x: 0px; --_y: 7px; }
+		/* The next dash grows out of the far end of the road and each one takes the place of the one before it. */
+		& > [data-part='lane'] { --_m: p-lane; --_t: 0.8s; --_e: linear; --_n: 3; }
 		& > [data-part='rewind'] { --_m: motion-spin-back; --_t: 1s; }
 		& > [data-part='hour'] { --_m: p-by; --_a: 30deg; }
 		/* The rays of a sun pulse out from its disc and back; a rising and a setting sun have their middle near the horizon. */
@@ -142,6 +143,19 @@
 		& > [data-part='gem'] { --_o: 36px 27px; --_m: p-twinkle; }
 		/* A wink's dash opens to an eye as round as the other one, and shuts again. */
 		& > [data-part='wink'] { --_o: 44.25px 30px; --_m: p-wink; stroke-dasharray: 7.5 9; }
+		/* The front card slides out; the line of the card under it grows to stay against it. */
+		& > [data-part='deal'] { --_x: 6px; --_y: 5px; --_t: 1.4s; }
+		& > [data-part='deal-under'] { --_m: p-deal-under; --_t: 1.4s; }
+		/* Each drop of the shower is at another height of its fall. */
+		& > [data-part^='rain-'] { --_m: p-rain; --_t: 0.8s; --_e: linear; --_n: 4; }
+		& > [data-part='rain-1'] { --_d: -0.18s; }
+		& > [data-part='rain-2'] { --_d: -0.44s; }
+		& > [data-part='rain-3'] { --_u: -14px; --_y: 6px; --_d: -0.7s; }
+		/* A drop grows at the tap and falls into the basin. */
+		& > [data-part='drip'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-drip; --_t: 1.2s; --_n: 2; }
+		/* The ball lands on the bat, which gives way. */
+		& > [data-part='ball'] { --_m: p-ball; --_t: 0.8s; --_e: linear; --_n: 3; }
+		& > [data-part='give'] { --_o: 55px 55px; --_m: p-give; --_t: 0.8s; --_n: 3; }
 		& > [data-part='shine'] { --_o: 45px 25px; --_m: motion-pulse; }
 		& > [data-part='canopy'] { --_o: 36px 33px; --_m: motion-sway; }
 		& > [data-part='hop'] { --_m: motion-bounce; }
@@ -172,6 +186,21 @@
 @keyframes p-lamp-3 { 0%, 64% { stroke-opacity: 0.12; } 68%, 100% { stroke-opacity: 1; } }
 @keyframes p-wink { 30%, 65% { stroke-dasharray: .01 9; stroke-dashoffset: -3.75; scale: 1.5; } }
 @keyframes p-pin { 30% { translate: 0 -6px; } 60% { translate: 0; } 80% { translate: 0 -2px; } }
+@keyframes p-lane { from { stroke-dasharray: 0 0 0 4.5 9 9 10.5 9 12 100; } to { stroke-dasharray: 0 4.5 9 9 10.5 9 12 0 0 100; } }
+@keyframes p-deal-under { 35%, 65% { stroke-dasharray: 0.01 0.01 89.9 1000; } }
+@keyframes p-rain { from { translate: 0 var(--_u, -4.5px); } to { translate: 0 var(--_y, 15.5px); } }
+@keyframes p-drip {
+	0% { animation-timing-function: ease-in; }
+	28% { translate: 0 9px; }
+	36% { translate: 0 10px; scale: 0; }
+	37% { translate: 0 -5px; scale: 0; }
+	75% { translate: 0 -4px; scale: 1; }
+}
+@keyframes p-ball {
+	0% { animation-timing-function: cubic-bezier(0.4, 0, 1, 0.6); }
+	45% { translate: -21px 13px; animation-timing-function: cubic-bezier(0, 0.4, 0.6, 1); }
+}
+@keyframes p-give { 0%, 42% { rotate: 0deg; } 56% { rotate: -6deg; } 74% { rotate: 1.5deg; } }
 @keyframes p-rotor { 25%, 75% { scale: 0.25 1; } 50% { scale: 1 1; } }
 @keyframes p-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
 @keyframes p-leave {

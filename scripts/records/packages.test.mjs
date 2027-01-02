@@ -224,7 +224,7 @@ test('own draws only the lines that trace, and adds nothing to a still icon', as
 	const chart = toSvg(IconChartLine, { motion: 'own' });
 	assert.equal(chart.match(/pathLength="1"/g).length, 1);
 	assert.match(chart, /pathLength="1"[^>]*data-part="trace"|data-part="trace"[^>]*pathLength="1"/);
-	assert.ok(motionCss.length < 13_000, `the icon stylesheet is ${motionCss.length} characters`);
+	assert.ok(motionCss.length < 14_000, `the icon stylesheet is ${motionCss.length} characters`);
 });
 
 test('an app gets no stylesheet until it asks for one', async () => {
