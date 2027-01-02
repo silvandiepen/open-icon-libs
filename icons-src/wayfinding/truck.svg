@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="truck" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M9,20c0-2.21,1.79-4,4-4h23.5c2.21,0,4,1.79,4,4v29.5H9V20Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M49.5,27v10.5h10.75" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M9,20c0-2.210,1.790-4,4-4h23.500c2.210,0,4,1.790,4,4v29.500H27c0-3.700-3-6.750-6.750-6.750s-6.750,3-6.750,6.750H9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="4" d="M46,32.500h5.500l6,8.500H46Z" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M13.5,49.5h-.5c-2.21,0-4-1.79-4-4V20c0-2.21,1.79-4,4-4h23.5c2.21,0,4,1.79,4,4v29.5h-13.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M40.5,27h10.5c1.3,0,2.5.6,3.2,1.6l8.8,11.9v5c0,2.21-1.79,4-4,4h-.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line x1="40.5" y1="49.5" x2="45" y2="49.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
