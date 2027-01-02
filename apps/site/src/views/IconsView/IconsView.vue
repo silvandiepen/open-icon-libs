@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 
 import IconGrid from "@/components/IconGrid";
@@ -18,8 +18,24 @@ const category = ref(text(route.query.category));
 const input = ref<HTMLInputElement>();
 
 const results = computed(() => search(query.value, category.value));
-const suggestions = computed(() => (results.value.length ? [] : suggest(query.value)));
-const inOtherCategories = computed(() => (!results.value.length && category.value ? search(query.value).length : 0));
+// The icons with a sign come after the drawn ones, so the first view does not wait for them.
+const combinations = shallowRef<typeof import("@/library/combinations")>();
+void import("@/library/combinations").then((loaded) => (combinations.value = loaded));
+const withSign = (text: string, within = "") => combinations.value?.searchCombinations(text, within) ?? [];
+
+const made = computed(() =>
+  withSign(query.value, category.value).map((entry) => ({
+    name: entry.name,
+    to: entry.to,
+    title: `${entry.base.name} + ${entry.sign.name}${entry.place ? ", in the middle" : ""}`,
+    get component() {
+      return entry.component;
+    },
+  })),
+);
+const found = computed(() => results.value.length + made.value.length);
+const suggestions = computed(() => (found.value ? [] : suggest(query.value)));
+const inOtherCategories = computed(() => (!found.value && category.value ? search(query.value).length + withSign(query.value).length : 0));
 
 // The address keeps the search, so it can be shared and the back button returns to it.
 watch([query, category], () => {
@@ -36,8 +52,9 @@ watch(
 );
 
 const openFirst = (): void => {
-  const first = results.value[0];
-  if (query.value && first) void router.push(`/icons/${first.name}`);
+  const drawn = results.value[0];
+  const first = drawn ? `/icons/${drawn.name}` : made.value[0]?.to;
+  if (query.value && first) void router.push(first);
 };
 
 const slash = (event: KeyboardEvent): void => {
@@ -116,7 +133,7 @@ usePageMeta({
 
       <div :class="bemm('heading')">
         <h1 :class="bemm('title')">{{ current?.label ?? "All icons" }}</h1>
-        <p :class="bemm('count')" role="status">{{ results.length }} {{ results.length === 1 ? "icon" : "icons" }}</p>
+        <p :class="bemm('count')" role="status">{{ results.length }} {{ results.length === 1 ? "icon" : "icons" }}<template v-if="made.length">, {{ made.length }} with a sign</template></p>
       </div>
 
       <template v-if="!query && !category">
@@ -126,7 +143,12 @@ usePageMeta({
         </section>
       </template>
       <IconGrid v-else-if="results.length" :icons="results" />
-      <div v-else :class="bemm('empty')">
+      <section v-if="made.length" :class="bemm('group', 'made')" aria-labelledby="with-a-sign">
+        <h2 id="with-a-sign" :class="bemm('group-title')">Icons with a sign</h2>
+        <p :class="bemm('note')">Each is made from two icons, a base and a sign. They come ready-made and are not counted with the drawn ones.</p>
+        <IconGrid :icons="made" />
+      </section>
+      <div v-if="combinations && !found" :class="bemm('empty')">
         <h2 class="page__heading">No icon matches “{{ query }}”</h2>
         <p v-if="inOtherCategories">
           Other categories have {{ inOtherCategories }}.
@@ -268,6 +290,16 @@ usePageMeta({
 
   &__group + &__group {
     margin-top: 2.5rem;
+  }
+
+  // Below search results, which are not a group of their own.
+  .icon-grid + &__group--made {
+    margin-top: 1.5rem;
+  }
+
+  &__note {
+    margin: -0.25rem 0 0.75rem;
+    color: var(--color-quiet);
   }
 
   &__group-title {

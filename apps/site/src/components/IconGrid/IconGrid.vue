@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import { useBemm } from "bemm";
+import type { RouteLocationRaw } from "vue-router";
 
 import { useIconSettings } from "@/composables/useIconSettings/useIconSettings";
-import type { LibraryIcon } from "@/library/library";
+import type { IconComponent } from "vue-open-icon/create";
 
-defineProps<{ icons: LibraryIcon[] }>();
+/** A drawn icon goes to its own page; a combination says where it opens and what it is made of. */
+defineProps<{ icons: readonly { name: string; component: IconComponent; to?: RouteLocationRaw; title?: string }[] }>();
 const bemm = useBemm("icon-grid", { includeBaseClass: true });
 const { settings } = useIconSettings();
 </script>
@@ -12,7 +14,7 @@ const { settings } = useIconSettings();
 <template>
   <ul :class="bemm()" :style="{ '--icon-grid-size': `${settings.size}px` }">
     <li v-for="icon in icons" :key="icon.name" :class="bemm('item')">
-      <RouterLink :class="bemm('link')" :to="`/icons/${icon.name}`">
+      <RouterLink :class="bemm('link')" :to="icon.to ?? `/icons/${icon.name}`" :title="icon.title">
         <component :is="icon.component" :size="settings.size" :class="bemm('icon')" />
         <span :class="bemm('name')">{{ icon.name }}</span>
       </RouterLink>

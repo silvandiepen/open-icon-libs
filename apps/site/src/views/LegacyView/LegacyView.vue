@@ -3,11 +3,11 @@ import { useBemm } from "bemm";
 import { computed, ref, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import drawings from "virtual:site-legacy";
-import * as ready from "vue-open-icon/combined";
 
 import LegacyDrawing from "@/components/LegacyDrawing";
 import WidthSlider from "@/components/WidthSlider";
 import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
+import { combinations } from "@/library/combinations";
 import { findIcon } from "@/library/library";
 
 const bemm = useBemm("legacy-view", { includeBaseClass: true });
@@ -27,19 +27,16 @@ watch(query, (value) => {
 
 /** File names and component names differ only in these. */
 const plain = (value: string): string => value.toLowerCase().replace(/^icon[-_ ]?/, "").replace(/[-_ ]/g, "");
-/** A retired drawing is replaced by a ready-made combination, which is shown on the page of its base. */
-const combination = (name: string, base: string) => ({
-  name,
-  component: ready[`Icon${name.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join("")}` as keyof typeof ready],
-  page: base,
-});
+/** A retired drawing is replaced by a ready-made combination, which opens on the page of its base. */
 const replacement = (name: string) => {
+  const made = combinations.find((entry) => entry.name === name);
+  if (made) return { name, component: made.component, to: made.to };
   const icon = findIcon(name);
-  return icon && { name: icon.name, component: icon.component, page: icon.name };
+  return icon && { name: icon.name, component: icon.component, to: `/icons/${icon.name}` };
 };
 const rows = drawings.map((drawing) => ({
   ...drawing,
-  icon: drawing.base ? combination(drawing.replacement ?? "", drawing.base) : drawing.replacement ? replacement(drawing.replacement) : undefined,
+  icon: drawing.replacement ? replacement(drawing.replacement) : undefined,
   searched: plain(`${drawing.name} ${drawing.replacement ?? ""}`),
 }));
 const matching = computed(() => {
@@ -78,7 +75,7 @@ usePageMeta({
           <LegacyDrawing :svg="row.svg" :size="SIZE" />
           <span class="page__mono">{{ row.name }}</span>
         </span>
-        <RouterLink v-if="row.icon" :class="bemm('side', 'new')" :to="`/icons/${row.icon.page}`">
+        <RouterLink v-if="row.icon" :class="bemm('side', 'new')" :to="row.icon.to">
           <component :is="row.icon.component" :size="SIZE" />
           <span>
             <span class="page__mono">{{ row.icon.name }}</span>
