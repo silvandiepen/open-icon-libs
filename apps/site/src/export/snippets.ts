@@ -32,13 +32,16 @@ const css = (variables: Record<string, string>): string =>
 
 const join = (attributes: (string | false | undefined)[]): string => attributes.filter(Boolean).join(" ");
 
+/** An icon can be its own sign, such as a heart on a heart: one import is enough then. */
+const isSame = (icon: SnippetIcon, sign: SnippetSign): boolean => icon.exportName === sign.exportName;
+
 /** Imports for a combined icon. The sign can come from the same module as `combineIcons`. */
 const combineImports = (icon: SnippetIcon, sign: SnippetSign): string => {
   const own = sign.from === "open-icon/combine";
   return [
     `import { combineIcons${own ? `, ${sign.exportName}` : ""} } from "open-icon/combine";`,
     `import { ${icon.exportName} } from "open-icon/icons/${icon.name}";`,
-    ...(own ? [] : [`import { ${sign.exportName} } from "${sign.from}";`]),
+    ...(own || isSame(icon, sign) ? [] : [`import { ${sign.exportName} } from "${sign.from}";`]),
   ].join("\n");
 };
 
@@ -99,7 +102,7 @@ export class ExampleComponent {
   import { defineIconElement } from "wc-open-icon/element";${motion ? '\n  import { motionCss } from "open-icon/motion";' : ""}
   ${sign ? combineImports(icon, sign).replace(/\n/g, "\n  ") : `import { ${name} } from "open-icon/icons/${icon.name}";`}
 
-  defineIconElement({ icons: [${sign ? `${icon.exportName}, ${sign.exportName}` : name}]${sign ? ", combine: combineIcons" : ""}${motion ? ", motion: motionCss" : ""} });
+  defineIconElement({ icons: [${sign && !isSame(icon, sign) ? `${icon.exportName}, ${sign.exportName}` : icon.exportName}]${sign ? ", combine: combineIcons" : ""}${motion ? ", motion: motionCss" : ""} });
 </script>
 
 <open-icon ${attributes}></open-icon>`;
