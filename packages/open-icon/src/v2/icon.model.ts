@@ -37,6 +37,8 @@ export interface IconNode {
 	turn?: string;
 	/** CSS transform of a clock hand, which starts at its pivot: puts it at `--icon-hour` and `--icon-minute`. */
 	hand?: string;
+	/** A lamp of a traffic light: `--icon-light-stop`, `-wait` or `-go` colours it, the accent colour without. */
+	light?: 'stop' | 'wait' | 'go';
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }

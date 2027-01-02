@@ -238,6 +238,18 @@ const turned = (transform, set = {}) => {
 	return Function(`return ${inside.replaceAll('deg', '')}`)();
 };
 
+test('the lamps of the traffic light take their own colours, and the accent colour without them', async () => {
+	const { IconTrafficLight } = await import('open-icon/icons/all');
+	const accent = 'var(--icon-stroke-color-secondary, var(--icon-stroke-color, currentColor))';
+	const lamps = IconTrafficLight.nodes.filter(({ light }) => light);
+	assert.deepEqual(lamps.map(({ light, part }) => `${light} ${part}`), ['stop lamp-1', 'wait lamp-2', 'go lamp-3']);
+	for (const motion of [undefined, 'own']) {
+		const svg = toSvg(IconTrafficLight, { motion });
+		for (const light of ['stop', 'wait', 'go']) assert.ok(svg.includes(`stroke:var(--icon-light-${light}, ${accent})`), `${light} with motion ${motion}`);
+		assert.equal(svg.match(/--icon-light-/g).length, 3);
+	}
+});
+
 test('the clock shows the time set with custom properties, and its drawing without them', async () => {
 	const { IconClock, IconVinylRecord } = await import('open-icon/icons/all');
 	const hand = (part) => IconClock.nodes.find((node) => node.part === part);

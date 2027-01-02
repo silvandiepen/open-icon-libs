@@ -16,6 +16,7 @@ const ACCENT = new Set(['#ed2024', '#ed1c24', '#ed1f24', '#ee1c4e', '#ed1e2b', '
 const SECOND = new Set(['#fff', '#ffffff', 'white']);
 // Source width to a factor of the chosen width. 8 and 5 keep their 1.x size at the default of 5.
 const WIDTHS = { 2: 0.5, 4: 1, 5: 1, 6: 1.5, 8: 1.6, 12: 3 };
+const LIGHTS = new Set(['stop', 'wait', 'go']);
 const STYLE = new Set(['fill', 'stroke', 'opacity', 'stroke-width', 'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit', 'stroke-dasharray']);
 const SLUG = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
 
@@ -141,7 +142,7 @@ const setHands = (nodes, fail) => {
 };
 
 /** Returns the nodes of one shape: a fill, a stroke, or both in drawing order. */
-const paint = (tag, geometry, style, { part, hand, max, from, until }, fail) => {
+const paint = (tag, geometry, style, { part, hand, light, max, from, until }, fail) => {
 	const nodes = [];
 	const add = (roles) => nodes.push({
 		tag,
@@ -152,6 +153,7 @@ const paint = (tag, geometry, style, { part, hand, max, from, until }, fail) => 
 		...(until === undefined ? {} : { until }),
 		...(part ? { part } : {}),
 		...(hand ? { hand } : {}),
+		...(light && roles.stroke ? { light } : {}),
 	});
 	const fill = style.fill ?? 'black';
 	const stroke = style.stroke ?? 'none';
@@ -200,7 +202,7 @@ export const parseSource = (svg, name) => {
 	parser.on('text', (text) => text.trim() && fail('text is not allowed'));
 	parser.on('opentag', ({ name: tag, attributes }) => {
 		const parent = stack.at(-1) ?? { style: {} };
-		const { id, style = '', 'data-part': part = parent.part, 'data-max': max, 'data-from': from, 'data-until': until, 'data-hand': hand, ...rest } = attributes;
+		const { id, style = '', 'data-part': part = parent.part, 'data-max': max, 'data-from': from, 'data-until': until, 'data-hand': hand, 'data-light': light, ...rest } = attributes;
 		const limits = { max: parent.max, from: parent.from, until: parent.until };
 		for (const [key, value] of Object.entries({ max, from, until })) {
 			if (value === undefined) continue;
@@ -235,7 +237,8 @@ export const parseSource = (svg, name) => {
 			geometry[key] = key === 'd' ? closeOutline(text) : text;
 		}
 		if (hand !== undefined && (tag !== 'line' || (hand !== 'hour' && hand !== 'minute'))) fail(`data-hand="${hand}" must be "hour" or "minute" on a line from the middle of the dial`);
-		nodes.push(...paint(tag, geometry, merged, { part, hand, ...limits }, fail));
+		if (light !== undefined && (!LIGHTS.has(light) || !ACCENT.has(merged.stroke))) fail(`data-light="${light}" must be "stop", "wait" or "go" on a red line`);
+		nodes.push(...paint(tag, geometry, merged, { part, hand, light, ...limits }, fail));
 	});
 	parser.on('closetag', () => stack.pop());
 	parser.write(svg).close();

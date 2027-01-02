@@ -7,6 +7,7 @@ type Style = Record<string, string>;
 const WIDTH = 'var(--icon-stroke-width, 5)';
 const ACCENT_WIDTH = `var(--icon-stroke-width-secondary, ${WIDTH})`;
 const LINE_COLOR = 'var(--icon-stroke-color, currentColor)';
+const ACCENT_COLOR = `var(--icon-stroke-color-secondary, ${LINE_COLOR})`;
 const FILLS = {
 	line: LINE_COLOR,
 	area: 'var(--icon-fill, transparent)',
@@ -25,7 +26,7 @@ const visibility = ({ from, until }: IconNode): string => {
 const isHidden = ({ state }: IconNode, on = false): boolean => state !== undefined && (state === 'on') !== on;
 
 const shapeStyle = (node: IconNode): Style => {
-	const { fill, stroke, width = 1, cap, join, dot, dash, max, from, until, cut } = node;
+	const { fill, stroke, light, width = 1, cap, join, dot, dash, max, from, until, cut } = node;
 	const clipped: Style = cut ? { clipPath: cut } : {};
 	const shown = from === undefined && until === undefined ? undefined : visibility(node);
 	if (!stroke) {
@@ -42,7 +43,7 @@ const shapeStyle = (node: IconNode): Style => {
 		...clipped,
 		...(shown ? { opacity: shown } : {}),
 		fill: 'none',
-		stroke: stroke === 'accent' ? `var(--icon-stroke-color-secondary, ${LINE_COLOR})` : LINE_COLOR,
+		stroke: light ? `var(--icon-light-${light}, ${ACCENT_COLOR})` : stroke === 'accent' ? ACCENT_COLOR : LINE_COLOR,
 		// Firefox drops a calculated width without a unit and draws a hairline.
 		strokeWidth: width === 1 && max === undefined ? chosen : `calc(${limited} * ${width}px)`,
 		strokeLinecap: dash || (dot && cap) ? (cap ?? 'butt') : `var(--icon-stroke-linecap, ${cap ?? 'butt'})`,

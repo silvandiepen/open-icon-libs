@@ -77,6 +77,12 @@ No stylesheet is needed, and with `motion="own"` the hands turn from that time a
 Only `clock` can do this: the hands of `alarm-clock`, `watch`, `clock-recent` and `history` are drawn
 as one line, and `stopwatch` has a single hand. A hand that a sign cuts (`combineIcons`) stays as drawn.
 
+**The colours of the traffic light.** `--icon-light-stop`, `--icon-light-wait` and `--icon-light-go`
+colour the top, middle and bottom lamp of `traffic-light`:
+`style="--icon-light-stop: #e5484d; --icon-light-wait: #ffb224; --icon-light-go: #30a46c"`. A lamp whose
+property is not set keeps the accent colour, so nothing changes until you set one. It works with and without
+`motion="own"`, needs no stylesheet, and reaches the icon in Vue, React, plain SVG and the web component.
+
 **Movements without icons.** The general movements are a package of their own, `open-icon-motion`, for
 any element. It has no dependencies and its stylesheet is about 1 kB compressed:
 
