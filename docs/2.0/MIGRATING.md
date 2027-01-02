@@ -141,6 +141,8 @@ and a base may leave a detail out for it: a folder loses the line across it.
   `help` (the question mark), `info`, `eye`, `eye-off`, `heart-broken`, `user`, `shield`, `exclamation`
   (`IconExclamation`) and `off` (`IconOff`, a slash). Any other icon is an error: it would not stay readable that small.
 - Call `combineIcons` once, outside your component's render.
+- `motion="own"` follows the sign: a heart beats, a plus pops, an eye blinks and a cross shakes. The whole
+  icon moves, and a base with moving parts of its own keeps them still.
 - The base is cut with CSS `clip-path`. Browsers draw it; design tools and other SVG readers that skip CSS
   show the base uncut.
 - `motion="own"` leaves a combined icon still, because a moving part would take its cut with it. The other

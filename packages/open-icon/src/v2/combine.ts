@@ -53,6 +53,17 @@ const SIGNS: Record<string, [number, number, number, number, number, 0 | 1, Roun
 	shield: [0.4, 36, 36, 9.75, 10.75, 1, [[-9, -6, 1], [0, -10, 1], [9, -6, 1], [-7, 4, 2], [7, 4, 2], [0, 10, 0]]],
 };
 
+/** What `motion="own"` does with a sign on a base. The others, and the slash, give the usual pulse. */
+const MOTIONS: Record<string, IconData['own']> = {
+	add: 'pop', check: 'pop', star: 'pop',
+	heart: 'beat',
+	close: 'shake', exclamation: 'shake', 'heart-broken': 'shake',
+	edit: 'wiggle', help: 'wiggle', search: 'wiggle',
+	eye: 'blink', 'eye-off': 'fade',
+	minus: 'shrink',
+	'arrow-up': 'nudge-up', 'arrow-down': 'nudge-down',
+};
+
 /** The names of the signs that `combineIcons` accepts. `off` is the slash, `IconOff`. */
 export const SIGN_NAMES: readonly string[] = /*#__PURE__*/ [...Object.keys(SIGNS), 'off'];
 
@@ -291,5 +302,5 @@ export const combineIcons = (base: IconData, sign: IconData, { at, name }: Combi
 			};
 		});
 
-	return { name: name ?? `${base.name}-${sign.name}`, nodes: middle ? inMiddle(base.nodes, signNodes) : [...cutBase(base, points, clear, usual), ...signNodes] };
+	return { name: name ?? `${base.name}-${sign.name}`, own: MOTIONS[sign.name], nodes: middle ? inMiddle(base.nodes, signNodes) : [...cutBase(base, points, clear, usual), ...signNodes] };
 };

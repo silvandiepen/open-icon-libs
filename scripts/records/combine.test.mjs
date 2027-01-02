@@ -340,3 +340,16 @@ test('every retired drawing is a ready-made combination, under its old name', as
 		}
 	}
 });
+
+test('the movement of a combination is that of its sign, ready-made or not', async () => {
+	const moving = (icon) => toSvg(icon, { motion: 'own' }).match(/data-motion="([^"]+)"/)[1];
+	assert.equal(moving(combineIcons(IconFile, all.IconHeart, { at: 'middle' })), 'beat');
+	assert.equal(moving(combineIcons(IconBell, IconAdd)), 'pop');
+	assert.equal(moving(combineIcons(IconBell, IconOff)), 'pulse');
+	const ready = await import('open-icon/combined');
+	assert.equal(moving(ready.IconFileHeart), 'beat');
+	assert.equal(moving(ready.IconFolderXCorner), 'shake');
+	assert.equal(moving(ready.IconNoteEye), 'blink');
+	assert.equal(moving(ready.IconPackageOut), 'nudge-up');
+	assert.equal(moving(ready.IconButtonInfo), 'pulse');
+});
