@@ -2,10 +2,12 @@
 import { useBemm } from "bemm";
 import { playMotion, type Motion } from "open-icon/motion";
 import { computed, ref, useTemplateRef, watch } from "vue";
+import { useRoute, useRouter } from "vue-router";
 
 import CodeBlock from "@/components/CodeBlock";
 import IconGrid from "@/components/IconGrid";
 import MotionPicker from "@/components/MotionPicker";
+import SegmentedControl from "@/components/SegmentedControl";
 import SignPicker from "@/components/SignPicker";
 import StylePanel from "@/components/StylePanel";
 import { styleVariables, useIconSettings } from "@/composables/useIconSettings/useIconSettings";
@@ -13,8 +15,9 @@ import { usePageMeta } from "@/composables/usePageMeta/usePageMeta";
 import { downloadBlob, svgToPng } from "@/export/download";
 import { FRAMEWORKS, snippet } from "@/export/snippets";
 import { staticSvg } from "@/export/staticSvg";
+import { readyMade } from "@/library/combinations";
 import { categories, findIcon, related } from "@/library/library";
-import { combined, signs } from "@/library/signs";
+import { combined, ownCorner, placesFor, signs, type Place } from "@/library/signs";
 import NotFoundView from "@/views/NotFoundView";
 
 const props = defineProps<{ name: string }>();
@@ -28,11 +31,43 @@ const SIZES = [16, 20, 24, 32];
 const grid = ref(false);
 const framework = ref<(typeof FRAMEWORKS)[number]["id"]>("vue");
 
-const signName = ref("");
+// The chosen sign and its place are in the address, so a link opens the same thing.
+const route = useRoute();
+const router = useRouter();
+const places = icon ? placesFor(icon) : [];
+const signFrom = (value: unknown): string => signs.find((entry) => entry.name === value)?.name ?? "";
+const placeFrom = (value: unknown): Place => places.find((entry) => entry.value === value)?.value ?? "";
+
+const signName = ref(signFrom(route.query.sign));
+const chosenPlace = ref<string>(placeFrom(route.query.at));
 const sign = computed(() => signs.find((entry) => entry.name === signName.value));
+/** The slash runs across the whole icon, so it has no place to choose. */
+const placeable = computed(() => Boolean(sign.value) && signName.value !== "off");
+const place = computed(() => (placeable.value ? placeFrom(chosenPlace.value) : ""));
+
+watch([signName, place], () => {
+  if (route.path !== `/icons/${props.name}`) return;
+  void router.replace({ query: { ...(signName.value ? { sign: signName.value } : {}), ...(place.value ? { at: place.value } : {}) } });
+  // At once too: a link with a place that does not exist here is put right.
+}, { immediate: true });
+watch(
+  () => route.query,
+  (query) => {
+    if (route.path !== `/icons/${props.name}`) return;
+    signName.value = signFrom(query.sign);
+    if (placeable.value) chosenPlace.value = placeFrom(query.at);
+  },
+);
+
 /** The icon as shown: with the chosen sign, or as it is. */
-const shown = computed(() => (icon && sign.value ? combined(icon, sign.value) : icon));
-const fileName = computed(() => (sign.value ? `${props.name}-${sign.value.name}` : props.name));
+const shown = computed(() => (icon && sign.value ? combined(icon, sign.value, place.value) : icon));
+const ready = computed(() => (icon && sign.value ? readyMade(icon, sign.value, place.value) : undefined));
+const fileName = computed(() => {
+  if (!icon || !sign.value) return props.name;
+  if (ready.value) return ready.value.name;
+  const moved = place.value && place.value !== ownCorner(icon) ? `-${place.value}` : "";
+  return `${props.name}-${sign.value.name}${moved}`;
+});
 
 const motion = ref<"" | "own" | Motion>("");
 const stage = useTemplateRef<HTMLElement>("stage");
@@ -53,7 +88,10 @@ watch(
 
 const code = computed(() => {
   if (!icon) return "";
-  return framework.value === "svg" ? svg.value : snippet(framework.value, icon, settings, sign.value, motion.value || undefined);
+  if (framework.value === "svg") return svg.value;
+  const moves = motion.value || undefined;
+  if (ready.value) return snippet(framework.value, { ...ready.value, label: icon.label, from: `combined/${ready.value.name}` }, settings, undefined, moves);
+  return snippet(framework.value, icon, settings, sign.value, moves, place.value || undefined);
 });
 
 const PNG_SIZES = [64, 128, 256, 512, 1024];
@@ -98,6 +136,7 @@ if (icon) {
         <section :class="bemm('copy')" aria-labelledby="icon-sign">
           <h2 id="icon-sign" :class="bemm('label')">Add a sign</h2>
           <SignPicker v-model="signName" />
+          <SegmentedControl v-if="placeable" v-model="chosenPlace" legend="Where it goes" :options="places" />
         </section>
 
         <section :class="bemm('copy')" aria-labelledby="icon-motion">
