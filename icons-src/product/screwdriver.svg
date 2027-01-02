@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="screwdriver" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M32.82,37.06L34.94,39.18C37.28,41.53 37.28,45.32 34.94,47.67L24.33,58.27C21.99,60.62 18.19,60.62 15.85,58.27L13.73,56.15C11.38,53.81 11.38,50.01 13.73,47.67L24.33,37.06C26.68,34.72 30.47,34.72 32.82,37.06Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M29.64,42.36L21.15,50.85" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M50.85,21.15L33.88,38.12" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M55.09,12.67L59.33,16.91L55.09,21.15L50.85,21.15L50.85,16.91Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M32.82,37.06L34.94,39.18C37.28,41.53 37.28,45.32 34.94,47.67L24.33,58.27C21.99,60.62 18.19,60.62 15.85,58.27L13.73,56.15C11.38,53.81 11.38,50.01 13.73,47.67L24.33,37.06C26.68,34.72 30.47,34.72 32.82,37.06Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M27.51,34.59C28.93,33.17 30.7,33.53 31.76,34.59L37.41,40.24C38.47,41.3 38.83,43.07 37.41,44.49L23.98,57.92C21.15,60.75 17.62,60.04 14.79,57.21C11.96,54.38 11.25,50.85 14.08,48.02Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M28.93,43.07L21.15,50.85" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M34.59,37.41L49.44,22.56" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M47.31,24.69L56.51,15.49" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <path data-max="5" d="M27.51,34.59C28.93,33.17 30.7,33.53 31.76,34.59L37.41,40.24C38.47,41.3 38.83,43.07 37.41,44.49L23.98,57.92C21.15,60.75 17.62,60.04 14.79,57.21C11.96,54.38 11.25,50.85 14.08,48.02Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

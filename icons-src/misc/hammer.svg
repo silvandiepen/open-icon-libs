@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="hammer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M12,13.5h10.5v2.25h24c9,0,14.5,6,15.75,18-4.5-5.5-9-7.5-15.75-7.5h-24v3h-10.5v-15.75Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M27,27v33c0,1.66,1.34,3,3,3h6c1.66,0,3-1.34,3-3V27" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M12,13.5h10.5v2.25h24c9,0,14.5,6,15.75,18-4.5-5.5-9-7.5-15.75-7.5h-24v3h-10.5v-15.75Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M12,15h34c9,0,15,6,16,18c-5-5.500-9-7.500-16-7.500H12Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M27,25.500V60c0,1.700,1.300,3,3,3h6c1.700,0,3-1.300,3-3V25.500" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="21" y1="15" x2="21" y2="25.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M12,15h34c9,0,15,6,16,18c-5-5.500-9-7.500-16-7.500H12Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="sink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M9,39h54c0,14-9,24-27,24s-27-10-27-24Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path d="M45,39V18c0-5.500-3.500-9-9-9s-9,3.500-9,9" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-part="drop-1" x1="27" y1="28.5" x2="27" y2="28.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
-  <line x1="39" y1="27" x2="51" y2="27" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M9,39h54c0,14-9,24-27,24s-27-10-27-24Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M10,37h52c0,9.500-10,15.500-26,15.500S10,46.500,10,37Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-max="5" d="M42,37V19c0-5-4-9-9-9s-9,4-9,9v2" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="drop-1" data-max="5" x1="24" y1="29" x2="24" y2="29" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
+  <line data-max="5" x1="42" y1="26" x2="51" y2="26" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M30,52.500L27.500,63h17L42,52.500" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M10,37h52c0,9.500-10,15.500-26,15.500S10,46.500,10,37Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
