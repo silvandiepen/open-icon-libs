@@ -63,9 +63,10 @@ usual one. With the field nothing is worked out; `{}` keeps the standard place.
 | `slash` | `down`: the slash of `off` runs from the top left |
 | `omit` | Shapes left out beside a sign, as selectors |
 | `whole` | A selector for shapes that are never cut |
+| `middleOmit` | Selectors for shapes left out with `at: 'middle'`, such as the line across a folder |
 | `middle` | `[x, y, half size]` of the open area, for a sign with `at: 'middle'`. Worked out unless given, also beside other keys |
 
-A `sign` with only `middle` or `slash` leaves the corner to be worked out. An empty `{}` keeps the standard place.
+A `sign` with only `middle`, `middleOmit` or `slash` leaves the corner to be worked out. An empty `{}` keeps the standard place.
 
 A selector matches every shape that fits all its keys: `tag`, `stroke` (`line` or `accent`) and `over`
 (its `x` or `x1` is larger). One that matches nothing fails the build. The result is in the icon's own

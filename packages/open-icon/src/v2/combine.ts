@@ -154,7 +154,7 @@ type Clear = (x: number, y: number, size: number) => number;
  * is only shown at the widths that leave it whole. In the base's own place, shapes it marks are left out or whole.
  */
 const cutBase = (base: IconData, points: Point[], clear: Clear, usual: boolean): IconNode[] =>
-	base.nodes.flatMap(({ part: _, drop, whole, ...node }): IconNode[] => {
+	base.nodes.flatMap(({ part: _, drop, whole, inner, ...node }): IconNode[] => {
 		if (usual && drop) return [];
 		const { dot, geometry, width = 1, from = 0, until = Infinity } = node;
 		const limit = dot ? Math.floor(clear(Number(geometry.x1), Number(geometry.y1), width / 2) * 2 + 1) / 2 : Infinity;
@@ -197,6 +197,19 @@ const crossOut = (base: IconData, name = `${base.name}-off`): IconData => {
 	};
 	return { name, nodes: [...cutBase(base, shown, clear, false), slash] };
 };
+
+/**
+ * A sign inside a base leaves it whole, but for the shapes the base marks. The sign is drawn in lines only, all
+ * in the line colour: an accent or a second fill gets lost on the filled base.
+ */
+const inMiddle = (base: IconNode[], sign: IconNode[]): IconNode[] => [
+	...base.flatMap(({ part: _, drop, whole, inner, ...node }) => (inner ? [] : [node])),
+	...sign.flatMap((node): IconNode[] => {
+		if (node.fill === 'line') return [node];
+		const { fill: _, ...lines } = node;
+		return node.stroke ? [{ ...lines, stroke: 'line' }] : [];
+	}),
+];
 
 /**
  * Puts a sign on a corner of a base icon and cuts the base around it. The result is a normal icon,
@@ -277,5 +290,5 @@ export const combineIcons = (base: IconData, sign: IconData, { at, name }: Combi
 			};
 		});
 
-	return { name: name ?? `${base.name}-${sign.name}`, nodes: [...(middle ? base.nodes.map(({ part: _, drop, whole, ...node }) => node) : cutBase(base, points, clear, usual)), ...signNodes] };
+	return { name: name ?? `${base.name}-${sign.name}`, nodes: middle ? inMiddle(base.nodes, signNodes) : [...cutBase(base, points, clear, usual), ...signNodes] };
 };

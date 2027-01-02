@@ -247,7 +247,7 @@
       ]
     },
     "animations": [],
-    "sign": { "middle": [36, 45, 10], "level": 31.5 }
+    "sign": { "middle": [36, 40.5, 12], "middleOmit": [{ "tag": "line", "stroke": "accent" }], "level": 31.5 }
   },
   {
     "id": "tray",

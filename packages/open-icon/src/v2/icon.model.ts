@@ -25,6 +25,8 @@ export interface IconNode {
 	until?: number;
 	/** Left out when a sign sits on this icon, set by the catalogue for `open-icon/combine`. */
 	drop?: boolean;
+	/** Left out when a sign sits in the middle of this icon. */
+	inner?: boolean;
 	/** Never cut by a sign: the sign stays clear of it. */
 	whole?: boolean;
 	/** CSS `clip-path` that keeps this shape clear of a sign, set by `open-icon/combine`. */

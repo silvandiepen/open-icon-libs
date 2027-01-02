@@ -311,6 +311,16 @@ test('a sign in the middle sits in the open area and leaves the base whole', () 
 	assert.throws(() => combineIcons(all.IconMenu, IconAdd, { at: 'middle' }), /no open area/);
 });
 
+test('a sign in the middle is drawn in lines of the line colour, without what the base leaves out', () => {
+	for (const sign of signs.filter((sign) => sign !== IconOff)) {
+		const nodes = combineIcons(IconFolder, sign, { at: 'middle' }).nodes.slice(IconFolder.nodes.filter(({ inner }) => !inner).length);
+		assert.ok(nodes.every(({ stroke, fill }) => (stroke ? stroke === 'line' && (!fill || fill === 'line') : fill === 'line')), sign.name);
+	}
+	// The line across a folder goes in the middle, and only there.
+	const across = (options) => combineIcons(IconFolder, IconAdd, options).nodes.filter(({ tag, stroke }) => tag === 'line' && stroke === 'accent').length;
+	assert.deepEqual([across(), across({ at: 'middle' })], [1, 0]);
+});
+
 test('every retired drawing is a ready-made combination, under its old name', async () => {
 	const ready = JSON.parse(await readFile(new URL('../../catalog/combined.json', import.meta.url), 'utf8'));
 	const camel = (name) => `Icon${name.split('-').map((word) => word[0].toUpperCase() + word.slice(1)).join('')}`;

@@ -127,7 +127,8 @@ combineIcons(IconFolder, IconAdd, { at: 'middle' });
 
 Every icon brings its own best corner: the bell takes the sign at the top right, a house at the bottom
 left. `at: 'middle'` works on icons with an open area, such as `folder`, `file`, `note`, `button` and
-`speech-bubble`, and throws on the others.
+`speech-bubble`, and throws on the others. A sign in the middle is drawn in lines only, in the line colour,
+and a base may leave a detail out for it: a folder loses the line across it.
 
 | Where | How |
 | --- | --- |

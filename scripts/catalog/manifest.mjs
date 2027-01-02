@@ -33,7 +33,7 @@ export function validateManifest(manifest, { release = false } = {}) {
 	};
 	// Where a sign goes on this icon. An empty object keeps the standard place; without the field it is worked out.
 	const checkSign = (value, at) => {
-		if (!fields(value, ['at', 'scale', 'edge', 'level', 'slash', 'omit', 'whole', 'middle'], at)) return;
+		if (!fields(value, ['at', 'scale', 'edge', 'level', 'slash', 'omit', 'whole', 'middle', 'middleOmit'], at)) return;
 		const within = (number, low, high) => typeof number === 'number' && number >= low && number <= high;
 		const selector = (item, where) => {
 			if (!fields(item, ['tag', 'stroke', 'over'], where)) return;
@@ -45,9 +45,9 @@ export function validateManifest(manifest, { release = false } = {}) {
 		if ('level' in value && !within(value.level, 0, 72)) errors.push(`${at}.level: expected a y on the canvas`);
 		if ('slash' in value && value.slash !== 'down') errors.push(`${at}.slash: only 'down' can be set`);
 		if ('middle' in value && !(Array.isArray(value.middle) && value.middle.length === 3 && value.middle.every((number) => within(number, 0, 72)))) errors.push(`${at}.middle: expected [x, y, half size]`);
-		if ('omit' in value) {
-			if (!Array.isArray(value.omit)) errors.push(`${at}.omit: expected an array`);
-			else value.omit.forEach((item) => selector(item, `${at}.omit`));
+		for (const key of ['omit', 'middleOmit'].filter((key) => key in value)) {
+			if (!Array.isArray(value[key])) errors.push(`${at}.${key}: expected an array`);
+			else value[key].forEach((item) => selector(item, `${at}.${key}`));
 		}
 		if ('whole' in value) selector(value.whole, `${at}.whole`);
 	};

@@ -177,25 +177,24 @@ export const withPlacement = (record) => {
 	const { sign: own, nodes, ...rest } = record;
 	const flag = (test, key) => (node, index) => (test(node, index) ? { ...node, [key]: true } : node);
 	// The open area is worked out unless the record says it, whatever else the record says.
-	const middle = own?.middle ?? openArea(lines(nodes));
+	const { middleOmit = [], middle: set, ...given } = own ?? {};
+	const select = (list, selectors, key) => selectors.reduce((marked, selector) => {
+		if (!marked.some(matches(selector))) throw new Error(`${record.name}: nothing matches ${JSON.stringify(selector)} in sign`);
+		return marked.map(flag(matches(selector), key));
+	}, list);
+	// Shapes left out for a sign in the middle are not in its way.
+	const inner = select(nodes, middleOmit, 'inner');
+	const middle = set ?? openArea(lines(inner.filter((node) => !node.inner)));
 	const result = (sign, marked) => {
 		const all = { ...sign, ...(middle ? { middle } : {}) };
 		return { ...rest, ...(Object.keys(all).length ? { sign: all } : {}), nodes: marked };
 	};
-	// A record that only names the open area or the slash leaves the corner to be worked out. `{}` does not.
+	// A record that only says something about the middle or the slash leaves the corner to be worked out. `{}` does not.
 	const keys = Object.keys(own ?? {});
-	if (!own || (keys.length && keys.every((key) => key === 'middle' || key === 'slash'))) {
+	if (!own || (keys.length && keys.every((key) => ['middle', 'middleOmit', 'slash'].includes(key)))) {
 		const { sign, drop } = placeSign(nodes);
-		const { middle: _, ...kept } = own ?? {};
-		return result({ ...sign, ...kept }, nodes.map(flag((_, index) => drop.includes(index), 'drop')));
+		return result({ ...sign, ...given }, inner.map(flag((_, index) => drop.includes(index), 'drop')));
 	}
-	const { omit = [], whole, middle: _, ...sign } = own;
-	let marked = nodes;
-	for (const [key, selectors] of [['drop', omit], ['whole', whole ? [whole] : []]]) {
-		for (const selector of selectors) {
-			if (!marked.some(matches(selector))) throw new Error(`${record.name}: nothing matches ${JSON.stringify(selector)} in sign`);
-			marked = marked.map(flag(matches(selector), key));
-		}
-	}
-	return result(sign, marked);
+	const { omit = [], whole, ...sign } = given;
+	return result(sign, select(select(inner, omit, 'drop'), whole ? [whole] : [], 'whole'));
 };
