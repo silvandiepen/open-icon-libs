@@ -76,6 +76,30 @@
     "sign": { "scale": 0.82, "edge": [63, 66] }
   },
   {
+    "id": "timer",
+    "name": "timer",
+    "label": "Timer",
+    "description": "A filled round clock with one hand pointing up.",
+    "source": "ui/timer.svg",
+    "category": "time",
+    "tags": [
+      "countdown",
+      "time",
+      "duration"
+    ],
+    "aliases": [],
+    "family": "timer",
+    "state": "default",
+    "direction": "none",
+    "quality": {
+      "status": "pending",
+      "notes": [
+        "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
+      ]
+    },
+    "animations": []
+  },
+  {
     "id": "clock-recent",
     "name": "clock-recent",
     "label": "Clock recent",

@@ -1747,7 +1747,7 @@
     "id": "rabbit",
     "name": "rabbit",
     "label": "Rabbit",
-    "description": "A rabbit head with long ears.",
+    "description": "A sitting rabbit seen from the side, with long ears.",
     "source": "animals/rabbit.svg",
     "category": "nature",
     "tags": [
@@ -1849,7 +1849,7 @@
     "id": "frog",
     "name": "frog",
     "label": "Frog",
-    "description": "A wide face with raised eyes and a smile.",
+    "description": "A frog face with raised eyes and a wide mouth.",
     "source": "animals/frog.svg",
     "category": "nature",
     "tags": [

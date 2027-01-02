@@ -57,6 +57,8 @@ export const nodeStyle = (node: IconNode, { on }: IconSettings = {}): Style => (
 	...shapeStyle(node),
 	...(isHidden(node, on) ? { opacity: '0' } : {}),
 	...(node.turn ? { transformOrigin: '36px 36px', transform: on ? node.turn : 'none' } : {}),
+	// A movement turns with `rotate`, which adds to this around the same pivot.
+	...(node.hand ? { transformOrigin: `${node.geometry.x1}px ${node.geometry.y1}px`, transform: node.hand } : {}),
 });
 
 /** Attributes of one shape. Drawing a line needs its length to count as 1; a dot has no length, and a

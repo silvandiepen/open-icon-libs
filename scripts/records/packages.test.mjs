@@ -101,7 +101,7 @@ test('Vue and React render the same icon on the server', async () => {
 const { ICON_NAMES, loadIcon, resolveIcon, suggestIcons } = await import('open-icon/lookup');
 
 test('a name or alias finds its icon, however it is written', async () => {
-	assert.equal(ICON_NAMES.length, 1164);
+	assert.equal(ICON_NAMES.length, 1168);
 	for (const name of ICON_NAMES) assert.equal((await loadIcon(name)).name, name);
 	for (const written of ['notification', 'Notification', ' bell ']) assert.equal(resolveIcon(written), 'bell');
 	for (const written of ['EyeOff', 'eye_off', 'Eye off']) assert.equal(resolveIcon(written), 'eye-off');
@@ -230,4 +230,49 @@ test('own draws only the lines that trace, and adds nothing to a still icon', as
 test('an app gets no stylesheet until it asks for one', async () => {
 	const code = await bundle(`export { IconArrowRight } from 'open-icon/icons/arrow-right'; export { playMotion } from 'open-icon/motion';`);
 	assert.doesNotMatch(code, /@keyframes/);
+});
+
+// The angle a hand is turned by, with the custom properties a page would set.
+const turned = (transform, set = {}) => {
+	const inside = transform.replace(/var\((--[\w-]+), ([\d.]+)\)/g, (_, name, fallback) => set[name] ?? fallback).match(/^rotate\(calc\((.*)\)\)$/)[1];
+	return Function(`return ${inside.replaceAll('deg', '')}`)();
+};
+
+test('the clock shows the time set with custom properties, and its drawing without them', async () => {
+	const { IconClock, IconVinylRecord } = await import('open-icon/icons/all');
+	const hand = (part) => IconClock.nodes.find((node) => node.part === part);
+	const [hour, minute] = [hand('hour'), hand('minute')];
+	// Degrees clockwise from twelve: where the line is drawn plus how far it is turned.
+	const points = ({ geometry: { x1, y1, x2, y2 }, hand: transform }, set) => {
+		const drawn = (Math.atan2(x2 - x1, y1 - y2) * 180) / Math.PI;
+		return (((drawn + turned(transform, set)) % 360) + 360) % 360;
+	};
+	const close = (actual, expected) => assert.ok(Math.abs(((actual - expected + 540) % 360) - 180) < 0.01, `${actual} is not ${expected}`);
+	close(turned(hour.hand), 0);
+	close(turned(minute.hand), 0);
+	for (const [set, hours, minutes] of [
+		[{ '--icon-hour': 10, '--icon-minute': 10 }, 305, 60],
+		[{ '--icon-hour': 3 }, 90, 0],
+		[{ '--icon-hour': 15, '--icon-minute': 45 }, 112.5, 270],
+		[{ '--icon-minute': 30 }, 116.565 + 15, 180],
+	]) {
+		close(points(hour, set), hours);
+		close(points(minute, set), minutes);
+	}
+	const svg = toSvg(IconClock, { motion: 'own' });
+	assert.equal(svg.match(/transform-origin:36px 36px;transform:rotate\(calc\(var\(--icon-/g).length, 2);
+	assert.doesNotMatch(toSvg(IconVinylRecord, { motion: 'own' }), /data-part="(hour|minute)"/);
+});
+
+test('only a line can be a clock hand', async () => {
+	const { parseSource } = await import('./geometry.mjs');
+	const svg = (shape) => `<svg viewBox="0 0 72 72">${shape}</svg>`;
+	assert.throws(() => parseSource(svg('<circle data-hand="hour" cx="36" cy="36" r="9"/>'), 'x'), /data-hand/);
+	assert.throws(() => parseSource(svg('<line data-hand="hour" x1="36" y1="36" x2="36" y2="18" style="stroke: #000; stroke-width: 4px;"/>'), 'x'), /minute hand/);
+});
+
+test('a sign takes the hands it cuts out of the time, not the drawing', async () => {
+	const { combineIcons } = await import('open-icon/combine');
+	const { IconClock, IconAdd } = await import('open-icon/icons/all');
+	for (const node of combineIcons(IconClock, IconAdd).nodes) assert.ok(!(node.cut && node.hand));
 });

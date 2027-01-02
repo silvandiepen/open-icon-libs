@@ -1237,13 +1237,13 @@
   },
   "media/volume-i": {
     "source": "media/icon_volume-I.svg",
-    "status": "gone",
-    "note": "Draws inactive sound waves in blue, a colour with no role in 2.0."
+    "status": "same",
+    "name": "volume-level-low"
   },
   "media/volume-ii": {
     "source": "media/icon_volume-II.svg",
-    "status": "gone",
-    "note": "Draws inactive sound waves in blue, a colour with no role in 2.0."
+    "status": "same",
+    "name": "volume-level-medium"
   },
   "media/volume-iii": {
     "source": "media/icon_volume-III.svg",
@@ -1257,8 +1257,8 @@
   },
   "media/volume-off": {
     "source": "media/icon_volume-off.svg",
-    "status": "gone",
-    "note": "Draws all its sound waves in blue, a colour with no role in 2.0. The new volume-off is the crossed speaker."
+    "status": "same",
+    "name": "volume-level-none"
   },
   "media/website": {
     "source": "media/icon_website.svg",
@@ -4946,8 +4946,8 @@
   },
   "ui/timer": {
     "source": "ui/timer.svg",
-    "status": "gone",
-    "note": "Draws its hand in brown (#96563c), a colour with no role in 2.0."
+    "status": "same",
+    "name": "timer"
   },
   "ui/trash": {
     "source": "ui/trash.svg",

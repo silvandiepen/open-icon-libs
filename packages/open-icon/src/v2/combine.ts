@@ -161,7 +161,9 @@ const cutBase = (base: IconData, points: Point[], clear: Clear, usual: boolean):
 		// Gone at every width it would show at, or too thin to be worth keeping.
 		if (limit <= Math.max(from, 3)) return [];
 		// A shape the sign stays clear of is left whole: a cut that only grazes it leaves a sliver.
-		const kept = usual && whole ? node : { ...node, cut: clip(points, geometry.transform) };
+		// The cut of a clock hand would turn with it, so a cut hand stays where it is drawn.
+		const { hand: _hand, ...still } = node;
+		const kept = usual && whole ? node : { ...still, cut: clip(points, geometry.transform) };
 		return [limit <= 8 && limit < until ? { ...kept, until: limit } : kept];
 	});
 

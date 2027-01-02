@@ -1111,7 +1111,7 @@
     "id": "scissors",
     "name": "scissors",
     "label": "Scissors",
-    "description": "An open pair of scissors with round handles.",
+    "description": "An open pair of scissors with two blades and round handles.",
     "source": "ui/scissors.svg",
     "category": "design",
     "tags": [

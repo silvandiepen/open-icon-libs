@@ -3,7 +3,7 @@
   <line x1="31.5" y1="36" x2="58.5" y2="36" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-width: 4px;"/>
   <line x1="31.5" y1="54" x2="58.5" y2="54" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-width: 4px;"/>
   <line x1="31.5" y1="18" x2="58.5" y2="18" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-width: 4px;"/>
-  <circle cx="18" cy="54" r="4.5" style="fill: none; stroke: #ed1f24; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
-  <polyline points="13.5 36 18 40.5 27 31.5" style="fill: none; stroke: #ed1f24; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
-  <polyline points="13.5 18 18 22.5 27 13.5" style="fill: none; stroke: #ed1f24; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
+  <circle data-max="5" cx="18" cy="54" r="4.5" style="fill: none; stroke: #ed1f24; stroke-linecap: square; stroke-linejoin: round; stroke-width: 4px;"/>
+  <polyline data-max="5" points="12 35.84 16.77 40.61 26 31.39" style="fill: none; stroke: #ed1f24; stroke-width: 4px;"/>
+  <polyline data-max="5" points="12 17.84 16.77 22.61 26 13.39" style="fill: none; stroke: #ed1f24; stroke-width: 4px;"/>
 </svg>

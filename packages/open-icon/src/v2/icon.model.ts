@@ -33,6 +33,8 @@ export interface IconNode {
 	state?: 'off' | 'on';
 	/** CSS transform while `on` is on, around the middle of the icon. */
 	turn?: string;
+	/** CSS transform of a clock hand, which starts at its pivot: puts it at `--icon-hour` and `--icon-minute`. */
+	hand?: string;
 	/** Name of the moving or replaceable part this shape belongs to. */
 	part?: string;
 }
