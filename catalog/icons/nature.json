@@ -1672,7 +1672,7 @@
     "id": "sunset",
     "name": "sunset",
     "label": "Sunset",
-    "description": "A half sun under an arrow pointing down.",
+    "description": "Half a sun with rays on the horizon and an arrow pointing down.",
     "source": "weather/sunset.svg",
     "category": "nature",
     "tags": [
@@ -1772,7 +1772,7 @@
     "id": "owl",
     "name": "owl",
     "label": "Owl",
-    "description": "An owl with ear tufts and round eyes.",
+    "description": "An owl with ear tufts, round eyes and folded wings.",
     "source": "animals/owl.svg",
     "category": "nature",
     "tags": [
@@ -1796,7 +1796,7 @@
     "id": "snail",
     "name": "snail",
     "label": "Snail",
-    "description": "A spiral shell carried along a foot.",
+    "description": "A snail carrying a spiral shell.",
     "source": "animals/snail.svg",
     "category": "nature",
     "tags": [
@@ -1822,7 +1822,7 @@
     "id": "bee",
     "name": "bee",
     "label": "Bee",
-    "description": "A striped body with two wings and feelers.",
+    "description": "A striped body with four wings and feelers.",
     "source": "animals/bee.svg",
     "category": "nature",
     "tags": [

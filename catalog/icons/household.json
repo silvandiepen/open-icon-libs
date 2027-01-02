@@ -1168,7 +1168,7 @@
     "id": "weight-scale",
     "name": "weight-scale",
     "label": "Bathroom scale",
-    "description": "A square scale with a needle in its window.",
+    "description": "A bathroom scale with a needle in its dial.",
     "source": "product/weight-scale.svg",
     "category": "household",
     "tags": [

@@ -1624,7 +1624,7 @@
     "id": "traffic-light",
     "name": "traffic-light",
     "label": "Traffic light",
-    "description": "A signal head with three lamps.",
+    "description": "A signal head with three hooded lamps on a pole.",
     "source": "wayfinding/traffic-light.svg",
     "category": "travel",
     "tags": [

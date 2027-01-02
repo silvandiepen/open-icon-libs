@@ -7,6 +7,6 @@
   <path data-part="liftoff" d="M50.37,40.73c9.55-9.55,12.74-25.47,9.56-28.65s-19.1.01-28.65,9.56c-8.12,8.12-13.44,19.8-13.44,19.8,0,0,.7,5.67,3.89,8.84,3.19,3.17,8.84,3.89,8.84,3.89,0,0,10.25-3.89,19.8-13.44Z" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-part="flame" d="M18.55,59.82c-3.18,3.18-9.55,3.18-9.55,3.18,0,0,0-6.36,3.18-9.55,1.76-1.76,4.61-1.76,6.36,0,1.76,1.76,1.77,4.62,.01,6.37Z" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-part="liftoff" x1="47.18" y1="24.82" x2="47.18" y2="24.82" style="fill: none; stroke: #000; stroke-linecap: round; stroke-linejoin: round; stroke-width: 6px;"/>
-  <path data-part="liftoff" d="M24.78,29.46h-12.89c-3.1,0-5.29,3.04-4.31,5.98.41,1.23,1.33,2.23,2.52,2.74l7.74,3.25" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="liftoff" d="M30.5,54.15l3.32,7.75c.51,1.19,1.51,2.11,2.74,2.52,2.94.98,5.98-1.21,5.98-4.31v-12.74" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="liftoff" d="M24.78,29.46h-12.89c-3.1,0-5.29,3.04-4.31,5.98.41,1.23,1.33,2.23,2.52,2.74l7.150,3" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="liftoff" d="M30.760,54.740l3.060,7.160c.51,1.19,1.51,2.11,2.74,2.52,2.94.98,5.98-1.21,5.98-4.31v-12.74" style="fill: none; stroke: #000; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
