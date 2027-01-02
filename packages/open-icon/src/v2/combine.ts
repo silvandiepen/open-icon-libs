@@ -207,7 +207,8 @@ const inMiddle = (base: IconNode[], sign: IconNode[]): IconNode[] => [
 	...sign.flatMap((node): IconNode[] => {
 		if (node.fill === 'line') return [node];
 		const { fill: _, ...lines } = node;
-		return node.stroke ? [{ ...lines, stroke: 'line' }] : [];
+		// A closed sign stops growing where the old drawings stopped, so it stays open at the heavy widths.
+		return node.stroke ? [{ ...lines, stroke: 'line', ...(lines.max ? { max: 5 } : {}) }] : [];
 	}),
 ];
 
@@ -226,7 +227,7 @@ export const combineIcons = (base: IconData, sign: IconData, { at, name }: Combi
 	if (at === 'middle' && !middle) throw new Error(`"${base.name}" has no open area for a sign in the middle.`);
 	const [, x, y, , , outline, shape] = spec;
 	// The sizes of the signs fit an area of 12 units from its middle. Closed signs have more room there than in a corner.
-	const smaller = middle ? Math.min(1, middle[2] / 12) * (outline ? 1.15 : 1) : own.scale ?? 1;
+	const smaller = middle ? Math.min(1, middle[2] / 12) * (outline ? 1.1 : 1) : own.scale ?? 1;
 	const [scale, halfWidth, halfHeight] = [spec[0], spec[3], spec[4]].map((value) => value * smaller);
 	const standard = own.at ?? 'bottom-right';
 	const corner = at === undefined || at === 'middle' ? standard : at;
