@@ -224,7 +224,7 @@ test('own draws only the lines that trace, and adds nothing to a still icon', as
 	const chart = toSvg(IconChartLine, { motion: 'own' });
 	assert.equal(chart.match(/pathLength="1"/g).length, 1);
 	assert.match(chart, /pathLength="1"[^>]*data-part="trace"|data-part="trace"[^>]*pathLength="1"/);
-	assert.ok(motionCss.length < 13_000, `the icon stylesheet is ${motionCss.length} characters`);
+	assert.ok(motionCss.length < 14_000, `the icon stylesheet is ${motionCss.length} characters`);
 });
 
 test('an app gets no stylesheet until it asks for one', async () => {
@@ -237,6 +237,18 @@ const turned = (transform, set = {}) => {
 	const inside = transform.replace(/var\((--[\w-]+), ([\d.]+)\)/g, (_, name, fallback) => set[name] ?? fallback).match(/^rotate\(calc\((.*)\)\)$/)[1];
 	return Function(`return ${inside.replaceAll('deg', '')}`)();
 };
+
+test('the lamps of the traffic light take their own colours, and the accent colour without them', async () => {
+	const { IconTrafficLight } = await import('open-icon/icons/all');
+	const accent = 'var(--icon-stroke-color-secondary, var(--icon-stroke-color, currentColor))';
+	const lamps = IconTrafficLight.nodes.filter(({ light }) => light);
+	assert.deepEqual(lamps.map(({ light, part }) => `${light} ${part}`), ['stop lamp-1', 'wait lamp-2', 'go lamp-3']);
+	for (const motion of [undefined, 'own']) {
+		const svg = toSvg(IconTrafficLight, { motion });
+		for (const light of ['stop', 'wait', 'go']) assert.ok(svg.includes(`stroke:var(--icon-light-${light}, ${accent})`), `${light} with motion ${motion}`);
+		assert.equal(svg.match(/--icon-light-/g).length, 3);
+	}
+});
 
 test('the clock shows the time set with custom properties, and its drawing without them', async () => {
 	const { IconClock, IconVinylRecord } = await import('open-icon/icons/all');

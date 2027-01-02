@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="chart-radar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M36,16.96L55.44,29.95L42.68,45.2L23.64,53.02L26.28,32.98Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="inset" d="M36,16.96L55.44,29.95L42.68,45.2L23.64,53.02L26.28,32.98Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <line data-max="2" data-until="6" x1="36" y1="36" x2="36" y2="8" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 2px;"/>
   <line data-max="2" data-until="6" x1="36" y1="36" x2="63" y2="27.6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 2px;"/>
   <line data-max="2" data-until="6" x1="36" y1="36" x2="52.7" y2="59" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 2px;"/>
   <line data-max="2" data-until="6" x1="36" y1="36" x2="19.3" y2="59" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 2px;"/>
   <line data-max="2" data-until="6" x1="36" y1="36" x2="9" y2="27.6" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 2px;"/>
-  <path data-part="twinkle-1" data-max="5" d="M36,16.96L55.44,29.95L42.68,45.2L23.64,53.02L26.28,32.98Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="inset" data-max="5" d="M36,16.96L55.44,29.95L42.68,45.2L23.64,53.02L26.28,32.98Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="6" d="M36,8L63,27.6L52.7,59L19.3,59L9,27.6Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

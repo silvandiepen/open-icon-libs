@@ -1539,7 +1539,9 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "wiggle"
+    ]
   },
   {
     "id": "droplet",
@@ -1591,7 +1593,9 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "sway"
+    ]
   },
   {
     "id": "bone",
@@ -1767,7 +1771,9 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "bounce"
+    ]
   },
   {
     "id": "owl",
@@ -1893,6 +1899,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "sway"
+    ]
   }
 ]

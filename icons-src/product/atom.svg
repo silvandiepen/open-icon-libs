@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="atom" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <line data-part="twinkle-1" data-max="8" x1="36" y1="36" x2="36" y2="36" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
+  <line data-max="8" x1="36" y1="36" x2="36" y2="36" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
   <path data-max="5" d="M16.91,16.91a27,11,45,1,0,38.18,38.18a27,11,45,1,0,-38.18,-38.18Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="5" d="M55.09,16.91a27,11,135,1,0,-38.18,38.18a27,11,135,1,0,38.18,-38.18Z" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
