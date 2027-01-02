@@ -4,5 +4,5 @@
   <polyline data-part="flash" points="36 13.5 24 38.5 39 33.5 27 58.5" style="fill: none; stroke: #ed2024; stroke-linejoin: bevel; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M22.5,49.5h-9.5c-2.21,0-4-1.79-4-4v-19c0-2.21,1.79-4,4-4h11.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M40.5,22.5h9.5c2.21,0,4,1.79,4,4v19c0,2.21-1.79,4-4,4h-11.5" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M54,31.5h7c1.1,0,2,.9,2,2v5c0,1.1-.9,2-2,2h-7" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="59" y1="31" x2="59" y2="41" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
 </svg>

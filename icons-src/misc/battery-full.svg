@@ -5,5 +5,5 @@
   <line data-part="wave-2" data-max="5" x1="31.5" y1="30" x2="31.5" y2="42" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 6px;"/>
   <line data-part="wave-3" data-max="5" x1="45" y1="30" x2="45" y2="42" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 6px;"/>
   <rect x="9" y="22.5" width="45" height="27" rx="4" ry="4" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M54,31.5h7c1.1,0,2,.9,2,2v5c0,1.1-.9,2-2,2h-7" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-max="5" x1="59" y1="31" x2="59" y2="41" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 8px;"/>
 </svg>
