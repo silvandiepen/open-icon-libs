@@ -1017,7 +1017,7 @@
     "id": "atom",
     "name": "atom",
     "label": "Atom",
-    "description": "Three orbits crossing around a core.",
+    "description": "A nucleus inside two crossed orbits.",
     "source": "product/atom.svg",
     "category": "development",
     "tags": [
@@ -1067,7 +1067,7 @@
     "id": "chart-bar",
     "name": "chart-bar",
     "label": "Bar chart",
-    "description": "Three columns standing on two axes.",
+    "description": "Three solid bars of different heights on two axes.",
     "source": "ui/chart-bar.svg",
     "category": "development",
     "tags": [
@@ -1093,7 +1093,7 @@
     "id": "chart-area",
     "name": "chart-area",
     "label": "Area chart",
-    "description": "A rising line with the space below it filled.",
+    "description": "A filled line graph resting on two axes.",
     "source": "ui/chart-area.svg",
     "category": "development",
     "tags": [
@@ -1171,7 +1171,7 @@
     "id": "chart-radar",
     "name": "chart-radar",
     "label": "Radar chart",
-    "description": "A small pentagon inside a larger one.",
+    "description": "Values joined into a shape on a five-spoked web.",
     "source": "ui/chart-radar.svg",
     "category": "development",
     "tags": [
