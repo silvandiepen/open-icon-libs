@@ -1098,7 +1098,9 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [
+      "float"
+    ]
   },
   {
     "id": "bomb",

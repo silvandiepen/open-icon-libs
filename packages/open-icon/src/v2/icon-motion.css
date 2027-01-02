@@ -82,8 +82,8 @@
 		& > [data-part='arm'] { --_o: 34px 45px; --_a: -16deg; --_t: 1.4s; }
 		& > [data-part='doze'] { --_o: 36px 13.5px; --_a: 6deg; --_t: 1.8s; }
 		/* Stems and tails turn about their own foot or middle; a liquid's surface tips less than its line is thick. */
-		& > :is([data-part='sprout'], [data-part='wag']) { transform-box: fill-box; --_o: 50% 100%; --_a: 9deg; }
-		& > [data-part='wag'] { --_o: 50% 50%; --_a: 6deg; }
+		& > [data-part='sprout'] { transform-box: fill-box; --_o: 50% 100%; --_a: 9deg; }
+		& > [data-part='wag'] { transform-box: fill-box; --_o: 50% 50%; --_a: 6deg; }
 		/* Bee wings beat from where they meet the body. */
 		& > [data-part^='buzz-'] { --_o: 27px 42px; --_a: 12deg; }
 		& > [data-part='buzz-right'] { --_o: 45px 42px; --_a: -12deg; }
@@ -132,17 +132,21 @@
 		& > [data-part^='twinkle-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-twinkle; }
 		& > [data-part='twinkle-2'] { --_d: 0.2s; }
 		& > [data-part='twinkle-3'] { --_d: 0.4s; }
-		& > [data-part^='bar-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
+		& > :is([data-part^='bar-'], [data-part^='column-'], [data-part^='rise-']) { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
 		& > [data-part='bar-2'] { --_a: 1.15; --_b: 0.5; --_c: 1.1; }
 
 		/* Columns hang from the top of a board, signal bars stand on the ground. */
-		& > :is([data-part^='column-'], [data-part^='rise-']) { transform-box: fill-box; --_o: 50% 0; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
+		& > [data-part^='column-'] { --_o: 50% 0; }
 		& > [data-part^='rise-'] { --_o: 50% 100%; }
 		/* A stone and a candle's flame grow from where they are set. */
 		& > [data-part='gem'] { --_o: 36px 27px; --_m: p-twinkle; }
+		/* A wink's dash opens to an eye as round as the other one, and shuts again. */
+		& > [data-part='wink'] { --_o: 44.25px 30px; --_m: p-wink; stroke-dasharray: 7.5 9; }
 		& > [data-part='shine'] { --_o: 45px 25px; --_m: motion-pulse; }
 		& > [data-part='canopy'] { --_o: 36px 33px; --_m: motion-sway; }
 		& > [data-part='hop'] { --_m: motion-bounce; }
+		/* A map pin bounces low enough to stay inside its icon. */
+		& > [data-part='pin'] { --_m: p-pin; }
 		& > [data-part='shutter'] { --_m: p-shutter; }
 		& > [data-part='look'] { --_m: p-look; }
 		& > [data-part='flash'] { --_m: p-flash; }
@@ -166,6 +170,8 @@
 @keyframes p-lamp-1 { 0%, 31% { stroke-opacity: 1; } 35%, 100% { stroke-opacity: 0.12; } }
 @keyframes p-lamp-2 { 0%, 31%, 68%, 100% { stroke-opacity: 0.12; } 35%, 64% { stroke-opacity: 1; } }
 @keyframes p-lamp-3 { 0%, 64% { stroke-opacity: 0.12; } 68%, 100% { stroke-opacity: 1; } }
+@keyframes p-wink { 30%, 65% { stroke-dasharray: .01 9; stroke-dashoffset: -3.75; scale: 1.5; } }
+@keyframes p-pin { 30% { translate: 0 -6px; } 60% { translate: 0; } 80% { translate: 0 -2px; } }
 @keyframes p-rotor { 25%, 75% { scale: 0.25 1; } 50% { scale: 1 1; } }
 @keyframes p-wave { 0%, 15% { stroke-opacity: 0.15; } 50% { stroke-opacity: 1; } }
 @keyframes p-leave {
