@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="ring" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path data-part="twinkle-1" d="M27,18l4.500-7h9l4.500,7l-9,9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
-  <path data-part="twinkle-1" data-max="5" d="M27,18l4.500-7h9l4.500,7l-9,9Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="gem" d="M27,18l4.500-7h9l4.500,7l-9,9Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
+  <path data-part="gem" data-max="5" d="M27,18l4.500-7h9l4.500,7l-9,9Z" style="fill: none; stroke: #ed2024; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle data-max="6" cx="36" cy="45" r="18" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

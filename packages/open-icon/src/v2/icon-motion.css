@@ -48,12 +48,17 @@
 		/* The sheet's fill grows from under the tray, so no gap opens above the sheet. */
 		& > [data-part='paper-fill'] { --_o: 36px 45px; --_sy: 1.278; }
 		& > [data-part='lift'] { --_y: -6px; }
+		/* The frame of a crop tool closes in, and what it frames with it. */
+		& > [data-part='inset'] { --_sx: 0.8333; --_sy: 0.8333; }
+		& > [data-part='zip'] { --_y: 2px; }
+		/* Toast pops up: the top rises and the sides stretch from inside the toaster. */
+		& > [data-part='toast-side'] { --_o: 36px 34px; --_sy: 1.875; }
 		& > [data-part='push-up-right'] { --_x: 3px; --_y: -3px; }
 		& > [data-part='push-down-left'] { --_x: -3px; --_y: 3px; }
 		& > [data-part='slide-left'] { --_x: -24px; }
 		& > [data-part='slide-right'] { --_x: 24px; }
 		/* Scissors close around their pivot. */
-		& > [data-part^='blade-'] { --_o: 40.85px 36px; --_a: -11deg; }
+		& > [data-part^='blade-'] { --_o: 39px 36px; --_a: -11deg; }
 		& > [data-part='blade-lower'] { --_a: 11deg; }
 		& > [data-part^='stick-'] { --_x: 3px; --_y: 5px; }
 		& > [data-part='stick-right'] { --_x: -3px; --_d: 0.2s; }
@@ -66,7 +71,7 @@
 		& > [data-part='drift-left'] { --_x: -10px; --_t: 2s; }
 
 		/* Swings to one side and settles. */
-		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle'], [data-part='arm'], [data-part='doze'], [data-part='sprout'], [data-part='hang'],
+		& > :is([data-part='bell'], [data-part='clapper'], [data-part^='thumb-'], [data-part$='needle'], [data-part='arm'], [data-part='doze'], [data-part='sprout'], [data-part^='buzz-'],
 			[data-part='wag']) { --_m: p-turn; }
 		& > [data-part='bell'] { --_o: 36px 12px; --_a: 14deg; }
 		& > [data-part='clapper'] { --_o: 36px 12px; --_a: 22deg; --_d: 0.05s; }
@@ -74,12 +79,14 @@
 		& > [data-part='thumb-down'] { --_o: 56px 20px; --_a: -16deg; }
 		& > [data-part='needle'] { --_o: 36px 40.5px; --_a: 32deg; }
 		& > [data-part='dial-needle'] { --_o: 36px 49.5px; --_a: 32deg; }
-		& > [data-part='arm'] { --_o: 36px 45px; --_a: -24deg; --_t: 1.4s; }
+		& > [data-part='arm'] { --_o: 34px 45px; --_a: -16deg; --_t: 1.4s; }
 		& > [data-part='doze'] { --_o: 36px 13.5px; --_a: 6deg; --_t: 1.8s; }
-		/* Ears, stems and tails turn about their own foot, top or middle. */
-		& > :is([data-part='sprout'], [data-part='hang'], [data-part='wag']) { transform-box: fill-box; --_o: 50% 100%; --_a: 9deg; }
-		& > [data-part='hang'] { --_o: 50% 0; }
-		& > [data-part='wag'] { --_o: 50% 50%; }
+		/* Stems and tails turn about their own foot or middle; a liquid's surface tips less than its line is thick. */
+		& > :is([data-part='sprout'], [data-part='wag']) { transform-box: fill-box; --_o: 50% 100%; --_a: 9deg; }
+		& > [data-part='wag'] { --_o: 50% 50%; --_a: 6deg; }
+		/* Bee wings beat from where they meet the body. */
+		& > [data-part^='buzz-'] { --_o: 27px 42px; --_a: 12deg; }
+		& > [data-part='buzz-right'] { --_o: 45px 42px; --_a: -12deg; }
 		/* A compass turns whole: its ring looks the same, and the needle's hole in the fill goes with it. */
 		& > [data-part='compass-needle'] { --_a: 18deg; }
 		& > [data-part='pocket-needle'] { --_o: 36px 40.5px; --_a: 18deg; }
@@ -101,8 +108,9 @@
 		& > [data-part='dash'] { --_m: p-leave; --_x: 0px; --_y: 7px; }
 		& > [data-part='rewind'] { --_m: motion-spin-back; --_t: 1s; }
 		& > [data-part='hour'] { --_m: p-by; --_a: 30deg; }
-		/* The rays of a sun pulse out from its disc and back. */
-		& > [data-part='rays'] { --_m: motion-pulse; --_t: 1.2s; }
+		/* The rays of a sun pulse out from its disc and back; a rising and a setting sun have their middle near the horizon. */
+		& > [data-part$='rays'] { --_m: motion-pulse; --_t: 1.2s; }
+		& > [data-part='low-rays'] { --_o: 36px 42px; }
 
 		/* Lights up one after another. */
 		& > [data-part^='wave-'] { --_m: p-wave; }
@@ -127,6 +135,11 @@
 		& > [data-part^='bar-'] { transform-box: fill-box; --_o: 50% 50%; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
 		& > [data-part='bar-2'] { --_a: 1.15; --_b: 0.5; --_c: 1.1; }
 
+		/* Columns hang from the top of a board, signal bars stand on the ground. */
+		& > :is([data-part^='column-'], [data-part^='rise-']) { transform-box: fill-box; --_o: 50% 0; --_m: p-bar; --_a: 0.45; --_b: 1.15; --_c: 0.7; }
+		& > [data-part^='rise-'] { --_o: 50% 100%; }
+		/* A stone and a candle's flame grow from where they are set. */
+		& > [data-part='gem'] { --_o: 36px 27px; --_m: p-twinkle; }
 		& > [data-part='shine'] { --_o: 45px 25px; --_m: motion-pulse; }
 		& > [data-part='canopy'] { --_o: 36px 33px; --_m: motion-sway; }
 		& > [data-part='hop'] { --_m: motion-bounce; }

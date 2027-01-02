@@ -7,5 +7,5 @@
   <line data-max="4" x1="22.5" y1="29" x2="28.5" y2="29" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-max="4" x1="28.5" y1="23" x2="34.5" y2="23" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <line data-max="4" x1="28.5" y1="35" x2="34.5" y2="35" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <rect data-max="5" data-part="go-down" x="22.5" y="43" width="12" height="12" rx="2" ry="2" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <rect data-part="zip" data-max="5" x="22.5" y="43" width="12" height="12" rx="2" ry="2" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

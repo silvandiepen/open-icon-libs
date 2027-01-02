@@ -4,8 +4,8 @@
   <path data-max="5" d="M26.1,45.9L13.37,58.63" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="4" d="M35.29,26.81L39.54,31.05" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="4" d="M30.34,31.76L34.59,36" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="push-down-left" data-max="5" d="M45.9,26.1L55.8,16.2" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="push-down-left" data-max="5" d="M50.85,11.25L60.75,21.15" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M45.9,26.1L55.8,16.2" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="5" d="M50.85,11.25L60.75,21.15" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="5" d="M37.41,17.62L54.38,34.59" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path data-max="5" d="M40.95,21.15L50.85,31.05L33.17,48.73C32.11,49.79 30.7,49.79 29.64,48.73L23.27,42.36C22.21,41.3 22.21,39.89 23.27,38.83Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
