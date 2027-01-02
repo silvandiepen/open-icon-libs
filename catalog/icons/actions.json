@@ -1838,7 +1838,7 @@
     "id": "signature",
     "name": "signature",
     "label": "Signature",
-    "description": "A handwritten flourish above a line.",
+    "description": "A cross and a handwritten flourish above a line.",
     "source": "ui/signature.svg",
     "category": "actions",
     "tags": [

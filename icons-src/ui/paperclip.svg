@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg id="paperclip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <path d="M55.09,36L39.18,51.91C33.91,57.18 25.36,57.18 20.09,51.91C14.82,46.64 14.82,38.09 20.09,32.82L36,16.91C39.51,13.39 45.21,13.39 48.73,16.91C52.24,20.42 52.24,26.12 48.73,29.64L32.82,45.55" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-until="7" d="M32.82,45.55C31.06,47.3 28.21,47.3 26.45,45.55C24.7,43.79 24.7,40.94 26.45,39.18L42.36,23.27" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" d="M55.09,36L39.18,51.91C33.91,57.18 25.36,57.18 20.09,51.91C14.82,46.64 14.82,38.09 20.09,32.82L36,16.91C39.51,13.39 45.21,13.39 48.73,16.91C52.24,20.42 52.24,26.12 48.73,29.64L32.82,45.55" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-max="6" data-until="7" d="M32.82,45.55C31.06,47.3 28.21,47.3 26.45,45.55C24.7,43.79 24.7,40.94 26.45,39.18L42.36,23.27" style="fill: none; stroke: #010101; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
