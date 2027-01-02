@@ -27,7 +27,7 @@ const ensureTransformModule = async () => {
 };
 
 /** Part names are for the 2.0 movements. 1.x has none, so its files don't carry them. */
-export const withoutParts = (svg) => svg.replace(/\sdata-part="[^"]*"/g, '');
+export const withoutParts = (svg) => svg.replace(/\sdata-(?:part|hand)="[^"]*"/g, '');
 
 export const generatePackageIcons = async () => {
 	const sourceFiles = await walkSvgFiles(sourceIconsRoot);

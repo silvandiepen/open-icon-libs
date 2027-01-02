@@ -45,6 +45,8 @@
 		& > [data-part='lid'] { --_o: 56px 18px; --_a: 11deg; }
 		& > [data-part='shackle'] { --_y: -6px; }
 		& > [data-part='paper'] { --_y: 5px; }
+		/* The sheet's fill grows from under the tray, so no gap opens above the sheet. */
+		& > [data-part='paper-fill'] { --_o: 36px 45px; --_sy: 1.278; }
 		& > [data-part='lift'] { --_y: -6px; }
 		& > [data-part='push-up-right'] { --_x: 3px; --_y: -3px; }
 		& > [data-part='push-down-left'] { --_x: -3px; --_y: 3px; }
@@ -98,9 +100,9 @@
 		& > [data-part='throb'] { transform-box: fill-box; --_o: 50% 50%; --_m: motion-beat; --_t: 1.2s; }
 		& > [data-part='dash'] { --_m: p-leave; --_x: 0px; --_y: 7px; }
 		& > [data-part='rewind'] { --_m: motion-spin-back; --_t: 1s; }
-		& > :is([data-part='hour'], [data-part='rays']) { --_m: p-by; }
-		& > [data-part='hour'] { --_a: 30deg; }
-		& > [data-part='rays'] { --_a: 45deg; }
+		& > [data-part='hour'] { --_m: p-by; --_a: 30deg; }
+		/* The rays of a sun pulse out from its disc and back. */
+		& > [data-part='rays'] { --_m: motion-pulse; --_t: 1.2s; }
 
 		/* Lights up one after another. */
 		& > [data-part^='wave-'] { --_m: p-wave; }
