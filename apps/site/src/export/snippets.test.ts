@@ -39,6 +39,12 @@ describe("snippet", () => {
     expect(off).toContain('import { combineIcons, IconOff } from "open-icon/combine";');
   });
 
+  it.each(FRAMEWORKS)("imports an icon that is its own sign once in the %s code", (framework) => {
+    const code = snippet(framework, bell, DEFAULTS, { name: "bell", exportName: "IconBell", from: "open-icon/icons/bell" });
+    expect(code.match(/import \{ IconBell \}/g)).toHaveLength(1);
+    expect(code).toContain(framework === "wc" ? "icons: [IconBell]," : "combineIcons(IconBell, IconBell)");
+  });
+
   it.each(FRAMEWORKS)("adds the movement and its styles to the %s code", (framework) => {
     const code = snippet(framework, bell, DEFAULTS, undefined, "own");
     expect(code).toContain('motion="own"');
