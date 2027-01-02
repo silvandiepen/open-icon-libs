@@ -746,7 +746,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.9, "edge": [68, 65] }
   },
   {
     "id": "user-add",
@@ -1044,7 +1045,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.9, "edge": [63, 66] }
   },
   {
     "id": "wheelchair",
@@ -1281,7 +1283,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "ear",

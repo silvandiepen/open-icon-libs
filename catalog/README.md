@@ -26,6 +26,7 @@ width) or `gone`, with the reason. A removed or renamed source in `icons-src/` n
 | `direction` | `none`, `up`, `right`, `down`, or `left`; not an automatic RTL policy |
 | `quality` | `pending` or `approved`, with notes; pending prevents editorial release approval |
 | `animations` | Empty, or the one movement `motion="own"` gives this icon instead of what `motion.json` says |
+| `sign` | Optional: where `open-icon/combine` puts a sign on this icon. See Signs below |
 
 All object fields are strict: misspellings produce errors. Two entries cannot claim the
 same source file. Aliases never silently win by ordering. Source file existence and
@@ -45,6 +46,30 @@ does not fit one icon, put the movement in that record's `animations`.
 The build writes the result into the icon's data as `own`, only where it is not `default`, so the
 stylesheet holds movements and no list of icons. `own` can't be `draw`: name the lines to draw with
 `data-part="trace"`.
+
+## Signs
+
+Every icon says where a sign goes on it. Without a `sign` field the build works it out from the drawing
+(`scripts/records/placement.mjs`): the corner where the sign hides the least and leaves the fewest loose
+pieces, bottom right unless that is clearly worse, and the other slash where the drawing runs along the
+usual one. With the field nothing is worked out; `{}` keeps the standard place.
+
+| Key | Meaning |
+| --- | --- |
+| `at` | `top-left`, `top-right`, `bottom-left` or `bottom-right` (the default) |
+| `scale` | Size of the sign, as a factor of its usual size |
+| `edge` | `[x, y]` of the sign's outer corner, instead of 6 units from the edges |
+| `level` | A line of the drawing at this y that no sign reaches: the cut stops short of it |
+| `slash` | `down`: the slash of `off` runs from the top left |
+| `omit` | Shapes left out beside a sign, as selectors |
+| `whole` | A selector for shapes that are never cut |
+| `middle` | `[x, y, half size]` of the open area, for a sign with `at: 'middle'`. Worked out unless given, also beside other keys |
+
+A `sign` with only `middle` or `slash` leaves the corner to be worked out. An empty `{}` keeps the standard place.
+
+A selector matches every shape that fits all its keys: `tag`, `stroke` (`line` or `accent`) and `over`
+(its `x` or `x1` is larger). One that matches nothing fails the build. The result is in the icon's own
+data, so an app only carries it for icons it imports.
 
 ## Names and categories
 

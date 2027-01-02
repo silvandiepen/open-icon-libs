@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadManifest } from '../catalog/manifest.mjs';
 import { parseSource } from './geometry.mjs';
+import { withPlacement } from './placement.mjs';
 import { minifyCss } from '../../packages/open-icon-motion/scripts/generate.mjs';
 import { readMovements, readRules, suggestMotion } from './motion.mjs';
 
@@ -79,10 +80,10 @@ export const withMotion = async (records) => {
 export const renderPackages = (icons) => {
 	const files = {};
 	const index = icons.map(({ name }) => `export { ${exportName(name)} } from './${name}.js';`).sort().join('\n');
-	for (const { name, own, nodes } of icons) {
+	for (const { name, own, sign, nodes } of icons) {
 		const component = exportName(name);
 		files[`packages/open-icon/src/v2/icons/${name}.ts`] =
-			`${HEADER}import type { IconData } from '../icon.model.js';\n\nexport const ${component}: IconData = ${JSON.stringify({ name, own, nodes })};\n`;
+			`${HEADER}import type { IconData } from '../icon.model.js';\n\nexport const ${component}: IconData = ${JSON.stringify({ name, own, sign, nodes })};\n`;
 		for (const framework of ['vue', 'react']) {
 			files[`packages/${framework}-open-icon/src/v2/icons/${name}.ts`] =
 				`${HEADER}import { ${component} as icon } from 'open-icon/icons/${name}';\nimport { createIcon } from '../createIcon.js';\n\nexport const ${component} = /*#__PURE__*/ createIcon(icon);\n`;
@@ -99,7 +100,7 @@ export const renderPackages = (icons) => {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 	const records = await loadRecords();
-	const files = renderPackages(await withMotion(records));
+	const files = renderPackages((await withMotion(records)).map(withPlacement));
 	// One stylesheet for icons: the general movements and those of parts.
 	const general = await readFile(path.join(root, 'packages/open-icon-motion/src/motion.css'), 'utf8');
 	const parts = await readFile(path.join(root, 'packages/open-icon/src/v2/icon-motion.css'), 'utf8');

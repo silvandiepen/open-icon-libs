@@ -3,6 +3,7 @@ import path from 'node:path';
 
 const slug = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/;
 const statuses = new Set(['pending', 'approved']);
+const corners = new Set(['top-left', 'top-right', 'bottom-left', 'bottom-right']);
 const directions = new Set(['none', 'up', 'right', 'down', 'left']);
 // A name says what is drawn: no numbering, and no size or weight, which are settings.
 const numbered = /\d$/;
@@ -30,6 +31,26 @@ export function validateManifest(manifest, { release = false } = {}) {
 		}
 		return value.filter(text);
 	};
+	// Where a sign goes on this icon. An empty object keeps the standard place; without the field it is worked out.
+	const checkSign = (value, at) => {
+		if (!fields(value, ['at', 'scale', 'edge', 'level', 'slash', 'omit', 'whole', 'middle'], at)) return;
+		const within = (number, low, high) => typeof number === 'number' && number >= low && number <= high;
+		const selector = (item, where) => {
+			if (!fields(item, ['tag', 'stroke', 'over'], where)) return;
+			if (!Object.keys(item).length) errors.push(`${where}: must say which shapes`);
+		};
+		if ('at' in value && !corners.has(value.at)) errors.push(`${at}.at: unknown place`);
+		if ('scale' in value && !within(value.scale, 0.5, 1.2)) errors.push(`${at}.scale: expected 0.5 to 1.2`);
+		if ('edge' in value && !(Array.isArray(value.edge) && value.edge.length === 2 && value.edge.every((number) => within(number, 0, 72)))) errors.push(`${at}.edge: expected [x, y] on the canvas`);
+		if ('level' in value && !within(value.level, 0, 72)) errors.push(`${at}.level: expected a y on the canvas`);
+		if ('slash' in value && value.slash !== 'down') errors.push(`${at}.slash: only 'down' can be set`);
+		if ('middle' in value && !(Array.isArray(value.middle) && value.middle.length === 3 && value.middle.every((number) => within(number, 0, 72)))) errors.push(`${at}.middle: expected [x, y, half size]`);
+		if ('omit' in value) {
+			if (!Array.isArray(value.omit)) errors.push(`${at}.omit: expected an array`);
+			else value.omit.forEach((item) => selector(item, `${at}.omit`));
+		}
+		if ('whole' in value) selector(value.whole, `${at}.whole`);
+	};
 	if (!fields(manifest, ['schemaVersion', 'categories', 'icons'], 'manifest')) return errors;
 	if (manifest.schemaVersion !== 2) errors.push('schemaVersion: expected 2');
 	const categories = new Set();
@@ -53,7 +74,7 @@ export function validateManifest(manifest, { release = false } = {}) {
 		else lookup.set(name, id);
 	};
 	for (const icon of Array.isArray(manifest.icons) ? manifest.icons : []) {
-		if (!fields(icon, ['id', 'name', 'label', 'description', 'source', 'category', 'tags', 'aliases', 'family', 'state', 'direction', 'quality', 'animations'], 'icon')) continue;
+		if (!fields(icon, ['id', 'name', 'label', 'description', 'source', 'category', 'tags', 'aliases', 'family', 'state', 'direction', 'quality', 'animations', 'sign'], 'icon')) continue;
 		const at = `icon ${icon.id ?? '(missing id)'}`;
 		for (const key of ['id', 'name', 'family', 'state']) if (!text(icon[key]) || !slug.test(icon[key])) errors.push(`${at}.${key}: expected a slug`);
 		if (ids.has(icon.id)) errors.push(`${at}: duplicate id`);
@@ -68,6 +89,7 @@ export function validateManifest(manifest, { release = false } = {}) {
 		const aliases = strings(icon.aliases, `${at}.aliases`, { slugs: true });
 		claim(icon.name, icon.id);
 		for (const alias of aliases) claim(alias, icon.id);
+		if (icon.sign !== undefined) checkSign(icon.sign, `${at}.sign`);
 		if (fields(icon.quality, ['status', 'notes'], `${at}.quality`)) {
 			if (!statuses.has(icon.quality.status)) errors.push(`${at}.quality.status: unknown status`);
 			strings(icon.quality.notes, `${at}.quality.notes`);

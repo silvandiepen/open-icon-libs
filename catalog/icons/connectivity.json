@@ -530,7 +530,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [68, 68] }
   },
   {
     "id": "socket-type-a",
@@ -845,7 +846,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.9, "edge": [68, 66] }
   },
   {
     "id": "wifi-fine",
@@ -944,7 +946,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "top-left" }
   },
   {
     "id": "sd-card",
@@ -996,7 +999,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "plug",
@@ -1048,7 +1052,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "bottom-left", "scale": 0.82, "edge": [4, 68] }
   },
   {
     "id": "rss",
@@ -1074,7 +1079,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "satellite-dish",

@@ -48,7 +48,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "bottom-right", "middle": [36, 45, 12], "slash": "down" }
   },
   {
     "id": "file-add",
@@ -821,7 +822,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "bottom-right", "slash": "down" }
   },
   {
     "id": "file-trend-up",
@@ -970,7 +972,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "middle": [36, 45, 9], "level": 31.5 }
   },
   {
     "id": "folder-add",

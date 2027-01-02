@@ -46,7 +46,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [68, 68], "whole": { "tag": "circle" } }
   },
   {
     "id": "clapperboard-play",
@@ -152,7 +153,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": {}
   },
   {
     "id": "media",
@@ -202,7 +204,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "scale": 0.82, "edge": [68, 68] }
   },
   {
     "id": "music-note",

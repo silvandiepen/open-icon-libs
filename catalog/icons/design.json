@@ -370,7 +370,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "slash": "down" }
   },
   {
     "id": "join-bevel",
@@ -1183,7 +1184,8 @@
         "New drawing for 2.0. Waiting for the owner to look at it."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "slash": "down" }
   },
   {
     "id": "crop",

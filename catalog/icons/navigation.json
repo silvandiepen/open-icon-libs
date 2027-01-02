@@ -410,7 +410,8 @@
         "Visual review at 16, 20, 24 and 32 CSS pixels is pending."
       ]
     },
-    "animations": []
+    "animations": [],
+    "sign": { "at": "bottom-left" }
   },
   {
     "id": "menu",
