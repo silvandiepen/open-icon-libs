@@ -224,9 +224,9 @@ export const combineIcons = (base: IconData, sign: IconData, { at, name }: Combi
 	const own = base.sign ?? {};
 	const middle = at === 'middle' ? own.middle : undefined;
 	if (at === 'middle' && !middle) throw new Error(`"${base.name}" has no open area for a sign in the middle.`);
-	// The sizes of the signs fit an area of 12 units from its middle.
-	const smaller = middle ? Math.min(1, middle[2] / 12) : own.scale ?? 1;
 	const [, x, y, , , outline, shape] = spec;
+	// The sizes of the signs fit an area of 12 units from its middle. Closed signs have more room there than in a corner.
+	const smaller = middle ? Math.min(1, middle[2] / 12) * (outline ? 1.15 : 1) : own.scale ?? 1;
 	const [scale, halfWidth, halfHeight] = [spec[0], spec[3], spec[4]].map((value) => value * smaller);
 	const standard = own.at ?? 'bottom-right';
 	const corner = at === undefined || at === 'middle' ? standard : at;

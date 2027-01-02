@@ -152,7 +152,13 @@ export const placeSign = (nodes) => {
  * The largest open square inside a drawing, as `[x, y, half its size]`, or `undefined` where there is no room.
  * Inside means that lines lie on all four sides.
  */
-export const openArea = (drawing) => {
+export const openArea = (nodes) => {
+	const drawing = lines(nodes);
+	// A sign on a solid shape can't be seen.
+	const solid = nodes.filter(({ fill }) => fill === 'line' || fill === 'accent').map((node) => {
+		const points = lines([{ ...node, stroke: 'line' }]).flatMap(({ dot, samples }) => (dot ? [dot] : samples.map(({ at }) => at)));
+		return [0, 1].map((axis) => [Math.min(...points.map((point) => point[axis])), Math.max(...points.map((point) => point[axis]))]);
+	}).filter(([[left]]) => Number.isFinite(left));
 	const points = drawing.flatMap(({ dot, samples }) => (dot ? [dot] : samples.map(({ at }) => at)));
 	let best;
 	for (let y = 18; y <= 54; y += 1.5) {
@@ -163,7 +169,8 @@ export const openArea = (drawing) => {
 			if (room < ROOM[0] || (best && (room < best.room || (room === best.room && off >= best.off)))) continue;
 			const inside = [[1, 0], [-1, 0], [0, 1], [0, -1]].every(([dx, dy]) =>
 				points.some(([u, v]) => (u - x) * dx + (v - y) * dy > 0 && Math.abs((u - x) * dy - (v - y) * dx) <= 1.5));
-			if (inside) best = { x, y, room, off };
+			const covered = solid.some(([[left, right], [top, bottom]]) => left < x + room && right > x - room && top < y + room && bottom > y - room);
+			if (inside && !covered) best = { x, y, room, off };
 		}
 	}
 	return best && [best.x, best.y, best.room];
@@ -184,7 +191,7 @@ export const withPlacement = (record) => {
 	}, list);
 	// Shapes left out for a sign in the middle are not in its way.
 	const inner = select(nodes, middleOmit, 'inner');
-	const middle = set ?? openArea(lines(inner.filter((node) => !node.inner)));
+	const middle = set ?? openArea(inner.filter((node) => !node.inner));
 	const result = (sign, marked) => {
 		const all = { ...sign, ...(middle ? { middle } : {}) };
 		return { ...rest, ...(Object.keys(all).length ? { sign: all } : {}), nodes: marked };
