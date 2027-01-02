@@ -3,6 +3,6 @@
   <circle cx="36" cy="36" r="27" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <path d="M36,36c-1-9,2-18,10-24.500" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M36,36c9-3,18-1,25.500,6" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path d="M36,36c-3,9-10,16-20,19" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path d="M36,36c-3,9-10,15.500-19,18" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="36" cy="36" r="27" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

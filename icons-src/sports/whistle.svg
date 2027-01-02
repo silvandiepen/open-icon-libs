@@ -2,8 +2,8 @@
 <svg id="whistle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
   <path d="M9,24h49.500c2.500,0,4.500,2,4.500,4.500s-2,4.500-4.500,4.500l-13.500,3c-.5,11-8,19.500-18,19.500s-18-8-18-18Z" style="fill: #ed2024; opacity: .5; stroke-width: 0px;"/>
   <circle data-part="rattle" cx="27" cy="40.5" r="6" style="fill: none; stroke: #ed2024; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-part="flash" x1="36" y1="9" x2="36" y2="15" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-part="flash" x1="46.5" y1="12" x2="43.5" y2="17" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <line data-part="flash" x1="25.5" y1="12" x2="28.5" y2="17" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="flash" data-max="4" x1="36" y1="9" x2="36" y2="15" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="flash" data-max="4" x1="46.5" y1="12" x2="43.5" y2="17" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <line data-part="flash" data-max="4" x1="25.5" y1="12" x2="28.5" y2="17" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <path d="M9,24h49.500c2.500,0,4.500,2,4.500,4.500s-2,4.500-4.500,4.500l-13.500,3c-.5,11-8,19.500-18,19.500s-18-8-18-18Z" style="fill: none; stroke: #010101; stroke-linejoin: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>

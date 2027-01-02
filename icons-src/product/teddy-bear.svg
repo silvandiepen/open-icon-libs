@@ -7,7 +7,7 @@
   <line data-part="blink" data-max="5" x1="45" y1="34.5" x2="45" y2="34.5" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 6px;"/>
   <line data-max="6" x1="36" y1="45" x2="36" y2="45" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 8px;"/>
   <path data-max="4" d="M28.500,51c2.500,3,5.500,3,7.500,0,2,3,5,3,7.500,0" style="fill: none; stroke: #ed2024; stroke-linecap: round; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="sprout" d="M16,25c-5-1-8-4-8-9,0-5,4-8,8.500-8,4.500,0,8,3,9,7" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
-  <path data-part="sprout" d="M56,25c5-1,8-4,8-9,0-5-4-8-8.500-8-4.500,0-8,3-9,7" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="sprout" d="M16,25c-5-1-8-4-8-9,0-5,4-8,8.500-8,4.500,0,8,3,9.500,9" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
+  <path data-part="sprout" d="M56,25c5-1,8-4,8-9,0-5-4-8-8.500-8-4.500,0-8,3-9.500,9" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
   <circle cx="36" cy="39" r="24" style="fill: none; stroke: #010101; stroke-miterlimit: 10; stroke-width: 4px;"/>
 </svg>
